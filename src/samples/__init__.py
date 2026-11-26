@@ -22,6 +22,9 @@
                研报 = 研报元数据表里 is_stock_report 为真、status == 'ok'、stock_code、company、broker 都非空，且代码前 6 位在成分股里。
                研究范围不另限公司。
 
+清单按文本版本 v1 的研报元数据表建（src/config.py 的 REPORTS）。抽取版本读的是别的文本版本时，样本里的研报在那个文本版本下
+可能没有正文或认不出公司，graph 会跳过这些研报并在日志里说明（src/graph/__init__.py 的 run）。
+
 建一个新样本：在 SAMPLES 里登记一项（名称用英文；写清中文说明、来历、版本顺序、研究范围是否另限公司），给出 build 函数，
 再运行 python run.py sample <名字> --build 生成 <名字>.csv（之后要冻结的，把 frozen 改成 True）。
 
@@ -43,7 +46,8 @@ HS300_DATES = ('20231229', '20240628', '20241231')  # hs300_full 的成分股：
 
 
 def build_hs300_full():
-    """hs300_full 的清单：沪深300 成分股（HS300_DATES 三期并集）的全部能识别公司的个股研报，全部取自 v1，按 report_id 排序。"""
+    """hs300_full 的清单：沪深300 成分股（HS300_DATES 三期并集）的全部能识别公司的个股研报，全部取自 v1，按 report_id 排序。
+    研报按文本版本 v1 的元数据表（REPORTS）认。"""
     from src.graph.store import in_library
     idx = pd.read_parquet(INDEX_STOCK, columns=['date', 'code', 'index_code'])
     cons = set(idx[(idx.index_code == '000300') & idx.date.isin(HS300_DATES)].code)

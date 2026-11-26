@@ -43,13 +43,12 @@ from pathlib import Path
 import networkx as nx
 import pyarrow.parquet as pq
 
-from src.config import PARAGRAPHS, REPORTS
 from src.graph.store import in_library
 from src.llm import (LLM, STOP, Cache, CallFailed, FatalAPIError, InflightMeter, append_jsonl, load_env, log,  # noqa: F401
                      parse_json, set_log_path, text_hash, with_feedback)
 from src.text.load import load_reports, quarter_of, select_reports
 
-from . import ARCHIVE_VERSION, CHUNK_CHARS, WORKERS
+from . import ARCHIVE_VERSION, CHUNK_CHARS, TEXT_VERSION, WORKERS
 from .common import (VIEWER_TEMPLATE, DagOut, fill, merge_direction, name_key, norm_direction, norm_name,  # noqa: F401
                      para_block, quote_in, squash, too_many, write_js, write_parquet)
 
@@ -497,19 +496,19 @@ def listing(items, n=20):
 
 
 def main(out_dir, targets=(), chunk_chars=CHUNK_CHARS, workers=WORKERS, limit=None, seed=0, fresh=False, dry_run=False,
-         archived_only=False, note='', paras_path=PARAGRAPHS, reports_path=REPORTS):
+         archived_only=False, note='', text_version=TEXT_VERSION):
     """out_dir：本版本的库；targets：这次要处理的研报 ID（大小写不敏感，要在库的全集里），空表示不抽取、只用存档重写输出；
     chunk_chars：合并段落时每块的字数上限（默认本版本的 CHUNK_CHARS；换了会让库里的存档对不上，见下面的试跑）；
     workers：同时在途的大模型调用数，也是同时在处理的研报篇数；limit、seed：在 targets 里按种子随机抽多少篇（sample_ids）；
     fresh：先清空库里的结果和全部存档（调用缓存保留；确认由调用方负责）；dry_run：只统计，不调用大模型；
     archived_only：只用已有的存档写输出、不调用大模型，没有有效存档的研报这次不进输出（少数研报的调用一直卡住时用）；
-    note：调用方对处理范围的说明（写进日志）。
+    note：调用方对处理范围的说明（写进日志）；text_version：读哪个文本版本的段落表和元数据表（默认本版本的 TEXT_VERSION）。
     库的现有结果里如果有研报的存档按这次的参数对不上（换了每块字数、提示词，或段落文字变了），写输出会把它们去掉，
     这时改成试跑：只抽取 targets 里缺存档的研报、在日志里报告，不存档、不写输出。"""
     t0 = time.time()
     out = DagOut(out_dir)
-    info, lib_note = select_reports(reports_path, in_library)
-    reports, _ = load_reports(paras_path, None, info)
+    info, lib_note = select_reports(text_version, in_library)
+    reports = load_reports(text_version, None, info)
     lib_note += f'（库的全集：能识别公司的个股研报），有正文段落的 {len(reports)} 篇'
     by_upper = {r.rid.upper(): r.rid for r in reports}
     unknown = [x for x in targets if x.upper() not in by_upper]

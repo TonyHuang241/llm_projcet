@@ -4,7 +4,7 @@
 graph 的库里；sample 管样本清单，代码和清单在 src/samples/，没有输出目录）。每个步骤的模块提供 add_args(parser) 和
 run(args)，默认运行参数写在该步骤自己的目录里；这里只做分发，选中子命令后才导入对应的模块（跑 text 不会导入 networkx、
 大模型调用等用不到的东西）。以后加步骤只需在 STEPS 里加一行。
-抽取版本（--version）和样本（--sample）两个概念见 README 和 src/config.py。
+文本版本（text 的 --version）、抽取版本（--version）和样本（--sample）三个概念见 README 和 src/config.py。
 专题研究：python run.py study <名字> [参数] → src/studies/<名字>/。
 """
 import argparse

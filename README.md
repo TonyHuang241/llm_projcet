@@ -3,17 +3,26 @@
 用大语言模型从卖方研报中抽取逻辑结构（概念和概念之间的因果关系构成的有向无环图），计算图结构变量，并检验它和分析师盈利预测准确度的关系。
 研究结果见 `output/studies/forecast_accuracy/hs300_deep_v1/研报逻辑结构与分析师预测准确度.md`。样本是 2024 年沪深300 成分股的研报。
 
-## 两个概念：抽取版本和样本
+## 三个概念：文本版本、抽取版本和样本
 
-- **抽取版本（version）**：一套抽取规则 = 抽取代码 + 提示词 + 影响结果的规则参数（每块字数、`ARCHIVE_VERSION`），代码在 `src/graph/<版本>/`。每个版本一个**库** `output/graph/<版本>/`，同一版本下每篇研报的逻辑结构只存一份；补充抽取、重新抽取都是往同一个库里加或改，不新建目录。只有明确说“这是新版本”时才开新版本（把代码、提示词复制成新的一套，数据写到新的库）；平时的修修补补直接改当前版本的代码。版本登记在 `src/graph/__init__.py` 的 `VERSIONS`。
+- **文本版本**：一套文本清洗、筛选规则，代码在 `src/text/<文本版本>/`，登记在 `src/text/__init__.py` 的 `TEXT_VERSIONS`。产物是一张段落表和一张元数据表，就是给下游的最终文本：**文本的全部筛选都在 text 步骤的版本包里做完**，graph 只按 `src/text/load.py` 的约定读，不再筛文本。`v1` 是只读的，产物在 `data/` 下的历史位置（`hs300_2024_paragraphs.parquet`、`hs300_2024_reports.parquet`，不搬）；新文本版本的产物在 `data/text/<文本版本>/`（`paragraphs.parquet`、`reports.parquet`）。
+- **抽取版本（version）**：一套抽取规则 = 抽取代码 + 提示词 + 影响结果的规则参数（每块字数、`ARCHIVE_VERSION`），代码在 `src/graph/<版本>/`；版本包的 `TEXT_VERSION` 声明读哪个文本版本（v1 读文本版本 v1），换文本应当开新抽取版本。每个版本一个**库** `output/graph/<版本>/`，同一版本下每篇研报的逻辑结构只存一份；补充抽取、重新抽取都是往同一个库里加或改，不新建目录。只有明确说“这是新版本”时才开新版本（把代码、提示词复制成新的一套，数据写到新的库）；平时的修修补补直接改当前版本的代码。版本登记在 `src/graph/__init__.py` 的 `VERSIONS`。
 - **样本（sample）**：分析用哪些研报。样本不存逻辑结构，只是一张“研报 ID → 取自哪个版本的库”的清单 `src/samples/<样本>.csv`（两列 `report_id`、`version`，入 git），登记在 `src/samples/__init__.py` 的 `SAMPLES`（中文说明、来历、版本顺序、研究范围是否另限公司名单）。
 
-现有的版本：
+现有的文本版本：
+
+| 文本版本 | 规则 | 产物 | 状态 |
+|---|---|---|---|
+| `v1` | `src/text/v1/clean.py` | `data/hs300_2024_paragraphs.parquet`、`data/hs300_2024_reports.parquet`（历史位置） | 只读：抽取版本 v1 读它，v1 库的存档依赖这张段落表，表里还有一处人工替换（见下面 text 一节）；只能 `--limit` 试跑或 `--output` 写到别处 |
+| `v2` | 清洗规则同 v1（`src/text/v2/clean.py`，人工替换写在代码里），按因果词清单 `src/text/v2/causal_words.txt` 标出命中段落并切片段 | `data/text/v2/`：`paragraphs.parquet`（多一列 `keywords`）、`segments.parquet`（片段表）、`reports.parquet` | 试验中：抽取版本 v2 读它 |
+
+现有的抽取版本：
 
 | 版本 | 规则 | 库 | 状态 |
 |---|---|---|---|
 | `v1` | 现行的代码和提示词（`src/graph/v1/`），每块 5000 字 | `output/graph/v1/`：17956 篇（重构前 `deep` 运行的 975 篇和 4 篇石头科技的短篇深度报告，加上 2026-11-25 补抽的 `hs300_full` 其余研报） | 默认版本，可以继续往里抽 |
 | `v0` | 早期试跑：每块 2500 字、重构前的代码（在 git 标签 `pre-cleanup` 里），现在已不能完全复现 | `output/graph/v0/`：65 篇（重构前的 `pilot` 运行，7 家公司） | 只有数据、没有代码，只读 |
+| `v2` | 读文本版本 v2 的片段表，每个片段调用一次大模型抽因果逻辑链 A → B（`src/graph/v2/`），不分块 | `output/graph/v2/`：只有逻辑链（`chains`、`segments`、`reports.parquet`），还没有统一节点、建图 | 试验中；`measure`、`unify` 和各项研究暂时不能用 |
 
 现有的样本：
 
@@ -32,8 +41,9 @@
 | **补充抽取**一个样本（只抽缺存档的，已有的原样保留） | `python run.py graph --sample hs300_full --dry-run` 先看篇数和块数，再去掉 `--dry-run`；可以先 `--limit 20` 试 20 篇 |
 | **重新抽取**某几篇（如改了段落表里的文字） | `python run.py graph --report-ids <ID1>,<ID2>`（存档指纹对不上的会重抽，结果并入同一个库） |
 | 只用存档重写库的输出 | `python run.py graph --archived-only`（不给 `--sample`、`--report-ids` 时本来就不抽取） |
-| **开新版本** | ① `cp -r src/graph/v1 src/graph/v2`，改 `v2/` 里的代码、提示词或 `__init__.py` 的规则参数（包内只用相对导入，不用改别处）；② 在 `src/graph/__init__.py` 的 `VERSIONS` 里登记 `'v2': dict(package='src.graph.v2', readonly=False, desc=...)`；③ `python run.py graph --version v2 --sample hs300_full`（版本不是样本的主版本时，样本的全部研报都抽进 `output/graph/v2/`）；④ `python run.py measure --version v2`，`python run.py study forecast_accuracy --sample hs300_full --version v2`（输出在 `hs300_full_v2/`）。要让 v2 成为默认，改 `src/config.py` 的 `DEFAULT_VERSION` |
+| **开新版本** | ① `cp -r src/graph/v1 src/graph/v3`，改 `v3/` 里的代码、提示词或 `__init__.py` 的规则参数（包内只用相对导入，不用改别处）；② 在 `src/graph/__init__.py` 的 `VERSIONS` 里登记 `'v3': dict(package='src.graph.v3', readonly=False, desc=...)`；③ `python run.py graph --version v3 --sample hs300_full`（版本不是样本的主版本时，样本的全部研报都抽进 `output/graph/v3/`）；④ `python run.py measure --version v3`，`python run.py study forecast_accuracy --sample hs300_full --version v3`（输出在 `hs300_full_v3/`）。要让 v3 成为默认，改 `src/config.py` 的 `DEFAULT_VERSION` |
 | **建新样本** | 在 `src/samples/__init__.py` 的 `SAMPLES` 里登记一项（英文名、中文说明、来历、版本顺序、研究范围是否另限公司名单、生成清单的 `build` 函数），`python run.py sample <名字> --build` 生成清单；之后 `graph --sample <名字>` 补抽、`accuracy --sample <名字>`、`study ... --sample <名字>` |
+| **开新文本版本** | ① `cp -r src/text/v1 src/text/v3`，改 `v3/clean.py` 的规则；② 在 `src/text/__init__.py` 的 `TEXT_VERSIONS` 里登记 `'v3': dict(package='src.text.v3', readonly=False, desc=...)`（不设 `paragraphs`，产物写到 `data/text/v3/`）；③ `python run.py text --version v3`（可以先 `--limit 100` 试跑）；④ 按“开新版本”再开一个抽取版本，把它的 `TEXT_VERSION` 改成 `'v3'` 去抽（样本里在 v3 文本下没有正文或认不出公司的研报会跳过，日志里说明） |
 | 把旧版本标为只读 | `VERSIONS` 里设 `readonly=True`：`graph`、`unify` 会拒绝往里写，`measure` 和读取不受影响 |
 
 `--fresh` 会清空一个版本的库（全部存档，所有用到它的样本都要重抽），必须同时给 `--yes`，否则只报错说明后果。
@@ -43,12 +53,17 @@
 ```
 run.py                      唯一入口：python run.py <步骤> [参数]
 src/
-  config.py                 目录约定、跨步骤共用的数据文件路径、默认版本和样本、各类输出目录的统一函数
+  config.py                 目录约定、跨步骤共用的数据文件路径、默认文本版本、默认版本和样本、各类输出目录的统一函数
   llm.py                    大模型调用：接口、并发、调用缓存、不合格时重试
   ols.py                    固定效应 OLS、聚类标准误、缩尾（各项研究共用）
   mdpdf.py                  文档 md → HTML → 本机 Chrome / Edge 无头打印成 PDF（各项研究共用）
   text/                     研报纯文本 → 段落表、元数据表
-    clean.py  meta.py  load.py
+    __init__.py             步骤入口：选文本版本，分发到版本包；文本版本登记表 TEXT_VERSIONS
+    store.py                各文本版本共用：产物路径
+    load.py                 按文本版本读段落表和元数据表（下游只通过它读）
+    meta.py                 元数据取法（各文本版本共用）
+    v1/                     文本版本 v1：__init__.py（说明）、clean.py（清洗规则）
+    v2/                     文本版本 v2：__init__.py（说明）、clean.py（v1 的规则 + 人工替换、因果词、片段表）、causal_words.txt
   samples/                  样本：登记表、读清单、按规则建清单、进度统计（python run.py sample）
     __init__.py  hs300_deep.csv  hs300_full.csv
   graph/                    段落 → 每篇研报的概念和因果边
@@ -58,6 +73,7 @@ src/
     load.py                 按样本从各版本的库里读成品（下游只通过它读）
     v1/                     抽取版本 v1 的整套：__init__.py（规则参数和说明）、extract.py、unify.py、common.py、
                             prompts/、viewer.html、unify_review.html
+    v2/                     抽取版本 v2（按片段抽因果逻辑链）：__init__.py（规则参数和说明）、extract.py、common.py、prompts/
   measure/                  一个版本的库 → 六个逻辑结构变量
     paths.py  variables.py  load.py
   accuracy/                 样本的研报 + 预测表 → 预测准确度、同行时滞、控制变量
@@ -77,6 +93,7 @@ output/                     各步骤的结果，见下面的“输出目录”
 output/
   graph/v1/                                   抽取库（与样本无关）：概念DAG.html、data/、cache/
   graph/v0/                                   早期试跑的库（只读）
+  graph/v2/                                   抽取版本 v2 的库：data/（chains、segments、reports.parquet）、cache/
   measure/v1/report_measures.parquet          逻辑结构变量（与样本无关，库里每篇一行）
   measure/v0/report_measures.parquet
   accuracy/hs300_deep/                        预测准确度（只和研报范围有关，与抽取版本无关）+ manifest.json
@@ -112,6 +129,7 @@ output/
 | `src/graph/extract.py`、`unify.py`、`common.py`、`prompts/`、`*.html` | `src/graph/v1/`（`DagOut` 移到 `src/graph/store.py`） |
 | `src/graph/__init__.py` 的 `RUNS`、`--run`、`--companies`、`--deep-only`、`--min-deep-chars`、`--min-per-quarter`、`--all` | 删掉：选哪些研报 → 样本；每块字数 → 版本的规则参数；并发数 → 命令行默认值 |
 | `read_table(name, runs=…)` 的 `run` 列（`deep`、`pilot`） | `read_table(name, sample=…, version=…)` 的 `version` 列（`v1`、`v0`） |
+| `src/text/clean.py`（2026-11-26） | `src/text/v1/clean.py`（文本版本 v1；`reports_table_path` 移到 `src/text/store.py`） |
 
 ## 运行
 
@@ -119,7 +137,7 @@ output/
 
 | 命令 | 做什么 | 读 | 写 | 调用大模型 | 耗时 |
 |---|---|---|---|---|---|
-| `python run.py text` | 文本清理 | `data/HS300_reports_2024/` | `data/` 的段落表、元数据表 | 否 | — |
+| `python run.py text [--version v1]` | 文本清理 | `data/HS300_reports_2024/` | 文本版本的段落表、元数据表（v1 在 `data/`，只读；新版本在 `data/text/<文本版本>/`） | 否 | — |
 | `python run.py sample [名字] [--build]` | 列出样本、看抽取进度、按规则重建清单 | `src/samples/`、各版本的库 | `src/samples/<名字>.csv`（`--build`） | 否 | 几秒 |
 | `python run.py graph [--version v1] [--sample 名字 \| --report-ids …]` | 逻辑结构抽取 | 段落表、元数据表、样本清单 | `output/graph/<版本>/` | 是 | 取决于篇数 |
 | `python run.py unify [--version v1]` | 跨研报统一概念名称（可选） | `output/graph/<版本>/` | 同一目录 | 是 | — |
@@ -137,7 +155,7 @@ output/
 
 | 命令 | 做什么 |
 |---|---|
-| `python run.py text --limit 100` | 只抽 100 篇试跑，写到 `*_sample100.parquet`，不覆盖全量结果 |
+| `python run.py text --limit 100` | 只抽 100 篇试跑，写到产物同目录的 `*_sample100.parquet`，不覆盖全量结果（`--version` 选文本版本，默认 v1） |
 | `python run.py graph --sample hs300_full --dry-run` | 统计要处理的研报、已有存档和待抽的篇数、块数，不调用大模型 |
 | `python run.py graph --report-ids <研报ID>` | 只处理这几篇（逗号分隔），结果并入同一个库，其余研报只读存档 |
 | `python run.py graph --sample hs300_full --limit 20` | 在要处理的研报里按种子随机抽 20 篇（`--seed` 换种子，同一个种子下嵌套），抽完照常存档、并入库 |
@@ -164,10 +182,10 @@ output/
 
 ### text：文本清理
 
-把研报纯文本清理成正文段落，按文字特征剔除图表、表格、侧栏、页眉页脚、风险提示和免责声明（规则见 `src/text/clean.py`）。写出两张表，用 `report_id`（txt 文件名里的 GUID）对应：
+把研报纯文本清理成正文段落，按文字特征剔除图表、表格、侧栏、页眉页脚、风险提示和免责声明（规则在文本版本包里，v1 见 `src/text/v1/clean.py`）。`--version` 选文本版本（默认 v1），写出两张表，用 `report_id`（txt 文件名里的 GUID）对应（下面是 v1 的路径；新文本版本是 `data/text/<文本版本>/paragraphs.parquet`、`reports.parquet`）：
 
 - `data/hs300_2024_paragraphs.parquet`：段落表，每行一个正文段落（旁边同名 `.txt` 便于人工检查）。
-- `data/hs300_2024_reports.parquet`（另有同名 `.csv`）：研报元数据表，每个文件一行，取法见 `src/text/meta.py`。
+- `data/hs300_2024_reports.parquet`（另有同名 `.csv`）：研报元数据表，每个文件一行，取法见 `src/text/meta.py`（各文本版本共用）。
 
 | 列 | 含义 |
 |---|---|
@@ -180,16 +198,18 @@ output/
 | `status`、`n_paragraphs`、`n_chars` | ok 有正文 / empty 空文件、扫描件、乱码、外文 / failed；保留的段落数和字数 |
 
 `python run.py text --limit 100` 只抽 100 篇试跑，写到 `*_sample100.parquet`，不覆盖全量结果。
-**重跑全量会改写段落表**；抽取的存档指纹包含段落文字，文字变了的研报下次抽取时会重新调用大模型。
-段落表里有一处人工替换：视源股份的研报 `5DF25733-0934-58FF-B77D-3F1464B36B8B` 第 32 段的“阿鲁纳恰尔邦”换成了“某邦”（原词会触发模型的内容过滤，整篇抽不出来）。重跑全量后要重新替换这一格，再用 `python run.py graph --report-ids` 补上这一篇。
+**文本版本 v1 是只读的**：`python run.py text --version v1` 不带 `--limit`、`--output` 时会拒绝运行，`--output` 指向 v1 的正式产物也不行。抽取的存档指纹包含段落文字，重写 v1 的段落表会让 v1 库里文字变了的研报存档失效。要改清洗规则就开新文本版本（见“常见操作”），产物写到 `data/text/<文本版本>/`，再开一个读它的抽取版本去抽。
+v1 的段落表里有一处人工替换：视源股份的研报 `5DF25733-0934-58FF-B77D-3F1464B36B8B` 第 32 段的“阿鲁纳恰尔邦”换成了“某邦”（原词会触发模型的内容过滤，整篇抽不出来）。这也是 v1 只读的原因之一：重跑会丢掉这一处替换；新文本版本如果保留这一段，也要同样处理这一格。v2 把这一处写成了代码里的替换表（`src/text/v2/clean.py` 的 `MANUAL_REPLACE`，写段落表之前应用），重跑不会丢。
+
+**文本版本 v2**（试验中，`python run.py text --version v2`，`--limit 100` 试跑写到 `data/text/v2/*_sample100.*`）：清洗规则沿用 v1，另按因果词清单 `src/text/v2/causal_words.txt`（每行一个条目，`#` 开头是注释，`re:` 开头的是正则；现在是临时清单）找出含因果词的段落，写三张表：`paragraphs.parquet`（全部段落，v1 的各列之后多一列 `keywords`：命中的词用“、”连接，未命中为空串）；`segments.parquet`（片段表：同一篇里段落编号连续的命中段落并成一块，每块正文不超过 1000 字（`BLOCK_MAX_CHARS`，单个段落超过的自成一块），每块一行：`report_id`、`seg_no`（本篇里的序号）、`para_from`、`para_to`（首尾段落编号）、`n_paras`、`keywords`（块内各段命中的词合并去重）、`section`（第一段的小标题）、`before`（上文：块的第一段的前一段的末尾两句、最多 150 字，按清洗后的段落顺序取）、`text`（各段用换行连接）；不带下文；读用 `src/text/load.py` 的 `load_segments`）；`reports.parquet`（元数据表，另加 `n_segments`（块数）、`n_hit_paragraphs`（命中段落数）、`n_segment_chars`（命中段落的字数））。
 
 ### sample：样本
 
-`python run.py sample` 列出样本；`python run.py sample <名字>` 打印篇数、各版本各多少篇、库里已有结果多少篇、还缺多少篇（准确的待抽篇数和块数用 `graph --sample <名字> --dry-run`）；`python run.py sample <名字> --build` 按登记的规则重建清单（`hs300_deep` 是冻结的，不能重建）。样本的说明见上面“两个概念”和 `src/samples/__init__.py` 开头。
+`python run.py sample` 列出样本；`python run.py sample <名字>` 打印篇数、各版本各多少篇、库里已有结果多少篇、还缺多少篇（准确的待抽篇数和块数用 `graph --sample <名字> --dry-run`）；`python run.py sample <名字> --build` 按登记的规则重建清单（`hs300_deep` 是冻结的，不能重建）。样本的说明见上面“三个概念”和 `src/samples/__init__.py` 开头。
 
 ### graph：逻辑结构抽取
 
-v1 的流程在 `src/graph/v1/extract.py`，提示词在 `src/graph/v1/prompts/extract.md`。不预设任何概念，也不做补全，每篇研报做三件事：
+v1 的流程在 `src/graph/v1/extract.py`，提示词在 `src/graph/v1/prompts/extract.md`，读文本版本 v1 的段落表和元数据表（`src/graph/v1/__init__.py` 的 `TEXT_VERSION`）。不预设任何概念，也不做补全，每篇研报做三件事：
 
 1. **合并段落**：正文段落按顺序合并成不超过 `chunk_chars` 字的块（v1 是 5000），后面每块抽概念、连边各调用一次大模型。
 2. **抽概念**：按块顺序通读，滚动维护本篇概念表（规范名、别名、定义、类型：指标 / 事件 / 状态）；每个新概念要给出原文叫法，程序逐字核对，对不上的不收。
@@ -206,6 +226,8 @@ v1 的流程在 `src/graph/v1/extract.py`，提示词在 `src/graph/v1/prompts/e
 - `cache/`：调用缓存、各篇存档、出错记录、进度日志。
 
 下游用 `src/graph/load.py` 按样本读（`read_table`、`load_graphs`、`owners`，默认样本 `hs300_deep`），结果多一列 `version`。
+
+**抽取版本 v2**（试验中，`src/graph/v2/`，读文本版本 v2 的片段表）：每个片段（一串连续的含因果词的段落，带前一段末尾两句作上文）调用一次大模型，抽出片段正文里明确写出的因果逻辑链“A → B”（一条链一个原因、一个结果）；程序校验 A、B 的长度和 quote 逐字出自正文，另记 quote 落在块里的哪一段（`para_id`，跨段时记块的第一段）和 A、B 各能在正文 / 上文的哪里逐字找到（`cause_src`、`effect_src`，找不到记“无”，只做标记）。没有片段的研报不调用大模型，链数记 0。库的机制（全集、处理范围、存档和续跑、`--dry-run`、`--limit`、`--archived-only`、`--fresh`、试跑保护）同 v1；不分块，给 `--chunk-chars` 会报错；存档指纹 = `ARCHIVE_VERSION` + 提示词全文 + 公司 + 全部片段的首尾段落编号和上文、正文。输出在 `output/graph/v2/data/`：`chains.parquet`（每条链一行：`report_id`、`stock_code`、`seg_no`、`para_id`、`chain_no`、`cause`、`effect`、`quote`、`cause_src`、`effect_src`）、`segments.parquet`（每个片段一行：`report_id`、`stock_code`、`seg_no`、`para_from`、`para_to`、`n_paras`、`keywords`、`n_chars`、`n_chains`）、`reports.parquet`（每篇一行，研报信息列与 v1 的研报表同名同义，另有片段数、链数、正文字数和 `n_hit_paragraphs`）；不写查看页面。到此为止：不建概念表、不统一节点、不建图，所以 `measure`、`unify` 和各项研究暂时不能在 v2 上用（会报错说明）。例：`python run.py graph --version v2 --sample hs300_full --limit 50 --dry-run`。
 
 ### unify：跨研报统一概念名称（可选）
 
@@ -297,3 +319,4 @@ v1 库的名称统一没有做完：合并提议 7036 组已做完，复核做�
 
 - 2026-11-23 精简过一次项目结构。之前的全部代码和文档在标签 `pre-cleanup` 里，包括已移出的几条研究线：五层估值逻辑图和研报分歧度、逻辑结构与 2025 年股价和财务指标的回归、研报发布后的市场反应、预测准确度回归的早期版本。它们的文档在 `output/archive/docs/`。
 - 2026-11-25 把“抽取版本”和“样本”分开管理，输出按这两个概念重排（对照表见上面“旧路径到新路径”），文档并入研究输出目录。重构前的状态在标签 `pre-layout` 里；重构前后下游结果的数值逐位相同。
+- 2026-11-26 给 text 步骤加上“文本版本”：现行规则成为只读的文本版本 v1（代码移到 `src/text/v1/`，产物留在原位置），文本筛选和下游抽取分开；v1 库的存档全部仍然有效。

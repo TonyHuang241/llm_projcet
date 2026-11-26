@@ -23,7 +23,8 @@ def add_args(ap):
 
 
 def run(args):
-    from src.graph import version_module
+    from src.graph import require_graph, version_module
+    require_graph(args.version, '统一名称')
     unify = version_module(args.version, 'unify', '统一名称')
     companies = [] if args.companies is None else [x.strip().upper() for x in args.companies.split(',') if x.strip()]
     unify.main(graph_dir(args.version), companies=companies,

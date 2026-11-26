@@ -23,8 +23,13 @@ def data_dir(version):
 
 
 def library_table(name, version, columns=None):
-    """一个版本的库里的整张表（不按样本筛选），name 是 data/ 下的 parquet 文件名（不带扩展名）。"""
-    return pd.read_parquet(data_dir(version) / f'{name}.parquet', columns=columns)
+    """一个版本的库里的整张表（不按样本筛选），name 是 data/ 下的 parquet 文件名（不带扩展名）。
+    库里还没有建图的版本（VERSIONS 里 graph=False，如 v2）没有这张表（概念表、边表等）时报错说明。"""
+    path = data_dir(version) / f'{name}.parquet'
+    if not path.exists():
+        from src.graph import require_graph
+        require_graph(version, f'读 {name} 表')
+    return pd.read_parquet(path, columns=columns)
 
 
 def owners(sample=DEFAULT_SAMPLE, report_ids=None, version=None):

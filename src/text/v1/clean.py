@@ -1,4 +1,4 @@
-"""研报纯文本正文抽取：只保留正文段落，图表、表格、侧栏、页眉页脚、水印、风险提示和末尾的免责声明全部剔除，结果写成 parquet。
+"""文本版本 v1 的研报纯文本正文抽取：只保留正文段落，图表、表格、侧栏、页眉页脚、水印、风险提示和末尾的免责声明全部剔除，结果写成 parquet。
 
 输入是已经从 PDF 抽成纯文本的研报（data/HS300_reports_2024/MM/DD/<GUID>.txt，UTF-8 为主，读不了时依次试 GB18030），
 文件名是 GUID，正文和表格、图表刻度、侧栏、页眉页脚、免责声明混在一起，一段话常被拆成多行，几个表格单元格也常挤在一行。
@@ -12,7 +12,7 @@
     file（相对输入目录的路径）、date、broker、company、stock_code（取法见 src/text/meta.py）、
     title（纯文本里没有可靠的标题位置，留空）、page（纯文本没有页码，留空）、section（段落所属的小标题）
 
-同时写一张研报元数据表（每篇研报一行，路径见 reports_table_path：段落表文件名里的 paragraphs 换成 reports，另有同名 .csv
+同时写一张研报元数据表（每篇研报一行，路径见 src/text/store.py 的 reports_table_path：段落表文件名里的 paragraphs 换成 reports，另有同名 .csv
 便于用 Excel 查看）：report_id、file、date、broker、report_type、is_stock_report（是不是个股公司研报）、company、stock_code、
 analysts、analyst_ids、status（ok 有正文 / empty 空文件、扫描件、乱码、外文 / failed 读取失败）、n_paragraphs、n_chars。
 输入目录里的每个文件都有一行，和段落表用 report_id 对应；概念 DAG 抽取按这张表筛选要抽取的研报（src/text/load.py 的 select_reports）。
@@ -36,7 +36,8 @@ analysts、analyst_ids、status（ok 有正文 / empty 空文件、扫描件、�
 各篇研报互不相关，用多进程并行处理（默认用满 CPU 核心，Windows 上一个进程池最多 60 个进程）；结果按文件顺序写出，
 和单进程运行的结果完全相同。
 
-运行：在仓库根目录执行 python run.py text（输入、输出路径、试跑篇数和进程数的默认值在 src/text/__init__.py 开头设置，也可以用 --limit N 试跑）。
+运行：在仓库根目录执行 python run.py text --version v1（输入目录、试跑篇数和进程数的默认值在 src/text/__init__.py 开头设置，产物路径
+在那里的 TEXT_VERSIONS 登记；v1 是只读的，只能 --limit N 试跑或 --output 写到别处，见 src/text/v1/__init__.py）。
 """
 import csv
 import multiprocessing as mp
@@ -52,6 +53,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from src.text.meta import META_COLUMNS, fill_analysts, fill_stocks, parse_meta
+from src.text.store import reports_table_path
 
 CJK_RE = re.compile(r'[一-鿿]')
 SENT_END = '。！？；…'
@@ -512,13 +514,6 @@ def run_files(files, root, workers):
     with mp.Pool(workers, initializer=_init_worker, initargs=(root,)) as pool:
         for f, (res, err) in zip(files, pool.imap(_work, files, chunksize=CHUNK)):
             yield f, res, err
-
-
-def reports_table_path(paras_path):
-    """段落表对应的研报元数据表路径：文件名里的 paragraphs 换成 reports（没有这个词就在后面加 _reports）。"""
-    p = Path(paras_path)
-    stem = p.stem.replace('paragraphs', 'reports') if 'paragraphs' in p.stem else p.stem + '_reports'
-    return p.with_name(stem + '.parquet')
 
 
 def report_row(f, root, status, meta=None, n_paragraphs=0, n_chars=0):

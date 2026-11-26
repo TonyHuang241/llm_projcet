@@ -63,8 +63,8 @@ def run(args):
     import time
     from pathlib import Path
 
-    from src.graph import version_spec
-    version_spec(args.version)
+    from src.graph import require_graph
+    require_graph(args.version, '算逻辑结构变量')
     t0 = time.time()
     out = measure_all(args.version)
     path = Path(args.output) if args.output else out_path(args.version)
