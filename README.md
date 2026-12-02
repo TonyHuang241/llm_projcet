@@ -15,6 +15,8 @@
 |---|---|---|---|
 | `v1` | `src/text/v1/clean.py` | `data/hs300_2024_paragraphs.parquet`、`data/hs300_2024_reports.parquet`（历史位置） | 只读：抽取版本 v1 读它，v1 库的存档依赖这张段落表，表里还有一处人工替换（见下面 text 一节）；只能 `--limit` 试跑或 `--output` 写到别处 |
 | `v2` | 清洗规则同 v1（`src/text/v2/clean.py`，人工替换写在代码里），按因果词清单 `src/text/v2/causal_words.txt` 标出命中段落并切片段 | `data/text/v2/`：`paragraphs.parquet`（多一列 `keywords`）、`segments.parquet`（片段表）、`reports.parquet` | 试验中：抽取版本 v2 读它 |
+| `v3` | 清洗规则和人工替换同 v2（`src/text/v3/clean.py`，从 v2 复制、规则未改），不标因果词、不切片段；每个段落只按中文句号切句 | `data/text/v3/`：`paragraphs.parquet`（列同 v1）、`sentences.parquet`（句子表）、`reports.parquet`（多一列 `n_sentences`） | 试验中：还没有抽取版本读它；反向查找实验第五轮（`output/experiments/backward_chain/r5/`）读句子表 |
+| `v4` | 清洗规则、人工替换和段落表同 v3（`src/text/v4/clean.py`，从 v3 复制、规则未改）；切句改成整篇连起来去掉空白后只按中文句号切，句子可以跨段落 | `data/text/v4/`：`paragraphs.parquet`（同 v3）、`sentences.parquet`（句子表，多一列 `para_to`）、`reports.parquet`（多一列 `n_sentences`） | 试验中：还没有抽取版本读它 |
 
 现有的抽取版本：
 
@@ -23,6 +25,7 @@
 | `v1` | 现行的代码和提示词（`src/graph/v1/`），每块 5000 字 | `output/graph/v1/`：17956 篇（重构前 `deep` 运行的 975 篇和 4 篇石头科技的短篇深度报告，加上 2026-11-25 补抽的 `hs300_full` 其余研报） | 默认版本，可以继续往里抽 |
 | `v0` | 早期试跑：每块 2500 字、重构前的代码（在 git 标签 `pre-cleanup` 里），现在已不能完全复现 | `output/graph/v0/`：65 篇（重构前的 `pilot` 运行，7 家公司） | 只有数据、没有代码，只读 |
 | `v2` | 读文本版本 v2 的片段表，每个片段调用一次大模型抽因果逻辑链 A → B（`src/graph/v2/`），不分块 | `output/graph/v2/`：只有逻辑链（`chains`、`segments`、`reports.parquet`），还没有统一节点、建图 | 试验中；`measure`、`unify` 和各项研究暂时不能用 |
+| `v3` | 反向查找逻辑链（反向查找实验第八轮移植，`src/graph/v3/`）：读文本版本 v4 的句子表，从财务种子词出发，每个含目标词且含逻辑词的（目标词, 句子）调用一次大模型（带目标句的前后各一句）取影响因素，再广度优先往回追；往回找几层由 `src/graph/v3/__init__.py` 的 `DEPTH` 决定（现在是 1：只问财务种子词） | `output/graph/v3/`：只有边证据、节点、调用表（`edges`、`nodes`、`calls`、`reports.parquet`），不删环、不建图 | 试验中；`measure`、`unify` 和各项研究暂时不能用 |
 
 现有的样本：
 
@@ -30,6 +33,7 @@
 |---|---|---|---|
 | `hs300_deep` | 沪深300 深度研报，现有研究用的研报。重构前分析用的是 `deep`（全部公司的深度报告：首页有深度、首次覆盖、公司专题等类型标注，且正文超过 5000 字）和 `pilot` 两次运行的合并，同一篇取 `deep` 的；2026-11-25 从当时的输出冻结，不能重建 | 1019（v1 975、v0 44） | 另限 `data/hs300_2024_dag_covered.csv` 的 241 家公司，再要求图里有边：791 篇（v1 766、v0 25） |
 | `hs300_full` | 沪深300 成分股的全部个股研报：`index_stock.parquet` 里 `000300` 在 20231229、20240628、20241231 三期的并集（328 家）；元数据表里能识别公司的个股研报，代码在成分股里 | 17748（326 家公司，全部取自 v1；2026-11-25 已全部抽完） | 不另限公司 |
+| `hs300_long5000` | 规则同 `hs300_full`，另要求元数据表的 `n_chars`（清理后正文字数）不少于 5000 | 1102（267 家公司，全部取自 v3） | 不另限公司 |
 
 读成品时（`src/graph/load.py`、`src/measure/load.py`）清单决定每篇取自哪个版本，各版本按样本登记的版本顺序上下拼接（`hs300_deep`：v1 在前、v0 在后），版本内保持库里文件的行序——回归对求和顺序敏感，行序不能变。研究和读取函数还可以另给 `--version`：给的是样本的主版本（登记的第一个版本）时照清单取；给的是别的版本时，样本的全部研报都从那个版本的库里取（开新版本后比较新旧版本用）。
 
@@ -43,7 +47,7 @@
 | 只用存档重写库的输出 | `python run.py graph --archived-only`（不给 `--sample`、`--report-ids` 时本来就不抽取） |
 | **开新版本** | ① `cp -r src/graph/v1 src/graph/v3`，改 `v3/` 里的代码、提示词或 `__init__.py` 的规则参数（包内只用相对导入，不用改别处）；② 在 `src/graph/__init__.py` 的 `VERSIONS` 里登记 `'v3': dict(package='src.graph.v3', readonly=False, desc=...)`；③ `python run.py graph --version v3 --sample hs300_full`（版本不是样本的主版本时，样本的全部研报都抽进 `output/graph/v3/`）；④ `python run.py measure --version v3`，`python run.py study forecast_accuracy --sample hs300_full --version v3`（输出在 `hs300_full_v3/`）。要让 v3 成为默认，改 `src/config.py` 的 `DEFAULT_VERSION` |
 | **建新样本** | 在 `src/samples/__init__.py` 的 `SAMPLES` 里登记一项（英文名、中文说明、来历、版本顺序、研究范围是否另限公司名单、生成清单的 `build` 函数），`python run.py sample <名字> --build` 生成清单；之后 `graph --sample <名字>` 补抽、`accuracy --sample <名字>`、`study ... --sample <名字>` |
-| **开新文本版本** | ① `cp -r src/text/v1 src/text/v3`，改 `v3/clean.py` 的规则；② 在 `src/text/__init__.py` 的 `TEXT_VERSIONS` 里登记 `'v3': dict(package='src.text.v3', readonly=False, desc=...)`（不设 `paragraphs`，产物写到 `data/text/v3/`）；③ `python run.py text --version v3`（可以先 `--limit 100` 试跑）；④ 按“开新版本”再开一个抽取版本，把它的 `TEXT_VERSION` 改成 `'v3'` 去抽（样本里在 v3 文本下没有正文或认不出公司的研报会跳过，日志里说明） |
+| **开新文本版本** | ① `cp -r src/text/v4 src/text/v5`（或从最接近的已有版本复制），改 `v5/clean.py` 的规则；② 在 `src/text/__init__.py` 的 `TEXT_VERSIONS` 里登记 `'v5': dict(package='src.text.v5', readonly=False, desc=...)`（不设 `paragraphs`，产物写到 `data/text/v5/`）；③ `python run.py text --version v5`（可以先 `--limit 100` 试跑）；④ 按“开新版本”再开一个抽取版本，把它的 `TEXT_VERSION` 改成 `'v5'` 去抽（样本里在 v5 文本下没有正文或认不出公司的研报会跳过，日志里说明） |
 | 把旧版本标为只读 | `VERSIONS` 里设 `readonly=True`：`graph`、`unify` 会拒绝往里写，`measure` 和读取不受影响 |
 
 `--fresh` 会清空一个版本的库（全部存档，所有用到它的样本都要重抽），必须同时给 `--yes`，否则只报错说明后果。
@@ -64,8 +68,10 @@ src/
     meta.py                 元数据取法（各文本版本共用）
     v1/                     文本版本 v1：__init__.py（说明）、clean.py（清洗规则）
     v2/                     文本版本 v2：__init__.py（说明）、clean.py（v1 的规则 + 人工替换、因果词、片段表）、causal_words.txt
+    v3/                     文本版本 v3：__init__.py（说明）、clean.py（v2 的规则和人工替换 + 句子表）、verify.py（核对产物）
+    v4/                     文本版本 v4：__init__.py（说明）、clean.py（v3 的规则 + 整篇去空白后切句）、verify.py（核对产物）
   samples/                  样本：登记表、读清单、按规则建清单、进度统计（python run.py sample）
-    __init__.py  hs300_deep.csv  hs300_full.csv
+    __init__.py  hs300_deep.csv  hs300_full.csv  hs300_long5000.csv
   graph/                    段落 → 每篇研报的概念和因果边
     __init__.py             步骤入口：选版本、选样本，分发到版本包；版本登记表 VERSIONS
     unify_cmd.py            unify 步骤的入口：选版本，分发到版本包的 unify.py
@@ -74,6 +80,8 @@ src/
     v1/                     抽取版本 v1 的整套：__init__.py（规则参数和说明）、extract.py、unify.py、common.py、
                             prompts/、viewer.html、unify_review.html
     v2/                     抽取版本 v2（按片段抽因果逻辑链）：__init__.py（规则参数和说明）、extract.py、common.py、prompts/
+    v3/                     抽取版本 v3（反向查找逻辑链）：__init__.py（规则参数和说明）、extract.py、rules.py、common.py、prompts/、
+                            seed_terms.txt、logic_words.txt、change_words.txt、selftest.py（离线自测）、view.py（查看页面）
   measure/                  一个版本的库 → 六个逻辑结构变量
     paths.py  variables.py  load.py
   accuracy/                 样本的研报 + 预测表 → 预测准确度、同行时滞、控制变量
@@ -94,6 +102,7 @@ output/
   graph/v1/                                   抽取库（与样本无关）：概念DAG.html、data/、cache/
   graph/v0/                                   早期试跑的库（只读）
   graph/v2/                                   抽取版本 v2 的库：data/（chains、segments、reports.parquet）、cache/
+  graph/v3/                                   抽取版本 v3 的库：data/（edges、nodes、calls、reports.parquet）、cache/、查看_<时间>.html
   measure/v1/report_measures.parquet          逻辑结构变量（与样本无关，库里每篇一行）
   measure/v0/report_measures.parquet
   accuracy/hs300_deep/                        预测准确度（只和研报范围有关，与抽取版本无关）+ manifest.json
@@ -133,7 +142,7 @@ output/
 
 ## 运行
 
-在仓库根目录运行，使用 `C:\Users\hung\projects\.venv` 里的 Python（系统 PATH 上的 Python 没有 pandas 等依赖）。
+在仓库根目录运行，使用 `C:\Users\win11\projects\.venv` 里的 Python（系统 PATH 上的 Python 没有 pandas 等依赖）。
 
 | 命令 | 做什么 | 读 | 写 | 调用大模型 | 耗时 |
 |---|---|---|---|---|---|
@@ -147,6 +156,9 @@ output/
 | `python run.py study forecast_accuracy --part pdf` | 文档 md 转 PDF | 输出目录里的 md 和 `figures/` | md 旁边同名 `.pdf` | 否 | 几秒 |
 | `python run.py study concept_coverage [--sample hs300_deep] [--concept 投资评级 --tag rating]` | 检查工具：多少篇研报抽到了某个概念、它在图里的位置（见下文） | graph 的成品 | `output/studies/concept_coverage/<样本>_<版本>/<tag>/` | 否 | 几秒 |
 | `python run.py study structure_distribution [--sample hs300_deep] [--target rating\|revenue] [--target-only \| --rating-only]` | 检查工具：六个逻辑结构变量（原始值）的分布（见下文） | measure、graph 的成品 | `output/studies/structure_distribution/<样本>_<版本>[_<目标>[_all]]/` | 否 | 几秒 |
+| `python run.py study category_describe [--sample hs300_full] [--version v3]` | 检查工具：五大类财务词的描述统计（图里各大类连到因素的研报占比、连到的影响因素个数的分布直方图、同时提到两类或三类的研报占比、公司每半年各类逻辑结构有无的标准差，见下文） | graph v3 的成品（nodes、edges、reports）、`src/graph/v3/seed_terms.txt` | `output/studies/category_describe/<样本>_<版本>/` | 否 | 几秒 |
+| `python run.py study category_accuracy [--sample hs300_full] [--version v3]` | 五类财务逻辑链与分析师预测准确度：回归样本、两项回归（五类哑变量；有某类逻辑链时的因素个数）和表（见下文） | graph v3 的成品、accuracy 的成品、`data/`（含 `forecast_errors.parquet`、`text/v4/reports.parquet`） | `output/studies/category_accuracy/<样本>_<版本>/` | 否 | 约 3 分钟 |
+| `python run.py study framework_divergence [--sample hs300_full] [--version v3]` | 分析师逻辑框架分歧度与未来股票收益：公司 × 半年 / 季度的五类逻辑链有无的标准差，按它分五组，用组合的日收益序列比较各组和多空组合（Newey-West t，见下文） | graph v3 的成品、`category_describe` 的 `company_half.parquet`（核对用）、日行情 | `output/studies/framework_divergence/<样本>_<版本>/` | 否 | 约 15 秒 |
 
 每个步骤的选项用 `python run.py <步骤> --help` 查看，各步骤的口径写在 `src/<步骤>/` 各文件开头。
 只想重现文档里的数字时，依次运行 `measure`（`--version v1`、`--version v0` 各一次）、`accuracy`、`study` 即可，不需要重新清理文本和抽取。
@@ -203,6 +215,10 @@ v1 的段落表里有一处人工替换：视源股份的研报 `5DF25733-0934-5
 
 **文本版本 v2**（试验中，`python run.py text --version v2`，`--limit 100` 试跑写到 `data/text/v2/*_sample100.*`）：清洗规则沿用 v1，另按因果词清单 `src/text/v2/causal_words.txt`（每行一个条目，`#` 开头是注释，`re:` 开头的是正则；现在是临时清单）找出含因果词的段落，写三张表：`paragraphs.parquet`（全部段落，v1 的各列之后多一列 `keywords`：命中的词用“、”连接，未命中为空串）；`segments.parquet`（片段表：同一篇里段落编号连续的命中段落并成一块，每块正文不超过 1000 字（`BLOCK_MAX_CHARS`，单个段落超过的自成一块），每块一行：`report_id`、`seg_no`（本篇里的序号）、`para_from`、`para_to`（首尾段落编号）、`n_paras`、`keywords`（块内各段命中的词合并去重）、`section`（第一段的小标题）、`before`（上文：块的第一段的前一段的末尾两句、最多 150 字，按清洗后的段落顺序取）、`text`（各段用换行连接）；不带下文；读用 `src/text/load.py` 的 `load_segments`）；`reports.parquet`（元数据表，另加 `n_segments`（块数）、`n_hit_paragraphs`（命中段落数）、`n_segment_chars`（命中段落的字数））。
 
+**文本版本 v3**（试验中，`python run.py text --version v3`，`--limit 100` 试跑写到 `data/text/v3/*_sample100.*`）：清洗规则和人工替换与 v2 完全相同（`src/text/v3/clean.py` 按上面“开新文本版本”的做法从 v2 复制，规则部分没改），不标因果词、不切片段；另把每个段落切成句子，写三张表：`paragraphs.parquet`（列同 v1，逐段文字与 v2 相同）；`sentences.parquet`（句子表，每行一句：`report_id`、`sent_id`（本篇里的序号，从 1 开始，按原文顺序、跨段落连续编号）、`para_id`、`sent_in_para`（段内第几句，从 1 开始）、`section`（所在段落的小标题）、`text`；读用 `src/text/load.py` 的 `load_sentences`）；`reports.parquet`（元数据表，另加 `n_sentences`）。切句只按中文句号“。”：句号和紧跟在后面的后引号、后括号（”’）)）归前一句，分号、问号、叹号、换行都不切，段末没有句号的剩余文字单独成一句，句子不跨段落；一个段落的各句直接相连等于段落原文去掉首尾空白，写表时逐段核对。核对产物：`python -m src.text.v3.verify`（v3 与 v2 段落表逐段比较、句子拼接、句子数和句长分布）。
+
+**文本版本 v4**（试验中，`python run.py text --version v4`，`--limit 100` 试跑写到 `data/text/v4/*_sample100.*`）：清洗规则、人工替换和段落表与 v3 完全相同（`src/text/v4/clean.py` 从 v3 复制，规则部分没改），只改切句。v3 按段落切句，图表行被删掉的位置成了段落分界，一句话常被切成两句；v4 把一篇的全部段落按顺序连起来，去掉全部空白（换行、制表符、半角和全角空格；左右两边都是 ASCII 字母或数字时保留一个半角空格，段落交界处也一样），再只按中文句号“。”切（规则同 v3），句子可以跨段落；一篇的各句直接相连等于去空白后的整篇文字，写表时逐篇核对。句子表的列同 v3，含义改为：`para_id` 是句子开头所在的段落，新增 `para_to`（结尾所在的段落），`sent_in_para` 是开头落在同一段落的句子里的序号，`section` 是开头所在段落的小标题。副作用：没有句号的小标题式短段、项目符号条目会和后面的文字连成一句。核对产物：`python -m src.text.v4.verify`（v4 与 v3 段落表逐段比较、独立重算去空白和切句、v3 对 v4 的句子数和句长分布）。
+
 ### sample：样本
 
 `python run.py sample` 列出样本；`python run.py sample <名字>` 打印篇数、各版本各多少篇、库里已有结果多少篇、还缺多少篇（准确的待抽篇数和块数用 `graph --sample <名字> --dry-run`）；`python run.py sample <名字> --build` 按登记的规则重建清单（`hs300_deep` 是冻结的，不能重建）。样本的说明见上面“三个概念”和 `src/samples/__init__.py` 开头。
@@ -228,6 +244,8 @@ v1 的流程在 `src/graph/v1/extract.py`，提示词在 `src/graph/v1/prompts/e
 下游用 `src/graph/load.py` 按样本读（`read_table`、`load_graphs`、`owners`，默认样本 `hs300_deep`），结果多一列 `version`。
 
 **抽取版本 v2**（试验中，`src/graph/v2/`，读文本版本 v2 的片段表）：每个片段（一串连续的含因果词的段落，带前一段末尾两句作上文）调用一次大模型，抽出片段正文里明确写出的因果逻辑链“A → B”（一条链一个原因、一个结果）；程序校验 A、B 的长度和 quote 逐字出自正文，另记 quote 落在块里的哪一段（`para_id`，跨段时记块的第一段）和 A、B 各能在正文 / 上文的哪里逐字找到（`cause_src`、`effect_src`，找不到记“无”，只做标记）。没有片段的研报不调用大模型，链数记 0。库的机制（全集、处理范围、存档和续跑、`--dry-run`、`--limit`、`--archived-only`、`--fresh`、试跑保护）同 v1；不分块，给 `--chunk-chars` 会报错；存档指纹 = `ARCHIVE_VERSION` + 提示词全文 + 公司 + 全部片段的首尾段落编号和上文、正文。输出在 `output/graph/v2/data/`：`chains.parquet`（每条链一行：`report_id`、`stock_code`、`seg_no`、`para_id`、`chain_no`、`cause`、`effect`、`quote`、`cause_src`、`effect_src`）、`segments.parquet`（每个片段一行：`report_id`、`stock_code`、`seg_no`、`para_from`、`para_to`、`n_paras`、`keywords`、`n_chars`、`n_chains`）、`reports.parquet`（每篇一行，研报信息列与 v1 的研报表同名同义，另有片段数、链数、正文字数和 `n_hit_paragraphs`）；不写查看页面。到此为止：不建概念表、不统一节点、不建图，所以 `measure`、`unify` 和各项研究暂时不能在 v2 上用（会报错说明）。例：`python run.py graph --version v2 --sample hs300_full --limit 50 --dry-run`。
+
+**抽取版本 v3**（试验中，`src/graph/v3/`，读文本版本 v4 的句子表；由反向查找实验第八轮 `output/experiments/backward_chain/r8/` 移植，规则未改，只跑一遍）：财务种子词（`seed_terms.txt`，五大类 25 个词：收入——收入、营收、销售额、营业额；成本与毛利——成本、毛利、毛利润；费用——费用、费率；盈利与业绩——利润、净利、净利润、业绩、盈利、亏损、扭亏、减亏；公司估值——估值、市盈率、市净率、PE、PB、目标价、市值、股价（PE、PB 是英文词：不分大小写，两侧不能紧挨英文字母，PEG、PET 不算）；文件里 `[大类名]` 一行开始一个大类，每个词都要在某个大类下面）按字符串在每句里匹配（长词盖短词）；抽取时按具体的词提问，大类只在展示时用；逻辑词（`logic_words.txt`，含屏蔽写法）在每句里匹配；句子（目标句）含目标词且有逻辑词时，每个（目标词, 句子）调用一次大模型（提示词 `prompts/extract.md`，User 填目标词、目标句里的逻辑词、上一句、目标句、下一句；前后各一句由版本包的 `CONTEXT = 1` 决定，同一篇里按 `sent_id` 取，没有时填“（无）”，上一句、下一句各自超过 `CONTEXT_MAX_CHARS = 600` 字时上一句只留最后 600 字、下一句只留最前面 600 字并加“……”，目标句不截；回复是因素的 JSON 数组；改之前只发目标句的提示词留在 `prompts/extract_只发目标句.md` 作对照），程序核对因素逐字是目标句、或发给模型的上一句或下一句之一的连续片段（不能跨句，几处都有时依次认目标句、上一句、下一句）、削词尾（`change_words.txt`）后记一条边证据“因素 → 目标词”，并记下因素出自哪一句；再把因素当目标词广度优先往回追（每个概念只展开一次，非种子且不超过 2 字的不追，每篇最多 3000 次调用）。往回找几层由版本包 `__init__.py` 的 `DEPTH` 决定：只问第 0 … `DEPTH`-1 层的目标词，`None` 为不限；现在是 `DEPTH = 1`，即只问财务种子词，找到的因素记成第 1 层的节点和边，但不再当目标词去问（往回追的调用占三到四成、命中率很低）。因为深度没有展开、本来会展开的节点在 `nodes.parquet` 里状态记“超出深度、未追溯”，`reports.parquet` 的 `n_pending_calls` 是这篇加深一层要新问的调用数（准确数）。加深不需要别的命令：把 `DEPTH` 改大，对整个样本重跑同一条命令；`DEPTH` 进存档指纹，各篇重新走一遍，已经问过的层全部命中调用缓存（不花钱、浅层结果不变），只有更深一层的调用是新请求；只处理一部分研报时会触发试跑保护（不存档、不写输出）。模型名、思考强度、地址和密钥取自 `.env`（`MODEL`、`REASONING_EFFORT` 等，不在版本包里写死），温度写在版本包的 `__init__.py` 里（0）并覆盖；并发上限默认取 `.env` 的 `CONCURRENCY`（没有时 100，`--workers` 可覆盖）；并发默认动态调整（`__init__.py` 的 `ADAPTIVE` 等运行参数，不进存档指纹和调用缓存键、不影响抽取结果）：同时在途的请求数从 20 起，每 60 秒评估一次，样本是 45–105 秒前、且在上次调整之后拿到并发名额的请求（每一个都已经分得清快慢；没调整时是一个滞后 45 秒的 60 秒滑动窗口，不累积），慢请求（从拿到名额到返回不少于 45 秒，含接口层的断开重发和退避；仍在途的都算）占比达到 15%、或样本的平均用时（仍在途的按已等的秒数）达到基准的 2 倍且不少于 20 秒时算明显降速（接口重发次数只写进日志、不参与判定），并发减半（向下取整，不低于 5），否则算正常，在途数确实用满了限额（周期平均 ≥ 80%）时加 10（不超过上限）；样本不到 10 个时不调整；每次评估在进度日志里记一行“并发调整：…”，每分钟的“进度：”行末尾记当前并发，结束时总结并发的变化范围和加减次数；`--no-adaptive` 固定并发 `--workers`（原来的做法）；不同模型的结果可以混用（2026-11-30 起）：`.env` 的模型名和思考强度只用于这次新发的请求，已经做完的研报不管是哪个模型做的都算数（存档指纹不含模型名和思考强度，`ARCHIVE_VERSION` 为 5；版本 4 的旧存档按它自己记的模型验指纹，照常有效、不改写），没有存档的研报查调用缓存时，完全相同的输入（提示词、温度、目标词、目标句、逻辑词、上一句、下一句）不管当前模型是谁，一律取缓存文件里最先出现的那条记录（重建、加深、换模型都不改变已经有过回复的调用的结果），一条都没有才用当前模型发请求；记下模型的三处：调用缓存的每条记录、存档和 `calls.parquet` 的每次调用（`model`、`reasoning_effort`：回复实际出自哪个模型）、存档 stats 和 `reports.parquet` 的 `model`、`reasoning_effort`（一篇用到几个模型时按调用次数从多到少用顿号连接，没有调用的研报为空），运行结束的总结里写库里各模型各多少篇；流式返回 90 秒没有新内容就重发。断点接续两层：调用缓存 `cache/call_cache.jsonl`（每次成功的调用一行，键含发给模型的上一句和下一句）和各篇存档 `cache/reports/<report_id>.json`（指纹含提示词、三份清单、上限、深度、`CONTEXT`、`CONTEXT_MAX_CHARS`、句子文字）；一次调用最终失败（接口连续失败、流式超过 600 秒、三次都解析不了）时记为“未完成”：不产生边、不写调用缓存，研报照常做完、存档、进输出（`calls.parquet` 的 `failed` 为真，`reports.parquet` 的 `n_failed_calls` 计数）；一篇未完成的超过 `MAX_FAILED_CALLS`（3）次时整篇不存档，记进 `failed_reports.jsonl`，下次运行重试。有未完成调用的存档是有效存档，重跑同一条命令直接读回、不发请求；要重试这些调用时加 `--retry-failed`（只重走这次要处理的研报里 `n_failed_calls` > 0 的，已成功的调用走缓存；重试时整篇失败则保留原来的存档）。配置类的接口错误（如令牌不允许版本包里写死的模型 `model_not_allowed`、模型不存在、密钥无效）不记未完成，第一次出现就停下整次运行；新请求前 `FAIL_FAST_AFTER`（20）次全部失败时也停下。停下时，本次运行还没有一次成功的新请求时做完、带失败调用的研报都不存档。换了 `.env` 的令牌后要确认它允许 `.env` 里的 `MODEL`。库的机制（全集、处理范围、`--dry-run`、`--limit`、`--archived-only`、`--fresh`）同 v1、v2。输出在 `output/graph/v3/data/`：`edges.parquet`（每条边证据一行：`cause`、`effect`、`layer`、`sent_id`、`logic_words`、`raw_factor`、`sentence`（目标句）、`factor_sent_id`、`factor_sentence`（因素所在句的 `sent_id` 和全文；因素在目标句里时分别等于 `sent_id`、`sentence`））、`nodes.parquet`（每篇每个概念一行，含 `status` 和 `category`：种子词节点填它的大类，其余为空字符串，写输出时按当前清单现算）、`calls.parquet`（每次调用一行，含 token、`failed` 和 `cache_hit`）、`reports.parquet`（每篇一行，研报信息列与 v1 同名同义，另有句子数、调用数、边数、节点数、最深层、`capped`、`n_pending_calls`、`n_failed_calls`、token，以及这篇抽取时实际用的 `model`、`reasoning_effort`）。离线自测 `python -m src.graph.v3.selftest`；查看页面 `python -m src.graph.v3.view --sample hs300_long5000 --limit 10 --seed 0`（只读成品，写到 `output/graph/v3/查看_<时间>.html`）。不删环、不建图，所以 `measure`、`unify` 和各项研究暂时不能在 v3 上用。例：`python run.py graph --version v3 --sample hs300_long5000 --dry-run`。
 
 ### unify：跨研报统一概念名称（可选）
 
@@ -299,6 +317,18 @@ v1 库的名称统一没有做完：合并提议 7036 组已做完，复核做�
 ### study structure_distribution：逻辑结构变量的分布（独立工具）
 
 统计回归用的六个逻辑结构变量（RT_NSRC、RT_LNPATH、RT_PATHLEN、WG_NSRC、WG_LNPATH、WG_PATHLEN）、两个路径条数和 `--log1p` 用的四个对数变换列的分布（分位数、偏度、峰度、取最小值的占比等），四个整数变量的频数表，按正文字数分组的均值和中位数，以及原始值和对数变换后的直方图，用来判断偏态和取对数是否合适。统计的是 measure 的原始值（不缩尾、不标准化），每个变量在它有定义的研报上统计；默认范围是样本里库中有结果的全部研报，`--rating-only` 只看“投资评级”是严格汇点的研报（不套公司名单，所以可能比 forecast_accuracy 同名开关的范围大）；`--target revenue` 把 RT 三个变量换成 RV 三个，`--target-only` 只看该目标有定义的研报（同 forecast_accuracy）。只读 measure 和 graph 的成品，不调用大模型，不在主流程里，也不被其他步骤调用，每次覆盖自己的输出。例：`python run.py study structure_distribution --sample hs300_full --rating-only`。输出在 `output/studies/structure_distribution/<样本>_<版本>[_<目标>[_all]]/`（`summary.md`、`summary.csv`、`frequency.csv`、`by_length.csv`、`histograms.png`、`histograms_log1p.png`、`manifest.json`），口径和各文件见 `src/studies/structure_distribution/__init__.py` 开头。
+
+### study category_describe：五大类财务词的描述统计（独立工具）
+
+按 `src/graph/v3/seed_terms.txt` 的五大类（收入、成本与毛利、费用、盈利与业绩、公司估值，表和图都按这个顺序）做四项描述统计。因素个数：每篇研报、每个大类，数该篇 effect 属于该类的边（effect 的大类取同篇种子节点的 category）中不同 cause 的个数，同一个因素连到同一类的几个词只算 1 个、连到两个大类各算 1 个，只用 layer = 0 的边；一篇研报“提到”某大类，指抽取出的图里该类的财务词至少连到 1 个影响因素（因素个数 ≥ 1）。统计一：提到各大类的研报占比，分母是样本在该版本库里的全部研报（hs300_full 为 17,748 篇），包括图为空的研报，页面上另写出图非空的篇数。统计二：提到该类的研报的因素个数——每类一张分布直方图（按整数分组，1–10 各一组、11 个及以上合并为“≥11”；纵轴是占该类提到篇数的比例；五张图上下排列，横轴、纵轴刻度相同，竖线标平均数），以及平均、中位数、Q1、Q3、最大值的小表。统计三：同时提到几个大类的研报占比——任意两类的组合（10 个）和任意三类的组合（10 个）各有多少篇研报同时提到组合里的每一类（不排除还提到其他类），分母同统计一；两类、三类组合各一张横向柱状图，图内按占比从高到低排，两张图横轴刻度相同。统计四：公司每半年各类逻辑结构有无的标准差——每篇研报、每个大类记 0/1（提到记 1，图为空的研报五类都记 0），按公司（stock_code）和半年（reports 表的 date，1–6 月为 H1、7–12 月为 H2）分组，求组内 0/1 序列的样本标准差（ddof = 1），得到 SD_REV、SD_COST、SD_EXP、SD_EARN、SD_VAL 和五个的平均 SD_MEAN；只在研报数 n ≥ 2 的公司半年上有定义（hs300_full：646 个公司半年中纳入 634 个、剔除 n = 1 的 12 个）；页面上六个指标各一张分布直方图（上下排列，刻度相同；第一根柱为恰好等于 0，其余每 0.05 一组到 0.75；纵轴是占公司半年数的比例；竖线标平均数）和统计表。运行时先把 nodes 表的 category 和清单的“词 → 大类”核对一次，不一致就报错。只读 graph 的成品，不调用大模型，不在主流程里，也不被其他步骤调用，每次覆盖自己的输出；默认 `--sample hs300_full --version v3`。例：`python run.py study category_describe`。输出在 `output/studies/category_describe/<样本>_<版本>/`（自包含的静态页面 `描述统计.html`（内联 SVG 的柱状图、五个直方图和小表、两张组合横向柱状图、六个标准差直方图和统计表，不引用外部资源）、每类一行的 `summary.csv`、直方图数据 `frequency.csv`（每类 11 行：因素个数 1–10 和“≥11”的篇数、比例）、统计三的 `combinations.csv`（每个组合一行：k、combo、n_reports、share，按 k 分组、组内按 share 降序）、统计四每个公司半年一行的 `company_half.parquet` 和同内容的 `company_half.csv`（stock_code、company、half、n_reports、P_* 均值、SD_*；n = 1 的也列出，SD 为空）、六个指标的描述统计 `company_half_summary.csv`、每篇研报 × 每个大类一行的 `per_report.parquet`、`manifest.json`），口径和各文件见 `src/studies/category_describe/__init__.py` 开头。
+
+### study category_accuracy：五类财务逻辑链与分析师预测准确度
+
+研报里有没有某一类财务词（五大类同 category_describe）的逻辑链、连到这一类的影响因素有多少，与研报的盈利预测准确度的关系。研究范围是样本在该版本库里的全部研报（hs300_full、v3 为 17,748 篇），包括 v3 图为空的研报（不按 `n_edges > 0` 筛选，“没有逻辑链”本身是比较对象，这一点与 forecast_accuracy 不同）；回归样本是其中 accuracy 的基础样本（`base`，17,718 篇）。逻辑链变量用 category_describe 的计算函数重算（口径与它一致）：每类一个哑变量 D_c = 1{因素个数 ≥ 1}（不缩尾、不标准化），因素个数 N_c 只在回归样本中 D_c = 1 的研报内按 1%/99% 缩尾、回归时在估计样本内标准化。被解释变量（数据文件派生的 `PMED180_NP_H1/H2/H3`）、六个控制变量和同一窗口的 `PEERLAG_Hh`、缩尾、券商分组、行业、按公司聚类的 CR1 标准误都照搬 forecast_accuracy（只 import 它的函数和常量）。设定六档：无、行业 + 年度、公司 + 年度、公司 + 年度 + 券商（主设定）、主设定再加抽取模型固定效应（v3 的 `reports.model`：含“、”的记“混合”，空串记“无调用”）、主设定的控制变量再加研报长度 LnLen = ln(n_chars)（n_chars 取自 `data/text/v4/reports.parquet`，即 v3 所读文本的清理后正文字数，在回归样本内按 1%/99% 缩尾）；后两档是稳健性，不叠加。分析一：五个 D_c 同时放入，三个窗口 × 六档；分析二：每类只看 D_c = 1 的研报、放入 N_c，五类 × 三个窗口 × 六档。另有两组稳健性：分析一每个 D_c 单独放入（三个窗口 × 六档）；主设定下把被解释变量换成数据文件的其余 51 个准确度指标（9 个定义 × 净利润 / EPS × 三个窗口，都在回归样本内缩尾），分析一、分析二都做。`reg_all.csv` 的 `block` 列区分这三块（`specs`、`single`、`definitions`）。只读上游成品，不调用大模型，每次覆盖自己的输出；默认 `--sample hs300_full --version v3`。例：`python run.py study category_accuracy`。输出在 `output/studies/category_accuracy/<样本>_<版本>/`（回归样本 `sample_report.parquet`、全部系数的长表 `reg_all.csv`（原始单位）、`tables/` 下的表 csv（系数乘以 100）、`manifest.json`，以及人工撰写的文档 `五类财务逻辑链与分析师预测准确度.md`），口径和各文件见 `src/studies/category_accuracy/__init__.py` 开头。
+
+### study framework_divergence：分析师逻辑框架分歧度与未来股票收益
+
+同一家公司同一期的各篇研报在五类财务逻辑链上“有没有”的不一致程度，与下一期股票收益的关系，只做分组看收益（不做回归、风险调整或信息系数）。每篇研报、每个大类的 D_c（五大类和“提到”的口径同 category_describe，用它的计算函数重算，图为空的研报五类都记 0）按公司（stock_code）和期分组，求组内 0/1 序列的样本标准差（ddof = 1，等于 sqrt(n/(n−1)·p(1−p))），得到 SD_REV、SD_COST、SD_EXP、SD_EARN、SD_VAL 和五个的平均 SD_MEAN；只在研报数 n ≥ 2 的公司期上有定义；六个 SD 都四舍五入到 12 位小数（SD_MEAN 用四舍五入前的五个值求平均再四舍五入）后再分组，使数学上相等的并列值落在同一组。分期两个版本：半年版（2024H1、H2，与 category_describe 的 `company_half.parquet` 逐行核对，两边的 SD 都四舍五入到 12 位后要求完全相等，不一致就报错）和季度版（2024Q1–Q4）。按特征排序构建组合（Fama and French 1992/1993 的做法）：每期结束时（期末日当天或之前最后一个交易日）按该期的指标分组，每个版本 × 指标 × 期按 `pd.qcut(值, 5, duplicates='drop')` 分组，并列值不拆开，按实际组数报告（G1 最低、最高组为实际最高组）；分组样本是 n ≥ 2 且持有期内至少有 1 个日收益的股票。组合成分在持有期（形成日之后的第一个交易日到下一期最后一个交易日）内固定，各持有期首尾相接成连续的日度序列（半年版 2024-07-01 至 2025-06-30，季度版 2024-04-01 至 2025-03-31）。个股日收益 = 当日 `close` ÷ 上一个未停牌交易日的 `close` − 1（`close` 是后复权收盘价，“未停牌”的定义同 `src/accuracy/controls.py`；停牌日没有收益，复牌日相对停牌前最后一个收盘价计算，不再交易的股票从那天起不贡献收益）；组合日收益：等权（EW）为当天组内有收益的股票的简单平均，市值加权（VW）以上一个未停牌交易日的总市值为权重；多空 H−L = 当天最高组 − 最低组。每个版本 × 指标 × 加权方式 × 组（含 H−L）报告日均收益（%）、年化（日均 × 242）、Newey-West t（Bartlett 核，滞后 L = floor(4·(T/100)^(2/9))，现为 4；p 值用正态近似，没有 scipy）；另对每个持有期单独检验 H−L（分段）。不做风险调整。各组特征（股票数、指标均值、平均研报数、形成日平均总市值）每期一行、另有跨期均值。只读上游成品，不调用大模型，每次覆盖自己的输出（文档除外）；默认 `--sample hs300_full --version v3`。例：`python run.py study framework_divergence`。输出在 `output/studies/framework_divergence/<样本>_<版本>/`（两个版本合在一起、每个公司期一行的 `company_period.parquet`（列 `freq` 区分版本，含指标、形成日、取价日、形成日市值、持有期起止日和持有期内有日收益的天数，不含买入持有收益）、每个 date × 版本 × 指标 × 加权方式 × 组一行的 `daily_portfolios.parquet`（`ret`、`n_stocks`）、整段序列统计 `portfolio_summary.csv`、分段的 H−L `subperiod_hl.csv`、各组特征 `groups.csv`（另有 `period` = mean 的跨期均值行）、`manifest.json`，以及人工撰写的文档 `分析师逻辑框架分歧度与未来股票收益.md`），口径和各文件见 `src/studies/framework_divergence/__init__.py` 开头。
 
 ## 数据
 

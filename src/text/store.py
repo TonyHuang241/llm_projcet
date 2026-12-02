@@ -7,6 +7,8 @@
 可选的第三张：
   片段表     段落表旁边，路径由 segments_table_path 给出，每行一个片段（v2 是一块连续的含因果词的段落，带上文）；
              只有切片段的文本版本（v2）写，按片段抽取的抽取版本（graph v2）读
+  句子表     段落表旁边，路径由 sentences_table_path 给出，每行一句（只按中文句号切：v3 在段落内切，v4 把整篇去空白后切、
+             句子可以跨段落）；只有切句的文本版本（v3、v4）写，用 src/text/load.py 的 load_sentences 读
 文本版本登记在 src/text/__init__.py 的 TEXT_VERSIONS。
 """
 from pathlib import Path
@@ -26,6 +28,13 @@ def segments_table_path(paras_path):
     """段落表对应的片段表路径：文件名里的 paragraphs 换成 segments（没有这个词就在后面加 _segments）。"""
     p = Path(paras_path)
     stem = p.stem.replace('paragraphs', 'segments') if 'paragraphs' in p.stem else p.stem + '_segments'
+    return p.with_name(stem + '.parquet')
+
+
+def sentences_table_path(paras_path):
+    """段落表对应的句子表路径：文件名里的 paragraphs 换成 sentences（没有这个词就在后面加 _sentences）。"""
+    p = Path(paras_path)
+    stem = p.stem.replace('paragraphs', 'sentences') if 'paragraphs' in p.stem else p.stem + '_sentences'
     return p.with_name(stem + '.parquet')
 
 

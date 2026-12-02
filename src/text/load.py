@@ -1,7 +1,8 @@
 """按文本版本读 text 步骤的成品：正文段落表和研报元数据表（路径由 src/text/store.py 给出：v1 是 data/hs300_2024_paragraphs.parquet、
 data/hs300_2024_reports.parquet，新文本版本在 data/text/<文本版本>/），按元数据表选研报、按研报读入段落。下游步骤通过这里读，
 不自己拼路径。段落表就是给下游的最终文本，这里不再筛文本，段落原样使用。
-切片段的文本版本（v2）另有片段表（src/text/store.py 的 segments_table_path），按片段抽取的抽取版本用 load_segments 读。"""
+切片段的文本版本（v2）另有片段表（src/text/store.py 的 segments_table_path），按片段抽取的抽取版本用 load_segments 读。
+切句的文本版本（v3、v4）另有句子表（src/text/store.py 的 sentences_table_path），用 load_sentences 读。"""
 import hashlib
 import re
 from collections import defaultdict
@@ -143,3 +144,33 @@ def load_segments(text_version, info=None):
             s[c] = s[c] or ''
         by_rid[s['report_id']].append(s)
     return {rid: sorted(ss, key=lambda s: s['seg_no']) for rid, ss in sorted(by_rid.items())}
+
+
+SENTENCE_COLS = ('report_id', 'sent_id', 'para_id', 'sent_in_para', 'section', 'text')
+SENTENCE_OPTIONAL_COLS = ('para_to',)  # 有就带上（v4：句子结尾所在的段落），放在 para_id 后面
+
+
+def load_sentences(text_version, report_ids=None):
+    """读入文本版本的句子表（每行一句，只按中文句号切；v3 在段落内切，v4 整篇去空白后切、句子可以跨段落；列见
+    src/text/v3/__init__.py、src/text/v4/__init__.py），返回 pandas.DataFrame，列 SENTENCE_COLS，表里有 SENTENCE_OPTIONAL_COLS
+    （v4 的 para_to）时也带上、放在 para_id 后面；按 report_id、sent_id 排序（sent_id 在每篇内从 1 起连续编号）。
+    report_ids：给出时只读这些研报。句子原样使用，不再筛文本。文本版本没有句子表（如 v1、v2）时停下说明。"""
+    paras_path, _ = store.paths(text_version)
+    path = store.sentences_table_path(paras_path)
+    if not path.exists():
+        raise SystemExit(f'找不到文本版本 {text_version} 的句子表 {path}：只有切句的文本版本（如 v3、v4）有句子表；'
+                         f'是这样的版本的话请先运行 python run.py text --version {text_version} 生成')
+    table = pq.read_table(path)
+    missing = set(SENTENCE_COLS) - set(table.column_names)
+    if missing:
+        raise SystemExit(f'{path} 缺少必需的列：{missing}')
+    if report_ids is not None:
+        table = table.filter(pc.is_in(table['report_id'], value_set=pa.array(list(report_ids), pa.string())))
+    cols = list(SENTENCE_COLS)
+    for c in reversed(SENTENCE_OPTIONAL_COLS):
+        if c in table.column_names:
+            cols.insert(cols.index('para_id') + 1, c)
+    df = table.select(cols).to_pandas()
+    df['section'] = df['section'].fillna('')
+    df['text'] = df['text'].fillna('')
+    return df.sort_values(['report_id', 'sent_id'], kind='stable').reset_index(drop=True)

@@ -20,10 +20,19 @@
                        para_to、n_paras、keywords、section、before、text；text 是 para_from 到 para_to 各段用换行连接）。
                        只有切片段的文本版本写（现在是 v2），按片段抽取的抽取版本（graph v2）用 src/text/load.py 的
                        load_segments 读；按段落抽取的版本（graph v1）不需要它。
+  可选产物：句子表（路径由 src/text/store.py 的 sentences_table_path(out_path) 给出，每行一句：report_id、sent_id、para_id、
+                       sent_in_para、section、text）。只有切句的文本版本写（现在是 v3、v4），用 src/text/load.py 的
+                       load_sentences 读。两种切法：
+                         v3  每个段落内只按“。”切，句子不跨段落；同一段落的各句按顺序直接相连等于段落原文去掉首尾空白。
+                         v4  一篇的全部段落连起来、去掉全部空白（两边都是 ASCII 字母或数字的保留一个半角空格），再只按“。”切，
+                             句子可以跨段落；多一列 para_to（句子结尾所在的段落，para_id 是开头所在的段落）；一篇的各句按顺序
+                             直接相连等于去空白后的整篇文字。
 
 在仓库根目录运行（不调用大模型；多进程并行，默认用满 CPU 核心；运行时显示进度条）：
     python run.py text --version v2              按下面的运行参数清理，写到文本版本 v2 的产物路径 data/text/v2/
     python run.py text --version v2 --limit 100  只跨月份随机抽 100 篇试跑，结果写到产物同目录的 *_sample100.parquet，不覆盖全量结果
+    python run.py text --version v3              文本版本 v3（多写一张句子表），写到 data/text/v3/
+    python run.py text --version v4              文本版本 v4（句子表改成整篇去空白后切，句子可以跨段落），写到 data/text/v4/
     python run.py text --limit 100               文本版本 v1（默认）试跑，写到 data/hs300_2024_paragraphs_sample100.parquet
 v1 是只读的：不带 --limit、--output 时会拒绝运行（v1 库的存档依赖它的段落表，见 TEXT_VERSIONS）。
 
@@ -49,6 +58,13 @@ TEXT_VERSIONS = {
                     '（src/text/v2/causal_words.txt）给段落标 keywords，并把连续的命中段落并成块（带前一段末尾两句作上文）写成片段表；'
                     '产物在 data/text/v2/，'
                     '抽取版本 v2 读它'),
+    'v3': dict(package='src.text.v3', readonly=False,
+               desc='试验中：清洗规则和人工替换同 v2（src/text/v3/clean.py 从 v2 复制，规则一字未改），不标因果词、不切片段；'
+                    '另把每个段落只按中文句号切句，写句子表 sentences.parquet；产物在 data/text/v3/'),
+    'v4': dict(package='src.text.v4', readonly=False,
+               desc='试验中：清洗规则、人工替换和段落表同 v3（src/text/v4/clean.py 从 v3 复制，规则一字未改），只改切句：'
+                    '一篇的全部段落连起来、去掉全部空白（两边都是 ASCII 字母或数字的保留一个半角空格），再只按中文句号切句，'
+                    '句子可以跨段落，句子表多一列 para_to；产物在 data/text/v4/'),
 }
 
 # ==================== 运行参数 ====================
@@ -76,12 +92,13 @@ def add_args(ap):
 
 
 def written_files(paras_path):
-    """clean.main 写段落表 paras_path 时会写的全部文件（段落表、预览 .txt、出错清单、元数据表和同名 .csv、可选的片段表）。"""
-    from src.text.store import reports_table_path, segments_table_path
+    """clean.main 写段落表 paras_path 时会写的全部文件（段落表、预览 .txt、出错清单、元数据表和同名 .csv、可选的片段表、
+    可选的句子表）。"""
+    from src.text.store import reports_table_path, segments_table_path, sentences_table_path
     p = Path(paras_path)
     r = reports_table_path(p)
     return {f.resolve() for f in (p, p.with_suffix('.txt'), p.with_name(p.stem + '_errors.txt'), r, r.with_suffix('.csv'),
-                                  segments_table_path(p))}
+                                  segments_table_path(p), sentences_table_path(p))}
 
 
 def run(args):

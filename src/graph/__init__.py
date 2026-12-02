@@ -26,9 +26,17 @@
                                                         报告这几篇的结果，不存档、不写输出
     python run.py graph --version v2 --sample hs300_full   用版本 v2 的规则（按片段抽因果逻辑链，不分块）把样本的全部研报
                                                         抽进 output/graph/v2/
+    python run.py graph --version v3 --sample hs300_long5000 --limit 10   用版本 v3 的规则（反向查找逻辑链，读 v4 句子表）
+                                                        随机抽 10 篇试跑，结果并入 output/graph/v3/
+    python run.py graph --version v3 --report-ids <ID> --retry-failed   v3 里最终失败的调用记为“未完成”、研报照常存档，
+                                                        重跑默认不重试；加这个开关才把这几篇里未完成的调用重新问一遍
+    python run.py graph --version v3 --sample hs300_full --workers 100   v3 默认动态并发：从 20 起每 60 秒评估一次，正常加 10、
+                                                        明显降速减半，--workers 是上限；日志里“并发调整：”开头的行记每次的依据
+    python run.py graph --version v3 --sample hs300_full --workers 100 --no-adaptive   固定并发 100（原来的做法）
     python run.py graph --fresh --yes                   清空库里的结果和全部存档（调用缓存保留）；不加 --yes 只报错说明后果
 """
 import importlib
+import inspect
 
 from src.config import DEFAULT_VERSION, graph_dir
 
@@ -44,6 +52,20 @@ VERSIONS = {
                desc='试验中：读文本版本 v2 的片段表，每个片段（一串连续的含因果词的段落，带前一段末尾两句作上文）调用一次大模型'
                     '抽因果逻辑链 A → B，'
                     'src/graph/v2/ 的代码和提示词；库里只有逻辑链（chains / segments / reports.parquet），还没有统一节点、建图'),
+    'v3': dict(package='src.graph.v3', readonly=False, graph=False,
+               desc='试验中：反向查找逻辑链（反向查找实验第八轮移植）：读文本版本 v4 的句子表，从财务种子词（五大类 25 个词：收入、'
+                    '成本与毛利、费用、盈利与业绩、公司估值；按具体的词提问，大类只写进节点表的 category 列供展示）出发，对含目标词且含'
+                    '逻辑词的每个（目标词, 句子）调用一次大模型取影响因素（提问时带上目标句的前后各一句，各自超过 600 字的截短；'
+                    '因素可以出自目标句或前后句，边证据的 factor_sent_id、factor_sentence 记下出自哪一句；模型名和思考强度取自 .env，'
+                    '只用于新发的请求：不同模型的结果混用，已做完的研报不管哪个模型做的都算数，调用缓存里同一输入一律取最先出现的那条回复（不管哪个模型的），'
+                    'calls、reports 表的 model、reasoning_effort 列记下回复出自哪个模型），'
+                    '再把因素当目标词广度优先往回追；往回找几层由版本包的 '
+                    'DEPTH 决定（现在是 1：只问财务种子词，找到的因素记成节点和边、不再往回问；改大后重跑同一条命令即在已有结果上'
+                    '加深，问过的调用走缓存），每篇最多 3000 次调用；最终失败的调用记为未完成（不产生边），研报照常存档'
+                    '（一篇超过 3 次才整篇失败），加 --retry-failed 重试；并发默认动态调整（从 20 起每 60 秒评估一次，正常且用满'
+                    '加 10、明显降速减半，--workers 是上限；--no-adaptive 固定并发），不影响抽取结果；'
+                    'src/graph/v3/ 的代码、提示词和清单；库里只有边证据、节点、调用表（edges / nodes / calls / reports.parquet），'
+                    '还没有删环、建图'),
 }
 
 
@@ -78,13 +100,21 @@ def add_args(ap):
     ap.add_argument('--report-ids', default=None, help='只处理这几篇研报（report_id，逗号分隔，要在库的全集里）；不能和 --sample 同时给')
     ap.add_argument('--limit', type=int, default=None, help='在要处理的研报里按种子随机抽多少篇试跑')
     ap.add_argument('--seed', type=int, default=0, help='随机抽样的种子，默认 0')
-    ap.add_argument('--workers', type=int, default=None, help='同时在途的大模型调用数；默认用版本包里的 WORKERS（v1 是 100）')
+    ap.add_argument('--workers', type=int, default=None,
+                    help='并发上限（动态并发时）或固定并发（--no-adaptive 时）：同时在途的大模型调用数；默认用版本包里的 WORKERS'
+                         '（v1 是 100）；v3 默认取 .env 的 CONCURRENCY（没有时 100）。v1、v2 没有动态并发，就是固定并发')
     ap.add_argument('--chunk-chars', type=int, default=None,
                     help='覆盖版本的每块字数（v1 是 5000；v2 不分块，不能给）：库里其余研报的存档会对不上，所以自动改成试跑，不存档、不写输出')
     ap.add_argument('--fresh', action='store_true', help='先清空库里的结果和全部存档（调用缓存保留）；要同时给 --yes')
     ap.add_argument('--yes', action='store_true', help='确认 --fresh')
     ap.add_argument('--dry-run', action='store_true', help='只统计要处理的研报、已有存档和待抽的篇数、块数，不调用大模型')
     ap.add_argument('--archived-only', action='store_true', help='只用已有存档写输出、不调用大模型，没有存档的研报这次不进输出')
+    ap.add_argument('--retry-failed', action='store_true',
+                    help='（只有 v3）这次要处理的研报里有未完成调用（n_failed_calls > 0）的重新走一遍：已成功的调用走缓存，'
+                         '只有未完成的是新请求；默认不重试，直接读存档')
+    ap.add_argument('--no-adaptive', action='store_true',
+                    help='（只有 v3）不动态调整并发，固定用 --workers 的值（原来的做法）；默认从 20 起每 60 秒评估一次、'
+                         '正常加 10、明显降速减半，上限是 --workers')
 
 
 def run(args):
@@ -126,6 +156,23 @@ def run(args):
         if chunk_chars != pkg.CHUNK_CHARS:
             note += f'；每块字数改成 {chunk_chars}（版本 {args.version} 是 {pkg.CHUNK_CHARS}）'
         kw['chunk_chars'] = chunk_chars
+    if args.retry_failed:  # 只有记“未完成调用”的版本（v3）的 extract.main 收 retry_failed
+        if 'retry_failed' not in inspect.signature(extract.main).parameters:
+            raise SystemExit(f'抽取版本 {args.version} 不支持 --retry-failed：这个版本有调用失败时整篇不存档、下次运行自动重试，'
+                             '没有“未完成的调用”可重试（目前只有 v3 支持）')
+        kw['retry_failed'] = True
+        note += '；--retry-failed：带未完成调用的研报重新走一遍'
+    if getattr(args, 'no_adaptive', False):  # 只有动态调整并发的版本（v3）的 extract.main 收 adaptive
+        if 'adaptive' not in inspect.signature(extract.main).parameters:
+            raise SystemExit(f'抽取版本 {args.version} 不支持 --no-adaptive：这个版本没有动态并发，本来就是固定并发 --workers'
+                             '（目前只有 v3 动态调整并发），去掉这个开关即可')
+        kw['adaptive'] = False
+    if args.workers is not None:
+        workers = args.workers
+    elif hasattr(pkg, 'default_workers'):  # v3：.env 的 CONCURRENCY，没有时版本包的 WORKERS
+        workers = pkg.default_workers()
+    else:
+        workers = pkg.WORKERS
     extract.main(graph_dir(args.version), targets=targets, **kw,
-                 workers=pkg.WORKERS if args.workers is None else args.workers, limit=args.limit, seed=args.seed,
+                 workers=workers, limit=args.limit, seed=args.seed,
                  fresh=args.fresh, dry_run=args.dry_run, archived_only=args.archived_only, note=note)

@@ -110,19 +110,21 @@ STREAM_IDLE = 300  # 流式返回超过这么多秒没有新生成的内容（�
 STREAM_MAX = 600  # 一次请求的流式返回总共超过这么多秒就断开、这次调用算失败不重发（正常调用最慢四百多秒）
 
 
-def read_stream(resp):
+def read_stream(resp, idle=None):
     """读完一个流式响应（SSE，每行 “data: {JSON}”，以 “data: [DONE]” 结束），返回 (回复内容, finish_reason, usage)。
     思考过程（reasoning_content）不要；流里带 error，或者没有等到结束标记就断了，抛出 StreamError（调用方重试）。
+    idle：空闲多少秒算卡住，None 时用 STREAM_IDLE（LLMClient 传它的 stream_idle，默认就是 STREAM_IDLE）。
     连接没断、却超过 STREAM_IDLE 秒没有新生成的内容时也抛出 StreamError：中转站卡住时可能一直发保活行，
     socket 的读取超时不会触发，调用会永远挂着（2026-11-20 名称统一时 72 个调用这样卡住）。
     总共超过 STREAM_MAX 秒抛出 StreamTimeout：有的上游卡住时一直极慢地吐内容，空闲检查不触发，一次调用拖到一个多小时
     （2026-11-20 补抽深度报告时最长 4610 秒）；重发也常常同样慢，所以不重发，这次调用直接算失败（概念抽取里这篇不存档、
     下次运行重试，名称统一里这组不合并）。"""
+    idle = STREAM_IDLE if idle is None else idle
     parts, finish, usage, ended = [], None, {}, False
     start = last = time.time()
     for raw in resp:
-        if time.time() - last > STREAM_IDLE:
-            raise StreamError(f'流式返回 {STREAM_IDLE} 秒没有新内容')
+        if time.time() - last > idle:
+            raise StreamError(f'流式返回 {idle} 秒没有新内容')
         if time.time() - start > STREAM_MAX:
             raise StreamTimeout(f'流式返回超过 {STREAM_MAX} 秒还没结束')
         line = raw.decode('utf-8', 'replace').strip()
@@ -166,6 +168,7 @@ class LLMClient:
         self.stream = env.get('STREAM', '1').lower() not in ('0', 'false', 'no')
         if self.stream:
             self.body.update({'stream': True, 'stream_options': {'include_usage': True}})
+        self.stream_idle = STREAM_IDLE  # 流式返回空闲多少秒算卡住、断开重发（传给 read_stream）；调用方可以在建好客户端后改
         self.http_retries = 0  # 因限流、服务端错误或网络问题而重发的次数（多线程下为近似值）
         self.timeouts = 0  # 其中网络错误/超时的次数
         self.merge_system = env.get('MERGE_SYSTEM', '').lower() in ('1', 'true', 'yes')
@@ -193,7 +196,7 @@ class LLMClient:
                 req = urllib.request.Request(self.url, data=payload(tries), headers=self.headers)
                 with urllib.request.urlopen(req, timeout=timeout) as resp:
                     if self.stream:
-                        return read_stream(resp)
+                        return read_stream(resp, self.stream_idle)
                     r = json.load(resp)
                 choice = r['choices'][0]
                 return choice['message'].get('content') or '', choice.get('finish_reason'), r.get('usage') or {}

@@ -21,6 +21,8 @@
                成分股 = data/market_data/index_stock.parquet 里 index_code == '000300' 在 20231229、20240628、20241231 三期的并集；
                研报 = 研报元数据表里 is_stock_report 为真、status == 'ok'、stock_code、company、broker 都非空，且代码前 6 位在成分股里。
                研究范围不另限公司。
+  hs300_long5000  沪深300 成分股的长篇个股研报，全部取自 v3（反向查找逻辑链）。按规则建清单（build_hs300_long5000）：成分股和研报
+               的规则同 hs300_full，另要求元数据表的 n_chars（清理后正文字数）不少于 5000。研究范围不另限公司。
 
 清单按文本版本 v1 的研报元数据表建（src/config.py 的 REPORTS）。抽取版本读的是别的文本版本时，样本里的研报在那个文本版本下
 可能没有正文或认不出公司，graph 会跳过这些研报并在日志里说明（src/graph/__init__.py 的 run）。
@@ -60,6 +62,24 @@ def build_hs300_full():
     return pd.DataFrame({'report_id': ids, 'version': 'v1'})
 
 
+LONG_MIN_CHARS = 5000  # hs300_long5000：清理后正文至少这么多字（元数据表的 n_chars）
+
+
+def build_hs300_long5000():
+    """hs300_long5000 的清单：规则同 build_hs300_full（沪深300 成分股 HS300_DATES 三期并集的能识别公司的个股研报），另要求
+    元数据表（REPORTS，文本版本 v1）的 n_chars 不少于 LONG_MIN_CHARS；全部取自 v3，按 report_id 排序。"""
+    from src.graph.store import in_library
+    idx = pd.read_parquet(INDEX_STOCK, columns=['date', 'code', 'index_code'])
+    cons = set(idx[(idx.index_code == '000300') & idx.date.isin(HS300_DATES)].code)
+    meta = pd.read_parquet(REPORTS, columns=['report_id', 'is_stock_report', 'status', 'stock_code', 'company', 'broker', 'n_chars'])
+    meta = meta[meta.status == 'ok']
+    keep = [in_library(r) and r['stock_code'][:6] in cons and r['n_chars'] >= LONG_MIN_CHARS for r in meta.to_dict('records')]
+    ids = sorted(meta[keep].report_id)
+    print(f'成分股（{"、".join(HS300_DATES)} 三期并集）{len(cons)} 家；清理后正文不少于 {LONG_MIN_CHARS} 字的研报 {len(ids)} 篇、'
+          f'{meta[keep].stock_code.str[:6].nunique()} 家公司')
+    return pd.DataFrame({'report_id': ids, 'version': 'v3'})
+
+
 # 样本登记表：versions 是读成品时各版本上下拼接的顺序，第一个是主版本（研究输出目录名用它）；
 # companies 是研究范围另限的公司名单（csv，stock_code 列），None 表示不另限；frozen 的清单不能按规则重建；
 # noun 是研究输出（正文数字的说明文字）里称呼样本研报的词
@@ -76,6 +96,12 @@ SAMPLES = {
         companies=None,
         origin="index_stock.parquet 里 index_code == '000300' 在 20231229、20240628、20241231 三期并集的成分股；"
                '元数据表里能识别公司的个股研报（is_stock_report、status == ok、stock_code / company / broker 非空）'),
+    'hs300_long5000': dict(
+        title='沪深300 成分股的长篇个股研报（清理后正文不少于 5000 字）', noun='长篇研报',
+        versions=('v3',), frozen=False, build=build_hs300_long5000,
+        companies=None,
+        origin='成分股和研报的规则同 hs300_full，另要求元数据表（文本版本 v1）的 n_chars（清理后正文字数）不少于 5000；'
+               '2026-11-30 建，全部取自 v3（反向查找逻辑链）'),
 }
 
 
@@ -171,7 +197,7 @@ def run(args):
         print(f'样本（登记在 src/samples/__init__.py 的 SAMPLES；默认 {DEFAULT_SAMPLE}）：')
         for name, s in SAMPLES.items():
             n = len(read(name)) if path(name).exists() else None
-            print(f'  {name:<12}{s["title"]}；' + (f'{n} 篇' if n is not None else '还没有清单')
+            print(f'  {name:<16}{s["title"]}；' + (f'{n} 篇' if n is not None else '还没有清单')
                   + f'；版本 {" → ".join(s["versions"])}；' + ('冻结' if s['frozen'] else '按规则生成')
                   + '；研究范围' + ('另限公司名单' if s['companies'] else '不另限公司'))
         return
