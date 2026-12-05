@@ -14,9 +14,6 @@ from src import samples
 from src.config import DEFAULT_SAMPLE, graph_dir
 from src.graph.store import DagOut
 
-TABLES = ('concepts', 'edges', 'reports')
-
-
 def data_dir(version):
     """一个版本的库的结果数据目录 output/graph/<版本>/data/。"""
     return DagOut(graph_dir(version)).data
@@ -58,11 +55,6 @@ def read_table(name, sample=DEFAULT_SAMPLE, report_ids=None, columns=None, versi
         t = t[[owner.get(r) == v for r in t.report_id]]
         parts.append(t.assign(version=v))
     return pd.concat(parts, ignore_index=True)
-
-
-def read_tables(sample=DEFAULT_SAMPLE, report_ids=None, names=TABLES, version=None):
-    """{表名: read_table(表名)}，默认是概念表、边表、研报表三张。"""
-    return {name: read_table(name, sample, report_ids, version=version) for name in names}
 
 
 def build_graph(edges):

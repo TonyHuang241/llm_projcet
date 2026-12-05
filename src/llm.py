@@ -1,4 +1,4 @@
-"""大模型调用层：.env 读取、带时间戳的进度日志、兼容 OpenAI Chat Completions 接口的客户端（并发计数、额度上限），
+"""大模型调用层：.env 读取、带时间戳的进度日志、兼容 OpenAI Chat Completions 接口的客户端（并发计数），
 以及其上的一层封装：输出不合格时带错误说明重试（LLM、CallFailed、with_feedback）、从回复中取 JSON（parse_json）、
 调用结果缓存（Cache，jsonl 文件，load_jsonl / append_jsonl）和缓存键（text_hash）。
 
@@ -57,18 +57,8 @@ def set_log_path(path):
     LOG_PATH = Path(path) if path else None
 
 
-_quiet = threading.local()
-
-
-def set_quiet(on):
-    """在当前线程关掉（或恢复）过程日志：逐篇并行处理时，各篇各步的过程行不打，只留 “!!!” 开头的警告。"""
-    _quiet.on = on
-
-
 def log(msg):
     """打印并追加写入进度日志（带时间戳），多线程安全。"""
-    if getattr(_quiet, 'on', False) and not msg.startswith('!!!'):
-        return
     line = f'{time.strftime("%Y-%m-%d %H:%M:%S")} {msg}'
     with _log_lock:
         print(line, flush=True)
@@ -272,64 +262,6 @@ class InflightMeter:
 
     def close(self):
         self.done.set()
-
-
-# ==================== 额度上限 ====================
-
-QUOTA_PER_USD = 500000  # new-api 类中转站的额度单位：500000 = 1 美元
-BUDGET_MARGIN = 0.3  # 离上限还差这么多美元时就停：停下时在途的调用还会各自扣完费
-
-
-def used_usd(env, timeout=30):
-    """这把密钥在中转站上累计已用的额度（美元）。查的是 new-api 类中转站的 /api/usage/token；不支持时抛出异常。"""
-    base = env['BASE_URL'].rstrip('/')
-    base = base[:-len('/chat/completions')] if base.endswith('/chat/completions') else base
-    root = base[:-3] if base.endswith('/v1') else base
-    req = urllib.request.Request(root + '/api/usage/token', headers={
-        'Authorization': f'Bearer {env["API_KEY"]}', 'User-Agent': 'llm-project-neutralizer/1.0'})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.load(resp)['data']['total_used'] / QUOTA_PER_USD
-
-
-class Budget:
-    """本次运行的额度上限（美元）：后台线程每隔 interval 秒查一次中转站的已用额度，本次运行花掉的达到上限（留出
-    BUDGET_MARGIN）就置位 STOP，各线程尽快停下。按中转站实际扣的费计算，同一把密钥同时在别处使用的也会算进来。
-    连续 5 次查不到额度时同样停下：没法确认花了多少，不能接着花。"""
-
-    def __init__(self, env, usd, interval=15):
-        self.env, self.usd, self.interval = env, float(usd), interval
-        self.start = used_usd(env)  # 查不到直接抛出：没法监控就不开始
-        self.spent, self.hit, self.done = 0.0, False, threading.Event()
-        threading.Thread(target=self.watch, daemon=True).start()
-
-    def watch(self):
-        fails, last_log = 0, time.time()
-        while not self.done.wait(self.interval) and not STOP.is_set():
-            try:
-                self.spent, fails = used_usd(self.env) - self.start, 0
-            except Exception as e:
-                fails += 1
-                if fails >= 5:
-                    self.hit = True
-                    log(f'!!! 连续 {fails} 次查不到已用额度（{type(e).__name__} {e}），无法确认花费，停止运行')
-                    STOP.set()
-                continue
-            if self.spent >= self.usd - BUDGET_MARGIN:
-                self.hit = True
-                log(f'!!! 额度上限已到：本次运行已花 {self.spent:.2f} 美元（上限 {self.usd:.2f}），停止运行')
-                STOP.set()
-            elif time.time() - last_log >= 300:
-                last_log = time.time()
-                log(f'!!! 额度：本次运行已花 {self.spent:.2f} / {self.usd:.2f} 美元')
-
-    def close(self):
-        """结束监控，返回本次运行花掉的美元数（再查一次；查不到就用最后一次的数）。"""
-        self.done.set()
-        try:
-            self.spent = used_usd(self.env) - self.start
-        except Exception:
-            pass
-        return self.spent
 
 
 # ==================== 缓存键、JSON、缓存文件 ====================
