@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研报逻辑链浏览 · 抽取版本 v3</title>
+<!-- 页面模板（src/graph/v3/explorer.html）：不含任何研报数据，不引用外部资源。由 python -m src.graph.v3.explorer
+     复制成输出目录的 index.html；数据在旁边的 data/index.js 和 data/reports/<前两位>/<report_id>.js，用动态插入的 script 标签按需加载。 -->
+<style>
+:root {
+  --bg: #f9f9f9; --panel: #ffffff; --ink: #191919; --ink2: #666666; --grid: #e7e7e7; --axis: #c2c2c2;
+  --border: rgba(11,11,11,0.10);
+  --c0: #257de0; --c1: #f47230; --c2: #00b894; --c3: #f2a600; --c4: #ee7fac;
+  --wash: color-mix(in srgb, var(--ink) 5%, transparent);
+  --wash2: color-mix(in srgb, var(--ink) 9%, transparent);
+  --font: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0b0b; --panel: #191919; --ink: #efefef; --ink2: #9c9c9c; --grid: #303030; --axis: #474747;
+    --border: rgba(255,255,255,0.10);
+    --c0: #338ced; --c1: #e76624; --c2: #00a888; --c3: #d28e05; --c4: #e24d8b;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--font); overflow: hidden; }
+button, input, select { font: inherit; color: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+.muted { color: var(--ink2); }
+.page { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100vh; }
+
+/* 顶栏 */
+.top { display: flex; align-items: baseline; gap: 16px; padding: 10px 20px; border-bottom: 1px solid var(--border); background: var(--panel); min-width: 0; }
+.top h1 { font-size: 16px; font-weight: 600; margin: 0; white-space: nowrap; }
+.top .stats { margin-left: auto; font-size: 12px; color: var(--ink2); text-align: right; min-width: 0; }
+
+.app { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: 0; }
+
+/* 左侧栏 */
+.side { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--border); background: var(--panel); }
+.side-top { padding: 14px 14px 10px; border-bottom: 1px solid var(--border); }
+.lbl { font-size: 12px; color: var(--ink2); margin: 0 0 4px; }
+.picker { position: relative; }
+.picker input { width: 100%; padding: 6px 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); outline: none; }
+.picker input:focus, .jump input:focus, select:focus { border-color: var(--axis); }
+.dd { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); max-height: 340px; overflow-y: auto; margin: 0; padding: 4px 0; list-style: none;
+  background: var(--panel); border: 1px solid var(--border); border-radius: 6px; display: none; }
+.dd.open { display: block; }
+.dd li { padding: 4px 10px; cursor: pointer; display: flex; gap: 6px; align-items: baseline; white-space: nowrap; overflow: hidden; }
+.dd li .nm { overflow: hidden; text-overflow: ellipsis; }
+.dd li .cd { color: var(--ink2); font-size: 12px; margin-left: auto; flex: none; }
+.dd li.act { background: var(--wash2); }
+.dd .none { color: var(--ink2); cursor: default; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 10px; align-items: center; font-size: 12px; }
+.filters select { padding: 3px 4px; border: 1px solid var(--border); border-radius: 5px; background: var(--bg); max-width: 132px; font-size: 12px; outline: none; }
+.filters label { display: inline-flex; align-items: center; gap: 4px; color: var(--ink2); white-space: nowrap; }
+.count { font-size: 12px; color: var(--ink2); margin-top: 8px; }
+.list { flex: 1; overflow-y: auto; min-height: 0; outline: none; padding: 4px 0; }
+.list:focus-visible { box-shadow: inset 0 0 0 2px var(--axis); }
+.row { padding: 7px 14px 8px; cursor: pointer; border-left: 3px solid transparent; }
+.row:hover { background: var(--wash); }
+.row.cur { background: var(--wash2); border-left-color: var(--ink); }
+.row .l1 { display: flex; gap: 8px; align-items: baseline; font-size: 13px; }
+.row .dt { flex: none; }
+.row .bk { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink2); }
+.row .m { flex: none; font-size: 12px; color: var(--ink2); }
+.mb { display: flex; gap: 2px; height: 6px; margin-top: 5px; }
+.mb span { border-radius: 2px; min-width: 2px; }
+.mb-none { font-size: 11px; color: var(--ink2); margin-top: 2px; line-height: 14px; }
+.list .empty { padding: 16px 14px; color: var(--ink2); font-size: 13px; }
+.jump { padding: 10px 14px 12px; border-top: 1px solid var(--border); }
+.jump .jr { display: flex; gap: 6px; }
+.jump input { flex: 1; min-width: 0; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 12px; outline: none; }
+.btn { padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); cursor: pointer; font-size: 12px; }
+.btn:hover { background: var(--wash); }
+.jump .msg { font-size: 12px; color: var(--ink2); margin-top: 4px; min-height: 18px; word-break: break-all; }
+
+/* 主区域 + 右侧栏 */
+.content { overflow-y: auto; overflow-x: hidden; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 320px;
+  grid-template-areas: "head vec" "graph vec" "evid vec"; grid-template-rows: auto auto 1fr; align-items: start; }
+.rhead { grid-area: head; padding: 16px 24px 4px; min-width: 0; }
+.rhead .t1 { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+.rhead .t2 { font-size: 12px; color: var(--ink2); margin-top: 2px; display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.rid { cursor: pointer; border-bottom: 1px dashed var(--axis); word-break: break-all; }
+.rid:hover { color: var(--ink); }
+.gsec { grid-area: graph; padding: 8px 24px 0; min-width: 0; }
+.esec { grid-area: evid; padding: 8px 24px 32px; min-width: 0; }
+.vec { grid-area: vec; position: sticky; top: 0; max-height: 100%; overflow-y: auto; border-left: 1px solid var(--border);
+  background: var(--panel); padding: 16px 16px 24px; min-height: 100%; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; }
+.gbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 8px; font-size: 12px; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 4px 12px; cursor: pointer; font-size: 12px; color: var(--ink2); }
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button.on { background: var(--wash2); color: var(--ink); font-weight: 600; }
+.gbar label { display: inline-flex; gap: 4px; align-items: center; color: var(--ink2); }
+.gbar .hint { color: var(--ink2); margin-left: auto; }
+.gnote { font-size: 12px; color: var(--ink2); margin: 0 0 6px; }
+.gwrap { overflow-x: auto; padding: 6px 0; }
+.gwrap svg { display: block; }
+.state { padding: 40px 20px; text-align: center; color: var(--ink2); }
+.state.err { color: var(--ink); }
+.nolink { padding: 20px; }
+.nolink .big { font-size: 15px; margin-bottom: 10px; }
+
+/* 图 */
+svg text { font-family: var(--font); }
+.g-link path.vis { fill: none; stroke-opacity: 0.55; transition: stroke-opacity .12s, opacity .12s; }
+.g-link path.hit { fill: none; stroke: transparent; stroke-width: 12px; cursor: pointer; }
+.g-node { cursor: pointer; transition: opacity .12s; }
+.g-node text { fill: var(--ink); font-size: 13px; }
+.g-node .cnt { font-weight: 600; font-variant-numeric: tabular-nums; }
+.g-node .tagr { fill: none; stroke: var(--axis); }
+.g-node .tagt { fill: var(--ink2); font-size: 10px; }
+.g-node.ph { opacity: 0.38; cursor: default; }
+.g-node.unl text { fill: var(--ink2); }
+.g-node.unl { opacity: 0.6; }
+.g-hdr { fill: var(--ink2); font-size: 12px; font-weight: 600; }
+svg.focus .g-link:not(.on) path.vis { stroke-opacity: 0.07; }
+svg.focus .g-node:not(.on) { opacity: 0.28; }
+svg.focus .g-link.on path.vis { stroke-opacity: 0.9; }
+.g-node.sel text { font-weight: 600; }
+.bg-hit { fill: transparent; }
+
+/* 证据 */
+.ehead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+.ehead h2 { font-size: 15px; margin: 0; font-weight: 600; }
+.ehead .muted { font-size: 12px; }
+.egrp { margin-top: 14px; }
+.egrp h3 { font-size: 13px; margin: 0 0 6px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.ev { padding: 9px 12px; margin-bottom: 8px; }
+.ev-h { font-size: 13px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.ev-h .pair { font-weight: 600; overflow-wrap: anywhere; }
+.ev-h .meta { font-size: 12px; color: var(--ink2); }
+.tag { font-size: 11px; color: var(--ink2); border: 1px solid var(--border); border-radius: 4px; padding: 0 5px; white-space: nowrap; }
+.ev-s { margin-top: 5px; font-size: 13.5px; line-height: 1.75; overflow-wrap: anywhere; display: flex; gap: 8px; }
+.ev-s .sid { flex: none; font-size: 11px; color: var(--ink2); padding-top: 3px; min-width: 42px; }
+.ev-s.ctx .tx { color: var(--ink); }
+.mf { background: color-mix(in srgb, var(--hc, var(--c0)) 18%, transparent); box-shadow: inset 0 -2px 0 var(--hc, var(--c0)); border-radius: 2px; }
+.me { font-weight: 700; }
+.ml { text-decoration: underline dashed var(--ink2); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.legend-m { font-size: 12px; color: var(--ink2); display: flex; gap: 14px; flex-wrap: wrap; }
+.legend-m span span { margin-right: 4px; }
+
+/* 向量 */
+.vec h2 { font-size: 15px; margin: 0 0 6px; font-weight: 600; }
+.vv { font-size: 15px; font-weight: 600; }
+.vnote { font-size: 12px; color: var(--ink2); margin: 4px 0 8px; }
+.vchart text { font-size: 12px; fill: var(--ink); }
+.vchart .tick { fill: var(--ink2); font-size: 11px; }
+.vchart .val { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; font-variant-numeric: tabular-nums; }
+.vchart .vrow { cursor: pointer; }
+.vchart .vrow .bgr { fill: transparent; }
+.vchart .vrow:hover .bgr { fill: var(--wash); }
+.vchart .vrow.sel .bgr { fill: var(--wash2); }
+.vchart .vrow.sel .nm { font-weight: 700; }
+.vlegend { font-size: 12px; color: var(--ink2); margin: 4px 0 0; }
+.vmsg { font-size: 13px; margin: 6px 0; }
+.flist h3 { font-size: 13px; margin: 20px 0 6px; font-weight: 600; }
+.frow { padding: 6px 0; border-top: 1px solid var(--grid); }
+.frow .fh { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.frow .fh .n { margin-left: auto; color: var(--ink2); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.chip { font-size: 12px; padding: 0 6px; border: 1px solid var(--border); border-radius: 4px; background: var(--bg); overflow-wrap: anywhere; max-width: 100%; }
+.chip.dim { color: var(--ink2); }
+
+.tip { position: fixed; z-index: 50; pointer-events: none; max-width: 340px; background: var(--panel); color: var(--ink); border: 1px solid var(--border);
+  border-radius: 6px; padding: 7px 10px; font-size: 12px; line-height: 1.55; display: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.tip .tt { font-weight: 600; margin-bottom: 2px; overflow-wrap: anywhere; }
+.tip .tl { color: var(--ink2); overflow-wrap: anywhere; }
+.fatal { padding: 60px 30px; text-align: center; font-size: 15px; }
+
+@media (max-width: 1100px) {
+  .content { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "graph" "vec" "evid"; grid-template-rows: auto; }
+  .vec { position: static; max-height: none; min-height: 0; border-left: 0; margin: 16px 24px 0; border: 1px solid var(--border); border-radius: 8px; }
+}
+@media (max-width: 760px) {
+  body { overflow: auto; }
+  .page { height: auto; min-height: 100vh; }
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { max-height: 50vh; border-right: 0; border-bottom: 1px solid var(--border); }
+  .content { overflow: visible; }
+  .top { flex-wrap: wrap; }
+  .top .stats { margin-left: 0; text-align: left; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="page">
+  <header class="top">
+    <h1>研报逻辑链浏览 · 抽取版本 v3</h1>
+    <div class="stats num" id="topStats">正在读取索引…</div>
+  </header>
+  <div class="app" id="app">
+    <aside class="side">
+      <div class="side-top">
+        <div class="lbl">公司</div>
+        <div class="picker">
+          <input id="coIn" type="text" placeholder="输入公司名或代码" autocomplete="off" spellcheck="false" aria-label="公司">
+          <ul class="dd" id="coDd" role="listbox"></ul>
+        </div>
+        <div class="filters">
+          <select id="fBroker" aria-label="券商"></select>
+          <select id="fMonth" aria-label="月份"></select>
+          <select id="fSort" aria-label="排序">
+            <option value="asc">日期升序</option>
+            <option value="desc">日期降序</option>
+            <option value="m">因素数降序</option>
+          </select>
+          <label><input type="checkbox" id="fChain" checked>只看有逻辑链的研报</label>
+        </div>
+        <div class="count num" id="listCount"></div>
+      </div>
+      <div class="list" id="list" tabindex="0" aria-label="研报列表（↑ ↓ 切换）"></div>
+      <div class="jump">
+        <div class="lbl">按 report_id 跳转</div>
+        <div class="jr"><input id="jumpIn" type="text" placeholder="粘贴 report_id" spellcheck="false" aria-label="report_id"><button class="btn" id="jumpBtn">跳转</button></div>
+        <div class="msg" id="jumpMsg"></div>
+      </div>
+    </aside>
+    <main class="content" id="content">
+      <section class="rhead" id="rhead"></section>
+      <section class="gsec">
+        <div class="gbar">
+          <div class="seg" id="viewSeg"><button data-v="cat" class="on">按大类</button><button data-v="word">按具体的词</button></div>
+          <label id="unlWrap" hidden><input type="checkbox" id="unlChk">显示没有连到因素的财务词</label>
+          <span class="hint">悬停看详情 · 点击固定选中 · 再点或点空白处取消</span>
+        </div>
+        <div class="gnote" id="gnote" hidden></div>
+        <div class="card gwrap" id="graph"><div class="state">正在读取索引…</div></div>
+      </section>
+      <section class="esec" id="evid"></section>
+      <aside class="vec" id="vec"></aside>
+    </main>
+  </div>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+(function () {
+  'use strict';
+  var NCAT = 5;
+  var ROW = 26;
+  var MAXCH = 16;
+  var S = {
+    idx: null, cats: [], R: null, nRep: 0, byCompany: [], idUpper: new Map(), compMean: new Map(),
+    company: -1, list: [], row: -1, cur: null, cache: new Map(), seq: 0, rep: null,
+    view: 'cat', showUnl: false, sel: null, hover: null, G: null
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = String(text);
+    return e;
+  }
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs, parent) {
+    var e = document.createElementNS(SVGNS, tag);
+    if (attrs) for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+  function catColor(ci) { return 'var(--c' + ci + ')'; }
+  function fmtDate(s) { s = String(s || ''); return s.length === 8 ? s.slice(0, 4) + '-' + s.slice(4, 6) + '-' + s.slice(6) : s; }
+  function fmtInt(n) { return Number(n || 0).toLocaleString('en-US'); }
+  function pct(x) { return Math.round(x * 100) + '%'; }
+  function trunc(s) { s = String(s); return s.length > MAXCH ? s.slice(0, MAXCH - 1) + '…' : s; }
+  function dotEl(ci) { var d = el('span', 'dot'); d.style.background = catColor(ci); return d; }
+
+  var FONT = getComputedStyle(document.body).fontFamily;
+  var mctx = document.createElement('canvas').getContext('2d');
+  function tw(s, size, weight) { mctx.font = (weight || 400) + ' ' + size + 'px ' + FONT; return mctx.measureText(String(s)).width; }
+
+  function loadScript(src, onload, onerror) {
+    var s = document.createElement('script');
+    s.src = src;
+    s.async = true;
+    s.onload = function () { s.remove(); onload(); };
+    s.onerror = function () { s.remove(); onerror(); };
+    document.head.appendChild(s);
+  }
+
+  // ------------------------------------------------------------ 悬浮提示
+  var tip = $('tip');
+  function showTip(evt, title, lines) {
+    clear(tip);
+    tip.appendChild(el('div', 'tt', title));
+    (lines || []).forEach(function (l) { if (l) tip.appendChild(el('div', 'tl', l)); });
+    tip.style.display = 'block';
+    moveTip(evt);
+  }
+  function moveTip(evt) {
+    if (tip.style.display !== 'block' || !evt) return;
+    var w = tip.offsetWidth, h = tip.offsetHeight, x = evt.clientX + 14, y = evt.clientY + 14;
+    if (x + w > window.innerWidth - 8) x = Math.max(8, evt.clientX - w - 14);
+    if (y + h > window.innerHeight - 8) y = Math.max(8, evt.clientY - h - 14);
+    tip.style.left = x + 'px';
+    tip.style.top = y + 'px';
+  }
+  function hideTip() { tip.style.display = 'none'; }
+
+  // ------------------------------------------------------------ 读索引
+  function fatal(msg) {
+    var p = $('page');
+    clear(p);
+    p.style.display = 'block';
+    p.appendChild(el('div', 'fatal', msg));
+  }
+  window.__EXPLORER_INDEX__ = function (idx) { S.idx = idx; };
+  window.__EXPLORER_REPORT__ = function (id, data) { S.cache.set(String(id), data); };
+  loadScript('data/index.js', function () {
+    if (!S.idx) { fatal('没有找到数据索引 data/index.js（或文件内容不对），请重新运行 python -m src.graph.v3.explorer'); return; }
+    try { init(); } catch (e) { fatal('读取数据索引出错：' + e.message + '。请重新运行 python -m src.graph.v3.explorer'); throw e; }
+  }, function () {
+    fatal('没有找到数据索引 data/index.js，请重新运行 python -m src.graph.v3.explorer');
+  });
+
+  function init() {
+    var idx = S.idx, m = idx.meta;
+    S.cats = m.categories.map(function (c) { return { name: c.name, terms: c.terms }; });
+    NCAT = S.cats.length;
+    S.terms = [];
+    S.termCat = new Map();
+    S.cats.forEach(function (c, ci) {
+      c.terms.forEach(function (t) {
+        S.terms.push({ term: t, low: lowerAscii(t), ascii: /^[A-Za-z]+$/.test(t) });
+        S.termCat.set(lowerAscii(t), ci);
+      });
+    });
+    S.terms.sort(function (a, b) { return b.low.length - a.low.length; });
+    var R = idx.reports;
+    S.R = R;
+    S.nRep = R.id.length;
+    R.m = R.vector.map(function (v) { var s = 0; for (var i = 0; i < v.length; i++) s += v[i]; return s; });
+    S.byCompany = idx.companies.map(function () { return []; });
+    for (var i = 0; i < S.nRep; i++) {
+      S.byCompany[R.company[i]].push(i);
+      S.idUpper.set(String(R.id[i]).toUpperCase(), i);
+    }
+    var depth = m.depth == null ? '不限' : m.depth + ' 层';
+    $('topStats').textContent = '研报 ' + fmtInt(m.n_reports) + ' 篇 · 有逻辑链 ' + fmtInt(m.n_reports_with_edges) + ' 篇 · 往回找 ' + depth +
+      ' · 数据生成于 ' + m.generated;
+    bindUi();
+    var h = hashId();
+    if (h && S.idUpper.has(h.toUpperCase())) { locate(S.idUpper.get(h.toUpperCase())); return; }
+    var best = 0;
+    idx.companies.forEach(function (c, ci) { if (c.n > idx.companies[best].n) best = ci; });
+    chooseCompany(best, true);
+  }
+
+  function hashId() { try { return decodeURIComponent(location.hash.replace(/^#/, '')).trim(); } catch (e) { return ''; } }
+
+  // ------------------------------------------------------------ 左侧栏
+  var coIn = $('coIn'), coDd = $('coDd'), ddItems = [], ddAct = -1;
+  function companyLabel(ci) { var c = S.idx.companies[ci]; return c.name + ' ' + c.code; }
+  function renderDd() {
+    var q = coIn.value.trim().toLowerCase();
+    if (S.company >= 0 && coIn.value === companyLabel(S.company)) q = '';
+    ddItems = [];
+    S.idx.companies.forEach(function (c, ci) {
+      if (!q || c.name.toLowerCase().indexOf(q) >= 0 || c.code.toLowerCase().indexOf(q) >= 0) ddItems.push(ci);
+    });
+    clear(coDd);
+    if (!ddItems.length) { coDd.appendChild(el('li', 'none', '没有匹配的公司')); }
+    ddItems.forEach(function (ci, k) {
+      var c = S.idx.companies[ci];
+      var li = el('li');
+      li.setAttribute('role', 'option');
+      li.appendChild(el('span', 'nm', c.name));
+      li.appendChild(el('span', 'cd num', c.code + ' · ' + c.n + ' 篇'));
+      li.addEventListener('mousedown', function (e) { e.preventDefault(); pickDd(k); });
+      coDd.appendChild(li);
+    });
+    ddAct = ddItems.length ? 0 : -1;
+    var cur = ddItems.indexOf(S.company);
+    if (!q && cur >= 0) ddAct = cur;
+    markDd();
+    coDd.classList.add('open');
+  }
+  function markDd() {
+    var lis = coDd.querySelectorAll('li');
+    lis.forEach(function (li, k) { li.classList.toggle('act', k === ddAct); });
+    if (ddAct >= 0 && lis[ddAct]) lis[ddAct].scrollIntoView({ block: 'nearest' });
+  }
+  function pickDd(k) {
+    var ci = ddItems[k];
+    coDd.classList.remove('open');
+    if (ci == null) return;
+    coIn.blur();
+    chooseCompany(ci, true);
+  }
+  function closeDd() { coDd.classList.remove('open'); if (S.company >= 0) coIn.value = companyLabel(S.company); }
+
+  function chooseCompany(ci, autoOpen) {
+    S.company = ci;
+    coIn.value = companyLabel(ci);
+    var rows = S.byCompany[ci], R = S.R;
+    var bc = new Map(), months = new Set();
+    rows.forEach(function (i) {
+      var b = R.broker[i];
+      bc.set(b, (bc.get(b) || 0) + 1);
+      months.add(String(R.date[i]).slice(0, 6));
+    });
+    var fb = $('fBroker');
+    clear(fb);
+    var o = el('option', null, '全部券商');
+    o.value = '-1';
+    fb.appendChild(o);
+    Array.from(bc.keys()).sort(function (a, b) { return bc.get(b) - bc.get(a) || (S.idx.brokers[a] < S.idx.brokers[b] ? -1 : 1); })
+      .forEach(function (b) {
+        var op = el('option', null, (S.idx.brokers[b] || '（券商不详）') + '（' + bc.get(b) + '）');
+        op.value = String(b);
+        fb.appendChild(op);
+      });
+    var fm = $('fMonth');
+    clear(fm);
+    o = el('option', null, '全部月份');
+    o.value = '';
+    fm.appendChild(o);
+    Array.from(months).sort().forEach(function (mo) {
+      var op = el('option', null, mo.slice(0, 4) + '-' + mo.slice(4));
+      op.value = mo;
+      fm.appendChild(op);
+    });
+    S.compMean.delete(ci);
+    applyList();
+    if (autoOpen) {
+      if (S.list.length) openReport(S.list[0]);
+      else if (rows.length) openReport(rows[0]);
+    }
+  }
+
+  function applyList() {
+    var R = S.R, rows = S.byCompany[S.company] || [];
+    var fb = parseInt($('fBroker').value, 10), fm = $('fMonth').value, chain = $('fChain').checked, so = $('fSort').value;
+    var L = rows.filter(function (i) {
+      if (fb >= 0 && R.broker[i] !== fb) return false;
+      if (fm && String(R.date[i]).slice(0, 6) !== fm) return false;
+      if (chain && !R.m[i]) return false;
+      return true;
+    });
+    L.sort(function (a, b) {
+      var da = R.date[a], db = R.date[b];
+      if (so === 'm' && R.m[a] !== R.m[b]) return R.m[b] - R.m[a];
+      if (da !== db) return (da < db ? -1 : 1) * (so === 'desc' ? -1 : 1);
+      return R.id[a] < R.id[b] ? -1 : (R.id[a] > R.id[b] ? 1 : 0);
+    });
+    S.list = L;
+    renderList();
+  }
+
+  function miniBar(v, m) {
+    if (!m) return el('div', 'mb-none', '无逻辑链');
+    var d = el('div', 'mb');
+    var title = [];
+    v.forEach(function (x, ci) {
+      if (!x) return;
+      var s = el('span');
+      s.style.flex = x + ' 1 0';
+      s.style.background = catColor(ci);
+      d.appendChild(s);
+      title.push(S.cats[ci].name + ' ' + x);
+    });
+    d.title = title.join('，');
+    return d;
+  }
+
+  function renderList() {
+    var box = $('list'), R = S.R;
+    clear(box);
+    var tot = (S.byCompany[S.company] || []).length;
+    $('listCount').textContent = '共 ' + tot + ' 篇' + (S.list.length !== tot ? '，筛选后 ' + S.list.length + ' 篇' : '');
+    if (!S.list.length) {
+      box.appendChild(el('div', 'empty', $('fChain').checked ? '没有符合条件的研报（取消勾选“只看有逻辑链的研报”可以看到没有逻辑链的）' : '没有符合条件的研报'));
+      return;
+    }
+    var frag = document.createDocumentFragment();
+    S.list.forEach(function (i) {
+      var r = el('div', 'row' + (i === S.row ? ' cur' : ''));
+      r.dataset.row = i;
+      var l1 = el('div', 'l1');
+      l1.appendChild(el('span', 'dt num', fmtDate(R.date[i])));
+      l1.appendChild(el('span', 'bk', S.idx.brokers[R.broker[i]] || '（券商不详）'));
+      l1.appendChild(el('span', 'm num', R.m[i] ? R.m[i] + ' 个因素' : ''));
+      r.appendChild(l1);
+      r.appendChild(miniBar(R.vector[i], R.m[i]));
+      frag.appendChild(r);
+    });
+    box.appendChild(frag);
+  }
+  function markListCur(scroll) {
+    var box = $('list');
+    var cur = null;
+    box.querySelectorAll('.row').forEach(function (r) {
+      var on = +r.dataset.row === S.row;
+      r.classList.toggle('cur', on);
+      if (on) cur = r;
+    });
+    if (cur && scroll) cur.scrollIntoView({ block: 'nearest' });
+  }
+
+  function locate(row) {
+    var ci = S.R.company[row];
+    if (ci !== S.company) chooseCompany(ci, false);
+    if (S.list.indexOf(row) < 0) {
+      $('fBroker').value = '-1';
+      $('fMonth').value = '';
+      if (!S.R.m[row]) $('fChain').checked = false;
+      applyList();
+    }
+    openReport(row, true);
+  }
+
+  function bindUi() {
+    coIn.addEventListener('focus', function () { coIn.select(); renderDd(); });
+    coIn.addEventListener('input', renderDd);
+    coIn.addEventListener('blur', function () { setTimeout(closeDd, 120); });
+    coIn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (!coDd.classList.contains('open')) renderDd(); ddAct = Math.min(ddItems.length - 1, ddAct + 1); markDd(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); ddAct = Math.max(0, ddAct - 1); markDd(); }
+      else if (e.key === 'Enter') { e.preventDefault(); if (ddAct >= 0) pickDd(ddAct); }
+      else if (e.key === 'Escape') { closeDd(); coIn.blur(); }
+    });
+    ['fBroker', 'fMonth', 'fSort', 'fChain'].forEach(function (id) {
+      $(id).addEventListener('change', function () { applyList(); markListCur(true); });
+    });
+    var list = $('list');
+    list.addEventListener('click', function (e) {
+      var r = e.target.closest('.row');
+      if (!r) return;
+      list.focus({ preventScroll: true });
+      openReport(+r.dataset.row);
+    });
+    list.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      e.preventDefault();
+      if (!S.list.length) return;
+      var p = S.list.indexOf(S.row);
+      if (p < 0) p = e.key === 'ArrowDown' ? -1 : S.list.length;
+      p += e.key === 'ArrowDown' ? 1 : -1;
+      if (p < 0 || p >= S.list.length) return;
+      openReport(S.list[p], true);
+    });
+    function jump() {
+      var v = $('jumpIn').value.trim().replace(/^#/, ''), msg = $('jumpMsg');
+      if (!v) { msg.textContent = ''; return; }
+      var row = S.idUpper.get(v.toUpperCase());
+      if (row == null) { msg.textContent = '没有找到这篇研报：' + v; return; }
+      msg.textContent = '';
+      locate(row);
+    }
+    $('jumpBtn').addEventListener('click', jump);
+    $('jumpIn').addEventListener('keydown', function (e) { if (e.key === 'Enter') jump(); });
+    window.addEventListener('hashchange', function () {
+      var h = hashId();
+      if (!h || h === S.cur) return;
+      var row = S.idUpper.get(h.toUpperCase());
+      if (row != null) locate(row);
+    });
+    $('viewSeg').addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b || b.dataset.v === S.view) return;
+      S.view = b.dataset.v;
+      $('viewSeg').querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      $('unlWrap').hidden = S.view !== 'word';
+      renderGraph();
+    });
+    $('unlChk').addEventListener('change', function () { S.showUnl = this.checked; renderGraph(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && S.sel && document.activeElement !== coIn) setSel(null);
+    });
+    var rt = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { if (S.rep) { renderGraph(); renderVector(); } }, 150);
+    });
+  }
+
+  // ------------------------------------------------------------ 加载一篇
+  function setHash(id) {
+    if (hashId() === id) return;
+    try { history.replaceState(null, '', '#' + id); } catch (e) { location.hash = id; }
+  }
+  function openReport(row, scroll) {
+    var id = String(S.R.id[row]);
+    S.row = row;
+    S.cur = id;
+    var my = ++S.seq;
+    markListCur(scroll);
+    setHash(id);
+    if (S.cache.has(id)) { show(id); return; }
+    showState('加载中…', false);
+    loadScript('data/reports/' + id.slice(0, 2) + '/' + id + '.js', function () {
+      if (my !== S.seq) return;
+      if (S.cache.has(id)) show(id);
+      else showState('没有找到这篇研报的数据文件，请重新运行 python -m src.graph.v3.explorer', true);
+    }, function () {
+      if (my !== S.seq) return;
+      showState('没有找到这篇研报的数据文件，请重新运行 python -m src.graph.v3.explorer', true);
+    });
+  }
+  function showState(msg, err) {
+    S.rep = null;
+    var R = S.R, row = S.row, rh = $('rhead');
+    clear(rh);
+    var c = S.idx.companies[R.company[row]];
+    rh.appendChild(el('div', 't1', c.name + ' ' + c.code + ' · ' + fmtDate(R.date[row]) + ' · ' + (S.idx.brokers[R.broker[row]] || '（券商不详）')));
+    var g = $('graph');
+    clear(g);
+    g.appendChild(el('div', 'state' + (err ? ' err' : ''), msg));
+    $('gnote').hidden = true;
+    clear($('evid'));
+    clear($('vec'));
+  }
+
+  function lowerAscii(s) { return String(s).replace(/[A-Z]/g, function (c) { return c.toLowerCase(); }); }
+
+  function prep(d) {
+    var catOfSeed = new Map(), seedSet = new Set();
+    var catByName = new Map();
+    S.cats.forEach(function (c, ci) { catByName.set(c.name, ci); });
+    d.nodes.forEach(function (n) {
+      if (!n.is_seed) return;
+      seedSet.add(n.node);
+      var ci = catByName.has(n.category) ? catByName.get(n.category) : S.termCat.get(lowerAscii(n.node));
+      if (ci != null) catOfSeed.set(n.node, ci);
+    });
+    var catOf = function (w) { return catOfSeed.has(w) ? catOfSeed.get(w) : S.termCat.get(lowerAscii(w)); };
+    var edges = [], deep = 0;
+    d.edges.forEach(function (e) {
+      if (e.layer !== 0) { deep++; return; }
+      var ci = catOf(e.effect);
+      if (ci == null) return;
+      edges.push({ cause: e.cause, effect: e.effect, ci: ci, n: e.evidence.length, evidence: e.evidence, first: e.evidence[0].sent_id });
+    });
+    var causes = new Map();
+    edges.forEach(function (e) {
+      var c = causes.get(e.cause);
+      if (!c) {
+        c = { name: e.cause, isSeed: seedSet.has(e.cause) || S.termCat.has(lowerAscii(e.cause)), first: e.first, cats: new Set(), words: [], n: 0 };
+        causes.set(e.cause, c);
+      }
+      c.first = Math.min(c.first, e.first);
+      c.cats.add(e.ci);
+      if (c.words.indexOf(e.effect) < 0) c.words.push(e.effect);
+      c.n += e.n;
+    });
+    var byCat = [];
+    for (var ci = 0; ci < NCAT; ci++) byCat.push([]);
+    var causeList = Array.from(causes.values()).sort(function (a, b) { return a.first - b.first; });
+    causeList.forEach(function (c) { c.cats.forEach(function (ci) { byCat[ci].push(c.name); }); });
+    var evs = [];
+    edges.forEach(function (e) {
+      e.evidence.forEach(function (x) {
+        evs.push({ cause: e.cause, effect: e.effect, ci: e.ci, sid: x.sent_id, fsid: x.factor_sent_id == null ? x.sent_id : x.factor_sent_id,
+          logic: x.logic_words || '', raw: x.raw_factor || '' });
+      });
+    });
+    evs.sort(function (a, b) { return a.ci - b.ci || a.sid - b.sid || (a.cause < b.cause ? -1 : a.cause > b.cause ? 1 : 0); });
+    var linked = new Set(edges.map(function (e) { return e.effect; }));
+    var seeds = d.nodes.filter(function (n) { return n.is_seed && n.layer === 0; }).map(function (n) {
+      return { node: n.node, ci: catOf(n.node), status: n.status || '', linked: linked.has(n.node) };
+    });
+    var vector = d.vector.slice();
+    var m = vector.reduce(function (a, b) { return a + b; }, 0);
+    return { d: d, edges: edges, deep: deep, causes: causes, causeList: causeList, byCat: byCat, evs: evs, seeds: seeds, vector: vector, m: m };
+  }
+
+  function show(id) {
+    var d = S.cache.get(id);
+    if (!d.__prep) d.__prep = prep(d);
+    S.rep = d.__prep;
+    S.sel = null;
+    S.hover = null;
+    hideTip();
+    renderHead();
+    renderGraph();
+    renderVector();
+    renderEvidence();
+  }
+
+  function renderHead() {
+    var d = S.rep.d, mt = d.meta, rh = $('rhead');
+    clear(rh);
+    var c = S.idx.companies[S.R.company[S.row]];
+    rh.appendChild(el('div', 't1', (mt.company || c.name) + ' ' + mt.stock_code + ' · ' + fmtDate(mt.date) + ' · ' + (mt.broker || '（券商不详）')));
+    var t2 = el('div', 't2 num');
+    t2.appendChild(el('span', null, '句子 ' + mt.n_sentences + ' 句'));
+    t2.appendChild(el('span', null, '提问 ' + mt.n_calls + ' 次，其中 ' + mt.n_empty_replies + ' 次没提取到因素'));
+    if (mt.n_failed_calls > 0) t2.appendChild(el('span', null, '未完成的提问 ' + mt.n_failed_calls + ' 次'));
+    if (mt.capped) t2.appendChild(el('span', null, '碰到调用上限'));
+    if (mt.model) t2.appendChild(el('span', null, '模型 ' + mt.model + (mt.reasoning_effort ? '（' + mt.reasoning_effort + '）' : '')));
+    var rid = el('span', 'rid', mt.report_id);
+    rid.title = '点击复制 report_id';
+    rid.addEventListener('click', function () { copyText(mt.report_id, rid); });
+    t2.appendChild(rid);
+    rh.appendChild(t2);
+  }
+  function copyText(s, node) {
+    var done = function () { var o = node.textContent; node.textContent = '已复制'; setTimeout(function () { node.textContent = o; }, 900); };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = s;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { /* 复制不了就算了 */ }
+      ta.remove();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s).then(done, fallback);
+    else fallback();
+  }
+
+  // ------------------------------------------------------------ 选中与高亮
+  function selKey(s) { return s ? [s.type, s.ci, s.cause, s.word].join('|') : ''; }
+  function setSel(s) {
+    if (s && selKey(s) === selKey(S.sel)) s = null;
+    S.sel = s;
+    applyHL();
+    renderEvidence();
+    markVecSel();
+  }
+  function linkMatch(L, s) {
+    if (s.type === 'cat') return L.ci === s.ci;
+    if (s.type === 'cause') return L.cause === s.cause;
+    if (s.type === 'word') return L.words.indexOf(s.word) >= 0;
+    if (s.type === 'link') return L.cause === s.cause && (s.word != null ? L.words.indexOf(s.word) >= 0 : L.ci === s.ci);
+    return false;
+  }
+  function evMatch(e, s) {
+    if (s.type === 'cat') return e.ci === s.ci;
+    if (s.type === 'cause') return e.cause === s.cause;
+    if (s.type === 'word') return e.effect === s.word;
+    if (s.type === 'link') return e.cause === s.cause && (s.word != null ? e.effect === s.word : e.ci === s.ci);
+    return true;
+  }
+  function applyHL() {
+    var G = S.G;
+    if (!G) return;
+    var s = S.hover || S.sel;
+    G.svg.classList.toggle('focus', !!s);
+    var onL = new Set(), onR = new Set();
+    G.links.forEach(function (L) {
+      var on = !!s && linkMatch(L, s);
+      L.g.classList.toggle('on', on);
+      if (on) { onL.add(L.cause); onR.add(L.rk); }
+    });
+    if (s && s.type === 'cause') onL.add(s.cause);
+    if (s && s.type === 'cat') G.right.forEach(function (r) { if (r.ci === s.ci && r.kind === 'cat') onR.add(r.key); });
+    if (s && s.type === 'word') G.right.forEach(function (r) { if ((r.kind === 'word' && r.word === s.word) || (r.kind === 'cat' && r.ci === s.ci)) onR.add(r.key); });
+    G.left.forEach(function (n) { n.g.classList.toggle('on', onL.has(n.name)); });
+    G.right.forEach(function (r) { if (r.g) r.g.classList.toggle('on', onR.has(r.key)); });
+    G.left.forEach(function (n) { n.g.classList.toggle('sel', !!S.sel && S.sel.type === 'cause' && S.sel.cause === n.name); });
+    G.right.forEach(function (r) {
+      if (!r.g) return;
+      var on = !!S.sel && ((S.sel.type === 'cat' && r.kind === 'cat' && r.ci === S.sel.ci) || (S.sel.type === 'word' && r.word === S.sel.word));
+      r.g.classList.toggle('sel', on);
+    });
+  }
+
+  // ------------------------------------------------------------ 逻辑链图
+  function buildGraph(rep) {
+    var right = [], linksMap = new Map(), links = [], hdrs = [];
+    if (S.view === 'cat') {
+      for (var ci = 0; ci < NCAT; ci++) {
+        right.push({ key: 'c' + ci, kind: 'cat', ci: ci, label: S.cats[ci].name, count: rep.vector[ci], ph: rep.vector[ci] === 0 });
+      }
+      rep.edges.forEach(function (e) {
+        var k = e.cause + '\u0000' + e.ci;
+        var L = linksMap.get(k);
+        if (!L) { L = { cause: e.cause, rk: 'c' + e.ci, ci: e.ci, words: [], n: 0, edges: [] }; linksMap.set(k, L); links.push(L); }
+        if (L.words.indexOf(e.effect) < 0) L.words.push(e.effect);
+        L.n += e.n;
+        L.edges.push(e);
+      });
+    } else {
+      var linkedW = new Set(rep.edges.map(function (e) { return e.effect; }));
+      var seedStatus = new Map(rep.seeds.map(function (s) { return [s.node, s.status]; }));
+      for (var c2 = 0; c2 < NCAT; c2++) {
+        var words = [];
+        S.cats[c2].terms.forEach(function (t) {
+          if (linkedW.has(t)) words.push({ w: t, unl: false });
+          else if (S.showUnl && seedStatus.has(t)) words.push({ w: t, unl: true });
+        });
+        // 清单之外的写法（理论上没有）排在本类最后
+        rep.edges.forEach(function (e) {
+          if (e.ci === c2 && S.cats[c2].terms.indexOf(e.effect) < 0 && !words.some(function (x) { return x.w === e.effect; })) words.push({ w: e.effect, unl: false });
+        });
+        if (!words.length) continue;
+        hdrs.push({ ci: c2, n: words.length });
+        words.forEach(function (x) {
+          right.push({ key: 'w' + x.w, kind: 'word', ci: c2, word: x.w, label: x.w, unl: x.unl, status: seedStatus.get(x.w) || '',
+            count: rep.causes ? countFactorsForWord(rep, x.w) : 0 });
+        });
+      }
+      rep.edges.forEach(function (e) {
+        var L = { cause: e.cause, rk: 'w' + e.effect, ci: e.ci, words: [e.effect], n: e.n, edges: [e] };
+        links.push(L);
+      });
+    }
+    return { right: right, links: links, hdrs: hdrs };
+  }
+  function countFactorsForWord(rep, w) {
+    var s = new Set();
+    rep.edges.forEach(function (e) { if (e.effect === w) s.add(e.cause); });
+    return s.size;
+  }
+
+  function renderGraph() {
+    var rep = S.rep, box = $('graph');
+    hideTip();
+    S.G = null;
+    if (!rep) return;
+    clear(box);
+    var note = $('gnote');
+    if (rep.deep) { note.hidden = false; note.textContent = '有 ' + rep.deep + ' 条更深层的边没有画（图只画第 0 层，即直接连到财务词的边）'; }
+    else note.hidden = true;
+    if (!rep.edges.length) { renderNoLinks(box, rep); return; }
+
+    var g = buildGraph(rep);
+    var W = Math.max(520, box.clientWidth - 2);
+    var PADT = 14, PADB = 14, PADL = 12, PADR = 12;
+    // 左列文字宽度
+    var tagW = tw('财务词', 10) + 8;
+    var leftW = 0;
+    rep.causeList.forEach(function (c) { leftW = Math.max(leftW, tw(trunc(c.name), 13) + (c.isSeed ? tagW + 6 : 0)); });
+    leftW = Math.min(leftW, W * 0.42);
+    var rightW = 0;
+    g.right.forEach(function (r) {
+      var w = tw(r.label, 13, 400) + (r.kind === 'cat' ? 8 + tw(String(r.count), 13, 600) + 14 : 10);
+      rightW = Math.max(rightW, w);
+    });
+    g.hdrs.forEach(function (h) { rightW = Math.max(rightW, tw(S.cats[h.ci].name, 12, 600) + 10); });
+    var xL = PADL + leftW + 10;
+    var xR = W - PADR - rightW - 6;
+    if (xR - xL < 120) { xR = xL + 120; W = xR + rightW + PADR + 6; }
+
+    // 右列纵坐标
+    var nL = rep.causeList.length, rightH, H;
+    if (S.view === 'cat') {
+      var Hc = Math.max(nL * ROW, NCAT * 44);
+      var sp = Math.min(90, Math.max(44, Hc / NCAT));
+      rightH = sp * NCAT;
+      H = Math.max(nL * ROW, rightH);
+      var top0 = PADT + (H - rightH) / 2 + sp / 2;
+      g.right.forEach(function (r, i) { r.y = top0 + i * sp; });
+    } else {
+      var HDR = 24, GAP = 12, y = 0;
+      g.hdrs.forEach(function (h, k) { y += (k ? GAP : 0) + HDR + h.n * ROW; });
+      rightH = y;
+      H = Math.max(nL * ROW, rightH);
+      var y0 = PADT + (H - rightH) / 2, k = -1, lastCi = -1;
+      g.hdrs.forEach(function (h) { h.y = 0; });
+      g.right.forEach(function (r) {
+        if (r.ci !== lastCi) {
+          k++;
+          y0 += (k ? GAP : 0);
+          g.hdrs[k].y = y0 + 16;
+          y0 += HDR;
+          g.hdrs[k].y1 = y0 + ROW / 2;
+          lastCi = r.ci;
+        }
+        r.y = y0 + ROW / 2;
+        g.hdrs[k].y2 = r.y;
+        y0 += ROW;
+      });
+    }
+    var rByKey = new Map(g.right.map(function (r) { return [r.key, r]; }));
+    // 左列：重心法排序，再按最小间距放置
+    var left = rep.causeList.map(function (c) {
+      var ys = [];
+      g.links.forEach(function (L) { if (L.cause === c.name) ys.push(rByKey.get(L.rk).y); });
+      var want = ys.reduce(function (a, b) { return a + b; }, 0) / ys.length;
+      return { name: c.name, c: c, want: want, first: c.first };
+    });
+    left.sort(function (a, b) { return a.want - b.want || a.first - b.first; });
+    var topY = PADT + ROW / 2, botY = PADT + H - ROW / 2;
+    left.forEach(function (n, i) { n.y = Math.max(i ? left[i - 1].y + ROW : topY, n.want); });
+    for (var i = left.length - 1; i >= 0; i--) {
+      left[i].y = Math.min(left[i].y, i < left.length - 1 ? left[i + 1].y - ROW : botY);
+    }
+    var lByName = new Map(left.map(function (x) { return [x.name, x]; }));
+    var totalH = PADT + H + PADB;
+
+    var svg = sv('svg', { width: W, height: totalH, viewBox: '0 0 ' + W + ' ' + totalH, role: 'img', 'aria-label': '逻辑链图：因素在左，财务词在右' });
+    sv('rect', { x: 0, y: 0, width: W, height: totalH, class: 'bg-hit' }, svg);
+    var gl = sv('g', null, svg), gn = sv('g', null, svg);
+    // 线
+    g.links.forEach(function (L) {
+      var a = lByName.get(L.cause), b = rByKey.get(L.rk);
+      var x1 = xL + 4, x2 = S.view === 'cat' ? xR - 1 : xR - 5, mx = (x1 + x2) / 2;
+      var d = 'M' + x1 + ',' + a.y + ' C' + mx + ',' + a.y + ' ' + mx + ',' + b.y + ' ' + x2 + ',' + b.y;
+      var grp = sv('g', { class: 'g-link' }, gl);
+      var p = sv('path', { d: d, class: 'vis' }, grp);
+      p.style.stroke = catColor(L.ci);
+      p.style.strokeWidth = Math.min(5, 1.5 + (L.n - 1) * 0.7) + 'px';
+      sv('path', { d: d, class: 'hit' }, grp);
+      L.g = grp;
+      grp.__L = L;
+    });
+    // 左列节点
+    left.forEach(function (nd) {
+      var grp = sv('g', { class: 'g-node', transform: 'translate(0,' + nd.y + ')' }, gn);
+      var c = sv('circle', { cx: xL, cy: 0, r: 3.5 }, grp);
+      c.style.fill = 'var(--axis)';
+      var xe = xL - 9;
+      if (nd.c.isSeed) {
+        sv('rect', { x: xe - tagW, y: -8, width: tagW, height: 16, rx: 3, class: 'tagr' }, grp);
+        var tt = sv('text', { x: xe - tagW / 2, y: 3.5, 'text-anchor': 'middle', class: 'tagt' }, grp);
+        tt.textContent = '财务词';
+        xe -= tagW + 6;
+      }
+      var t = sv('text', { x: xe, y: 4.5, 'text-anchor': 'end' }, grp);
+      t.textContent = trunc(nd.name);
+      nd.g = grp;
+      grp.__N = { side: 'L', nd: nd };
+    });
+    // 右列
+    if (S.view === 'word') {
+      g.hdrs.forEach(function (h) {
+        var bar = sv('rect', { x: xR - 1.5, y: h.y1 - 8, width: 3, height: h.y2 - h.y1 + 16, rx: 1.5 }, gn);
+        bar.style.fill = catColor(h.ci);
+        bar.style.opacity = '0.35';
+        var sq = sv('rect', { x: xR - 4, y: h.y - 9, width: 8, height: 8, rx: 2 }, gn);
+        sq.style.fill = catColor(h.ci);
+        var ht = sv('text', { x: xR + 10, y: h.y, class: 'g-hdr' }, gn);
+        ht.textContent = S.cats[h.ci].name;
+      });
+    }
+    g.right.forEach(function (r) {
+      var cls = 'g-node' + (r.ph ? ' ph' : '') + (r.unl ? ' unl' : '');
+      var grp = sv('g', { class: cls, transform: 'translate(0,' + r.y + ')' }, gn);
+      if (r.kind === 'cat') {
+        var bar = sv('rect', { x: xR, y: -11, width: 6, height: 22, rx: 2 }, grp);
+        bar.style.fill = catColor(r.ci);
+        var t = sv('text', { x: xR + 14, y: 4.5 }, grp);
+        var a = sv('tspan', null, t);
+        a.textContent = r.label;
+        var b = sv('tspan', { dx: 8, class: 'cnt' }, t);
+        b.textContent = String(r.count);
+      } else {
+        var c = sv('circle', { cx: xR, cy: 0, r: r.unl ? 3 : 4.5 }, grp);
+        if (r.unl) { c.style.fill = 'var(--panel)'; c.style.stroke = catColor(r.ci); c.style.strokeWidth = '1.5px'; }
+        else c.style.fill = catColor(r.ci);
+        var t2 = sv('text', { x: xR + 10, y: 4.5 }, grp);
+        t2.textContent = r.label;
+      }
+      r.g = grp;
+      grp.__N = { side: 'R', r: r };
+    });
+    box.appendChild(svg);
+    S.G = { svg: svg, links: g.links, left: left, right: g.right };
+
+    svg.addEventListener('mouseover', function (e) {
+      var info = hitInfo(e.target);
+      if (!info) return;
+      S.hover = info.sel;
+      applyHL();
+      showTip(e, info.title, info.lines);
+    });
+    svg.addEventListener('mousemove', moveTip);
+    svg.addEventListener('mouseout', function (e) {
+      var info = hitInfo(e.target);
+      if (!info) return;
+      var to = e.relatedTarget && hitInfo(e.relatedTarget);
+      if (to && selKey(to.sel) === selKey(info.sel)) return;
+      S.hover = null;
+      applyHL();
+      hideTip();
+    });
+    svg.addEventListener('click', function (e) {
+      var info = hitInfo(e.target);
+      if (!info) { if (S.sel) setSel(null); return; }
+      if (info.ph) return;
+      setSel(info.sel);
+    });
+    applyHL();
+  }
+
+  function sentHead(id, n) {
+    var t = S.rep.d.sentences[String(id)] || '';
+    return t.length > n ? t.slice(0, n) + '…' : t;
+  }
+
+  function hitInfo(target) {
+    var gEl = target.closest && target.closest('.g-link, .g-node');
+    if (!gEl) return null;
+    var rep = S.rep;
+    if (gEl.__L) {
+      var L = gEl.__L;
+      var evn = L.n, first = null;
+      L.edges.forEach(function (e) { if (first == null || e.first < first) first = e.first; });
+      var sel = S.view === 'cat' ? { type: 'link', cause: L.cause, ci: L.ci } : { type: 'link', cause: L.cause, ci: L.ci, word: L.words[0] };
+      return { sel: sel, title: L.cause + ' → ' + L.words.join('、') + '（' + S.cats[L.ci].name + '）',
+        lines: ['证据 ' + evn + ' 条', '第 ' + first + ' 句：' + sentHead(first, 60)] };
+    }
+    var N = gEl.__N;
+    if (!N) return null;
+    if (N.side === 'L') {
+      var c = N.nd.c;
+      var cats = Array.from(c.cats).sort().map(function (ci) { return S.cats[ci].name; });
+      return { sel: { type: 'cause', cause: c.name }, title: c.name + (c.isSeed ? '（本身是财务词）' : ''),
+        lines: ['连到：' + c.words.join('、') + '（' + cats.join('、') + '）', '证据 ' + c.n + ' 条', '第 ' + c.first + ' 句：' + sentHead(c.first, 60)] };
+    }
+    var r = N.r;
+    if (r.kind === 'cat') {
+      var fs = rep.byCat[r.ci];
+      return { sel: { type: 'cat', ci: r.ci }, ph: r.ph, title: '大类 ' + r.label + '：' + r.count + ' 个因素',
+        lines: r.ph ? ['这篇没有连到这一大类的因素'] : [fs.slice(0, 20).join('、') + (fs.length > 20 ? ' 等' : '')] };
+    }
+    if (r.unl) return { sel: { type: 'word', word: r.word, ci: r.ci }, ph: true, title: r.word + '（' + S.cats[r.ci].name + '）', lines: ['没有连到因素', '状态：' + (r.status || '—')] };
+    return { sel: { type: 'word', word: r.word, ci: r.ci }, title: r.word + '（' + S.cats[r.ci].name + '）', lines: [r.count + ' 个因素'] };
+  }
+
+  function renderNoLinks(box, rep) {
+    var w = el('div', 'nolink');
+    w.appendChild(el('div', 'big', '这篇研报没有抽到逻辑链'));
+    if (!rep.seeds.length) {
+      w.appendChild(el('div', 'muted', '这篇里没有出现财务种子词'));
+    } else {
+      w.appendChild(el('div', 'muted', '这篇出现过的财务词及其状态：'));
+      for (var ci = 0; ci < NCAT; ci++) {
+        var ss = rep.seeds.filter(function (s) { return s.ci === ci; });
+        if (!ss.length) continue;
+        var row = el('div', 'frow');
+        var fh = el('div', 'fh');
+        fh.appendChild(dotEl(ci));
+        fh.appendChild(el('span', null, S.cats[ci].name));
+        row.appendChild(fh);
+        var chips = el('div', 'chips');
+        ss.forEach(function (s) { chips.appendChild(el('span', 'chip', s.node + ' · ' + (s.status || '—'))); });
+        row.appendChild(chips);
+        w.appendChild(row);
+      }
+    }
+    box.appendChild(w);
+  }
+
+  // ------------------------------------------------------------ 证据
+  function findAll(text, term) {
+    var out = [];
+    if (!term) return out;
+    var T = lowerAscii(text), t = lowerAscii(term), i = T.indexOf(t);
+    while (i >= 0) { out.push([i, i + t.length]); i = T.indexOf(t, i + 1); }
+    return out;
+  }
+  function isLetter(ch) { return !!ch && /[A-Za-z]/.test(ch); }
+  function seedSpans(text) {
+    var T = lowerAscii(text), out = [], i = 0;
+    while (i < T.length) {
+      var hit = null;
+      for (var k = 0; k < S.terms.length; k++) {
+        var t = S.terms[k];
+        if (T.startsWith(t.low, i)) {
+          if (t.ascii && (isLetter(text[i - 1]) || isLetter(text[i + t.low.length]))) continue;
+          hit = t;
+          break;
+        }
+      }
+      if (hit) { out.push([i, i + hit.low.length, hit.term]); i += hit.low.length; } else i++;
+    }
+    return out;
+  }
+  function effectSpans(text, effect) {
+    var key = lowerAscii(effect);
+    var sp = seedSpans(text).filter(function (s) { return lowerAscii(s[2]) === key; }).map(function (s) { return [s[0], s[1]]; });
+    return sp.length ? sp : findAll(text, effect);
+  }
+  function factorSpans(text, cause, raw) {
+    var sp = findAll(text, cause);
+    return sp.length ? sp : findAll(text, raw);
+  }
+  function logicSpans(text, logic) {
+    var out = [];
+    String(logic || '').split('、').forEach(function (w) { if (w) out = out.concat(findAll(text, w)); });
+    return out;
+  }
+  function marked(text, F, E, L, ci) {
+    var n = text.length, m = new Uint8Array(n);
+    function put(sp, bit) { sp.forEach(function (s) { for (var i = s[0]; i < s[1] && i < n; i++) m[i] |= bit; }); }
+    put(F, 1); put(E, 2); put(L, 4);
+    var frag = document.createDocumentFragment(), i = 0;
+    while (i < n) {
+      var j = i;
+      while (j < n && m[j] === m[i]) j++;
+      var piece = text.slice(i, j);
+      if (!m[i]) frag.appendChild(document.createTextNode(piece));
+      else {
+        var cls = [];
+        if (m[i] & 1) cls.push('mf');
+        if (m[i] & 2) cls.push('me');
+        if (m[i] & 4) cls.push('ml');
+        var s = el('span', cls.join(' '), piece);
+        if (m[i] & 1) s.style.setProperty('--hc', catColor(ci));
+        frag.appendChild(s);
+      }
+      i = j;
+    }
+    return frag;
+  }
+  function evBlock(e) {
+    var d = S.rep.d;
+    var b = el('div', 'card ev');
+    var h = el('div', 'ev-h');
+    h.appendChild(dotEl(e.ci));
+    var pair = el('span', 'pair', e.cause + ' → ' + e.effect);
+    pair.appendChild(el('span', 'meta', '（' + S.cats[e.ci].name + '）'));
+    h.appendChild(pair);
+    h.appendChild(el('span', 'meta num', '第 ' + e.sid + ' 句'));
+    if (e.logic) h.appendChild(el('span', 'tag', '逻辑词：' + e.logic));
+    if (e.fsid !== e.sid) {
+      var dlt = e.fsid - e.sid;
+      h.appendChild(el('span', 'tag', dlt === -1 ? '原因在上一句' : dlt === 1 ? '原因在下一句' : '原因在第 ' + e.fsid + ' 句'));
+    }
+    b.appendChild(h);
+    var ids = e.fsid === e.sid ? [e.sid] : [e.sid, e.fsid].sort(function (a, c) { return a - c; });
+    ids.forEach(function (sid) {
+      var text = d.sentences[String(sid)] || '';
+      var isT = sid === e.sid, isF = sid === e.fsid;
+      var line = el('div', 'ev-s');
+      line.appendChild(el('span', 'sid num', '第 ' + sid + ' 句'));
+      var tx = el('span', 'tx');
+      tx.appendChild(marked(text, isF ? factorSpans(text, e.cause, e.raw) : [], isT ? effectSpans(text, e.effect) : [],
+        isT ? logicSpans(text, e.logic) : [], e.ci));
+      line.appendChild(tx);
+      b.appendChild(line);
+    });
+    return b;
+  }
+  function selLabel(s) {
+    if (s.type === 'cat') return '只看大类：' + S.cats[s.ci].name;
+    if (s.type === 'cause') return '因素：' + s.cause;
+    if (s.type === 'word') return '财务词：' + s.word;
+    return s.cause + ' → ' + (s.word != null ? s.word : S.cats[s.ci].name);
+  }
+  function renderEvidence() {
+    var box = $('evid'), rep = S.rep;
+    clear(box);
+    if (!rep || !rep.edges.length) return;
+    var s = S.sel;
+    var evs = s ? rep.evs.filter(function (e) { return evMatch(e, s); }) : rep.evs;
+    var hd = el('div', 'ehead');
+    hd.appendChild(el('h2', null, s ? '证据（' + selLabel(s) + '）' : '全部证据'));
+    hd.appendChild(el('span', 'muted num', evs.length + ' 条' + (s ? '' : '，按大类分组')));
+    if (s) {
+      var bt = el('button', 'btn', '取消选择');
+      bt.addEventListener('click', function () { setSel(null); });
+      hd.appendChild(bt);
+    }
+    box.appendChild(hd);
+    var lg = el('div', 'legend-m');
+    var a = el('span'); a.appendChild(el('span', 'mf', '因素')); a.appendChild(document.createTextNode('底色 + 下划线'));
+    var b = el('span'); b.appendChild(el('span', 'me', '结果词')); b.appendChild(document.createTextNode('加粗'));
+    var c = el('span'); c.appendChild(el('span', 'ml', '逻辑词')); c.appendChild(document.createTextNode('虚线下划线'));
+    lg.appendChild(a); lg.appendChild(b); lg.appendChild(c);
+    box.appendChild(lg);
+    for (var ci = 0; ci < NCAT; ci++) {
+      var part = evs.filter(function (e) { return e.ci === ci; });
+      if (!part.length) continue;
+      var g = el('div', 'egrp');
+      var h3 = el('h3');
+      h3.appendChild(dotEl(ci));
+      h3.appendChild(el('span', null, S.cats[ci].name));
+      h3.appendChild(el('span', 'muted num', part.length + ' 条证据 · ' + rep.vector[ci] + ' 个因素'));
+      g.appendChild(h3);
+      part.forEach(function (e) { g.appendChild(evBlock(e)); });
+      box.appendChild(g);
+    }
+  }
+
+  // ------------------------------------------------------------ 五维话题向量
+  function companyMean(ci) {
+    if (S.compMean.has(ci)) return S.compMean.get(ci);
+    var R = S.R, sum = new Array(NCAT).fill(0), n = 0;
+    S.byCompany[ci].forEach(function (i) {
+      if (!R.m[i]) return;
+      n++;
+      for (var c = 0; c < NCAT; c++) sum[c] += R.vector[i][c] / R.m[i];
+    });
+    var res = { n: n, mean: sum.map(function (x) { return n ? x / n : 0; }) };
+    S.compMean.set(ci, res);
+    return res;
+  }
+  function renderVector() {
+    var box = $('vec'), rep = S.rep;
+    clear(box);
+    if (!rep) return;
+    var v = rep.vector, m = rep.m, cm = companyMean(S.R.company[S.row]);
+    box.appendChild(el('h2', null, '五维话题向量'));
+    box.appendChild(el('div', 'vv num', 'v = (' + v.join(', ') + ')'));
+    box.appendChild(el('div', 'vnote', '每一维 = 连到该大类财务词的不同因素个数；因素单位总数 m = ' + m +
+      '（顺序：' + S.cats.map(function (c) { return c.name; }).join('、') + '）'));
+    if (!m) box.appendChild(el('div', 'vmsg', '本篇没有逻辑链，向量为零'));
+
+    var W = Math.max(240, box.clientWidth - 32);
+    var labW = Math.ceil(Math.max.apply(null, S.cats.map(function (c) { return tw(c.name, 12, 700); }))) + 22;
+    var valW = Math.ceil(tw('88 · 100%', 12)) + 10;
+    var axW = W - labW - valW, x0 = labW;
+    var RH = 32, BH = 10, top = 6, Hh = top + NCAT * RH + 22;
+    var svg = sv('svg', { width: W, height: Hh, viewBox: '0 0 ' + W + ' ' + Hh, class: 'vchart', role: 'img', 'aria-label': '五维话题向量：各大类占比' });
+    [0, 0.25, 0.5, 0.75, 1].forEach(function (t) {
+      var x = x0 + t * axW;
+      var ln = sv('line', { x1: x, x2: x, y1: top, y2: top + NCAT * RH }, svg);
+      ln.style.stroke = t === 0 ? 'var(--axis)' : 'var(--grid)';
+      ln.style.strokeWidth = '1px';
+      if (t === 0 || t === 0.5 || t === 1) {
+        var tt = sv('text', { x: x, y: top + NCAT * RH + 15, 'text-anchor': t === 0 ? 'start' : t === 1 ? 'end' : 'middle', class: 'tick' }, svg);
+        tt.textContent = t === 0 ? '0' : pct(t);
+      }
+    });
+    S.vRows = [];
+    for (var ci = 0; ci < NCAT; ci++) {
+      var yc = top + ci * RH + RH / 2;
+      var g = sv('g', { class: 'vrow' }, svg);
+      sv('rect', { x: 0, y: yc - RH / 2 + 1, width: W, height: RH - 2, rx: 4, class: 'bgr' }, g);
+      var dot = sv('circle', { cx: 5, cy: yc, r: 4.5 }, g);
+      dot.style.fill = catColor(ci);
+      var nm = sv('text', { x: 15, y: yc + 4, class: 'nm' }, g);
+      nm.textContent = S.cats[ci].name;
+      var w = m ? v[ci] / m : 0, bw = w * axW;
+      if (bw > 0) {
+        var r = Math.min(4, bw, BH / 2), x1 = x0 + 0.5, x2 = x0 + bw, y1 = yc - BH / 2, y2 = yc + BH / 2;
+        var p = sv('path', { d: 'M' + x1 + ',' + y1 + ' H' + (x2 - r) + ' Q' + x2 + ',' + y1 + ' ' + x2 + ',' + (y1 + r) +
+          ' V' + (y2 - r) + ' Q' + x2 + ',' + y2 + ' ' + (x2 - r) + ',' + y2 + ' H' + x1 + ' Z' }, g);
+        p.style.fill = catColor(ci);
+      }
+      if (cm.n) {
+        var mx = x0 + cm.mean[ci] * axW;
+        var mk = sv('line', { x1: mx, x2: mx, y1: yc - 9, y2: yc + 9 }, g);
+        mk.style.stroke = 'var(--ink)';
+        mk.style.strokeWidth = '2px';
+        mk.style.strokeLinecap = 'round';
+      }
+      if (m) {
+        // 条末标“个数 · 占比”；公司均值竖线正好落在文字上时，文字挪到竖线右边
+        var lab = v[ci] + ' · ' + pct(w), lx = x0 + bw + 6;
+        if (cm.n) {
+          var mxv = x0 + cm.mean[ci] * axW;
+          if (mxv >= lx - 5 && mxv <= lx + tw(lab, 12) + 3) lx = mxv + 6;
+        }
+        var vt = sv('text', { x: lx, y: yc + 4, class: 'val' }, g);
+        vt.textContent = lab;
+      }
+      (function (ci, g) {
+        g.addEventListener('mouseenter', function (e) {
+          var fs = rep.byCat[ci];
+          var lines = fs.length ? [fs.join('、')] : ['这一类没有因素'];
+          if (cm.n) lines.push('同公司平均占比 ' + pct(cm.mean[ci]));
+          S.hover = { type: 'cat', ci: ci };
+          applyHL();
+          showTip(e, S.cats[ci].name + '：' + v[ci] + ' 个因素' + (m ? '，占 ' + pct(v[ci] / m) : ''), lines);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', function () { S.hover = null; applyHL(); hideTip(); });
+        g.addEventListener('click', function () { if (rep.vector[ci] > 0) setSel({ type: 'cat', ci: ci }); });
+        S.vRows.push(g);
+      })(ci, g);
+    }
+    box.appendChild(svg);
+    box.appendChild(el('div', 'vlegend', cm.n ? '条 = 本篇占比（条末：因素个数 · 占比）；竖线 = 同公司 ' + cm.n + ' 篇有逻辑链研报的平均占比' :
+      '条 = 本篇占比；同公司没有有逻辑链的研报，没有平均占比'));
+    if (m) box.appendChild(el('div', 'vlegend', '点一行只看这一大类，再点取消'));
+    markVecSel();
+
+    var fl = el('div', 'flist');
+    fl.appendChild(el('h3', null, '各大类的因素'));
+    for (var c = 0; c < NCAT; c++) {
+      var row = el('div', 'frow');
+      var fh = el('div', 'fh');
+      fh.appendChild(dotEl(c));
+      fh.appendChild(el('span', null, S.cats[c].name));
+      fh.appendChild(el('span', 'n num', v[c] + ' 个'));
+      row.appendChild(fh);
+      var chips = el('div', 'chips');
+      if (rep.byCat[c].length) rep.byCat[c].forEach(function (f) { chips.appendChild(el('span', 'chip', f)); });
+      else chips.appendChild(el('span', 'chip dim', '—'));
+      row.appendChild(chips);
+      fl.appendChild(row);
+    }
+    box.appendChild(fl);
+  }
+  function markVecSel() {
+    (S.vRows || []).forEach(function (g, ci) { g.classList.toggle('sel', !!S.sel && S.sel.type === 'cat' && S.sel.ci === ci); });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,16 +1,19 @@
 """Markdown 文档 -> PDF（各项研究共用）：md -> 独立 HTML -> 本机 Chrome / Edge 无头打印成 PDF。不需要联网。
 
 做法
-  1. 行间公式 $$…$$ 先换成占位符，免得 markdown 把下标、星号当成强调；markdown_it（commonmark + 表格）渲染正文，md 里内嵌的
-     HTML（表格、<sub>、<i> 等）原样保留；再把占位符换成 MathML。
+  1. 行间公式 $$…$$ 和行内公式 $…$ 先换成占位符，免得 markdown 把下标、星号当成强调；markdown_it（commonmark + 表格）渲染
+     正文，md 里内嵌的 HTML（表格、<sub>、<i> 等）原样保留；再把占位符换成 MathML。行内公式的认法和常见的 markdown 预览一致：
+     开头的 $ 后面、结尾的 $ 前面不能是空白，结尾的 $ 后面不能是数字，公式不跨行；代码块和行内代码里的 $ 不动。
   2. 公式由下面的 latex_to_mathml 转成 MathML，浏览器自己排版（Chrome / Edge 109 起支持 MathML Core），字体用 Windows 自带的
      Cambria Math，所以不联网、不依赖 MathJax / KaTeX。只支持文档里用到的 LaTeX 子集：字母、数字、运算符、上下标、\\frac、
      \\sum、\\left…\\right、\\boldsymbol、\\mathbf、\\mathrm、\\text、希腊字母、\\in、\\neq、\\times 等和 \\, \\; \\quad \\qquad
-     等空白；遇到不认识的命令直接报错（指出是哪条命令），不会悄悄输出错的公式。行内的 $…$ 不处理。
+     等空白；遇到不认识的命令直接报错（指出是哪条命令），不会悄悄输出错的公式。
   3. HTML 带 <base href="md 所在目录">，图片等相对路径照 md 的位置解析，所以中间 HTML 可以写在任何地方（不在文档所在的目录里留文件）。
   4. 无头浏览器 --print-to-pdf，用临时的用户目录（不碰本机浏览器的配置），不打印页眉页脚；先写到临时目录，成功后再移到目标位置。
 
-版式：A4，页边距 20 mm；正文 Times New Roman + 宋体，标题微软雅黑；三线表；图片不超出版心；标题、表题、图和表尽量不跨页断开。
+版式：A4，页边距 20 mm；正文 Times New Roman + 宋体，标题微软雅黑；三线表；图片不超出版心；标题、表题、图尽量不跨页断开。
+表格可以跨页：表头在新一页重复；一行不从中间断开；首格为空的行（系数下面的 t 值行等）不与上一行分开；首格只有一个加粗
+文字的行（Panel 标题行）不与下一行分开；表题不与表格开头分开。
 """
 import re
 import shutil
@@ -42,12 +45,19 @@ p:has(> img) { break-inside: avoid; break-after: avoid; margin: 0; }
 p.caption { text-align: center; margin-top: .9em; }
 p.caption:has(+ table) { break-after: avoid; }
 p:has(> img) + p.caption, table + p { break-before: avoid; }
-table { border-collapse: collapse; margin: .4em auto .5em; font-size: 9pt; line-height: 1.45; break-inside: avoid;
+table { border-collapse: collapse; margin: .4em auto .5em; font-size: 9pt; line-height: 1.45;
         border-top: 1.4px solid #000; border-bottom: 1.4px solid #000; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+tr:has(+ tr > td:first-child:empty) { break-after: avoid; }
+tr:has(> td:first-child > strong:only-child) { break-after: avoid; }
 thead th, table tr:first-child th { border-bottom: .7px solid #000; }
 th { font-weight: normal; padding: 4px 7px; vertical-align: bottom; text-align: center; }
 th, td[align="right"], td[align="center"] { white-space: nowrap; }
 td { padding: 2.5px 7px; vertical-align: top; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: .6em 0; padding: .6em .8em; background: #f5f5f5;
+      font-size: 8.5pt; line-height: 1.5; text-align: left; }
+pre, code { font-family: Consolas, 'Microsoft YaHei', '微软雅黑', monospace; }
 math { font-family: 'Cambria Math', 'STIX Two Math', math; }
 math[display="block"] { display: block math; margin: .8em 0; font-size: 1.12em; }
 """
@@ -207,18 +217,33 @@ def latex_to_mathml(tex, display=True):
 
 
 # ---------------------------------------------------------------- md -> HTML -> PDF
+# 代码块、行内代码（原样留下），或一个行内公式 $…$
+INLINE_MATH = re.compile(r'(```.*?```|`[^`\n]*`)|(?<![\\$])\$(?!\s)([^$\n]+?)(?<!\s)\$(?![\d$])', flags=re.S)
+
+
 def md_to_html(md_path):
     """md 文件 -> 独立的 HTML 文本（图片等相对路径照 md 所在目录解析）。"""
     from markdown_it import MarkdownIt
     md_path = Path(md_path).resolve()
-    text = md_path.read_text(encoding='utf-8')
-    maths = []
+    source = text = md_path.read_text(encoding='utf-8')
+    maths, inlines = [], []
 
     def hold(m):
         maths.append(m.group(1))
         return f'\n\nMATHBLOCK{len(maths) - 1}END\n\n'
+
+    def hold_inline(m):
+        if m.group(1) is not None:
+            return m.group(1)
+        try:
+            inlines.append(latex_to_mathml(m.group(2), display=False))
+        except ValueError as e:
+            raise SystemExit(f'{md_path.name} 的行内公式 ${m.group(2)}$ 转换失败：{e}') from None
+        return f'MATHINLINE{len(inlines) - 1}END'
     text = re.sub(r'\$\$(.+?)\$\$', hold, text, flags=re.S)
+    text = INLINE_MATH.sub(hold_inline, text)
     body = MarkdownIt('commonmark', {'html': True}).enable('table').render(text)
+    body = re.sub(r'MATHINLINE(\d+)END', lambda m: inlines[int(m.group(1))], body)
     # 整段只有一个加粗的“表 N …”“图 N …”是表题、图题：居中，表题不与下面的表分页
     body = re.sub(r'<p>(<strong>[表图] ?\d+[ 　].*?</strong>)</p>', r'<p class="caption">\1</p>', body)
     for i, tex in enumerate(maths):
@@ -228,7 +253,7 @@ def md_to_html(md_path):
             raise SystemExit(f'{md_path.name} 第 {i + 1} 个行间公式转换失败：{e}') from None
         body, n = re.subn(rf'<p>MATHBLOCK{i}END</p>', lambda m: mml, body)
         assert n == 1, f'第 {i + 1} 个公式的占位符没有找到'
-    m = re.search(r'^#\s+(.+)$', text, flags=re.M)
+    m = re.search(r'^#\s+(.+)$', source, flags=re.M)
     title = escape(m.group(1).strip() if m else md_path.stem)
     return (f'<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n<meta charset="utf-8">\n<title>{title}</title>\n'
             f'<base href="{md_path.parent.as_uri()}/">\n<style>{CSS}</style>\n</head>\n<body>\n{body}</body>\n</html>\n')

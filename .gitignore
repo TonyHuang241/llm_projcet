@@ -15,7 +15,8 @@
 
 # 敏感信息、本机配置与缓存
 .env
-.claude/
+.claude/*
+!.claude/skills/
 __pycache__/
 *.pyc
 

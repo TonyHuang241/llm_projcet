@@ -44,6 +44,8 @@
   change_words.txt  削词尾用的变化词（r2 原样复制）
   selftest.py       离线自测（假客户端，不联网、不读 .env；模型名、思考强度传固定值）：python -m src.graph.v3.selftest
   view.py           只读库的成品、生成查看页面：python -m src.graph.v3.view --sample <样本> --limit N
+  explorer.py       只读库的成品、生成覆盖全库的逻辑链浏览页面（按篇加载数据，含五维话题向量）：python -m src.graph.v3.explorer
+  explorer.html     浏览页面的模板（纯静态、不含数据），explorer.py 原样复制成输出目录的 index.html
 程序只读本目录里的这几份文件，不依赖 output/experiments/。
 
 模型名、思考强度、接口地址和密钥都取自 .env（MODEL、REASONING_EFFORT、BASE_URL、API_KEY；2026-11-30 用户要求不在包里写死）；
