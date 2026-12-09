@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E3DBBACF-B559-5602-BF12-5C6403808F4E",{"meta":{"report_id":"E3DBBACF-B559-5602-BF12-5C6403808F4E","company":"立讯精密","stock_code":"002475.SZ","date":"20240828","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

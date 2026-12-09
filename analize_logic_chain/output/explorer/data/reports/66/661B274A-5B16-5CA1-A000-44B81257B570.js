@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("661B274A-5B16-5CA1-A000-44B81257B570",{"meta":{"report_id":"661B274A-5B16-5CA1-A000-44B81257B570","company":"中远海能","stock_code":"600026.SH","date":"20240428","broker":"方正证券","report_type":"公司","n_sentences":28,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

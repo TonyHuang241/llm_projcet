@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62F75492-E39C-52D3-902B-850E9DA30FED",{"meta":{"report_id":"62F75492-E39C-52D3-902B-850E9DA30FED","company":"中国中免","stock_code":"601888.SH","date":"20240424","broker":"中信建投","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

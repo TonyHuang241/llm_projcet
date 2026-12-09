@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D27830D-E2C3-5D5A-9A9C-6B52ED6AE80E",{"meta":{"report_id":"4D27830D-E2C3-5D5A-9A9C-6B52ED6AE80E","company":"今世缘","stock_code":"603369.SH","date":"20241030","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

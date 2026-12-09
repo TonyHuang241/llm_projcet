@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("368E913D-50B0-5F09-9D99-775E7EE830BE",{"meta":{"report_id":"368E913D-50B0-5F09-9D99-775E7EE830BE","company":"中联重科","stock_code":"000157.SZ","date":"20240331","broker":"申万宏源","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

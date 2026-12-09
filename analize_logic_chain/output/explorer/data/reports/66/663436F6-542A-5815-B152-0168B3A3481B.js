@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("663436F6-542A-5815-B152-0168B3A3481B",{"meta":{"report_id":"663436F6-542A-5815-B152-0168B3A3481B","company":"山西焦煤","stock_code":"000983.SZ","date":"20240423","broker":"民生证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

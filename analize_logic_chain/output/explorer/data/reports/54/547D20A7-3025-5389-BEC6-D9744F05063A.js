@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("547D20A7-3025-5389-BEC6-D9744F05063A",{"meta":{"report_id":"547D20A7-3025-5389-BEC6-D9744F05063A","company":"中国联通","stock_code":"600050.SH","date":"20241027","broker":"浙商证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

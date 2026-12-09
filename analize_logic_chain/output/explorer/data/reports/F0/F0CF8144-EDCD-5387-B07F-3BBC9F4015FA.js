@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0CF8144-EDCD-5387-B07F-3BBC9F4015FA",{"meta":{"report_id":"F0CF8144-EDCD-5387-B07F-3BBC9F4015FA","company":"比亚迪","stock_code":"002594.SZ","date":"20240710","broker":"长城证券","report_type":"公司","n_sentences":50,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

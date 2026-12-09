@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B13401E-DC46-54B1-B93E-05EB494F7310",{"meta":{"report_id":"0B13401E-DC46-54B1-B93E-05EB494F7310","company":"福斯特","stock_code":"603806.SH","date":"20240505","broker":"兴业证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D8F81C3-9B1D-5F3F-8738-C43B60972CCA",{"meta":{"report_id":"4D8F81C3-9B1D-5F3F-8738-C43B60972CCA","company":"中际旭创","stock_code":"300308.SZ","date":"20240430","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

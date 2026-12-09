@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("11F0706B-0646-5BC5-88B2-F6FAC6598674",{"meta":{"report_id":"11F0706B-0646-5BC5-88B2-F6FAC6598674","company":"圆通速递","stock_code":"600233.SH","date":"20240827","broker":"信达证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

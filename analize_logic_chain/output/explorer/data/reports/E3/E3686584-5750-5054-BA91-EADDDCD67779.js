@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E3686584-5750-5054-BA91-EADDDCD67779",{"meta":{"report_id":"E3686584-5750-5054-BA91-EADDDCD67779","company":"华东医药","stock_code":"000963.SZ","date":"20240418","broker":"信达证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

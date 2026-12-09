@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67CD57D7-54E5-538E-8AAC-8E8CE174E5C0",{"meta":{"report_id":"67CD57D7-54E5-538E-8AAC-8E8CE174E5C0","company":"中兴通讯","stock_code":"000063.SZ","date":"20240506","broker":"天风证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

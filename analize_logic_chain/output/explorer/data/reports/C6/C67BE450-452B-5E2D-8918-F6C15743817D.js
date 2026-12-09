@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C67BE450-452B-5E2D-8918-F6C15743817D",{"meta":{"report_id":"C67BE450-452B-5E2D-8918-F6C15743817D","company":"立讯精密","stock_code":"002475.SZ","date":"20240425","broker":"天风证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

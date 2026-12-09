@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("39008AC9-0D1F-4B29-A303-AFC9B336DA17",{"meta":{"report_id":"39008AC9-0D1F-4B29-A303-AFC9B336DA17","company":"中国中铁","stock_code":"601390.SH","date":"20240913","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

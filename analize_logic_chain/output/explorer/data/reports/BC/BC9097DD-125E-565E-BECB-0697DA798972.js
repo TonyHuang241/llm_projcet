@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC9097DD-125E-565E-BECB-0697DA798972",{"meta":{"report_id":"BC9097DD-125E-565E-BECB-0697DA798972","company":"华友钴业","stock_code":"603799.SH","date":"20240507","broker":"山西证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

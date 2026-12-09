@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F376D9B7-0FCB-5F90-BFBE-46B29F8277E0",{"meta":{"report_id":"F376D9B7-0FCB-5F90-BFBE-46B29F8277E0","company":"海螺水泥","stock_code":"600585.SH","date":"20240401","broker":"国泰君安","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

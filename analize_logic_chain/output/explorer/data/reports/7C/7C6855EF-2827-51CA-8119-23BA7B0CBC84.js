@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7C6855EF-2827-51CA-8119-23BA7B0CBC84",{"meta":{"report_id":"7C6855EF-2827-51CA-8119-23BA7B0CBC84","company":"大全能源","stock_code":"688303.SH","date":"20240331","broker":"中信建投","report_type":"公司","n_sentences":16,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

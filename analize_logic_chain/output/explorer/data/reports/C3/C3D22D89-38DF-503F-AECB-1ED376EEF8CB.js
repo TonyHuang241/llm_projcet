@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3D22D89-38DF-503F-AECB-1ED376EEF8CB",{"meta":{"report_id":"C3D22D89-38DF-503F-AECB-1ED376EEF8CB","company":"华勤技术","stock_code":"603296.SH","date":"20240910","broker":"中信建投","report_type":"公司","n_sentences":50,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

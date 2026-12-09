@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E227775-E3B5-5343-A205-DE0079EDDB94",{"meta":{"report_id":"4E227775-E3B5-5343-A205-DE0079EDDB94","company":"华夏银行","stock_code":"600015.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

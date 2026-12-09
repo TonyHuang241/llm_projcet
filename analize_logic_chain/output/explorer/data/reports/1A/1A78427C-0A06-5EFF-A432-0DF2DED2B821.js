@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A78427C-0A06-5EFF-A432-0DF2DED2B821",{"meta":{"report_id":"1A78427C-0A06-5EFF-A432-0DF2DED2B821","company":"工业富联","stock_code":"601138.SH","date":"20240430","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

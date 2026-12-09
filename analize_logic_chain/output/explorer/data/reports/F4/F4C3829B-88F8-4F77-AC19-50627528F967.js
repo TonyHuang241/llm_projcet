@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F4C3829B-88F8-4F77-AC19-50627528F967",{"meta":{"report_id":"F4C3829B-88F8-4F77-AC19-50627528F967","company":"中国铁建","stock_code":"601186.SH","date":"20240308","broker":"民生证券","report_type":"公司","n_sentences":80,"n_queries":15,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

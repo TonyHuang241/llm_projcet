@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BBE8B9EC-ADF8-11EE-A8F2-0242AC110003",{"meta":{"report_id":"BBE8B9EC-ADF8-11EE-A8F2-0242AC110003","company":"爱美客","stock_code":"300896.SZ","date":"20240108","broker":"西部证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

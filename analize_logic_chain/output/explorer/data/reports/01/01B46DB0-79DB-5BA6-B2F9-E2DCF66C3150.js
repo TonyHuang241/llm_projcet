@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("01B46DB0-79DB-5BA6-B2F9-E2DCF66C3150",{"meta":{"report_id":"01B46DB0-79DB-5BA6-B2F9-E2DCF66C3150","company":"中国化学","stock_code":"601117.SH","date":"20241105","broker":"国联证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

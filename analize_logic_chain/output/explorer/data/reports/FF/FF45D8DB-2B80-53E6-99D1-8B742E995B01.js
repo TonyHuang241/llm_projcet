@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF45D8DB-2B80-53E6-99D1-8B742E995B01",{"meta":{"report_id":"FF45D8DB-2B80-53E6-99D1-8B742E995B01","company":"万华化学","stock_code":"600309.SH","date":"20240421","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

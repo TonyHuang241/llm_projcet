@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5370B3ED-5462-5CBF-AB20-4BFD83E54676",{"meta":{"report_id":"5370B3ED-5462-5CBF-AB20-4BFD83E54676","company":"龙佰集团","stock_code":"002601.SZ","date":"20241029","broker":"国信证券","report_type":"公司","n_sentences":28,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

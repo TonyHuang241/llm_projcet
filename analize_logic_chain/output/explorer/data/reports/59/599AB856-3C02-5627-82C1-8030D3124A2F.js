@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("599AB856-3C02-5627-82C1-8030D3124A2F",{"meta":{"report_id":"599AB856-3C02-5627-82C1-8030D3124A2F","company":"紫金矿业","stock_code":"601899.SH","date":"20241016","broker":"国联证券","report_type":"公司","n_sentences":53,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

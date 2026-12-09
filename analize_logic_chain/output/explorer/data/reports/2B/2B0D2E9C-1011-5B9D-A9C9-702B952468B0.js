@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B0D2E9C-1011-5B9D-A9C9-702B952468B0",{"meta":{"report_id":"2B0D2E9C-1011-5B9D-A9C9-702B952468B0","company":"宁德时代","stock_code":"300750.SZ","date":"20240316","broker":"兴业证券","report_type":"公司","n_sentences":66,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88A9C946-C936-5836-B113-1C913F072521",{"meta":{"report_id":"88A9C946-C936-5836-B113-1C913F072521","company":"紫金矿业","stock_code":"601899.SH","date":"20241021","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

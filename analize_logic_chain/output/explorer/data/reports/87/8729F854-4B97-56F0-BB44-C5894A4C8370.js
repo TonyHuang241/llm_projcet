@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8729F854-4B97-56F0-BB44-C5894A4C8370",{"meta":{"report_id":"8729F854-4B97-56F0-BB44-C5894A4C8370","company":"华泰证券","stock_code":"601688.SH","date":"20240902","broker":"海通证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

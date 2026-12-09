@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9109FFBE-C1D7-5E80-83AC-A52D623A87B3",{"meta":{"report_id":"9109FFBE-C1D7-5E80-83AC-A52D623A87B3","company":"正泰电器","stock_code":"601877.SH","date":"20240507","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

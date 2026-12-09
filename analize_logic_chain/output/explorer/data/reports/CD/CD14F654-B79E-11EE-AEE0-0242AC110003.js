@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD14F654-B79E-11EE-AEE0-0242AC110003",{"meta":{"report_id":"CD14F654-B79E-11EE-AEE0-0242AC110003","company":"晶盛机电","stock_code":"300316.SZ","date":"20240119","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

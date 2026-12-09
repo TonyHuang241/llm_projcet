@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4850A10-DDA8-5C32-9E3B-A5CA7D52D260",{"meta":{"report_id":"D4850A10-DDA8-5C32-9E3B-A5CA7D52D260","company":"联影医疗","stock_code":"688271.SH","date":"20241222","broker":"国盛证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE98C589-154E-5F87-9C7D-9049707ED765",{"meta":{"report_id":"DE98C589-154E-5F87-9C7D-9049707ED765","company":"福莱特","stock_code":"601865.SH","date":"20240328","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

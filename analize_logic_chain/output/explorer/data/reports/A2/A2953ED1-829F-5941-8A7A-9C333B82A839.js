@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A2953ED1-829F-5941-8A7A-9C333B82A839",{"meta":{"report_id":"A2953ED1-829F-5941-8A7A-9C333B82A839","company":"金山办公","stock_code":"688111.SH","date":"20240325","broker":"兴业证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

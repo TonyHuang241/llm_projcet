@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E2685DC-0A0F-4026-9467-A738E378C85C",{"meta":{"report_id":"5E2685DC-0A0F-4026-9467-A738E378C85C","company":"中国巨石","stock_code":"600176.SH","date":"20240823","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

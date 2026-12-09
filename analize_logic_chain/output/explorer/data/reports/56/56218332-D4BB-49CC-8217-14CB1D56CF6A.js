@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56218332-D4BB-49CC-8217-14CB1D56CF6A",{"meta":{"report_id":"56218332-D4BB-49CC-8217-14CB1D56CF6A","company":"龙佰集团","stock_code":"002601.SZ","date":"20240302","broker":"中信建投","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

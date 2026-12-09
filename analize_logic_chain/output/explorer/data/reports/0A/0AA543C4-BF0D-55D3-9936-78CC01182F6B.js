@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0AA543C4-BF0D-55D3-9936-78CC01182F6B",{"meta":{"report_id":"0AA543C4-BF0D-55D3-9936-78CC01182F6B","company":"东方证券","stock_code":"600958.SH","date":"20241101","broker":"西部证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -4,8 +4,8 @@
 解释变量（类别 c = REV、COST、EXP、EARN、VAL；326 家公司 × 12 个月）
   因素集合      研报 i 的类别 c 因素集合 F_i^c = layer = 0 的边中 effect 属于类别 c 种子词的不同 cause（category_earnsem_event.load_factors）。
   研报向量      因素向量读事件版缓存（category_earnsem_event 的 factor_texts.parquet、factor_vectors.npy，只读）；mu_c = 全样本每一次
-                “研报 × 类别 c 因素”出现各计一次时因素向量的均值（每一类用自己的 mu_c）；z = (a − mu_c) 单位化；研报向量 = F_i^c 中各 z 的均值再单位化
-                （category_earnsem_event.report_vectors，不做聚类）。
+                “研报 × 类别 c 因素”出现各计一次时因素向量的均值（每一类用自己的 mu_c）；z = a − mu_c，不单位化；研报向量 = F_i^c 中各 z 的均值，
+                不单位化（与 category_peer_momentum 同一口径）；两篇研报的相似度为研报向量的余弦。
   入选研报      公司 f、月 t 发布日在月 t 当月内的样本研报，每家券商最新一份（h12 的 select_month），其中 F_i^c 非空的为入选研报，篇数 K^c。
   SIM、DIV      SIM^c = 入选研报向量两两余弦相似度的均值（K^c ≥ 2）；DIV^c = −SIM^c；DIV_c_K2、DIV_c_K3（主）、DIV_c_K5。
   控制变量      LN_MKCAP（各类相同）、LN_K_c = ln K^c、LN_NF_c = ln(入选研报类别 c 因素个数的均值)、AGE_c = 入选研报发布日距月 t 月末的平均天数。

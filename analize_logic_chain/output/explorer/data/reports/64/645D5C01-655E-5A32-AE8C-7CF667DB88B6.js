@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("645D5C01-655E-5A32-AE8C-7CF667DB88B6",{"meta":{"report_id":"645D5C01-655E-5A32-AE8C-7CF667DB88B6","company":"牧原股份","stock_code":"002714.SZ","date":"20241030","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

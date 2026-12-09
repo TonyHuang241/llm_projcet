@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF69742D-0555-4A40-9A4F-4C0A607FAA31",{"meta":{"report_id":"FF69742D-0555-4A40-9A4F-4C0A607FAA31","company":"广汽集团","stock_code":"601238.SH","date":"20240910","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

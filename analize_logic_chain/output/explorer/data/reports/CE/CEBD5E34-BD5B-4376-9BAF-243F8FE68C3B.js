@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CEBD5E34-BD5B-4376-9BAF-243F8FE68C3B",{"meta":{"report_id":"CEBD5E34-BD5B-4376-9BAF-243F8FE68C3B","company":"圣邦股份","stock_code":"300661.SZ","date":"20240429","broker":"西部证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

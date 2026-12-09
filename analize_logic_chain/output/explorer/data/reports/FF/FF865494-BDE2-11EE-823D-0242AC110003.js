@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF865494-BDE2-11EE-823D-0242AC110003",{"meta":{"report_id":"FF865494-BDE2-11EE-823D-0242AC110003","company":"京沪高铁","stock_code":"601816.SH","date":"20240128","broker":"招商证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

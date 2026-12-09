@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BE2393FC-6EE7-55C6-B1DF-6E6063DB00C8",{"meta":{"report_id":"BE2393FC-6EE7-55C6-B1DF-6E6063DB00C8","company":"五粮液","stock_code":"000858.SZ","date":"20241113","broker":"诚通证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

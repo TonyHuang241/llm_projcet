@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA469256-0DC3-5BC9-A73B-E0B62A9F46F9",{"meta":{"report_id":"CA469256-0DC3-5BC9-A73B-E0B62A9F46F9","company":"华利集团","stock_code":"300979.SZ","date":"20240805","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

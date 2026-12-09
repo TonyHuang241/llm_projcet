@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FDB7F4AE-22C4-5E8C-89F9-536B587758CD",{"meta":{"report_id":"FDB7F4AE-22C4-5E8C-89F9-536B587758CD","company":"中国电信","stock_code":"601728.SH","date":"20240822","broker":"国联证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

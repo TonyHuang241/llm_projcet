@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BE271342-57EC-5A39-813F-94ADB599942B",{"meta":{"report_id":"BE271342-57EC-5A39-813F-94ADB599942B","company":"立讯精密","stock_code":"002475.SZ","date":"20240213","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

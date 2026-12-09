@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("889693A9-7F24-5162-8C69-756A1AB8D664",{"meta":{"report_id":"889693A9-7F24-5162-8C69-756A1AB8D664","company":"爱美客","stock_code":"300896.SZ","date":"20240823","broker":"长城证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

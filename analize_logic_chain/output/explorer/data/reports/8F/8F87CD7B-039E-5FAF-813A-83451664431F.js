@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F87CD7B-039E-5FAF-813A-83451664431F",{"meta":{"report_id":"8F87CD7B-039E-5FAF-813A-83451664431F","company":"上汽集团","stock_code":"600104.SH","date":"20241201","broker":"东方证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

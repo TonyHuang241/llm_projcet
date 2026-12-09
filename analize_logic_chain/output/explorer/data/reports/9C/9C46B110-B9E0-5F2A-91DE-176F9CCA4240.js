@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9C46B110-B9E0-5F2A-91DE-176F9CCA4240",{"meta":{"report_id":"9C46B110-B9E0-5F2A-91DE-176F9CCA4240","company":"合盛硅业","stock_code":"603260.SH","date":"20240518","broker":"华创证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

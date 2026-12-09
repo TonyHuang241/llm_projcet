@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("886C1A59-4B54-51C3-B959-4B3FA4BE9572",{"meta":{"report_id":"886C1A59-4B54-51C3-B959-4B3FA4BE9572","company":"保利发展","stock_code":"600048.SH","date":"20240519","broker":"浙商证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("71128247-DAD2-5812-9848-12473E71EF99",{"meta":{"report_id":"71128247-DAD2-5812-9848-12473E71EF99","company":"云南白药","stock_code":"000538.SZ","date":"20240406","broker":"浙商证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

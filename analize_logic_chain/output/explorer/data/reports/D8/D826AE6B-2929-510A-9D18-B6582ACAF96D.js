@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D826AE6B-2929-510A-9D18-B6582ACAF96D",{"meta":{"report_id":"D826AE6B-2929-510A-9D18-B6582ACAF96D","company":"立讯精密","stock_code":"002475.SZ","date":"20240904","broker":"海通证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

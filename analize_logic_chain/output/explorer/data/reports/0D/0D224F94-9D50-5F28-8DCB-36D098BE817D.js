@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0D224F94-9D50-5F28-8DCB-36D098BE817D",{"meta":{"report_id":"0D224F94-9D50-5F28-8DCB-36D098BE817D","company":"德业股份","stock_code":"605117.SH","date":"20240425","broker":"西部证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

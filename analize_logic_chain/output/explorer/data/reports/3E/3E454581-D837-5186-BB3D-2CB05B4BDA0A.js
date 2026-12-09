@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3E454581-D837-5186-BB3D-2CB05B4BDA0A",{"meta":{"report_id":"3E454581-D837-5186-BB3D-2CB05B4BDA0A","company":"寒武纪","stock_code":"688256.SH","date":"20240902","broker":"东北证券","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E59C6C59-89C3-5868-A995-8304926BF301",{"meta":{"report_id":"E59C6C59-89C3-5868-A995-8304926BF301","company":"圣邦股份","stock_code":"300661.SZ","date":"20241106","broker":"华安证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

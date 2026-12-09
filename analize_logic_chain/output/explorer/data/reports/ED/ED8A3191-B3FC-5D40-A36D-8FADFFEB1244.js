@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED8A3191-B3FC-5D40-A36D-8FADFFEB1244",{"meta":{"report_id":"ED8A3191-B3FC-5D40-A36D-8FADFFEB1244","company":"德赛西威","stock_code":"002920.SZ","date":"20241031","broker":"西部证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

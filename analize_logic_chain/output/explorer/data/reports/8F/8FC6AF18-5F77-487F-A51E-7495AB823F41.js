@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8FC6AF18-5F77-487F-A51E-7495AB823F41",{"meta":{"report_id":"8FC6AF18-5F77-487F-A51E-7495AB823F41","company":"中兴通讯","stock_code":"000063.SZ","date":"20240426","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

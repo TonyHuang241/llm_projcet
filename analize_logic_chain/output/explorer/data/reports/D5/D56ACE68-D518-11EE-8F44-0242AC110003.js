@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D56ACE68-D518-11EE-8F44-0242AC110003",{"meta":{"report_id":"D56ACE68-D518-11EE-8F44-0242AC110003","company":"阳光电源","stock_code":"300274.SZ","date":"20240226","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

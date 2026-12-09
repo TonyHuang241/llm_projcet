@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF50CDBC-C461-571A-BA31-AE44B3D6B035",{"meta":{"report_id":"BF50CDBC-C461-571A-BA31-AE44B3D6B035","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240901","broker":"东北证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("254F5C41-BD76-56A5-B9C0-998DBFFB07D4",{"meta":{"report_id":"254F5C41-BD76-56A5-B9C0-998DBFFB07D4","company":"宁德时代","stock_code":"300750.SZ","date":"20240424","broker":"第一上海","report_type":"未知","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

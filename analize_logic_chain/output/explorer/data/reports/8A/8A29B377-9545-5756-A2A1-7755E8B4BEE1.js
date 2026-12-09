@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A29B377-9545-5756-A2A1-7755E8B4BEE1",{"meta":{"report_id":"8A29B377-9545-5756-A2A1-7755E8B4BEE1","company":"爱美客","stock_code":"300896.SZ","date":"20240325","broker":"广发证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

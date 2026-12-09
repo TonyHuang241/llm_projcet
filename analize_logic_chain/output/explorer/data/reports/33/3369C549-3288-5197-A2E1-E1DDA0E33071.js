@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3369C549-3288-5197-A2E1-E1DDA0E33071",{"meta":{"report_id":"3369C549-3288-5197-A2E1-E1DDA0E33071","company":"洋河股份","stock_code":"002304.SZ","date":"20240610","broker":"华鑫证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

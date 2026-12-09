@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4218E90E-895E-5743-8BE3-703FBA75EE2B",{"meta":{"report_id":"4218E90E-895E-5743-8BE3-703FBA75EE2B","company":"圣邦股份","stock_code":"300661.SZ","date":"20241111","broker":"中邮证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

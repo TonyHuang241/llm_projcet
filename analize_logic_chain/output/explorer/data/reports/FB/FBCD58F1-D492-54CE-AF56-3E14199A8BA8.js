@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FBCD58F1-D492-54CE-AF56-3E14199A8BA8",{"meta":{"report_id":"FBCD58F1-D492-54CE-AF56-3E14199A8BA8","company":"今世缘","stock_code":"603369.SH","date":"20240722","broker":"招商证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

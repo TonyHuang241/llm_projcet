@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("637D478A-6036-524B-AFAC-6AB4364AB568",{"meta":{"report_id":"637D478A-6036-524B-AFAC-6AB4364AB568","company":"中国移动","stock_code":"600941.SH","date":"20240425","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

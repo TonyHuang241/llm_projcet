@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E6ADA41-31EB-5724-9ED5-3D7E4CF6DAA2",{"meta":{"report_id":"4E6ADA41-31EB-5724-9ED5-3D7E4CF6DAA2","company":"宝丰能源","stock_code":"600989.SH","date":"20240504","broker":"长江证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

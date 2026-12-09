@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24B1260C-A963-11EE-A8F2-0242AC110003",{"meta":{"report_id":"24B1260C-A963-11EE-A8F2-0242AC110003","company":"今世缘","stock_code":"603369.SH","date":"20240102","broker":"国信证券","report_type":"公司","n_sentences":31,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

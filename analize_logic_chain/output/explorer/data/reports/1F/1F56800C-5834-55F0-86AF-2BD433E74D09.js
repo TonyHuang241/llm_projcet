@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F56800C-5834-55F0-86AF-2BD433E74D09",{"meta":{"report_id":"1F56800C-5834-55F0-86AF-2BD433E74D09","company":"伊利股份","stock_code":"600887.SH","date":"20240901","broker":"华安证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

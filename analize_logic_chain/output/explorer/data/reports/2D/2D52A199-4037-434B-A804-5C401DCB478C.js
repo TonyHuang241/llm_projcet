@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2D52A199-4037-434B-A804-5C401DCB478C",{"meta":{"report_id":"2D52A199-4037-434B-A804-5C401DCB478C","company":"北新建材","stock_code":"000786.SZ","date":"20240306","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

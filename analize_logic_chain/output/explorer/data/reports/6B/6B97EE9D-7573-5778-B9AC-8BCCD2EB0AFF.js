@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B97EE9D-7573-5778-B9AC-8BCCD2EB0AFF",{"meta":{"report_id":"6B97EE9D-7573-5778-B9AC-8BCCD2EB0AFF","company":"公牛集团","stock_code":"603195.SH","date":"20240511","broker":"华泰证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

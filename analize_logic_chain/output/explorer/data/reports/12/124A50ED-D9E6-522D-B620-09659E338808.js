@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("124A50ED-D9E6-522D-B620-09659E338808",{"meta":{"report_id":"124A50ED-D9E6-522D-B620-09659E338808","company":"中国交建","stock_code":"601800.SH","date":"20240807","broker":"国盛证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08D23E81-F62A-4E52-9593-289006FC6CC6",{"meta":{"report_id":"08D23E81-F62A-4E52-9593-289006FC6CC6","company":"泰格医药","stock_code":"300347.SZ","date":"20240831","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

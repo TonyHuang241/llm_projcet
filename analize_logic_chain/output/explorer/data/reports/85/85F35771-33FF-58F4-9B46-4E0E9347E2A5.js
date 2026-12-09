@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85F35771-33FF-58F4-9B46-4E0E9347E2A5",{"meta":{"report_id":"85F35771-33FF-58F4-9B46-4E0E9347E2A5","company":"德赛西威","stock_code":"002920.SZ","date":"20240908","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E47B1C8-3662-5903-BBE5-96F35C501524",{"meta":{"report_id":"5E47B1C8-3662-5903-BBE5-96F35C501524","company":"巨化股份","stock_code":"600160.SH","date":"20240426","broker":"开源证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

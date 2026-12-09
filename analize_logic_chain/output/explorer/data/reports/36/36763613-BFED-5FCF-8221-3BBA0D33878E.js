@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36763613-BFED-5FCF-8221-3BBA0D33878E",{"meta":{"report_id":"36763613-BFED-5FCF-8221-3BBA0D33878E","company":"分众传媒","stock_code":"002027.SZ","date":"20240812","broker":"财信证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

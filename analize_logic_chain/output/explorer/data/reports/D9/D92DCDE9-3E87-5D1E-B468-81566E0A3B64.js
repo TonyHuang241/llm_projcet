@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D92DCDE9-3E87-5D1E-B468-81566E0A3B64",{"meta":{"report_id":"D92DCDE9-3E87-5D1E-B468-81566E0A3B64","company":"浪潮信息","stock_code":"000977.SZ","date":"20240430","broker":"东北证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

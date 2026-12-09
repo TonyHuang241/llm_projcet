@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9DC6DB1A-150F-5A7E-8254-08F187FF85A9",{"meta":{"report_id":"9DC6DB1A-150F-5A7E-8254-08F187FF85A9","company":"中国中车","stock_code":"601766.SH","date":"20240414","broker":"申万宏源","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

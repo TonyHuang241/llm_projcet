@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1D13D687-6A83-4DDC-B534-0884DD84A919",{"meta":{"report_id":"1D13D687-6A83-4DDC-B534-0884DD84A919","company":"山西汾酒","stock_code":"600809.SH","date":"20240428","broker":"浙商证券","report_type":"公司","n_sentences":20,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("58C890E2-B926-11EE-823D-0242AC110003",{"meta":{"report_id":"58C890E2-B926-11EE-823D-0242AC110003","company":"方正证券","stock_code":"601901.SH","date":"20240122","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

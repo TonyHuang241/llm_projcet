@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7CA7E254-A85C-5B41-805C-BD09DE9F9D3E",{"meta":{"report_id":"7CA7E254-A85C-5B41-805C-BD09DE9F9D3E","company":"沪电股份","stock_code":"002463.SZ","date":"20240424","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

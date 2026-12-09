@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0ACC0625-0FCF-59A2-BC8D-F01735D98880",{"meta":{"report_id":"0ACC0625-0FCF-59A2-BC8D-F01735D98880","company":"工商银行","stock_code":"601398.SH","date":"20241108","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

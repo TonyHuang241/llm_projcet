@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("09219B80-5A04-4D12-90C7-80ACC5067016",{"meta":{"report_id":"09219B80-5A04-4D12-90C7-80ACC5067016","company":"思源电气","stock_code":"002028.SZ","date":"20240820","broker":"华西证券","report_type":"公司","n_sentences":54,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

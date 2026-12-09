@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("764958F9-677F-5DCA-8897-731CF27D2D6D",{"meta":{"report_id":"764958F9-677F-5DCA-8897-731CF27D2D6D","company":"银泰黄金","stock_code":"000975.SZ","date":"20240825","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

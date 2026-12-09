@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7EF0D81B-7B0D-5A02-BD00-CDF838B2EFBA",{"meta":{"report_id":"7EF0D81B-7B0D-5A02-BD00-CDF838B2EFBA","company":"中国建筑","stock_code":"601668.SH","date":"20240902","broker":"光大证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

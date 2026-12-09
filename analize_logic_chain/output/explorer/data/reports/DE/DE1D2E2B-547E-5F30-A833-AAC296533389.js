@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE1D2E2B-547E-5F30-A833-AAC296533389",{"meta":{"report_id":"DE1D2E2B-547E-5F30-A833-AAC296533389","company":"兆易创新","stock_code":"603986.SH","date":"20241230","broker":"长城证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

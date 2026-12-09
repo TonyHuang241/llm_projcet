@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("789D3267-36FC-571A-B3E4-77BFCF898668",{"meta":{"report_id":"789D3267-36FC-571A-B3E4-77BFCF898668","company":"中信证券","stock_code":"600030.SH","date":"20240326","broker":"浙商证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

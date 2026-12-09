@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D5545361-D6EA-55CE-87F1-D4D64AFBF795",{"meta":{"report_id":"D5545361-D6EA-55CE-87F1-D4D64AFBF795","company":"广发证券","stock_code":"000776.SZ","date":"20240408","broker":"中原证券","report_type":"公司","n_sentences":53,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

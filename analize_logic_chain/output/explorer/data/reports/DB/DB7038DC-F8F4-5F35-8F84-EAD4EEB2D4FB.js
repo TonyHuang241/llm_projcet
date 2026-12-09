@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB7038DC-F8F4-5F35-8F84-EAD4EEB2D4FB",{"meta":{"report_id":"DB7038DC-F8F4-5F35-8F84-EAD4EEB2D4FB","company":"成都银行","stock_code":"601838.SH","date":"20240425","broker":"中国银河","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8EF5049E-B029-11EE-A17F-0242AC110003",{"meta":{"report_id":"8EF5049E-B029-11EE-A17F-0242AC110003","company":"石头科技","stock_code":"688169.SH","date":"20240111","broker":"开源证券","report_type":"公司","n_sentences":45,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

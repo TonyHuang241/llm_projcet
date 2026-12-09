@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("437B6D01-E48C-544B-BEF7-952B56F1CFC8",{"meta":{"report_id":"437B6D01-E48C-544B-BEF7-952B56F1CFC8","company":"中国建筑","stock_code":"601668.SH","date":"20240805","broker":"民生证券","report_type":"公司","n_sentences":75,"n_queries":15,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("600E6B4E-67A6-4AF4-85F3-731AA54D3E2F",{"meta":{"report_id":"600E6B4E-67A6-4AF4-85F3-731AA54D3E2F","company":"中远海控","stock_code":"601919.SH","date":"20240430","broker":"国信证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

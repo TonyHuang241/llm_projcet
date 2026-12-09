@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8527581D-073F-52FB-9B33-C58376BEAF37",{"meta":{"report_id":"8527581D-073F-52FB-9B33-C58376BEAF37","company":"恒瑞医药","stock_code":"600276.SH","date":"20240822","broker":"西南证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

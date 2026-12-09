@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7306223A-5CD4-5B2F-80FC-37786C1519CF",{"meta":{"report_id":"7306223A-5CD4-5B2F-80FC-37786C1519CF","company":"中国海油","stock_code":"600938.SH","date":"20240829","broker":"东吴证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

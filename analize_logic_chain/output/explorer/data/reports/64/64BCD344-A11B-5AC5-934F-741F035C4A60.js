@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64BCD344-A11B-5AC5-934F-741F035C4A60",{"meta":{"report_id":"64BCD344-A11B-5AC5-934F-741F035C4A60","company":"工业富联","stock_code":"601138.SH","date":"20241103","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

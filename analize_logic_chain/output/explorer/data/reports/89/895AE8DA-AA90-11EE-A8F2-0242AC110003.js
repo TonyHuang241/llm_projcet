@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("895AE8DA-AA90-11EE-A8F2-0242AC110003",{"meta":{"report_id":"895AE8DA-AA90-11EE-A8F2-0242AC110003","company":"金山办公","stock_code":"688111.SH","date":"20240103","broker":"国海证券","report_type":"未知","n_sentences":80,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

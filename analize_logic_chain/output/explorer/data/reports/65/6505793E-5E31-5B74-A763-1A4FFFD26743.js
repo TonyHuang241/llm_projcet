@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6505793E-5E31-5B74-A763-1A4FFFD26743",{"meta":{"report_id":"6505793E-5E31-5B74-A763-1A4FFFD26743","company":"德赛西威","stock_code":"002920.SZ","date":"20240821","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

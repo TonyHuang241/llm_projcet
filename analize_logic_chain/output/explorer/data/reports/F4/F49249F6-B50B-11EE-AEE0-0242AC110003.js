@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F49249F6-B50B-11EE-AEE0-0242AC110003",{"meta":{"report_id":"F49249F6-B50B-11EE-AEE0-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240116","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

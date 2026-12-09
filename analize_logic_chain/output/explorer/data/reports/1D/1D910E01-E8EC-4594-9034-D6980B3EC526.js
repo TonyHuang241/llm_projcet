@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1D910E01-E8EC-4594-9034-D6980B3EC526",{"meta":{"report_id":"1D910E01-E8EC-4594-9034-D6980B3EC526","company":"华利集团","stock_code":"300979.SZ","date":"20240317","broker":"国海证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

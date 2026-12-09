@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A34314D0-3831-5E44-9C66-96979BBB4E97",{"meta":{"report_id":"A34314D0-3831-5E44-9C66-96979BBB4E97","company":"新易盛","stock_code":"300502.SZ","date":"20240423","broker":"国泰君安","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3669C1FA-BFFD-11EE-823D-0242AC110003",{"meta":{"report_id":"3669C1FA-BFFD-11EE-823D-0242AC110003","company":"春秋航空","stock_code":"601021.SH","date":"20240131","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

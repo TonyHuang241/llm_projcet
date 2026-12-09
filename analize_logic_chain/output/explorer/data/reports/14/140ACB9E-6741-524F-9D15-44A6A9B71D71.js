@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("140ACB9E-6741-524F-9D15-44A6A9B71D71",{"meta":{"report_id":"140ACB9E-6741-524F-9D15-44A6A9B71D71","company":"华域汽车","stock_code":"600741.SH","date":"20240331","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

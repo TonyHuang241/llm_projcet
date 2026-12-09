@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("86D28A84-EB40-5CC8-AACB-C442DF773B2D",{"meta":{"report_id":"86D28A84-EB40-5CC8-AACB-C442DF773B2D","company":"宝丰能源","stock_code":"600989.SH","date":"20241126","broker":"国信证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

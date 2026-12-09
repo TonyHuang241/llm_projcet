@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF296CC3-D05D-5AF2-A2E4-4A7948B7FE31",{"meta":{"report_id":"AF296CC3-D05D-5AF2-A2E4-4A7948B7FE31","company":"大华股份","stock_code":"002236.SZ","date":"20240418","broker":"国海证券","report_type":"公司","n_sentences":81,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

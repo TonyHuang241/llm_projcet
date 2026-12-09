@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("63AC8757-CCAB-479A-9E59-C6F67FAE7128",{"meta":{"report_id":"63AC8757-CCAB-479A-9E59-C6F67FAE7128","company":"石头科技","stock_code":"688169.SH","date":"20240309","broker":"长江证券","report_type":"公司","n_sentences":169,"n_queries":14,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

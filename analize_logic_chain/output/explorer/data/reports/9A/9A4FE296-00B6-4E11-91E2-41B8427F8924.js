@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9A4FE296-00B6-4E11-91E2-41B8427F8924",{"meta":{"report_id":"9A4FE296-00B6-4E11-91E2-41B8427F8924","company":"比亚迪","stock_code":"002594.SZ","date":"20240304","broker":"长江证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

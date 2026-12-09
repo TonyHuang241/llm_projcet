@@ -1,7 +1,7 @@
 """category_semdiv_monthly 的计算（口径见本目录 __init__.py）。
 
 入选研报用 category_earnsem_monthly_h12.pipeline 的 load_reports、select_month；研报向量用 category_earnsem_event 的 load_factors、
-report_sets（按类别）、report_vectors（ks = ()，不聚类）、pair_mean 和 embed.factor_vectors（读事件版缓存）；被解释变量、LN_MKCAP、sw、CD
+report_sets（按类别）、pair_mean 和 embed.factor_vectors（读事件版缓存）；研报向量用本模块的 report_vectors（因素去中心、不单位化）；被解释变量、LN_MKCAP、sw、CD
 读 h12 的 panel.parquet；回归用 category_divergence_volume.compute.reg，逐月截面用 src.ols.fit（与 h12 相同）。都只调用、不修改。
 
 每一类的回归在“通用列名”的面板上做（DIV_K3、LN_K、LN_NF、AGE 等换成该类的列），再把输出里的列名换回带类别后缀的名字。"""
@@ -60,10 +60,19 @@ def vectors(sample, version):
     out = {}
     for c in CLS:
         sets = EV.report_sets(fac, ix, CLS_CAT[c])
-        rids, vec, _, _ = EV.report_vectors(sets, V0, ())
-        out[c] = dict(sets=sets, pos={r: i for i, r in enumerate(rids)}, vec=vec['EMB'], n_reports=len(sets),
+        rids, vec = report_vectors(sets, V0)
+        out[c] = dict(sets=sets, pos={r: i for i, r in enumerate(rids)}, vec=vec, n_reports=len(sets),
                       n_occ=int(sum(len(s) for s in sets.values())), n_texts=int(len(np.unique(np.concatenate(list(sets.values()))))))
     return out, dict(info=info, n_texts=len(texts), cache=cache)
+
+
+def report_vectors(sets, V0):
+    """研报向量：q_j = 研报 j 各因素 (a_x − mu_c) 的均值，因素和研报两层都不单位化（与 category_peer_momentum 同一口径）。
+    返回 (研报顺序, q_j 化为单位长度后的矩阵)；单位化只为直接用内积算余弦相似度，不改变方向。"""
+    rids = sorted(sets)
+    mu = V0[np.concatenate([sets[r] for r in rids])].mean(axis=0)
+    Q = np.vstack([(V0[sets[r]] - mu).mean(axis=0) for r in rids])
+    return rids, Q / np.linalg.norm(Q, axis=1, keepdims=True)
 
 
 def class_measures(sel, R, keys):
@@ -320,12 +329,12 @@ def write_notes(out, man):
         '一、解释变量（类别 c = REV 收入、COST 成本与毛利、EXP 费用、EARN 盈利与业绩、VAL 公司估值；326 家公司 × 12 个月）',
         '  因素集合 F_i^c：研报 i 中 layer = 0、effect 为类别 c 种子词的边的不同 cause（个数即 reports.parquet 的 m_REV … m_VAL）。',
         '  研报向量：因素的 bge-base-zh-v1.5 向量（category_earnsem_event 的缓存，只读）减去该类自己的 mu_c（全样本每一次“研报 × 类别 c 因素”出现各计一次的均值）',
-        '    后单位化，研报内取均值再单位化。',
+        '    后不单位化，研报内取均值（也不单位化）；两篇研报的相似度为研报向量的余弦。',
         '  入选研报：公司 f、月 t 发布日在月 t 当月内的样本研报，每家券商最新一份（与 h12 同一选法），其中 F_i^c 非空的为入选研报，篇数 K^c（列 K_c）。',
         '  SIM_c = 入选研报向量两两余弦相似度的均值（K^c ≥ 2）；DIV_c = −SIM_c；DIV_c_K2 / DIV_c_K3（主）/ DIV_c_K5 = K^c ≥ 2 / 3 / 5 时的 DIV_c。',
         '  控制变量：LN_MKCAP（各类相同）、LN_K_c = ln K^c、LN_NF_c = ln(入选研报类别 c 因素个数的均值)、AGE_c = 入选研报发布日距月 t 月末的平均天数。',
         '  CD：与 h12 相同（同一批当月研报中图非空的 ≥ 3 篇，五类因素个数向量两两余弦均值被 1 减），各类共用。',
-        '  EARN 一类与 category_earnsem_monthly_h12 的 SIM、DIV、K、NF、AGE、LN_K、LN_NF 和全部回归逐格相同（selfcheck.csv）。',
+        '  EARN 一类与 category_earnsem_monthly_h12 的 K、NF、AGE、LN_K、LN_NF 逐格相同（selfcheck.csv）；SIM、DIV 因向量口径不同（h12 因素单位化）而不同。',
         '',
         '二、被解释变量：全部读 category_earnsem_monthly_h12 的 panel.parquet（AFD_H1 / H2 的下月值、缩尾、当月值、替代版本，RET、AR_CAPM、AR_FF3、',
         '  LN_VOL、LN_IVOL、AB 及当月值，EXRET），以及 LN_MKCAP、sw、CD；h12 对 326 × 12 全部公司月都算了这些变量。',

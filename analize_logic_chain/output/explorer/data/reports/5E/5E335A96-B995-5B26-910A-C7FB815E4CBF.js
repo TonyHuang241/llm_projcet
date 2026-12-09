@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E335A96-B995-5B26-910A-C7FB815E4CBF",{"meta":{"report_id":"5E335A96-B995-5B26-910A-C7FB815E4CBF","company":"京东方A","stock_code":"000725.SZ","date":"20241101","broker":"平安证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

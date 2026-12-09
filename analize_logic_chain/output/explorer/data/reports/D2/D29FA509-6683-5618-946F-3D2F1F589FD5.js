@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D29FA509-6683-5618-946F-3D2F1F589FD5",{"meta":{"report_id":"D29FA509-6683-5618-946F-3D2F1F589FD5","company":"德赛西威","stock_code":"002920.SZ","date":"20240826","broker":"招商证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

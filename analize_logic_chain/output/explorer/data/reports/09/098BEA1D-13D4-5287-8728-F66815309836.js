@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("098BEA1D-13D4-5287-8728-F66815309836",{"meta":{"report_id":"098BEA1D-13D4-5287-8728-F66815309836","company":"铜陵有色","stock_code":"000630.SZ","date":"20240927","broker":"国开证券","report_type":"公司","n_sentences":86,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

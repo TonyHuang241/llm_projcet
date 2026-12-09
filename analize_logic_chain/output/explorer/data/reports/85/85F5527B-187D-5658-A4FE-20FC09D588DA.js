@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85F5527B-187D-5658-A4FE-20FC09D588DA",{"meta":{"report_id":"85F5527B-187D-5658-A4FE-20FC09D588DA","company":"建设银行","stock_code":"601939.SH","date":"20240403","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

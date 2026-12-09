@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C10BB1FC-C0E6-4782-AAFF-B1F3A72F58D0",{"meta":{"report_id":"C10BB1FC-C0E6-4782-AAFF-B1F3A72F58D0","company":"石头科技","stock_code":"688169.SH","date":"20240428","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

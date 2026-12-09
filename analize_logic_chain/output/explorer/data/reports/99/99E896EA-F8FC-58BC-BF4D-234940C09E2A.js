@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99E896EA-F8FC-58BC-BF4D-234940C09E2A",{"meta":{"report_id":"99E896EA-F8FC-58BC-BF4D-234940C09E2A","company":"科大讯飞","stock_code":"002230.SZ","date":"20240422","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

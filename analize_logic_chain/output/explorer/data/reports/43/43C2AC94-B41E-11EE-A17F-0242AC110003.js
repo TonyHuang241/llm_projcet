@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("43C2AC94-B41E-11EE-A17F-0242AC110003",{"meta":{"report_id":"43C2AC94-B41E-11EE-A17F-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240111","broker":"长城证券","report_type":"公司","n_sentences":57,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

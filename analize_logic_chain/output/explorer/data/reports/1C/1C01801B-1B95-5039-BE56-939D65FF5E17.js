@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C01801B-1B95-5039-BE56-939D65FF5E17",{"meta":{"report_id":"1C01801B-1B95-5039-BE56-939D65FF5E17","company":"润泽科技","stock_code":"300442.SZ","date":"20240420","broker":"华金证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

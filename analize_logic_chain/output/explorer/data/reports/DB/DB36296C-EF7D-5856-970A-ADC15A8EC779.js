@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB36296C-EF7D-5856-970A-ADC15A8EC779",{"meta":{"report_id":"DB36296C-EF7D-5856-970A-ADC15A8EC779","company":"杭州银行","stock_code":"600926.SH","date":"20240725","broker":"光大证券","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

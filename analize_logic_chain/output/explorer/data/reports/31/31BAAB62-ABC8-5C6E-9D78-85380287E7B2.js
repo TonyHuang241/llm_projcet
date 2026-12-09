@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("31BAAB62-ABC8-5C6E-9D78-85380287E7B2",{"meta":{"report_id":"31BAAB62-ABC8-5C6E-9D78-85380287E7B2","company":"紫金矿业","stock_code":"601899.SH","date":"20240331","broker":"华鑫证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

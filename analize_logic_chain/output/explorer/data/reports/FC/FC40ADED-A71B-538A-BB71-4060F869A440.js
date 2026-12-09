@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC40ADED-A71B-538A-BB71-4060F869A440",{"meta":{"report_id":"FC40ADED-A71B-538A-BB71-4060F869A440","company":"恒立液压","stock_code":"601100.SH","date":"20240827","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

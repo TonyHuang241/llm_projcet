@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("28CF1198-BEB5-5C7C-898D-D158389409B8",{"meta":{"report_id":"28CF1198-BEB5-5C7C-898D-D158389409B8","company":"爱旭股份","stock_code":"600732.SH","date":"20240905","broker":"德邦证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

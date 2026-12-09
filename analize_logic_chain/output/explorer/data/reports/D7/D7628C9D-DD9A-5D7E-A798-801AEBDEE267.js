@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D7628C9D-DD9A-5D7E-A798-801AEBDEE267",{"meta":{"report_id":"D7628C9D-DD9A-5D7E-A798-801AEBDEE267","company":"华润三九","stock_code":"000999.SZ","date":"20240902","broker":"国信证券","report_type":"公司","n_sentences":29,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

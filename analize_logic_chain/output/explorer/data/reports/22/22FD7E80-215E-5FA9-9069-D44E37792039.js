@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22FD7E80-215E-5FA9-9069-D44E37792039",{"meta":{"report_id":"22FD7E80-215E-5FA9-9069-D44E37792039","company":"宁德时代","stock_code":"300750.SZ","date":"20240727","broker":"国金证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

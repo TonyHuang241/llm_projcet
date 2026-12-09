@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FBFCCAF2-19DD-56E4-AB4B-BAEBC9DE109C",{"meta":{"report_id":"FBFCCAF2-19DD-56E4-AB4B-BAEBC9DE109C","company":"智飞生物","stock_code":"300122.SZ","date":"20240912","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

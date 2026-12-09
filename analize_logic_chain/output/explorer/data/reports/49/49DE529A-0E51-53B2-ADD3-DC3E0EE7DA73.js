@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("49DE529A-0E51-53B2-ADD3-DC3E0EE7DA73",{"meta":{"report_id":"49DE529A-0E51-53B2-ADD3-DC3E0EE7DA73","company":"锦江酒店","stock_code":"600754.SH","date":"20240509","broker":"国盛证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

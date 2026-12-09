@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DFC08B87-FAF6-5F57-A980-430A62803EE0",{"meta":{"report_id":"DFC08B87-FAF6-5F57-A980-430A62803EE0","company":"金山办公","stock_code":"688111.SH","date":"20241130","broker":"德邦证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

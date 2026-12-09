@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54B7340D-3E12-5006-B840-344D52795D81",{"meta":{"report_id":"54B7340D-3E12-5006-B840-344D52795D81","company":"分众传媒","stock_code":"002027.SZ","date":"20241030","broker":"国海证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3153B95-8906-448B-B8C4-B90FCB8765F4",{"meta":{"report_id":"C3153B95-8906-448B-B8C4-B90FCB8765F4","company":"顺丰控股","stock_code":"002352.SZ","date":"20241107","broker":"华福证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

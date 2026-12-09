@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93A19A80-8FA7-5E20-8629-F833E19C19EB",{"meta":{"report_id":"93A19A80-8FA7-5E20-8629-F833E19C19EB","company":"中国移动","stock_code":"600941.SH","date":"20240422","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

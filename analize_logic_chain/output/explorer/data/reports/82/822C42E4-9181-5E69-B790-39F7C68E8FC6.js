@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("822C42E4-9181-5E69-B790-39F7C68E8FC6",{"meta":{"report_id":"822C42E4-9181-5E69-B790-39F7C68E8FC6","company":"宁波银行","stock_code":"002142.SZ","date":"20241029","broker":"招商证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("173C2F4A-7A22-5911-876F-5DB64E9B066D",{"meta":{"report_id":"173C2F4A-7A22-5911-876F-5DB64E9B066D","company":"蓝思科技","stock_code":"300433.SZ","date":"20240428","broker":"信达证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("59A75442-972F-4E61-82DC-F9666F3FC279",{"meta":{"report_id":"59A75442-972F-4E61-82DC-F9666F3FC279","company":"中国核电","stock_code":"601985.SH","date":"20240726","broker":"东吴证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

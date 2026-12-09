@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C798D99F-310A-575B-999B-7E85A71756B0",{"meta":{"report_id":"C798D99F-310A-575B-999B-7E85A71756B0","company":"比亚迪","stock_code":"002594.SZ","date":"20240502","broker":"招商证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("071D2327-958A-52CD-80AB-2D1CFDEC0106",{"meta":{"report_id":"071D2327-958A-52CD-80AB-2D1CFDEC0106","company":"海天味业","stock_code":"603288.SH","date":"20240901","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

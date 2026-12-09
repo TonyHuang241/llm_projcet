@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C8911689-8A31-5229-B7A2-15116F1A3B4B",{"meta":{"report_id":"C8911689-8A31-5229-B7A2-15116F1A3B4B","company":"中国巨石","stock_code":"600176.SH","date":"20240426","broker":"民生证券","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

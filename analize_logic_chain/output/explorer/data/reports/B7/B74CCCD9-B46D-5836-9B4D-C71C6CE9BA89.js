@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B74CCCD9-B46D-5836-9B4D-C71C6CE9BA89",{"meta":{"report_id":"B74CCCD9-B46D-5836-9B4D-C71C6CE9BA89","company":"巨化股份","stock_code":"600160.SH","date":"20240418","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

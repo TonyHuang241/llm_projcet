@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D34387D5-841A-505E-A6E3-50C371FEE299",{"meta":{"report_id":"D34387D5-841A-505E-A6E3-50C371FEE299","company":"福莱特","stock_code":"601865.SH","date":"20240829","broker":"招商证券","report_type":"公司","n_sentences":32,"n_queries":12,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0181FC71-B450-56B0-8E72-79110DC5DCC8",{"meta":{"report_id":"0181FC71-B450-56B0-8E72-79110DC5DCC8","company":"华东医药","stock_code":"000963.SZ","date":"20241026","broker":"西部证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

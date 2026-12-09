@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0D52AD4-225F-459C-9F3E-670910C74191",{"meta":{"report_id":"F0D52AD4-225F-459C-9F3E-670910C74191","company":"今世缘","stock_code":"603369.SH","date":"20241104","broker":"申港证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

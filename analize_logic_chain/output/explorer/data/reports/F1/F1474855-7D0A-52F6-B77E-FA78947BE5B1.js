@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1474855-7D0A-52F6-B77E-FA78947BE5B1",{"meta":{"report_id":"F1474855-7D0A-52F6-B77E-FA78947BE5B1","company":"洛阳钼业","stock_code":"603993.SH","date":"20240327","broker":"国盛证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

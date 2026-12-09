@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("837F91EA-A588-5760-BC53-026A5BF6E261",{"meta":{"report_id":"837F91EA-A588-5760-BC53-026A5BF6E261","company":"工商银行","stock_code":"601398.SH","date":"20240328","broker":"民生证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

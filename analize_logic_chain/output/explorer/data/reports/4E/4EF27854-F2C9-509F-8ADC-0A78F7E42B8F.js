@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4EF27854-F2C9-509F-8ADC-0A78F7E42B8F",{"meta":{"report_id":"4EF27854-F2C9-509F-8ADC-0A78F7E42B8F","company":"中国船舶","stock_code":"600150.SH","date":"20240904","broker":"华源证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E7CE88C-001C-5D0C-A496-7EDC5D985938",{"meta":{"report_id":"5E7CE88C-001C-5D0C-A496-7EDC5D985938","company":"中国化学","stock_code":"601117.SH","date":"20240927","broker":"国泰君安","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

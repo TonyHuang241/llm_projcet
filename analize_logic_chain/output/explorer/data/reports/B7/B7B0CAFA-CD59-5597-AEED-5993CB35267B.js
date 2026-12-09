@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7B0CAFA-CD59-5597-AEED-5993CB35267B",{"meta":{"report_id":"B7B0CAFA-CD59-5597-AEED-5993CB35267B","company":"盐湖股份","stock_code":"000792.SZ","date":"20240924","broker":"东方财富证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

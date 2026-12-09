@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9E03FBA-7896-5DEF-A2EC-A12E6FD438BB",{"meta":{"report_id":"A9E03FBA-7896-5DEF-A2EC-A12E6FD438BB","company":"龙源电力","stock_code":"001289.SZ","date":"20241012","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F4845EF0-30FF-5E08-ADD1-5CC0CC530BFA",{"meta":{"report_id":"F4845EF0-30FF-5E08-ADD1-5CC0CC530BFA","company":"北方华创","stock_code":"002371.SZ","date":"20241014","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

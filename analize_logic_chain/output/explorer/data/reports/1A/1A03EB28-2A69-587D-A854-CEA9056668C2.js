@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A03EB28-2A69-587D-A854-CEA9056668C2",{"meta":{"report_id":"1A03EB28-2A69-587D-A854-CEA9056668C2","company":"牧原股份","stock_code":"002714.SZ","date":"20240927","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

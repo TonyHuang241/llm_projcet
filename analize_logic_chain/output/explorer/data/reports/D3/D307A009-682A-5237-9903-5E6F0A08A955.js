@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D307A009-682A-5237-9903-5E6F0A08A955",{"meta":{"report_id":"D307A009-682A-5237-9903-5E6F0A08A955","company":"中科创达","stock_code":"300496.SZ","date":"20240602","broker":"国信证券","report_type":"公司","n_sentences":50,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

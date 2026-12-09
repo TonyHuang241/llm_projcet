@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED843150-9E42-51AB-9538-ABD26ACE10B0",{"meta":{"report_id":"ED843150-9E42-51AB-9538-ABD26ACE10B0","company":"华东医药","stock_code":"000963.SZ","date":"20241027","broker":"华福证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

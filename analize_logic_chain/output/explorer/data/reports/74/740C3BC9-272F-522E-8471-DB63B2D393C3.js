@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("740C3BC9-272F-522E-8471-DB63B2D393C3",{"meta":{"report_id":"740C3BC9-272F-522E-8471-DB63B2D393C3","company":"东方财富","stock_code":"300059.SZ","date":"20240625","broker":"方正证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E378144F-93A1-5C17-97D2-4FB38DBCF62D",{"meta":{"report_id":"E378144F-93A1-5C17-97D2-4FB38DBCF62D","company":"明阳智能","stock_code":"601615.SH","date":"20241126","broker":"海通证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

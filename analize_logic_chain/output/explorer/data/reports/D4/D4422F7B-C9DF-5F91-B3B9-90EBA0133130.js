@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4422F7B-C9DF-5F91-B3B9-90EBA0133130",{"meta":{"report_id":"D4422F7B-C9DF-5F91-B3B9-90EBA0133130","company":"石头科技","stock_code":"688169.SH","date":"20240430","broker":"国泰君安","report_type":"公司","n_sentences":28,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

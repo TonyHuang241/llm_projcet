@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25C2DD1A-5C5D-5EDA-A81B-7499E8112161",{"meta":{"report_id":"25C2DD1A-5C5D-5EDA-A81B-7499E8112161","company":"中煤能源","stock_code":"601898.SH","date":"20240531","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

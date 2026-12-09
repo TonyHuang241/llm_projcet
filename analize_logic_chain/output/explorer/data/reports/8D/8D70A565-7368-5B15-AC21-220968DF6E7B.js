@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D70A565-7368-5B15-AC21-220968DF6E7B",{"meta":{"report_id":"8D70A565-7368-5B15-AC21-220968DF6E7B","company":"石头科技","stock_code":"688169.SH","date":"20240412","broker":"华泰证券","report_type":"未知","n_sentences":26,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

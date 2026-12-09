@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7F357413-A431-51DB-96EF-1F3E89B20669",{"meta":{"report_id":"7F357413-A431-51DB-96EF-1F3E89B20669","company":"中国人寿","stock_code":"601628.SH","date":"20240330","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

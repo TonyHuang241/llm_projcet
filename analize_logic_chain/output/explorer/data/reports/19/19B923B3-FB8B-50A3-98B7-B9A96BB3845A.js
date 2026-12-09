@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("19B923B3-FB8B-50A3-98B7-B9A96BB3845A",{"meta":{"report_id":"19B923B3-FB8B-50A3-98B7-B9A96BB3845A","company":"三六零","stock_code":"601360.SH","date":"20240515","broker":"光大证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

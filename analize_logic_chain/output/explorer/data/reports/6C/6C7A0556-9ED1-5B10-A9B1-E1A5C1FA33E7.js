@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6C7A0556-9ED1-5B10-A9B1-E1A5C1FA33E7",{"meta":{"report_id":"6C7A0556-9ED1-5B10-A9B1-E1A5C1FA33E7","company":"山东黄金","stock_code":"600547.SH","date":"20241030","broker":"开源证券","report_type":"公司","n_sentences":8,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

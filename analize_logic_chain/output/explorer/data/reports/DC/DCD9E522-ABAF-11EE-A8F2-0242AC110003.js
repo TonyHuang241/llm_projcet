@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCD9E522-ABAF-11EE-A8F2-0242AC110003",{"meta":{"report_id":"DCD9E522-ABAF-11EE-A8F2-0242AC110003","company":"北方华创","stock_code":"002371.SZ","date":"20240105","broker":"海通证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

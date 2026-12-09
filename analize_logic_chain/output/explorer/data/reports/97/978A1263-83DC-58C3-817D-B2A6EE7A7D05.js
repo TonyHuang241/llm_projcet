@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("978A1263-83DC-58C3-817D-B2A6EE7A7D05",{"meta":{"report_id":"978A1263-83DC-58C3-817D-B2A6EE7A7D05","company":"天孚通信","stock_code":"300394.SZ","date":"20240322","broker":"东方财富证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A209ED2-4DF6-5EC0-ABD5-69444DCF02D8",{"meta":{"report_id":"6A209ED2-4DF6-5EC0-ABD5-69444DCF02D8","company":"国轩高科","stock_code":"002074.SZ","date":"20240911","broker":"国盛证券","report_type":"公司","n_sentences":27,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

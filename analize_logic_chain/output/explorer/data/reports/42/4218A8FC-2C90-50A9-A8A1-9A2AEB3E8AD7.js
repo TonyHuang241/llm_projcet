@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4218A8FC-2C90-50A9-A8A1-9A2AEB3E8AD7",{"meta":{"report_id":"4218A8FC-2C90-50A9-A8A1-9A2AEB3E8AD7","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240421","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7551DA72-B4D8-11EE-AEE0-0242AC110003",{"meta":{"report_id":"7551DA72-B4D8-11EE-AEE0-0242AC110003","company":"中联重科","stock_code":"000157.SZ","date":"20240116","broker":"方正证券","report_type":"公司","n_sentences":37,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

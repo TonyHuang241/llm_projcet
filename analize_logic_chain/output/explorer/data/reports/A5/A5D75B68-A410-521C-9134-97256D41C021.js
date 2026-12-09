@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A5D75B68-A410-521C-9134-97256D41C021",{"meta":{"report_id":"A5D75B68-A410-521C-9134-97256D41C021","company":"阿特斯","stock_code":"688472.SH","date":"20240826","broker":"方正证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

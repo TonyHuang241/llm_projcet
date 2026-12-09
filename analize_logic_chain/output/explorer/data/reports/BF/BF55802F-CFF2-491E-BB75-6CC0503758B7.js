@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF55802F-CFF2-491E-BB75-6CC0503758B7",{"meta":{"report_id":"BF55802F-CFF2-491E-BB75-6CC0503758B7","company":"华域汽车","stock_code":"600741.SH","date":"20241031","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

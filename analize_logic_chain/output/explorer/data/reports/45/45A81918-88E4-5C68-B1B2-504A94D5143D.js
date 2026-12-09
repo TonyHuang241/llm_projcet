@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45A81918-88E4-5C68-B1B2-504A94D5143D",{"meta":{"report_id":"45A81918-88E4-5C68-B1B2-504A94D5143D","company":"金风科技","stock_code":"002202.SZ","date":"20241110","broker":"中信建投","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

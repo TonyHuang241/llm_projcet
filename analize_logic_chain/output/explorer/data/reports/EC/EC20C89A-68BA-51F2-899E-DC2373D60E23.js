@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC20C89A-68BA-51F2-899E-DC2373D60E23",{"meta":{"report_id":"EC20C89A-68BA-51F2-899E-DC2373D60E23","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240720","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

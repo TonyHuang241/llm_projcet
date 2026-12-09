@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F5CE300-2FFB-5796-B3A4-57E0B096A340",{"meta":{"report_id":"5F5CE300-2FFB-5796-B3A4-57E0B096A340","company":"海康威视","stock_code":"002415.SZ","date":"20240416","broker":"光大证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

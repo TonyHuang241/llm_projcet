@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF80F267-C429-5731-867E-0475763EAFA7",{"meta":{"report_id":"CF80F267-C429-5731-867E-0475763EAFA7","company":"山西汾酒","stock_code":"600809.SH","date":"20240426","broker":"华泰证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

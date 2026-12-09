@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F8497380-F662-4FE8-B7E4-4E75E845471F",{"meta":{"report_id":"F8497380-F662-4FE8-B7E4-4E75E845471F","company":"中远海控","stock_code":"601919.SH","date":"20240430","broker":"方正证券","report_type":"公司","n_sentences":24,"n_queries":10,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

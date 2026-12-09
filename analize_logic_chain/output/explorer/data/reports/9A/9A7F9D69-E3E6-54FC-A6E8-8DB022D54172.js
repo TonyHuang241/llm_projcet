@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9A7F9D69-E3E6-54FC-A6E8-8DB022D54172",{"meta":{"report_id":"9A7F9D69-E3E6-54FC-A6E8-8DB022D54172","company":"中煤能源","stock_code":"601898.SH","date":"20240829","broker":"中泰证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

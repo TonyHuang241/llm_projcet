@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4135BF33-CDD9-5F26-906A-EA9A45D1F4D6",{"meta":{"report_id":"4135BF33-CDD9-5F26-906A-EA9A45D1F4D6","company":"中国中车","stock_code":"601766.SH","date":"20240925","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

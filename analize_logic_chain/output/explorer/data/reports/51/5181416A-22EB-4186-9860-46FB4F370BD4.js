@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5181416A-22EB-4186-9860-46FB4F370BD4",{"meta":{"report_id":"5181416A-22EB-4186-9860-46FB4F370BD4","company":"东鹏饮料","stock_code":"605499.SH","date":"20240712","broker":"国联证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

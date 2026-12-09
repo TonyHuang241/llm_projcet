@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("034704DC-77FF-47E6-9ACF-74BF40307E25",{"meta":{"report_id":"034704DC-77FF-47E6-9ACF-74BF40307E25","company":"中国交建","stock_code":"601800.SH","date":"20241204","broker":"东兴证券","report_type":"公司","n_sentences":31,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

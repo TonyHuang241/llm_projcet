@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52EE3621-7EE7-56A1-9EC5-92EE83DDA021",{"meta":{"report_id":"52EE3621-7EE7-56A1-9EC5-92EE83DDA021","company":"紫金矿业","stock_code":"601899.SH","date":"20241019","broker":"光大证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

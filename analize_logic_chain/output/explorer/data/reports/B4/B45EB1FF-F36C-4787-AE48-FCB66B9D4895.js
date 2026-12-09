@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B45EB1FF-F36C-4787-AE48-FCB66B9D4895",{"meta":{"report_id":"B45EB1FF-F36C-4787-AE48-FCB66B9D4895","company":"用友网络","stock_code":"600588.SH","date":"20240508","broker":"太平洋证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

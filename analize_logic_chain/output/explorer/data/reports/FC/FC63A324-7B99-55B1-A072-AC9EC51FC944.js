@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC63A324-7B99-55B1-A072-AC9EC51FC944",{"meta":{"report_id":"FC63A324-7B99-55B1-A072-AC9EC51FC944","company":"立讯精密","stock_code":"002475.SZ","date":"20240826","broker":"中信建投","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

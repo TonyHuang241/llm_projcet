@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1E4FEB7-6170-5FE8-8D9C-718C753E9CE8",{"meta":{"report_id":"F1E4FEB7-6170-5FE8-8D9C-718C753E9CE8","company":"隆基绿能","stock_code":"601012.SH","date":"20241120","broker":"海通证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

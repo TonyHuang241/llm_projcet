@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E33A0BC7-5C89-58C3-9259-2E65F39A8966",{"meta":{"report_id":"E33A0BC7-5C89-58C3-9259-2E65F39A8966","company":"中国平安","stock_code":"601318.SH","date":"20240704","broker":"华泰证券","report_type":"公司","n_sentences":37,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D060D716-BF27-11EE-823D-0242AC110003",{"meta":{"report_id":"D060D716-BF27-11EE-823D-0242AC110003","company":"中国交建","stock_code":"601800.SH","date":"20240129","broker":"华泰证券","report_type":"公司","n_sentences":23,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

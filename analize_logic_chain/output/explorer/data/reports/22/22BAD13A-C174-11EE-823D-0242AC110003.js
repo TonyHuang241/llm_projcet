@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22BAD13A-C174-11EE-823D-0242AC110003",{"meta":{"report_id":"22BAD13A-C174-11EE-823D-0242AC110003","company":"华电国际","stock_code":"600027.SH","date":"20240201","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

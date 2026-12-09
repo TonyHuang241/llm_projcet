@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB431D7A-0BDD-5896-99D7-0C9A4EF5D61F",{"meta":{"report_id":"AB431D7A-0BDD-5896-99D7-0C9A4EF5D61F","company":"恩捷股份","stock_code":"002812.SZ","date":"20241030","broker":"国金证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CDD3C4C2-714B-5AFB-90BC-B95E44E18AF9",{"meta":{"report_id":"CDD3C4C2-714B-5AFB-90BC-B95E44E18AF9","company":"中国联通","stock_code":"600050.SH","date":"20240322","broker":"长江证券","report_type":"公司","n_sentences":32,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

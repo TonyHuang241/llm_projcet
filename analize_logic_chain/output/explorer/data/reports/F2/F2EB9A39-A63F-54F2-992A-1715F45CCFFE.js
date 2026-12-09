@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F2EB9A39-A63F-54F2-992A-1715F45CCFFE",{"meta":{"report_id":"F2EB9A39-A63F-54F2-992A-1715F45CCFFE","company":"中联重科","stock_code":"000157.SZ","date":"20241018","broker":"国投证券","report_type":"公司","n_sentences":9,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E23D18C4-ED3A-43EC-9B47-DC4D28A463E8",{"meta":{"report_id":"E23D18C4-ED3A-43EC-9B47-DC4D28A463E8","company":"中国移动","stock_code":"600941.SH","date":"20240422","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

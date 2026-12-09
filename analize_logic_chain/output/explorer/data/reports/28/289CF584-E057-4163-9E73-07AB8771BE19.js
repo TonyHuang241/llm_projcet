@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("289CF584-E057-4163-9E73-07AB8771BE19",{"meta":{"report_id":"289CF584-E057-4163-9E73-07AB8771BE19","company":"美的集团","stock_code":"000333.SZ","date":"20241031","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

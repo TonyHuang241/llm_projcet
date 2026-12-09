@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF130388-235F-5D12-8D3C-202DDAE7E380",{"meta":{"report_id":"AF130388-235F-5D12-8D3C-202DDAE7E380","company":"药明康德","stock_code":"603259.SH","date":"20240731","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

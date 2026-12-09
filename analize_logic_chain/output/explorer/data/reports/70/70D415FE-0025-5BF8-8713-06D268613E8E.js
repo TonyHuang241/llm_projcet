@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("70D415FE-0025-5BF8-8713-06D268613E8E",{"meta":{"report_id":"70D415FE-0025-5BF8-8713-06D268613E8E","company":"中国中免","stock_code":"601888.SH","date":"20240424","broker":"平安证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

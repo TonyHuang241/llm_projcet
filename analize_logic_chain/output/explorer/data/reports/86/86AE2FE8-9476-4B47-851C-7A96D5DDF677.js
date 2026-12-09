@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("86AE2FE8-9476-4B47-851C-7A96D5DDF677",{"meta":{"report_id":"86AE2FE8-9476-4B47-851C-7A96D5DDF677","company":"云铝股份","stock_code":"000807.SZ","date":"20240425","broker":"首创证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EDE0615C-B618-45A7-B081-BB27A689F60A",{"meta":{"report_id":"EDE0615C-B618-45A7-B081-BB27A689F60A","company":"分众传媒","stock_code":"002027.SZ","date":"20241029","broker":"万联证券","report_type":"未知","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

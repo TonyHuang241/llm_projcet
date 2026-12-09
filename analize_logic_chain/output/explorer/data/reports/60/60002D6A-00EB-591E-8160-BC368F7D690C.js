@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60002D6A-00EB-591E-8160-BC368F7D690C",{"meta":{"report_id":"60002D6A-00EB-591E-8160-BC368F7D690C","company":"山东黄金","stock_code":"600547.SH","date":"20240403","broker":"浙商证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

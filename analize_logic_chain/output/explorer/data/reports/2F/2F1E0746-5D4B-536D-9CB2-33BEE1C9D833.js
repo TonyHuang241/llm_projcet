@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F1E0746-5D4B-536D-9CB2-33BEE1C9D833",{"meta":{"report_id":"2F1E0746-5D4B-536D-9CB2-33BEE1C9D833","company":"邮储银行","stock_code":"601658.SH","date":"20240913","broker":"天风证券","report_type":"公司","n_sentences":64,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

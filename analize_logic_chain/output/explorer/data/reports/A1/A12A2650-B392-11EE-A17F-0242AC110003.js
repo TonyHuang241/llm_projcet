@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A12A2650-B392-11EE-A17F-0242AC110003",{"meta":{"report_id":"A12A2650-B392-11EE-A17F-0242AC110003","company":"长安汽车","stock_code":"000625.SZ","date":"20240115","broker":"财通证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

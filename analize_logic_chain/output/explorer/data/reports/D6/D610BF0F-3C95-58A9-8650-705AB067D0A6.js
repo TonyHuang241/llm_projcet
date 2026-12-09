@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D610BF0F-3C95-58A9-8650-705AB067D0A6",{"meta":{"report_id":"D610BF0F-3C95-58A9-8650-705AB067D0A6","company":"民生银行","stock_code":"600016.SH","date":"20240330","broker":"兴业证券","report_type":"公司","n_sentences":54,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

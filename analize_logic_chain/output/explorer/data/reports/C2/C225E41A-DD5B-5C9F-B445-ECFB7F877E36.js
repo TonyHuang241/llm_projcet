@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C225E41A-DD5B-5C9F-B445-ECFB7F877E36",{"meta":{"report_id":"C225E41A-DD5B-5C9F-B445-ECFB7F877E36","company":"宁波银行","stock_code":"002142.SZ","date":"20240829","broker":"国盛证券","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

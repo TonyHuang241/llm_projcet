@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA31BA19-B200-557E-A514-EDD921563C7E",{"meta":{"report_id":"CA31BA19-B200-557E-A514-EDD921563C7E","company":"锦江酒店","stock_code":"600754.SH","date":"20240205","broker":"中银证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

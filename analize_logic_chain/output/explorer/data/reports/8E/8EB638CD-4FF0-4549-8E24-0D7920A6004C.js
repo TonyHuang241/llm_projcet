@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8EB638CD-4FF0-4549-8E24-0D7920A6004C",{"meta":{"report_id":"8EB638CD-4FF0-4549-8E24-0D7920A6004C","company":"东方雨虹","stock_code":"002271.SZ","date":"20241031","broker":"华龙证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

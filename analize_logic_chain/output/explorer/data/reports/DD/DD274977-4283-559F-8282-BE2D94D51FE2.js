@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD274977-4283-559F-8282-BE2D94D51FE2",{"meta":{"report_id":"DD274977-4283-559F-8282-BE2D94D51FE2","company":"浙能电力","stock_code":"600023.SH","date":"20241106","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

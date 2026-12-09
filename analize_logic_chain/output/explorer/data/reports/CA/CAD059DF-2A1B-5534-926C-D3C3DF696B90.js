@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CAD059DF-2A1B-5534-926C-D3C3DF696B90",{"meta":{"report_id":"CAD059DF-2A1B-5534-926C-D3C3DF696B90","company":"华利集团","stock_code":"300979.SZ","date":"20240414","broker":"东方证券","report_type":"未知","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

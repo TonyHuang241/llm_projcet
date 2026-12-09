@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F2BC9351-8FE0-5C9C-8A60-0118FBEB423E",{"meta":{"report_id":"F2BC9351-8FE0-5C9C-8A60-0118FBEB423E","company":"国泰君安","stock_code":"601211.SH","date":"20240830","broker":"华创证券","report_type":"公司","n_sentences":38,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0FA0054-47AD-571E-85D9-1C4B917077CB",{"meta":{"report_id":"C0FA0054-47AD-571E-85D9-1C4B917077CB","company":"天赐材料","stock_code":"002709.SZ","date":"20241026","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

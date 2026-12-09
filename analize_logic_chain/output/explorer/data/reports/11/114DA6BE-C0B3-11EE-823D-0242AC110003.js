@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("114DA6BE-C0B3-11EE-823D-0242AC110003",{"meta":{"report_id":"114DA6BE-C0B3-11EE-823D-0242AC110003","company":"宁德时代","stock_code":"300750.SZ","date":"20240131","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

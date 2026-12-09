@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("86946CDA-5D77-4A34-9071-E7BC05B9D02F",{"meta":{"report_id":"86946CDA-5D77-4A34-9071-E7BC05B9D02F","company":"汇川技术","stock_code":"300124.SZ","date":"20241029","broker":"东吴证券","report_type":"公司","n_sentences":18,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

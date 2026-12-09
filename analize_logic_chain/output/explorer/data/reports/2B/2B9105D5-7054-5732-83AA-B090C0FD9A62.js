@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B9105D5-7054-5732-83AA-B090C0FD9A62",{"meta":{"report_id":"2B9105D5-7054-5732-83AA-B090C0FD9A62","company":"卫星化学","stock_code":"002648.SZ","date":"20240424","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E32B65B6-C8DB-53A5-9427-068D34C5FC22",{"meta":{"report_id":"E32B65B6-C8DB-53A5-9427-068D34C5FC22","company":"泰格医药","stock_code":"300347.SZ","date":"20241114","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

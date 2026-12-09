@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E1576C22-C36C-5346-9AF4-1D1746A2CD54",{"meta":{"report_id":"E1576C22-C36C-5346-9AF4-1D1746A2CD54","company":"洋河股份","stock_code":"002304.SZ","date":"20240830","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

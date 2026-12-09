@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E352BD51-9815-479E-927E-7593DE4D698F",{"meta":{"report_id":"E352BD51-9815-479E-927E-7593DE4D698F","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240429","broker":"方正证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

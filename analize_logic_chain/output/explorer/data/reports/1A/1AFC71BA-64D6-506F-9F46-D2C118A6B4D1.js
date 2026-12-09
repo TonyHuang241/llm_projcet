@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AFC71BA-64D6-506F-9F46-D2C118A6B4D1",{"meta":{"report_id":"1AFC71BA-64D6-506F-9F46-D2C118A6B4D1","company":"歌尔股份","stock_code":"002241.SZ","date":"20241025","broker":"德邦证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

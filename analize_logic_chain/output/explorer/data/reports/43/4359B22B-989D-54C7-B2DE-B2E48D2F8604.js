@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4359B22B-989D-54C7-B2DE-B2E48D2F8604",{"meta":{"report_id":"4359B22B-989D-54C7-B2DE-B2E48D2F8604","company":"浙商银行","stock_code":"601916.SH","date":"20240501","broker":"浙商证券","report_type":"公司","n_sentences":36,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

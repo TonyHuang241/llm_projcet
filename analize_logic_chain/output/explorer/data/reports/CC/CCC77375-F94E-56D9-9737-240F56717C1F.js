@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCC77375-F94E-56D9-9737-240F56717C1F",{"meta":{"report_id":"CCC77375-F94E-56D9-9737-240F56717C1F","company":"晶科能源","stock_code":"688223.SH","date":"20240510","broker":"德邦证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A0A036D2-BB37-11EE-823D-0242AC110003",{"meta":{"report_id":"A0A036D2-BB37-11EE-823D-0242AC110003","company":"华润三九","stock_code":"000999.SZ","date":"20240124","broker":"中泰证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B98F7413-B50E-5357-AE35-3461D79579FC",{"meta":{"report_id":"B98F7413-B50E-5357-AE35-3461D79579FC","company":"今世缘","stock_code":"603369.SH","date":"20241230","broker":"天风证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7CED204-96DD-554A-B3EF-667F7622E757",{"meta":{"report_id":"B7CED204-96DD-554A-B3EF-667F7622E757","company":"天孚通信","stock_code":"300394.SZ","date":"20240823","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

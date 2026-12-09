@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE775FCB-6EDE-5E03-9135-FE14901E4AE5",{"meta":{"report_id":"FE775FCB-6EDE-5E03-9135-FE14901E4AE5","company":"爱美客","stock_code":"300896.SZ","date":"20240822","broker":"国联证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

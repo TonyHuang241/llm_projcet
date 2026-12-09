@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4AF744D-D6C9-520F-94B0-778CE4714A6B",{"meta":{"report_id":"D4AF744D-D6C9-520F-94B0-778CE4714A6B","company":"晶澳科技","stock_code":"002459.SZ","date":"20241110","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

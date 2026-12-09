@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E034B90C-7233-5206-98FD-1594AAFE8288",{"meta":{"report_id":"E034B90C-7233-5206-98FD-1594AAFE8288","company":"爱美客","stock_code":"300896.SZ","date":"20240109","broker":"国盛证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

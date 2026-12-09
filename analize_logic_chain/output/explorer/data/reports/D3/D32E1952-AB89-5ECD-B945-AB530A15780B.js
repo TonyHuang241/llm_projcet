@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D32E1952-AB89-5ECD-B945-AB530A15780B",{"meta":{"report_id":"D32E1952-AB89-5ECD-B945-AB530A15780B","company":"爱美客","stock_code":"300896.SZ","date":"20240905","broker":"中泰证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

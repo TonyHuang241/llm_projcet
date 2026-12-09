@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4F206AF-BDE3-5A54-ADD6-0EB5347FD1F9",{"meta":{"report_id":"A4F206AF-BDE3-5A54-ADD6-0EB5347FD1F9","company":"华鲁恒升","stock_code":"600426.SH","date":"20240330","broker":"华泰证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

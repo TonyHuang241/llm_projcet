@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D3D6F99-E350-5118-9E11-DD775898008C",{"meta":{"report_id":"8D3D6F99-E350-5118-9E11-DD775898008C","company":"华电国际","stock_code":"600027.SH","date":"20240802","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E43C8097-12E0-5B2C-B9D9-4CE778280D73",{"meta":{"report_id":"E43C8097-12E0-5B2C-B9D9-4CE778280D73","company":"沪电股份","stock_code":"002463.SZ","date":"20240713","broker":"财通证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

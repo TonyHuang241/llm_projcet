@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("692FC8F2-D176-5E76-95E0-426054F608D8",{"meta":{"report_id":"692FC8F2-D176-5E76-95E0-426054F608D8","company":"四川路桥","stock_code":"600039.SH","date":"20240719","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

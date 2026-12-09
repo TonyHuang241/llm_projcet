@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("21E52A57-6DDE-5CCF-A348-BA3B109C9726",{"meta":{"report_id":"21E52A57-6DDE-5CCF-A348-BA3B109C9726","company":"农业银行","stock_code":"601288.SH","date":"20240401","broker":"万联证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

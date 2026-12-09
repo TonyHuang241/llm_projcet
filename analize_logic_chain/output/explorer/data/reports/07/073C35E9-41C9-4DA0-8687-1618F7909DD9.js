@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("073C35E9-41C9-4DA0-8687-1618F7909DD9",{"meta":{"report_id":"073C35E9-41C9-4DA0-8687-1618F7909DD9","company":"中联重科","stock_code":"000157.SZ","date":"20240302","broker":"长江证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

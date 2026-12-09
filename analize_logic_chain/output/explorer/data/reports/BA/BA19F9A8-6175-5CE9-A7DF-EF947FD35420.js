@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BA19F9A8-6175-5CE9-A7DF-EF947FD35420",{"meta":{"report_id":"BA19F9A8-6175-5CE9-A7DF-EF947FD35420","company":"兴业证券","stock_code":"601377.SH","date":"20240903","broker":"海通证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2568A825-5723-5802-83DB-C891D3619727",{"meta":{"report_id":"2568A825-5723-5802-83DB-C891D3619727","company":"卓胜微","stock_code":"300782.SZ","date":"20240909","broker":"中邮证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

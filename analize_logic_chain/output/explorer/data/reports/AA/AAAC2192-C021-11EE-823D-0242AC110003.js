@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AAAC2192-C021-11EE-823D-0242AC110003",{"meta":{"report_id":"AAAC2192-C021-11EE-823D-0242AC110003","company":"五粮液","stock_code":"000858.SZ","date":"20240131","broker":"招商证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88C6F8B4-AA90-11EE-A8F2-0242AC110003",{"meta":{"report_id":"88C6F8B4-AA90-11EE-A8F2-0242AC110003","company":"三花智控","stock_code":"002050.SZ","date":"20240104","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

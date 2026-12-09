@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("240E185F-90D5-504D-87E0-11DFAFD77655",{"meta":{"report_id":"240E185F-90D5-504D-87E0-11DFAFD77655","company":"迈为股份","stock_code":"300751.SZ","date":"20241114","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

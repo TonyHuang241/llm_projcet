@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB0C349D-4561-56AD-8B63-4AF6C2538C02",{"meta":{"report_id":"CB0C349D-4561-56AD-8B63-4AF6C2538C02","company":"东方财富","stock_code":"300059.SZ","date":"20241026","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

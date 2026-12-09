@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CFBAB220-8BCB-5198-9D25-F0E4DDAABCB8",{"meta":{"report_id":"CFBAB220-8BCB-5198-9D25-F0E4DDAABCB8","company":"宁波银行","stock_code":"002142.SZ","date":"20240930","broker":"华泰证券","report_type":"未知","n_sentences":40,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

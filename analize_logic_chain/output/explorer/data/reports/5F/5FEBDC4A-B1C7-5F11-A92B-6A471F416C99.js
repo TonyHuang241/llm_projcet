@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5FEBDC4A-B1C7-5F11-A92B-6A471F416C99",{"meta":{"report_id":"5FEBDC4A-B1C7-5F11-A92B-6A471F416C99","company":"晶科能源","stock_code":"688223.SH","date":"20240225","broker":"兴业证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

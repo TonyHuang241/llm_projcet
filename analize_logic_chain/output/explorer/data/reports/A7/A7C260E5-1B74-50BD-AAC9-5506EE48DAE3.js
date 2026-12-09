@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7C260E5-1B74-50BD-AAC9-5506EE48DAE3",{"meta":{"report_id":"A7C260E5-1B74-50BD-AAC9-5506EE48DAE3","company":"华润三九","stock_code":"000999.SZ","date":"20241028","broker":"万联证券","report_type":"未知","n_sentences":11,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

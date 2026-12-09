@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B2CBDEF6-661F-5A16-8375-CFE6073003EA",{"meta":{"report_id":"B2CBDEF6-661F-5A16-8375-CFE6073003EA","company":"贵州茅台","stock_code":"600519.SH","date":"20240503","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

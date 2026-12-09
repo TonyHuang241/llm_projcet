@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9745C09B-7968-4A82-BC8D-97E5E4303AC3",{"meta":{"report_id":"9745C09B-7968-4A82-BC8D-97E5E4303AC3","company":"招商银行","stock_code":"600036.SH","date":"20241030","broker":"招商证券","report_type":"公司","n_sentences":21,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

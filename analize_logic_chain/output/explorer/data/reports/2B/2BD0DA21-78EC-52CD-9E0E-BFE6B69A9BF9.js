@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2BD0DA21-78EC-52CD-9E0E-BFE6B69A9BF9",{"meta":{"report_id":"2BD0DA21-78EC-52CD-9E0E-BFE6B69A9BF9","company":"招商证券","stock_code":"600999.SH","date":"20241102","broker":"华创证券","report_type":"公司","n_sentences":38,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

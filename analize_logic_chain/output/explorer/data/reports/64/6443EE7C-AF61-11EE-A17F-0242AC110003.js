@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6443EE7C-AF61-11EE-A17F-0242AC110003",{"meta":{"report_id":"6443EE7C-AF61-11EE-A17F-0242AC110003","company":"小商品城","stock_code":"600415.SH","date":"20240110","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

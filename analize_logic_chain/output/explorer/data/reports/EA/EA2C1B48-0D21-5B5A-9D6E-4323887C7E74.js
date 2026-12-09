@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EA2C1B48-0D21-5B5A-9D6E-4323887C7E74",{"meta":{"report_id":"EA2C1B48-0D21-5B5A-9D6E-4323887C7E74","company":"中国神华","stock_code":"601088.SH","date":"20241030","broker":"华龙证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

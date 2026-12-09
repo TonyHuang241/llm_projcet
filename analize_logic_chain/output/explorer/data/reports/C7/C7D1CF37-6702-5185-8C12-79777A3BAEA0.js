@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C7D1CF37-6702-5185-8C12-79777A3BAEA0",{"meta":{"report_id":"C7D1CF37-6702-5185-8C12-79777A3BAEA0","company":"洋河股份","stock_code":"002304.SZ","date":"20241031","broker":"财通证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

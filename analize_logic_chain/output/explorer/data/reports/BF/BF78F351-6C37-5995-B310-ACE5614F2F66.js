@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF78F351-6C37-5995-B310-ACE5614F2F66",{"meta":{"report_id":"BF78F351-6C37-5995-B310-ACE5614F2F66","company":"中国电信","stock_code":"601728.SH","date":"20240821","broker":"光大证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

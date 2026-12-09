@@ -1,0 +1,16 @@
+# 本项目的 Python 依赖（Python 3.13，装在仓库根目录的 .venv）。安装：
+#   py -3.13 -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# torch 用 CUDA 12.6 的版本（这一版还支持本机 GTX 1070 Ti 这类 Pascal 显卡，sm_61），从 PyTorch 的源下载：
+--extra-index-url https://download.pytorch.org/whl/cu126
+markdown-it-py==4.3.0
+matplotlib==3.11.2
+mpmath==1.3.0
+networkx==3.7
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.9.1
+torch==2.14.1+cu126
+tqdm==4.70.1
+transformers==5.27.0

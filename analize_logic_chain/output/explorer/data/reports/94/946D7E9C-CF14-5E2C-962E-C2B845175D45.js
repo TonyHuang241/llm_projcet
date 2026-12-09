@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("946D7E9C-CF14-5E2C-962E-C2B845175D45",{"meta":{"report_id":"946D7E9C-CF14-5E2C-962E-C2B845175D45","company":"德赛西威","stock_code":"002920.SZ","date":"20240426","broker":"东方证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0909D2D5-15D5-4D0E-BB10-37C884AFF3DE",{"meta":{"report_id":"0909D2D5-15D5-4D0E-BB10-37C884AFF3DE","company":"锦浪科技","stock_code":"300763.SZ","date":"20240701","broker":"国都证券","report_type":"公司","n_sentences":6,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

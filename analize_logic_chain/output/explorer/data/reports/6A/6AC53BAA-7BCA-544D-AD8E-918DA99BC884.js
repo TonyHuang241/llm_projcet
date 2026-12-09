@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6AC53BAA-7BCA-544D-AD8E-918DA99BC884",{"meta":{"report_id":"6AC53BAA-7BCA-544D-AD8E-918DA99BC884","company":"新奥股份","stock_code":"600803.SH","date":"20241025","broker":"招商证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

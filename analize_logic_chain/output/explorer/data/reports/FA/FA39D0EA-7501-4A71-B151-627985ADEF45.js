@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA39D0EA-7501-4A71-B151-627985ADEF45",{"meta":{"report_id":"FA39D0EA-7501-4A71-B151-627985ADEF45","company":"天齐锂业","stock_code":"002466.SZ","date":"20240302","broker":"东吴证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

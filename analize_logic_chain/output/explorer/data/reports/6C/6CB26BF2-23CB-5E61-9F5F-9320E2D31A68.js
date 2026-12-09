@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6CB26BF2-23CB-5E61-9F5F-9320E2D31A68",{"meta":{"report_id":"6CB26BF2-23CB-5E61-9F5F-9320E2D31A68","company":"以岭药业","stock_code":"002603.SZ","date":"20240828","broker":"国投证券","report_type":"公司","n_sentences":18,"n_queries":11,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

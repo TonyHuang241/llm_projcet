@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08248DD2-388C-51A6-ADF8-9E8C7F0168E1",{"meta":{"report_id":"08248DD2-388C-51A6-ADF8-9E8C7F0168E1","company":"东方财富","stock_code":"300059.SZ","date":"20240315","broker":"长江证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

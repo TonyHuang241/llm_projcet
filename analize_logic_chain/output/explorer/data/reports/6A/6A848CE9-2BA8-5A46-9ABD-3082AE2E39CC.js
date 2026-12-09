@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A848CE9-2BA8-5A46-9ABD-3082AE2E39CC",{"meta":{"report_id":"6A848CE9-2BA8-5A46-9ABD-3082AE2E39CC","company":"兴业证券","stock_code":"601377.SH","date":"20241103","broker":"申万宏源","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

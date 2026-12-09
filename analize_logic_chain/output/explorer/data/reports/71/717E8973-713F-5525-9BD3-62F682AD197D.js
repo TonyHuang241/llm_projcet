@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("717E8973-713F-5525-9BD3-62F682AD197D",{"meta":{"report_id":"717E8973-713F-5525-9BD3-62F682AD197D","company":"紫光股份","stock_code":"000938.SZ","date":"20241104","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

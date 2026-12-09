@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4913C62-34E8-580B-AF8B-688F094518BC",{"meta":{"report_id":"A4913C62-34E8-580B-AF8B-688F094518BC","company":"三花智控","stock_code":"002050.SZ","date":"20240503","broker":"天风证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

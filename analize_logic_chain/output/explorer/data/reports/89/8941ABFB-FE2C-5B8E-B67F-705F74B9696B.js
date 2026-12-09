@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8941ABFB-FE2C-5B8E-B67F-705F74B9696B",{"meta":{"report_id":"8941ABFB-FE2C-5B8E-B67F-705F74B9696B","company":"海尔智家","stock_code":"600690.SH","date":"20240328","broker":"信达证券","report_type":"公司","n_sentences":27,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

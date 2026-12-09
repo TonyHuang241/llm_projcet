@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67A248A6-0BA5-4AE1-9D5E-4C54228FC229",{"meta":{"report_id":"67A248A6-0BA5-4AE1-9D5E-4C54228FC229","company":"金风科技","stock_code":"002202.SZ","date":"20240206","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

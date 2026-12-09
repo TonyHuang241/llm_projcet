@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("816D515F-2894-5384-A300-9A7AAF6CC61D",{"meta":{"report_id":"816D515F-2894-5384-A300-9A7AAF6CC61D","company":"华电国际","stock_code":"600027.SH","date":"20240328","broker":"民生证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

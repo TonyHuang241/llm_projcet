@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("59D01319-898A-5FE3-AE79-41DE8A710589",{"meta":{"report_id":"59D01319-898A-5FE3-AE79-41DE8A710589","company":"中金黄金","stock_code":"600489.SH","date":"20240902","broker":"华鑫证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

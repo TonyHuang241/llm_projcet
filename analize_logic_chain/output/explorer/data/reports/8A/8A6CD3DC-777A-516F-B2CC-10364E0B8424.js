@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A6CD3DC-777A-516F-B2CC-10364E0B8424",{"meta":{"report_id":"8A6CD3DC-777A-516F-B2CC-10364E0B8424","company":"北京君正","stock_code":"300223.SZ","date":"20241027","broker":"华安证券","report_type":"未知","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

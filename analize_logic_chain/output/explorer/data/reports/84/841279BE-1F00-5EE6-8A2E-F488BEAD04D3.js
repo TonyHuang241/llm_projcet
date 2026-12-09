@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("841279BE-1F00-5EE6-8A2E-F488BEAD04D3",{"meta":{"report_id":"841279BE-1F00-5EE6-8A2E-F488BEAD04D3","company":"晨光股份","stock_code":"603899.SH","date":"20241031","broker":"方正证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

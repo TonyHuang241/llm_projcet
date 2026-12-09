@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4A3A6FFE-D06E-5C09-84C9-FD93A41961E3",{"meta":{"report_id":"4A3A6FFE-D06E-5C09-84C9-FD93A41961E3","company":"广发证券","stock_code":"000776.SZ","date":"20240830","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

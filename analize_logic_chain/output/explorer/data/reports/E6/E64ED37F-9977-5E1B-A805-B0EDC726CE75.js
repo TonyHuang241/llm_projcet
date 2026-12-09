@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E64ED37F-9977-5E1B-A805-B0EDC726CE75",{"meta":{"report_id":"E64ED37F-9977-5E1B-A805-B0EDC726CE75","company":"华利集团","stock_code":"300979.SZ","date":"20240822","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

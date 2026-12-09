@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0EED75DD-017F-5E8E-9C5B-393A290B1BF9",{"meta":{"report_id":"0EED75DD-017F-5E8E-9C5B-393A290B1BF9","company":"福斯特","stock_code":"603806.SH","date":"20240508","broker":"德邦证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

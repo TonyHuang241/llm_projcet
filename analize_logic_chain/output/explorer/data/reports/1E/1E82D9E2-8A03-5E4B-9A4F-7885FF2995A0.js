@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1E82D9E2-8A03-5E4B-9A4F-7885FF2995A0",{"meta":{"report_id":"1E82D9E2-8A03-5E4B-9A4F-7885FF2995A0","company":"中科创达","stock_code":"300496.SZ","date":"20241213","broker":"民生证券","report_type":"未知","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("33E38005-070B-56EB-822B-D8659371133F",{"meta":{"report_id":"33E38005-070B-56EB-822B-D8659371133F","company":"中信证券","stock_code":"600030.SH","date":"20240920","broker":"中原证券","report_type":"公司","n_sentences":57,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

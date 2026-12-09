@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F718E540-2422-4991-8D97-CCC00032AF3B",{"meta":{"report_id":"F718E540-2422-4991-8D97-CCC00032AF3B","company":"恒瑞医药","stock_code":"600276.SH","date":"20240207","broker":"国海证券","report_type":"公司","n_sentences":248,"n_queries":11,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

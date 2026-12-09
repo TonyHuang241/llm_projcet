@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC2FF6BC-BF39-5D01-9674-5E0F0946720E",{"meta":{"report_id":"BC2FF6BC-BF39-5D01-9674-5E0F0946720E","company":"东方雨虹","stock_code":"002271.SZ","date":"20240425","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

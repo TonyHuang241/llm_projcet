@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BAC77EBA-BF3F-11EE-823D-0242AC110003",{"meta":{"report_id":"BAC77EBA-BF3F-11EE-823D-0242AC110003","company":"分众传媒","stock_code":"002027.SZ","date":"20240130","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

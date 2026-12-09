@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BA2CCE6B-425A-5BDA-B2C9-B55A6A4CFD3E",{"meta":{"report_id":"BA2CCE6B-425A-5BDA-B2C9-B55A6A4CFD3E","company":"小商品城","stock_code":"600415.SH","date":"20240417","broker":"东吴证券","report_type":"公司","n_sentences":19,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

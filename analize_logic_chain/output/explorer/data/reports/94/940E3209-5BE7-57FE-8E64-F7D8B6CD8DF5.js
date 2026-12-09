@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("940E3209-5BE7-57FE-8E64-F7D8B6CD8DF5",{"meta":{"report_id":"940E3209-5BE7-57FE-8E64-F7D8B6CD8DF5","company":"中国神华","stock_code":"601088.SH","date":"20241028","broker":"长城证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

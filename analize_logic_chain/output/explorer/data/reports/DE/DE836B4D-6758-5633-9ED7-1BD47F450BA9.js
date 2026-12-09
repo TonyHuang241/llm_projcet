@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE836B4D-6758-5633-9ED7-1BD47F450BA9",{"meta":{"report_id":"DE836B4D-6758-5633-9ED7-1BD47F450BA9","company":"新产业","stock_code":"300832.SZ","date":"20241031","broker":"华福证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

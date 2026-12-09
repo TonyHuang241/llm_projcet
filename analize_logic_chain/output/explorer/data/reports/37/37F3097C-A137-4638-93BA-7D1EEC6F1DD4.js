@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("37F3097C-A137-4638-93BA-7D1EEC6F1DD4",{"meta":{"report_id":"37F3097C-A137-4638-93BA-7D1EEC6F1DD4","company":"中微公司","stock_code":"688012.SH","date":"20240229","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

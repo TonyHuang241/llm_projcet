@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89DDB95A-BF48-11EE-823D-0242AC110003",{"meta":{"report_id":"89DDB95A-BF48-11EE-823D-0242AC110003","company":"科大讯飞","stock_code":"002230.SZ","date":"20240130","broker":"平安证券","report_type":"公司","n_sentences":32,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

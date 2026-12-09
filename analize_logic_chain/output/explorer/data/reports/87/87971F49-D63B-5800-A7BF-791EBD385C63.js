@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87971F49-D63B-5800-A7BF-791EBD385C63",{"meta":{"report_id":"87971F49-D63B-5800-A7BF-791EBD385C63","company":"今世缘","stock_code":"603369.SH","date":"20240924","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0D6D5FAD-164A-44B4-B8A5-BA14C41719AE",{"meta":{"report_id":"0D6D5FAD-164A-44B4-B8A5-BA14C41719AE","company":"中国电建","stock_code":"601669.SH","date":"20240429","broker":"国泰君安","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

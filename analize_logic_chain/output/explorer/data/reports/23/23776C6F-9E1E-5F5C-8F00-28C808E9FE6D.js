@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23776C6F-9E1E-5F5C-8F00-28C808E9FE6D",{"meta":{"report_id":"23776C6F-9E1E-5F5C-8F00-28C808E9FE6D","company":"华利集团","stock_code":"300979.SZ","date":"20240417","broker":"中银证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

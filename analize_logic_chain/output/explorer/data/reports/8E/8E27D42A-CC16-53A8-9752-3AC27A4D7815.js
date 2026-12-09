@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8E27D42A-CC16-53A8-9752-3AC27A4D7815",{"meta":{"report_id":"8E27D42A-CC16-53A8-9752-3AC27A4D7815","company":"中国建筑","stock_code":"601668.SH","date":"20240905","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

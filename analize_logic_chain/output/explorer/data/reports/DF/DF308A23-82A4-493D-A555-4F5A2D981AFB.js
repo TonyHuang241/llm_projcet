@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DF308A23-82A4-493D-A555-4F5A2D981AFB",{"meta":{"report_id":"DF308A23-82A4-493D-A555-4F5A2D981AFB","company":"芒果超媒","stock_code":"300413.SZ","date":"20241029","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

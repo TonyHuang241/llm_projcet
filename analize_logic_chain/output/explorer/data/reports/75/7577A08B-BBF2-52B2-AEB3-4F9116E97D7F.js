@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7577A08B-BBF2-52B2-AEB3-4F9116E97D7F",{"meta":{"report_id":"7577A08B-BBF2-52B2-AEB3-4F9116E97D7F","company":"春秋航空","stock_code":"601021.SH","date":"20240316","broker":"中邮证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

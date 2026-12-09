@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("16800D1E-E70A-5FD7-A79A-2BED6DB9CF12",{"meta":{"report_id":"16800D1E-E70A-5FD7-A79A-2BED6DB9CF12","company":"杭州银行","stock_code":"600926.SH","date":"20240420","broker":"广发证券","report_type":"公司","n_sentences":24,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

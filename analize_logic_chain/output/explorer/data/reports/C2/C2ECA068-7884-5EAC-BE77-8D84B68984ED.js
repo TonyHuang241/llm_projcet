@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C2ECA068-7884-5EAC-BE77-8D84B68984ED",{"meta":{"report_id":"C2ECA068-7884-5EAC-BE77-8D84B68984ED","company":"龙佰集团","stock_code":"002601.SZ","date":"20240907","broker":"华金证券","report_type":"公司","n_sentences":31,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

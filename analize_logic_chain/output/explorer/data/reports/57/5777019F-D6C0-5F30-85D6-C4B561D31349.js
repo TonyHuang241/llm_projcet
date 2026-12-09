@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5777019F-D6C0-5F30-85D6-C4B561D31349",{"meta":{"report_id":"5777019F-D6C0-5F30-85D6-C4B561D31349","company":"中金公司","stock_code":"601995.SH","date":"20241101","broker":"国联证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

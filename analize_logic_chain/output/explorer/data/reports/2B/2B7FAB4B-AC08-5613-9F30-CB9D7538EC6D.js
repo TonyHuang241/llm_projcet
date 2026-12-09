@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B7FAB4B-AC08-5613-9F30-CB9D7538EC6D",{"meta":{"report_id":"2B7FAB4B-AC08-5613-9F30-CB9D7538EC6D","company":"华友钴业","stock_code":"603799.SH","date":"20240710","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

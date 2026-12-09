@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F5C530E-C2A8-5A7F-8F8C-23C618018057",{"meta":{"report_id":"8F5C530E-C2A8-5A7F-8F8C-23C618018057","company":"中际旭创","stock_code":"300308.SZ","date":"20240429","broker":"天风证券","report_type":"公司","n_sentences":16,"n_queries":12,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

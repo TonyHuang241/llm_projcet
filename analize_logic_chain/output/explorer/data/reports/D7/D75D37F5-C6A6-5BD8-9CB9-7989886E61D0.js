@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D75D37F5-C6A6-5BD8-9CB9-7989886E61D0",{"meta":{"report_id":"D75D37F5-C6A6-5BD8-9CB9-7989886E61D0","company":"中海油服","stock_code":"601808.SH","date":"20240328","broker":"东吴证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

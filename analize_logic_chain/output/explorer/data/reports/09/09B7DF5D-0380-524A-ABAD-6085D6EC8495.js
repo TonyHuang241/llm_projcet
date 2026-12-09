@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("09B7DF5D-0380-524A-ABAD-6085D6EC8495",{"meta":{"report_id":"09B7DF5D-0380-524A-ABAD-6085D6EC8495","company":"中国能建","stock_code":"601868.SH","date":"20240430","broker":"天风证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

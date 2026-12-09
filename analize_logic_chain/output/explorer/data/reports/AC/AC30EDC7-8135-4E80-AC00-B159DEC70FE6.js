@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AC30EDC7-8135-4E80-AC00-B159DEC70FE6",{"meta":{"report_id":"AC30EDC7-8135-4E80-AC00-B159DEC70FE6","company":"中国平安","stock_code":"601318.SH","date":"20240307","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

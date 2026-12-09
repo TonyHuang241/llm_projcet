@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99828525-2191-5F96-A2C4-A58FAFC61A8B",{"meta":{"report_id":"99828525-2191-5F96-A2C4-A58FAFC61A8B","company":"招商蛇口","stock_code":"001979.SZ","date":"20240902","broker":"浙商证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("44A1D747-B1F5-5C58-BED6-57791415A5E5",{"meta":{"report_id":"44A1D747-B1F5-5C58-BED6-57791415A5E5","company":"润泽科技","stock_code":"300442.SZ","date":"20240424","broker":"财信证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

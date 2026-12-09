@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F6005D9-6C5D-5658-B470-A72B1E66CB43",{"meta":{"report_id":"2F6005D9-6C5D-5658-B470-A72B1E66CB43","company":"万科A","stock_code":"000002.SZ","date":"20240526","broker":"广发证券","report_type":"未知","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

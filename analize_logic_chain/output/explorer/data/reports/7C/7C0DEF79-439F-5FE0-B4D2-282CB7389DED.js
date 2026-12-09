@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7C0DEF79-439F-5FE0-B4D2-282CB7389DED",{"meta":{"report_id":"7C0DEF79-439F-5FE0-B4D2-282CB7389DED","company":"天孚通信","stock_code":"300394.SZ","date":"20240508","broker":"兴业证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

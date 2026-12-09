@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A0748978-7EA7-4623-80E4-128A133ECA89",{"meta":{"report_id":"A0748978-7EA7-4623-80E4-128A133ECA89","company":"海螺水泥","stock_code":"600585.SH","date":"20240428","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

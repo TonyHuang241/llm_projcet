@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C742CE07-ECBE-5B10-9EC1-C122EC2B6D21",{"meta":{"report_id":"C742CE07-ECBE-5B10-9EC1-C122EC2B6D21","company":"中国中免","stock_code":"601888.SH","date":"20241031","broker":"东北证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

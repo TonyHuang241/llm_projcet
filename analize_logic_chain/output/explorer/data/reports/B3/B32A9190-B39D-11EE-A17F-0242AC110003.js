@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B32A9190-B39D-11EE-A17F-0242AC110003",{"meta":{"report_id":"B32A9190-B39D-11EE-A17F-0242AC110003","company":"广汽集团","stock_code":"601238.SH","date":"20240115","broker":"财通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

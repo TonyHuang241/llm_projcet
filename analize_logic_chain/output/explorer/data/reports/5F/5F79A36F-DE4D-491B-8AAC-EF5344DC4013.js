@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F79A36F-DE4D-491B-8AAC-EF5344DC4013",{"meta":{"report_id":"5F79A36F-DE4D-491B-8AAC-EF5344DC4013","company":"荣盛石化","stock_code":"002493.SZ","date":"20240828","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF1568A3-4A91-4314-8543-A79603F85A49",{"meta":{"report_id":"FF1568A3-4A91-4314-8543-A79603F85A49","company":"思源电气","stock_code":"002028.SZ","date":"20241028","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

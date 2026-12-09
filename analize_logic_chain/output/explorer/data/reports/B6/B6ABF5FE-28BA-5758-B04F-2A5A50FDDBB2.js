@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B6ABF5FE-28BA-5758-B04F-2A5A50FDDBB2",{"meta":{"report_id":"B6ABF5FE-28BA-5758-B04F-2A5A50FDDBB2","company":"中煤能源","stock_code":"601898.SH","date":"20241024","broker":"海通证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08CE279C-5FC3-5F2A-893D-3AA5388D09A9",{"meta":{"report_id":"08CE279C-5FC3-5F2A-893D-3AA5388D09A9","company":"金山办公","stock_code":"688111.SH","date":"20240320","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

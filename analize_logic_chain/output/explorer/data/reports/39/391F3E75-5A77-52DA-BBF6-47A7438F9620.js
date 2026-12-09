@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("391F3E75-5A77-52DA-BBF6-47A7438F9620",{"meta":{"report_id":"391F3E75-5A77-52DA-BBF6-47A7438F9620","company":"新产业","stock_code":"300832.SZ","date":"20241029","broker":"光大证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

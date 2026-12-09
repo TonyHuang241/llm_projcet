@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCB78874-B3A3-11EE-A17F-0242AC110003",{"meta":{"report_id":"CCB78874-B3A3-11EE-A17F-0242AC110003","company":"金山办公","stock_code":"688111.SH","date":"20240115","broker":"德邦证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

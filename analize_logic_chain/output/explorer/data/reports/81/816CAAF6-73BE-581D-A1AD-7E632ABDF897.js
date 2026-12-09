@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("816CAAF6-73BE-581D-A1AD-7E632ABDF897",{"meta":{"report_id":"816CAAF6-73BE-581D-A1AD-7E632ABDF897","company":"国电南瑞","stock_code":"600406.SH","date":"20241031","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

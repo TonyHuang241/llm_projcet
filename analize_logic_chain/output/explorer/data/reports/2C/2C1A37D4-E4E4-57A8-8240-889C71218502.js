@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C1A37D4-E4E4-57A8-8240-889C71218502",{"meta":{"report_id":"2C1A37D4-E4E4-57A8-8240-889C71218502","company":"藏格矿业","stock_code":"000408.SZ","date":"20240811","broker":"国投证券","report_type":"公司","n_sentences":32,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

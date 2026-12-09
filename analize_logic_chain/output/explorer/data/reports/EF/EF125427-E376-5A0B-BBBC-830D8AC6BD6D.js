@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF125427-E376-5A0B-BBBC-830D8AC6BD6D",{"meta":{"report_id":"EF125427-E376-5A0B-BBBC-830D8AC6BD6D","company":"公牛集团","stock_code":"603195.SH","date":"20240426","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

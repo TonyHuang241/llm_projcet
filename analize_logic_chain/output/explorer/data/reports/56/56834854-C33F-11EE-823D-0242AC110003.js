@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56834854-C33F-11EE-823D-0242AC110003",{"meta":{"report_id":"56834854-C33F-11EE-823D-0242AC110003","company":"海康威视","stock_code":"002415.SZ","date":"20240204","broker":"国信证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

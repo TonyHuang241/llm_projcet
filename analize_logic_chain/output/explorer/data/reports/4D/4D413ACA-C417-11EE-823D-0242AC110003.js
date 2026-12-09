@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D413ACA-C417-11EE-823D-0242AC110003",{"meta":{"report_id":"4D413ACA-C417-11EE-823D-0242AC110003","company":"京东方A","stock_code":"000725.SZ","date":"20240205","broker":"东方证券","report_type":"未知","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

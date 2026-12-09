@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("12CE4870-74F9-57EF-9F73-096F2C8BFAF9",{"meta":{"report_id":"12CE4870-74F9-57EF-9F73-096F2C8BFAF9","company":"方正证券","stock_code":"601901.SH","date":"20240320","broker":"海通证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0476D2ED-B705-5E8D-9D79-76257F20E1FE",{"meta":{"report_id":"0476D2ED-B705-5E8D-9D79-76257F20E1FE","company":"恒立液压","stock_code":"601100.SH","date":"20241106","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

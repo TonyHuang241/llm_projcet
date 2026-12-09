@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("280DB991-E7B9-5AD7-9693-54B59D308242",{"meta":{"report_id":"280DB991-E7B9-5AD7-9693-54B59D308242","company":"中远海能","stock_code":"600026.SH","date":"20241014","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

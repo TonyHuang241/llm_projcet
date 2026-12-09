@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23982872-2E91-5CC7-B9E5-B2E6AC36A094",{"meta":{"report_id":"23982872-2E91-5CC7-B9E5-B2E6AC36A094","company":"四川路桥","stock_code":"600039.SH","date":"20240424","broker":"中国银河","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

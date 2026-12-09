@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("66669504-14CC-598E-BD3D-F04F5ADD97FB",{"meta":{"report_id":"66669504-14CC-598E-BD3D-F04F5ADD97FB","company":"爱美客","stock_code":"300896.SZ","date":"20240822","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

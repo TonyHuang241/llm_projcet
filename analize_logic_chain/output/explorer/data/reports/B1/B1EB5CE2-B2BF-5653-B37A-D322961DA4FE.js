@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B1EB5CE2-B2BF-5653-B37A-D322961DA4FE",{"meta":{"report_id":"B1EB5CE2-B2BF-5653-B37A-D322961DA4FE","company":"福耀玻璃","stock_code":"600660.SH","date":"20240317","broker":"兴业证券","report_type":"公司","n_sentences":27,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("007A6FC0-7862-58B6-BEDD-1C56E9DED6E9",{"meta":{"report_id":"007A6FC0-7862-58B6-BEDD-1C56E9DED6E9","company":"赛力斯","stock_code":"601127.SH","date":"20240409","broker":"长城证券","report_type":"公司","n_sentences":43,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5A9194C8-86AB-5FBA-947B-804CEBAA62C7",{"meta":{"report_id":"5A9194C8-86AB-5FBA-947B-804CEBAA62C7","company":"国泰君安","stock_code":"601211.SH","date":"20240507","broker":"海通证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

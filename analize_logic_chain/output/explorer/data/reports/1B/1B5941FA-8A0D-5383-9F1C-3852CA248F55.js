@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1B5941FA-8A0D-5383-9F1C-3852CA248F55",{"meta":{"report_id":"1B5941FA-8A0D-5383-9F1C-3852CA248F55","company":"中国海油","stock_code":"600938.SH","date":"20241102","broker":"国海证券","report_type":"公司","n_sentences":27,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

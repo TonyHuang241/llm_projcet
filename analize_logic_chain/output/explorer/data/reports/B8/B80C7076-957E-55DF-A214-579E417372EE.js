@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B80C7076-957E-55DF-A214-579E417372EE",{"meta":{"report_id":"B80C7076-957E-55DF-A214-579E417372EE","company":"国电南瑞","stock_code":"600406.SH","date":"20240426","broker":"西南证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

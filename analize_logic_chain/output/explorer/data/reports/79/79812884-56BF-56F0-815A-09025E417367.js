@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("79812884-56BF-56F0-815A-09025E417367",{"meta":{"report_id":"79812884-56BF-56F0-815A-09025E417367","company":"凯莱英","stock_code":"002821.SZ","date":"20240405","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

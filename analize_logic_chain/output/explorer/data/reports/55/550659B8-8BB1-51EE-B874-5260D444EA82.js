@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("550659B8-8BB1-51EE-B874-5260D444EA82",{"meta":{"report_id":"550659B8-8BB1-51EE-B874-5260D444EA82","company":"长春高新","stock_code":"000661.SZ","date":"20240327","broker":"光大证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

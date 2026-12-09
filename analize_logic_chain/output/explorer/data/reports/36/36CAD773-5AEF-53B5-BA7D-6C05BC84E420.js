@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36CAD773-5AEF-53B5-BA7D-6C05BC84E420",{"meta":{"report_id":"36CAD773-5AEF-53B5-BA7D-6C05BC84E420","company":"科大讯飞","stock_code":"002230.SZ","date":"20240820","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

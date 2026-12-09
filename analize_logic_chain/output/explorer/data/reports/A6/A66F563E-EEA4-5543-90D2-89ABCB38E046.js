@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A66F563E-EEA4-5543-90D2-89ABCB38E046",{"meta":{"report_id":"A66F563E-EEA4-5543-90D2-89ABCB38E046","company":"科伦药业","stock_code":"002422.SZ","date":"20240831","broker":"东海证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

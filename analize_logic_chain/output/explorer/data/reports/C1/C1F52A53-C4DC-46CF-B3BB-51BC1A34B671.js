@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C1F52A53-C4DC-46CF-B3BB-51BC1A34B671",{"meta":{"report_id":"C1F52A53-C4DC-46CF-B3BB-51BC1A34B671","company":"立讯精密","stock_code":"002475.SZ","date":"20240506","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

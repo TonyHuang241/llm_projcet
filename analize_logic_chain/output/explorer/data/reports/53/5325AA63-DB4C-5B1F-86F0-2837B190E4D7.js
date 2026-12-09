@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5325AA63-DB4C-5B1F-86F0-2837B190E4D7",{"meta":{"report_id":"5325AA63-DB4C-5B1F-86F0-2837B190E4D7","company":"中国石油","stock_code":"601857.SH","date":"20240418","broker":"国信证券","report_type":"未知","n_sentences":139,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

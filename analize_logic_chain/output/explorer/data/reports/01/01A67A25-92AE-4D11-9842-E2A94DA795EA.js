@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("01A67A25-92AE-4D11-9842-E2A94DA795EA",{"meta":{"report_id":"01A67A25-92AE-4D11-9842-E2A94DA795EA","company":"福耀玻璃","stock_code":"600660.SH","date":"20240806","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

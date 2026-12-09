@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D84C90C-5776-4A19-9237-6DA93DFB1AC3",{"meta":{"report_id":"4D84C90C-5776-4A19-9237-6DA93DFB1AC3","company":"南山铝业","stock_code":"600219.SH","date":"20240305","broker":"首创证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

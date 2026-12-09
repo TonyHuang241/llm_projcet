@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A2BB8603-7EDB-497E-94B9-35558A0EDC79",{"meta":{"report_id":"A2BB8603-7EDB-497E-94B9-35558A0EDC79","company":"联影医疗","stock_code":"688271.SH","date":"20240430","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

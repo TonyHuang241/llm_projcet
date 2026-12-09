@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("869B8EDA-C145-49D3-8DF6-3A5018A8955F",{"meta":{"report_id":"869B8EDA-C145-49D3-8DF6-3A5018A8955F","company":"中国化学","stock_code":"601117.SH","date":"20240428","broker":"广发证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

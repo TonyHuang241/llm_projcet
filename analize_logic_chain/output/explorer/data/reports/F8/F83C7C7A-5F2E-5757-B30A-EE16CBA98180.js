@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F83C7C7A-5F2E-5757-B30A-EE16CBA98180",{"meta":{"report_id":"F83C7C7A-5F2E-5757-B30A-EE16CBA98180","company":"晶盛机电","stock_code":"300316.SZ","date":"20240823","broker":"浙商证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

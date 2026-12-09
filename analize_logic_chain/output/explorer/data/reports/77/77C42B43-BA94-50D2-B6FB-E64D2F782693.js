@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77C42B43-BA94-50D2-B6FB-E64D2F782693",{"meta":{"report_id":"77C42B43-BA94-50D2-B6FB-E64D2F782693","company":"蓝思科技","stock_code":"300433.SZ","date":"20240424","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

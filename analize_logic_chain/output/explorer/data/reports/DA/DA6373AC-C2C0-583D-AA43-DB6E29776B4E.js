@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA6373AC-C2C0-583D-AA43-DB6E29776B4E",{"meta":{"report_id":"DA6373AC-C2C0-583D-AA43-DB6E29776B4E","company":"通威股份","stock_code":"600438.SH","date":"20240912","broker":"长城证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

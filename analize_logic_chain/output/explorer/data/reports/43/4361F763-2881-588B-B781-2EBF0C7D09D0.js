@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4361F763-2881-588B-B781-2EBF0C7D09D0",{"meta":{"report_id":"4361F763-2881-588B-B781-2EBF0C7D09D0","company":"国轩高科","stock_code":"002074.SZ","date":"20240429","broker":"浙商证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

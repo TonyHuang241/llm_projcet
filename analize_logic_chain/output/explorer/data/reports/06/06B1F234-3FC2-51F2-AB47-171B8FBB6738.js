@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("06B1F234-3FC2-51F2-AB47-171B8FBB6738",{"meta":{"report_id":"06B1F234-3FC2-51F2-AB47-171B8FBB6738","company":"晶科能源","stock_code":"688223.SH","date":"20240518","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

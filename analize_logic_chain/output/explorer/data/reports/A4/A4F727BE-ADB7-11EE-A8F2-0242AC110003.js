@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4F727BE-ADB7-11EE-A8F2-0242AC110003",{"meta":{"report_id":"A4F727BE-ADB7-11EE-A8F2-0242AC110003","company":"同花顺","stock_code":"300033.SZ","date":"20240107","broker":"国海证券","report_type":"公司","n_sentences":63,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

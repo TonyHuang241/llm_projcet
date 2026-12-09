@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67FFE1B0-3A3C-5453-ADA6-CA74A5C293EB",{"meta":{"report_id":"67FFE1B0-3A3C-5453-ADA6-CA74A5C293EB","company":"星宇股份","stock_code":"601799.SH","date":"20241025","broker":"西南证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

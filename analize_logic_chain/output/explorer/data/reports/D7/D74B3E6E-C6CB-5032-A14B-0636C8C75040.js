@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D74B3E6E-C6CB-5032-A14B-0636C8C75040",{"meta":{"report_id":"D74B3E6E-C6CB-5032-A14B-0636C8C75040","company":"华润三九","stock_code":"000999.SZ","date":"20240424","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

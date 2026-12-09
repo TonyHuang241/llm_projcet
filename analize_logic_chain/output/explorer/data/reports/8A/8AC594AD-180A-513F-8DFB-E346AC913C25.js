@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8AC594AD-180A-513F-8DFB-E346AC913C25",{"meta":{"report_id":"8AC594AD-180A-513F-8DFB-E346AC913C25","company":"宁德时代","stock_code":"300750.SZ","date":"20240729","broker":"中泰证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

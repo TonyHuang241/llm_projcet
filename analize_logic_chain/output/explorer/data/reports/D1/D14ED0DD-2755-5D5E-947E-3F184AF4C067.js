@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D14ED0DD-2755-5D5E-947E-3F184AF4C067",{"meta":{"report_id":"D14ED0DD-2755-5D5E-947E-3F184AF4C067","company":"顺丰控股","stock_code":"002352.SZ","date":"20240905","broker":"华福证券","report_type":"未知","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

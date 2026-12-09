@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C673F5CF-23F3-4753-AC26-500742A86F78",{"meta":{"report_id":"C673F5CF-23F3-4753-AC26-500742A86F78","company":"中兴通讯","stock_code":"000063.SZ","date":"20240311","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

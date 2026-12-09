@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("48F7C5DE-DA19-518C-A161-6FB4DF62A556",{"meta":{"report_id":"48F7C5DE-DA19-518C-A161-6FB4DF62A556","company":"天孚通信","stock_code":"300394.SZ","date":"20240422","broker":"华创证券","report_type":"公司","n_sentences":18,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

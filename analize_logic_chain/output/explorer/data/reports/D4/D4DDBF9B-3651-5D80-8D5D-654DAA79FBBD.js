@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4DDBF9B-3651-5D80-8D5D-654DAA79FBBD",{"meta":{"report_id":"D4DDBF9B-3651-5D80-8D5D-654DAA79FBBD","company":"今世缘","stock_code":"603369.SH","date":"20240711","broker":"方正证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

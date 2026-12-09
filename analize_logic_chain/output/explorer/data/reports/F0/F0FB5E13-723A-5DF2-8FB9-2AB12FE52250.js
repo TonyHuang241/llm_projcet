@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0FB5E13-723A-5DF2-8FB9-2AB12FE52250",{"meta":{"report_id":"F0FB5E13-723A-5DF2-8FB9-2AB12FE52250","company":"卫星化学","stock_code":"002648.SZ","date":"20240327","broker":"国信证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

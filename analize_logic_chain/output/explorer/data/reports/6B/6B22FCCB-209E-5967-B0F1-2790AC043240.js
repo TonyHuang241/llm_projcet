@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B22FCCB-209E-5967-B0F1-2790AC043240",{"meta":{"report_id":"6B22FCCB-209E-5967-B0F1-2790AC043240","company":"恒生电子","stock_code":"600570.SH","date":"20240422","broker":"申万宏源","report_type":"公司","n_sentences":35,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

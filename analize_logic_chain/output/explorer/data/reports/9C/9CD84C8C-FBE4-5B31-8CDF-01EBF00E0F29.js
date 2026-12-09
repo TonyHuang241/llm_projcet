@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9CD84C8C-FBE4-5B31-8CDF-01EBF00E0F29",{"meta":{"report_id":"9CD84C8C-FBE4-5B31-8CDF-01EBF00E0F29","company":"迈为股份","stock_code":"300751.SZ","date":"20241027","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13E67ACE-626D-5670-883A-1670537888EF",{"meta":{"report_id":"13E67ACE-626D-5670-883A-1670537888EF","company":"潍柴动力","stock_code":"000338.SZ","date":"20240826","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

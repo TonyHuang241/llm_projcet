@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7D231B7D-ABDA-540C-B7B9-D267B5BE905D",{"meta":{"report_id":"7D231B7D-ABDA-540C-B7B9-D267B5BE905D","company":"通威股份","stock_code":"600438.SH","date":"20241110","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

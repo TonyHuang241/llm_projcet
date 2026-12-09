@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("94430CF6-69D5-42F7-AEFF-8C18BCA7C90A",{"meta":{"report_id":"94430CF6-69D5-42F7-AEFF-8C18BCA7C90A","company":"同花顺","stock_code":"300033.SZ","date":"20240227","broker":"信达证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

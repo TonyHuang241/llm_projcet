@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A88487F-E46C-5732-AF69-4FFB85179FB2",{"meta":{"report_id":"8A88487F-E46C-5732-AF69-4FFB85179FB2","company":"民生银行","stock_code":"600016.SH","date":"20240402","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

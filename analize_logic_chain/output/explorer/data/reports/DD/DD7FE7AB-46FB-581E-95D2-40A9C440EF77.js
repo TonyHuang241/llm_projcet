@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD7FE7AB-46FB-581E-95D2-40A9C440EF77",{"meta":{"report_id":"DD7FE7AB-46FB-581E-95D2-40A9C440EF77","company":"赛力斯","stock_code":"601127.SH","date":"20240710","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

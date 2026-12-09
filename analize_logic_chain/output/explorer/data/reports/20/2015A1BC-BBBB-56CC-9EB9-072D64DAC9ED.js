@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2015A1BC-BBBB-56CC-9EB9-072D64DAC9ED",{"meta":{"report_id":"2015A1BC-BBBB-56CC-9EB9-072D64DAC9ED","company":"三六零","stock_code":"601360.SH","date":"20240424","broker":"东北证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

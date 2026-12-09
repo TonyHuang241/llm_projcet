@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E6BBFB45-01E4-5340-83A0-0AA33981C77F",{"meta":{"report_id":"E6BBFB45-01E4-5340-83A0-0AA33981C77F","company":"宇通客车","stock_code":"600066.SH","date":"20241107","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

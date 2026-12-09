@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9DCBC3E0-3169-5A5B-93F4-95BACB7F646D",{"meta":{"report_id":"9DCBC3E0-3169-5A5B-93F4-95BACB7F646D","company":"沪电股份","stock_code":"002463.SZ","date":"20241009","broker":"财通证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

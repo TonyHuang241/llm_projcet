@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CC1776EC-30BA-5C23-A532-DEFADFE735FE",{"meta":{"report_id":"CC1776EC-30BA-5C23-A532-DEFADFE735FE","company":"五粮液","stock_code":"000858.SZ","date":"20240829","broker":"平安证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

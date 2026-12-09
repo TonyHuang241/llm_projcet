@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE3D26C3-0B83-529C-A1A8-F12A1576E7EE",{"meta":{"report_id":"DE3D26C3-0B83-529C-A1A8-F12A1576E7EE","company":"交通银行","stock_code":"601328.SH","date":"20240526","broker":"海通证券","report_type":"公司","n_sentences":31,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

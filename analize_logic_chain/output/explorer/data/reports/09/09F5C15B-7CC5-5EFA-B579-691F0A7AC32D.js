@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("09F5C15B-7CC5-5EFA-B579-691F0A7AC32D",{"meta":{"report_id":"09F5C15B-7CC5-5EFA-B579-691F0A7AC32D","company":"中国银行","stock_code":"601988.SH","date":"20240829","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

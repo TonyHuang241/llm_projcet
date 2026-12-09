@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("345D8078-CFEF-54A8-AC6B-146BDB931153",{"meta":{"report_id":"345D8078-CFEF-54A8-AC6B-146BDB931153","company":"潞安环能","stock_code":"601699.SH","date":"20241112","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

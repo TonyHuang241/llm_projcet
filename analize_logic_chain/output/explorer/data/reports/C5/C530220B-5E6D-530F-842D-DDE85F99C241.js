@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C530220B-5E6D-530F-842D-DDE85F99C241",{"meta":{"report_id":"C530220B-5E6D-530F-842D-DDE85F99C241","company":"徐工机械","stock_code":"000425.SZ","date":"20240509","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

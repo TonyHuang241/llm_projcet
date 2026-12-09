@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F32D3DF7-955D-57FB-96CF-A773BF487FB4",{"meta":{"report_id":"F32D3DF7-955D-57FB-96CF-A773BF487FB4","company":"中国石油","stock_code":"601857.SH","date":"20240827","broker":"华鑫证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

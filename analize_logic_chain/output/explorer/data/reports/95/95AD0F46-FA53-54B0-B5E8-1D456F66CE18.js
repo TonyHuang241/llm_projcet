@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("95AD0F46-FA53-54B0-B5E8-1D456F66CE18",{"meta":{"report_id":"95AD0F46-FA53-54B0-B5E8-1D456F66CE18","company":"昆仑万维","stock_code":"300418.SZ","date":"20240411","broker":"华泰证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

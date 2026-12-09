@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C63A566B-9654-5177-8B26-D37EABE88FE1",{"meta":{"report_id":"C63A566B-9654-5177-8B26-D37EABE88FE1","company":"恒瑞医药","stock_code":"600276.SH","date":"20240421","broker":"东方证券","report_type":"未知","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

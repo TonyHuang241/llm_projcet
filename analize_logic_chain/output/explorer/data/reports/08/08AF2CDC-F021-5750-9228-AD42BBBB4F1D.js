@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08AF2CDC-F021-5750-9228-AD42BBBB4F1D",{"meta":{"report_id":"08AF2CDC-F021-5750-9228-AD42BBBB4F1D","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20241008","broker":"华金证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F525002-94EB-5282-9609-13470A3E5B62",{"meta":{"report_id":"1F525002-94EB-5282-9609-13470A3E5B62","company":"中国电信","stock_code":"601728.SH","date":"20240826","broker":"东方财富证券","report_type":"公司","n_sentences":37,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C12B43BE-AC8E-5A88-B00E-70D49899D84E",{"meta":{"report_id":"C12B43BE-AC8E-5A88-B00E-70D49899D84E","company":"先导智能","stock_code":"300450.SZ","date":"20241202","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

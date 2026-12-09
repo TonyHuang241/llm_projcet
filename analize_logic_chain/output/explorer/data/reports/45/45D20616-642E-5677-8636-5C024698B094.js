@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45D20616-642E-5677-8636-5C024698B094",{"meta":{"report_id":"45D20616-642E-5677-8636-5C024698B094","company":"韦尔股份","stock_code":"603501.SH","date":"20241010","broker":"国元证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash、deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

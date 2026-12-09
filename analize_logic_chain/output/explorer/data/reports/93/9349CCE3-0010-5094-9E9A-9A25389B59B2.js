@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9349CCE3-0010-5094-9E9A-9A25389B59B2",{"meta":{"report_id":"9349CCE3-0010-5094-9E9A-9A25389B59B2","company":"兴业银行","stock_code":"601166.SH","date":"20240520","broker":"太平洋证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

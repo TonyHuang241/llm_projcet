@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61926784-FD38-5925-AC65-5B50CD6EEDB7",{"meta":{"report_id":"61926784-FD38-5925-AC65-5B50CD6EEDB7","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20241105","broker":"海通证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

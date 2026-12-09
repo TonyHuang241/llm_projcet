@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF97FBBA-CAFC-5DE0-9ED0-CD830A25C04A",{"meta":{"report_id":"FF97FBBA-CAFC-5DE0-9ED0-CD830A25C04A","company":"中国中免","stock_code":"601888.SH","date":"20240330","broker":"中信建投","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

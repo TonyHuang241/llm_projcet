@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C7FCCE11-0ADE-45CC-AF5D-25D658F62B28",{"meta":{"report_id":"C7FCCE11-0ADE-45CC-AF5D-25D658F62B28","company":"中国通号","stock_code":"688009.SH","date":"20240310","broker":"长江证券","report_type":"公司","n_sentences":175,"n_queries":24,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

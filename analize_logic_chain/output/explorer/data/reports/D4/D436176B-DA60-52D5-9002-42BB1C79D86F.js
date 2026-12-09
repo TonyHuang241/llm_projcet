@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D436176B-DA60-52D5-9002-42BB1C79D86F",{"meta":{"report_id":"D436176B-DA60-52D5-9002-42BB1C79D86F","company":"比亚迪","stock_code":"002594.SZ","date":"20240602","broker":"长江证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

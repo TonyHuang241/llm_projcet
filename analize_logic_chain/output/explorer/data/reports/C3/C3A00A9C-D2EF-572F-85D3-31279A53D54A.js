@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3A00A9C-D2EF-572F-85D3-31279A53D54A",{"meta":{"report_id":"C3A00A9C-D2EF-572F-85D3-31279A53D54A","company":"中国中免","stock_code":"601888.SH","date":"20241204","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB25D57C-9206-5004-BA74-CF5E9E36CE10",{"meta":{"report_id":"AB25D57C-9206-5004-BA74-CF5E9E36CE10","company":"大华股份","stock_code":"002236.SZ","date":"20240502","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

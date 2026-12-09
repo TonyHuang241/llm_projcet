@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("06107CAD-DEC6-546D-99F6-BB1C9B39D84E",{"meta":{"report_id":"06107CAD-DEC6-546D-99F6-BB1C9B39D84E","company":"美的集团","stock_code":"000333.SZ","date":"20240331","broker":"招商证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

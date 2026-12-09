@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88147935-2D65-5D5D-B99D-EA35FA163B85",{"meta":{"report_id":"88147935-2D65-5D5D-B99D-EA35FA163B85","company":"三峡能源","stock_code":"600905.SH","date":"20240120","broker":"民生证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

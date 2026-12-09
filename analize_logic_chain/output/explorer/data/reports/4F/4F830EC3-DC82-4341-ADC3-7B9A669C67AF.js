@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4F830EC3-DC82-4341-ADC3-7B9A669C67AF",{"meta":{"report_id":"4F830EC3-DC82-4341-ADC3-7B9A669C67AF","company":"中国船舶","stock_code":"600150.SH","date":"20240428","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

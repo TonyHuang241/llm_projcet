@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52578D14-495E-5A8E-AB57-C1CD61269DE1",{"meta":{"report_id":"52578D14-495E-5A8E-AB57-C1CD61269DE1","company":"华利集团","stock_code":"300979.SZ","date":"20240718","broker":"天风证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

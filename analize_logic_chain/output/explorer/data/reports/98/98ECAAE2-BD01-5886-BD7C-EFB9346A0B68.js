@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98ECAAE2-BD01-5886-BD7C-EFB9346A0B68",{"meta":{"report_id":"98ECAAE2-BD01-5886-BD7C-EFB9346A0B68","company":"山西汾酒","stock_code":"600809.SH","date":"20241206","broker":"财通证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

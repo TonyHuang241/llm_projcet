@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9125A6C8-BFC0-11EE-823D-0242AC110003",{"meta":{"report_id":"9125A6C8-BFC0-11EE-823D-0242AC110003","company":"宁德时代","stock_code":"300750.SZ","date":"20240130","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

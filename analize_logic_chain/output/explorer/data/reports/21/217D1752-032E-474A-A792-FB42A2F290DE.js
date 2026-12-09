@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("217D1752-032E-474A-A792-FB42A2F290DE",{"meta":{"report_id":"217D1752-032E-474A-A792-FB42A2F290DE","company":"思源电气","stock_code":"002028.SZ","date":"20240630","broker":"华鑫证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

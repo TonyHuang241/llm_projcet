@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DFEE421C-ABEF-528D-9F55-5EF450A6736B",{"meta":{"report_id":"DFEE421C-ABEF-528D-9F55-5EF450A6736B","company":"龙佰集团","stock_code":"002601.SZ","date":"20241031","broker":"山西证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

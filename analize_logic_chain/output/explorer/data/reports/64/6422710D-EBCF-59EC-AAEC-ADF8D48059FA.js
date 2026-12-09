@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6422710D-EBCF-59EC-AAEC-ADF8D48059FA",{"meta":{"report_id":"6422710D-EBCF-59EC-AAEC-ADF8D48059FA","company":"今世缘","stock_code":"603369.SH","date":"20241230","broker":"德邦证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

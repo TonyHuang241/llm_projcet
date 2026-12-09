@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26847F25-713F-59A5-AD4A-9CE49860383D",{"meta":{"report_id":"26847F25-713F-59A5-AD4A-9CE49860383D","company":"用友网络","stock_code":"600588.SH","date":"20240904","broker":"海通证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

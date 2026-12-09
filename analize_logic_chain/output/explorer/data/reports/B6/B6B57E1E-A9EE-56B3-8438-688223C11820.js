@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B6B57E1E-A9EE-56B3-8438-688223C11820",{"meta":{"report_id":"B6B57E1E-A9EE-56B3-8438-688223C11820","company":"中航沈飞","stock_code":"600760.SH","date":"20240402","broker":"山西证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

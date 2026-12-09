@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7AEAAC34-75E7-4212-BCEE-9384B09CC03E",{"meta":{"report_id":"7AEAAC34-75E7-4212-BCEE-9384B09CC03E","company":"新城控股","stock_code":"601155.SH","date":"20240905","broker":"方正证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

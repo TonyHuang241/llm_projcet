@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C79C4AB6-ED35-5FFE-9F58-3A37ED39B2E2",{"meta":{"report_id":"C79C4AB6-ED35-5FFE-9F58-3A37ED39B2E2","company":"芒果超媒","stock_code":"300413.SZ","date":"20240125","broker":"兴业证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

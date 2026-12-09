@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2D739553-A499-54CC-9957-59BA4965C495",{"meta":{"report_id":"2D739553-A499-54CC-9957-59BA4965C495","company":"潞安环能","stock_code":"601699.SH","date":"20240423","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

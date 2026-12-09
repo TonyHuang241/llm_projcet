@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("335E94EB-3AE6-4384-9544-072EA872A7AD",{"meta":{"report_id":"335E94EB-3AE6-4384-9544-072EA872A7AD","company":"晶科能源","stock_code":"688223.SH","date":"20240426","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

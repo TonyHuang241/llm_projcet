@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("969FFEE3-733C-5899-BE62-CDA20FD8ABED",{"meta":{"report_id":"969FFEE3-733C-5899-BE62-CDA20FD8ABED","company":"东方财富","stock_code":"300059.SZ","date":"20240617","broker":"国元证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

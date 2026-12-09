@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26974833-3D60-5947-9059-9A24ECEA616A",{"meta":{"report_id":"26974833-3D60-5947-9059-9A24ECEA616A","company":"特变电工","stock_code":"600089.SH","date":"20240410","broker":"中信建投","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61D190FC-80EA-5DFA-AE16-0F8FDDE3E4F4",{"meta":{"report_id":"61D190FC-80EA-5DFA-AE16-0F8FDDE3E4F4","company":"海尔智家","stock_code":"600690.SH","date":"20240429","broker":"国盛证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("33283651-42C3-5F25-9995-5D17F0F6C902",{"meta":{"report_id":"33283651-42C3-5F25-9995-5D17F0F6C902","company":"华鲁恒升","stock_code":"600426.SH","date":"20240410","broker":"长城证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB2663E7-5ACD-512E-B371-850C3C418384",{"meta":{"report_id":"CB2663E7-5ACD-512E-B371-850C3C418384","company":"恒力石化","stock_code":"600346.SH","date":"20241024","broker":"华安证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

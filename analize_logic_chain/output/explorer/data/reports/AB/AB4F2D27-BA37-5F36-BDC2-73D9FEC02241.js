@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB4F2D27-BA37-5F36-BDC2-73D9FEC02241",{"meta":{"report_id":"AB4F2D27-BA37-5F36-BDC2-73D9FEC02241","company":"国轩高科","stock_code":"002074.SZ","date":"20240205","broker":"民生证券","report_type":"未知","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

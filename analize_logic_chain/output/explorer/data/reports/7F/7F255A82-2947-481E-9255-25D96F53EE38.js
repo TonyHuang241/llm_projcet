@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7F255A82-2947-481E-9255-25D96F53EE38",{"meta":{"report_id":"7F255A82-2947-481E-9255-25D96F53EE38","company":"卫星化学","stock_code":"002648.SZ","date":"20240302","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

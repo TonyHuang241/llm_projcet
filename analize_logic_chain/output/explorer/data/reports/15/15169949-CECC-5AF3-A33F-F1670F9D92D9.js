@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("15169949-CECC-5AF3-A33F-F1670F9D92D9",{"meta":{"report_id":"15169949-CECC-5AF3-A33F-F1670F9D92D9","company":"洛阳钼业","stock_code":"603993.SH","date":"20240828","broker":"国投证券","report_type":"公司","n_sentences":34,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

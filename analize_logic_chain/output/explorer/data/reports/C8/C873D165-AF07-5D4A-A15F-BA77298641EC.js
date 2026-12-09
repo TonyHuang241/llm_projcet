@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C873D165-AF07-5D4A-A15F-BA77298641EC",{"meta":{"report_id":"C873D165-AF07-5D4A-A15F-BA77298641EC","company":"中国中免","stock_code":"601888.SH","date":"20240327","broker":"光大证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

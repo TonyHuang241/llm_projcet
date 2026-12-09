@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE3945B7-15C0-5A6A-BD69-F2AF26B6017B",{"meta":{"report_id":"EE3945B7-15C0-5A6A-BD69-F2AF26B6017B","company":"纳思达","stock_code":"002180.SZ","date":"20240714","broker":"东方证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

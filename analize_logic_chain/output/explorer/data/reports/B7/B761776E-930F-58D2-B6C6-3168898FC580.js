@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B761776E-930F-58D2-B6C6-3168898FC580",{"meta":{"report_id":"B761776E-930F-58D2-B6C6-3168898FC580","company":"中国巨石","stock_code":"600176.SH","date":"20240823","broker":"中泰证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

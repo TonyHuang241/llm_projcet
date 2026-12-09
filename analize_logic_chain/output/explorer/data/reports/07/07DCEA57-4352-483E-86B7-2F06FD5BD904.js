@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07DCEA57-4352-483E-86B7-2F06FD5BD904",{"meta":{"report_id":"07DCEA57-4352-483E-86B7-2F06FD5BD904","company":"海康威视","stock_code":"002415.SZ","date":"20241020","broker":"长城证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

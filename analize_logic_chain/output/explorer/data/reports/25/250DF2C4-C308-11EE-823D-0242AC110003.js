@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("250DF2C4-C308-11EE-823D-0242AC110003",{"meta":{"report_id":"250DF2C4-C308-11EE-823D-0242AC110003","company":"科大讯飞","stock_code":"002230.SZ","date":"20240202","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

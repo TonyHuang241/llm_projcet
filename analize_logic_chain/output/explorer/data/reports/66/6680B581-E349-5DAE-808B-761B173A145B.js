@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6680B581-E349-5DAE-808B-761B173A145B",{"meta":{"report_id":"6680B581-E349-5DAE-808B-761B173A145B","company":"今世缘","stock_code":"603369.SH","date":"20240430","broker":"西南证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

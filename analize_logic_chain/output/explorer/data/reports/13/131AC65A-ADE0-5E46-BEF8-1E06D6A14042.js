@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("131AC65A-ADE0-5E46-BEF8-1E06D6A14042",{"meta":{"report_id":"131AC65A-ADE0-5E46-BEF8-1E06D6A14042","company":"澜起科技","stock_code":"688008.SH","date":"20241227","broker":"中邮证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

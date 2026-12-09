@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6029287B-B3AA-563B-B315-6668190020CE",{"meta":{"report_id":"6029287B-B3AA-563B-B315-6668190020CE","company":"中国石油","stock_code":"601857.SH","date":"20241205","broker":"国信证券","report_type":"未知","n_sentences":29,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

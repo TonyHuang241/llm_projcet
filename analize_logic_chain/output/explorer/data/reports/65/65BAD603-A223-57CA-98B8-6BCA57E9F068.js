@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("65BAD603-A223-57CA-98B8-6BCA57E9F068",{"meta":{"report_id":"65BAD603-A223-57CA-98B8-6BCA57E9F068","company":"片仔癀","stock_code":"600436.SH","date":"20240817","broker":"国投证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

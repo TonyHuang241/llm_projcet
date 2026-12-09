@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D1F51A2F-FE3C-53F1-B782-0404E821064B",{"meta":{"report_id":"D1F51A2F-FE3C-53F1-B782-0404E821064B","company":"恒力石化","stock_code":"600346.SH","date":"20240422","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

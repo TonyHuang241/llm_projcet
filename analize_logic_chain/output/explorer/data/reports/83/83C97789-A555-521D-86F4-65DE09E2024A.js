@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83C97789-A555-521D-86F4-65DE09E2024A",{"meta":{"report_id":"83C97789-A555-521D-86F4-65DE09E2024A","company":"巨化股份","stock_code":"600160.SH","date":"20240628","broker":"华鑫证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

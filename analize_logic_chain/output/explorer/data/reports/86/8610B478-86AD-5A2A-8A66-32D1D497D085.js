@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8610B478-86AD-5A2A-8A66-32D1D497D085",{"meta":{"report_id":"8610B478-86AD-5A2A-8A66-32D1D497D085","company":"立讯精密","stock_code":"002475.SZ","date":"20241028","broker":"东吴证券","report_type":"公司","n_sentences":8,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DAC2C100-4392-5111-98FC-1D7707EB0E08",{"meta":{"report_id":"DAC2C100-4392-5111-98FC-1D7707EB0E08","company":"中微公司","stock_code":"688012.SH","date":"20240322","broker":"财通证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

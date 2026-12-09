@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("69C18EEA-53BE-509C-A90E-C3B47E1F9C94",{"meta":{"report_id":"69C18EEA-53BE-509C-A90E-C3B47E1F9C94","company":"华能水电","stock_code":"600025.SH","date":"20241219","broker":"海通证券","report_type":"公司","n_sentences":32,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

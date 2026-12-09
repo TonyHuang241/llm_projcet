@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8CBA4718-022F-5F13-9050-6B422B5D24F8",{"meta":{"report_id":"8CBA4718-022F-5F13-9050-6B422B5D24F8","company":"天坛生物","stock_code":"600161.SH","date":"20240331","broker":"中国银河","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCBA13D1-9F19-5AD8-B6FE-1523B3D2B9E0",{"meta":{"report_id":"DCBA13D1-9F19-5AD8-B6FE-1523B3D2B9E0","company":"中国广核","stock_code":"003816.SZ","date":"20240826","broker":"东吴证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

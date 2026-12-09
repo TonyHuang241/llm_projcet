@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FEACD5F2-C003-11EE-823D-0242AC110003",{"meta":{"report_id":"FEACD5F2-C003-11EE-823D-0242AC110003","company":"汇川技术","stock_code":"300124.SZ","date":"20240131","broker":"华福证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

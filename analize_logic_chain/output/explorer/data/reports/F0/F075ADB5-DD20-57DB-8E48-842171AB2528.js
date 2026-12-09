@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F075ADB5-DD20-57DB-8E48-842171AB2528",{"meta":{"report_id":"F075ADB5-DD20-57DB-8E48-842171AB2528","company":"海天味业","stock_code":"603288.SH","date":"20240512","broker":"招商证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

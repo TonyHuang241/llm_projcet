@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2833C97D-71F5-5B9D-8F92-3226C0F75897",{"meta":{"report_id":"2833C97D-71F5-5B9D-8F92-3226C0F75897","company":"山东黄金","stock_code":"600547.SH","date":"20240402","broker":"国联证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

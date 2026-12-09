@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26A09FFC-D980-5264-BF1F-8ABD218829B4",{"meta":{"report_id":"26A09FFC-D980-5264-BF1F-8ABD218829B4","company":"公牛集团","stock_code":"603195.SH","date":"20240429","broker":"国信证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

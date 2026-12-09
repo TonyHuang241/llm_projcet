@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DC45FC62-1D36-5894-AA6A-807E79631475",{"meta":{"report_id":"DC45FC62-1D36-5894-AA6A-807E79631475","company":"潍柴动力","stock_code":"000338.SZ","date":"20240823","broker":"海通证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1FBC3B0A-D358-5604-A33C-4EF9DAF63C1D",{"meta":{"report_id":"1FBC3B0A-D358-5604-A33C-4EF9DAF63C1D","company":"中国电信","stock_code":"601728.SH","date":"20240424","broker":"民生证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

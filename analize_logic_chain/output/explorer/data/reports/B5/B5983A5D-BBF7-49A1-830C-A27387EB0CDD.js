@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5983A5D-BBF7-49A1-830C-A27387EB0CDD",{"meta":{"report_id":"B5983A5D-BBF7-49A1-830C-A27387EB0CDD","company":"中国海油","stock_code":"600938.SH","date":"20241105","broker":"首创证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

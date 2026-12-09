@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5BBCC9C2-A251-57C9-9485-A423D26D3C18",{"meta":{"report_id":"5BBCC9C2-A251-57C9-9485-A423D26D3C18","company":"福莱特","stock_code":"601865.SH","date":"20240829","broker":"东方财富证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

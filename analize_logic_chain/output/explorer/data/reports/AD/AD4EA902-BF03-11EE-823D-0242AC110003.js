@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AD4EA902-BF03-11EE-823D-0242AC110003",{"meta":{"report_id":"AD4EA902-BF03-11EE-823D-0242AC110003","company":"中伟股份","stock_code":"300919.SZ","date":"20240129","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

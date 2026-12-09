@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85BC528D-C2F8-5D8C-957A-0BA4E9CE1230",{"meta":{"report_id":"85BC528D-C2F8-5D8C-957A-0BA4E9CE1230","company":"海康威视","stock_code":"002415.SZ","date":"20241208","broker":"申万宏源","report_type":"公司","n_sentences":40,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

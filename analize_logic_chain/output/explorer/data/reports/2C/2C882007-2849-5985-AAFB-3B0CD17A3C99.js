@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C882007-2849-5985-AAFB-3B0CD17A3C99",{"meta":{"report_id":"2C882007-2849-5985-AAFB-3B0CD17A3C99","company":"北京银行","stock_code":"601169.SH","date":"20240412","broker":"兴业证券","report_type":"公司","n_sentences":45,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

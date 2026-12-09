@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA830383-3A56-464F-BAE9-98E59597F028",{"meta":{"report_id":"CA830383-3A56-464F-BAE9-98E59597F028","company":"格力电器","stock_code":"000651.SZ","date":"20241111","broker":"长江证券","report_type":"公司","n_sentences":11,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

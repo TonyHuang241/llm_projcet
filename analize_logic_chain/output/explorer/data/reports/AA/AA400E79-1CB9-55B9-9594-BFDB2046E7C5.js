@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AA400E79-1CB9-55B9-9594-BFDB2046E7C5",{"meta":{"report_id":"AA400E79-1CB9-55B9-9594-BFDB2046E7C5","company":"招商银行","stock_code":"600036.SH","date":"20240916","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

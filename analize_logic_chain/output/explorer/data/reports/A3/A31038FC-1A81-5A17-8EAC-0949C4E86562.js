@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A31038FC-1A81-5A17-8EAC-0949C4E86562",{"meta":{"report_id":"A31038FC-1A81-5A17-8EAC-0949C4E86562","company":"长城汽车","stock_code":"601633.SH","date":"20241012","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

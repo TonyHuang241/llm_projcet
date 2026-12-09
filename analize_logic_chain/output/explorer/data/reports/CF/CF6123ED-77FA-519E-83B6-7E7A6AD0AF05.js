@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF6123ED-77FA-519E-83B6-7E7A6AD0AF05",{"meta":{"report_id":"CF6123ED-77FA-519E-83B6-7E7A6AD0AF05","company":"铜陵有色","stock_code":"000630.SZ","date":"20240628","broker":"海通证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

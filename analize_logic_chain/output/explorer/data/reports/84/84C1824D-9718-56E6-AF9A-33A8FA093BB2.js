@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("84C1824D-9718-56E6-AF9A-33A8FA093BB2",{"meta":{"report_id":"84C1824D-9718-56E6-AF9A-33A8FA093BB2","company":"中国铁建","stock_code":"601186.SH","date":"20240604","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56C80CB8-BFE9-11EE-823D-0242AC110003",{"meta":{"report_id":"56C80CB8-BFE9-11EE-823D-0242AC110003","company":"国电电力","stock_code":"600795.SH","date":"20240131","broker":"国泰君安","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

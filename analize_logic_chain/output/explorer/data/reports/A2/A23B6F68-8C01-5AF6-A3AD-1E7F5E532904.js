@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A23B6F68-8C01-5AF6-A3AD-1E7F5E532904",{"meta":{"report_id":"A23B6F68-8C01-5AF6-A3AD-1E7F5E532904","company":"分众传媒","stock_code":"002027.SZ","date":"20240809","broker":"万联证券","report_type":"未知","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

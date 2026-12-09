@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E1B7BE48-3C54-54BF-9159-631B91969EC4",{"meta":{"report_id":"E1B7BE48-3C54-54BF-9159-631B91969EC4","company":"华利集团","stock_code":"300979.SZ","date":"20240416","broker":"海通证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

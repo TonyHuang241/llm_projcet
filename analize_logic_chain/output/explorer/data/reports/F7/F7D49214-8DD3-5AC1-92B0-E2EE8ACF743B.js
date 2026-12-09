@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F7D49214-8DD3-5AC1-92B0-E2EE8ACF743B",{"meta":{"report_id":"F7D49214-8DD3-5AC1-92B0-E2EE8ACF743B","company":"中国神华","stock_code":"601088.SH","date":"20240430","broker":"东北证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

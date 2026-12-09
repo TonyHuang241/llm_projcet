@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("35733A8A-4A96-429D-8017-62940E2CE187",{"meta":{"report_id":"35733A8A-4A96-429D-8017-62940E2CE187","company":"浪潮信息","stock_code":"000977.SZ","date":"20240422","broker":"国联证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

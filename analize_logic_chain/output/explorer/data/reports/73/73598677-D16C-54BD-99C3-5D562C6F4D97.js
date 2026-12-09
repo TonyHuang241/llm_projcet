@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("73598677-D16C-54BD-99C3-5D562C6F4D97",{"meta":{"report_id":"73598677-D16C-54BD-99C3-5D562C6F4D97","company":"比亚迪","stock_code":"002594.SZ","date":"20240613","broker":"方正证券","report_type":"公司","n_sentences":31,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B255B5DE-7D9A-5CE7-AAF9-E32DC27203EE",{"meta":{"report_id":"B255B5DE-7D9A-5CE7-AAF9-E32DC27203EE","company":"洛阳钼业","stock_code":"603993.SH","date":"20240828","broker":"华鑫证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

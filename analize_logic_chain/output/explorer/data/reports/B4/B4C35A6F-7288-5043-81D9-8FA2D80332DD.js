@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4C35A6F-7288-5043-81D9-8FA2D80332DD",{"meta":{"report_id":"B4C35A6F-7288-5043-81D9-8FA2D80332DD","company":"同花顺","stock_code":"300033.SZ","date":"20241023","broker":"招商证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CC668224-A940-5037-A19F-ADB6A2865F5D",{"meta":{"report_id":"CC668224-A940-5037-A19F-ADB6A2865F5D","company":"盛美上海","stock_code":"688082.SH","date":"20240323","broker":"财通证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

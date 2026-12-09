@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2649EFC7-25EE-5142-B893-7372A30F6CF0",{"meta":{"report_id":"2649EFC7-25EE-5142-B893-7372A30F6CF0","company":"华熙生物","stock_code":"688363.SH","date":"20241017","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("116103EA-D516-11EE-8F44-0242AC110003",{"meta":{"report_id":"116103EA-D516-11EE-8F44-0242AC110003","company":"亿联网络","stock_code":"300628.SZ","date":"20240226","broker":"国投证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

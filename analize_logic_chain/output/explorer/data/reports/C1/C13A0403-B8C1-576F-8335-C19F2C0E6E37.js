@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C13A0403-B8C1-576F-8335-C19F2C0E6E37",{"meta":{"report_id":"C13A0403-B8C1-576F-8335-C19F2C0E6E37","company":"中航西飞","stock_code":"000768.SZ","date":"20240828","broker":"山西证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

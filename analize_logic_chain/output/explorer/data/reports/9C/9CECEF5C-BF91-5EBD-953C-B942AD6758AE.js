@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9CECEF5C-BF91-5EBD-953C-B942AD6758AE",{"meta":{"report_id":"9CECEF5C-BF91-5EBD-953C-B942AD6758AE","company":"农业银行","stock_code":"601288.SH","date":"20240430","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

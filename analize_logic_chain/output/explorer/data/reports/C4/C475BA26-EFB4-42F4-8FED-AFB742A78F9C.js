@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C475BA26-EFB4-42F4-8FED-AFB742A78F9C",{"meta":{"report_id":"C475BA26-EFB4-42F4-8FED-AFB742A78F9C","company":"北方华创","stock_code":"002371.SZ","date":"20240430","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

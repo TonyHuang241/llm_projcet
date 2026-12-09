@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A21CF9F1-569F-474D-9297-2DABF90B1952",{"meta":{"report_id":"A21CF9F1-569F-474D-9297-2DABF90B1952","company":"中国太保","stock_code":"601601.SH","date":"20240401","broker":"中泰证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

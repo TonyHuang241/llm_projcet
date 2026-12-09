@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("69B7DC2C-01C2-5346-B533-89ACE75FC379",{"meta":{"report_id":"69B7DC2C-01C2-5346-B533-89ACE75FC379","company":"华利集团","stock_code":"300979.SZ","date":"20240808","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

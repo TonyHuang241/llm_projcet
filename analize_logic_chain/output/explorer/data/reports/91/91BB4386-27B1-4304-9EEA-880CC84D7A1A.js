@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91BB4386-27B1-4304-9EEA-880CC84D7A1A",{"meta":{"report_id":"91BB4386-27B1-4304-9EEA-880CC84D7A1A","company":"招商轮船","stock_code":"601872.SH","date":"20240829","broker":"方正证券","report_type":"公司","n_sentences":37,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

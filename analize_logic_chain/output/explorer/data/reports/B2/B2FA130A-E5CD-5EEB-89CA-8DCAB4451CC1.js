@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B2FA130A-E5CD-5EEB-89CA-8DCAB4451CC1",{"meta":{"report_id":"B2FA130A-E5CD-5EEB-89CA-8DCAB4451CC1","company":"长江电力","stock_code":"600900.SH","date":"20240906","broker":"山西证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

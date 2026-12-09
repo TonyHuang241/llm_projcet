@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F049CA8B-CAB3-4703-95A2-44160483D2EF",{"meta":{"report_id":"F049CA8B-CAB3-4703-95A2-44160483D2EF","company":"三环集团","stock_code":"300408.SZ","date":"20240306","broker":"兴业证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8C2D0EC-95A6-509A-8347-741450D167C6",{"meta":{"report_id":"B8C2D0EC-95A6-509A-8347-741450D167C6","company":"卫星化学","stock_code":"002648.SZ","date":"20241025","broker":"国盛证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

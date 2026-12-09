@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EFDFB30B-BED6-56C2-906B-09926E73AA08",{"meta":{"report_id":"EFDFB30B-BED6-56C2-906B-09926E73AA08","company":"分众传媒","stock_code":"002027.SZ","date":"20240505","broker":"兴业证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

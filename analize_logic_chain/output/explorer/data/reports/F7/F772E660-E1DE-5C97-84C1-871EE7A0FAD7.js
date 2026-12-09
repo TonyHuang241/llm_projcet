@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F772E660-E1DE-5C97-84C1-871EE7A0FAD7",{"meta":{"report_id":"F772E660-E1DE-5C97-84C1-871EE7A0FAD7","company":"福斯特","stock_code":"603806.SH","date":"20240430","broker":"东吴证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

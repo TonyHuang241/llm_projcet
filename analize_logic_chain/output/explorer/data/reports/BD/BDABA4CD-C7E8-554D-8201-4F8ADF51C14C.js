@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDABA4CD-C7E8-554D-8201-4F8ADF51C14C",{"meta":{"report_id":"BDABA4CD-C7E8-554D-8201-4F8ADF51C14C","company":"小商品城","stock_code":"600415.SH","date":"20241016","broker":"五矿证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

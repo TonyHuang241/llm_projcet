@@ -1,5 +1,5 @@
-"""第三步 double：行业动量 IND × 逻辑链同伴动量 PR 的 5 × 5 条件双重排序。读 output/peers.csv、日行情、因子文件、行业表，按 config 的
-frequency 写 double_sort_table_<频率>.csv（论文格式的展示表）、double_sort_details_<频率>.csv（明细表）。期序列、期收益、窗口累计收益、
+"""第三步 double：行业动量 IND × 逻辑链同伴动量 PR 的 5 × 5 条件双重排序。读 cache/peers.csv、日行情、因子文件、行业表，按 config 的
+frequency 写 double_sort_table_<频率>.csv（论文格式的展示表）。期序列、期收益、窗口累计收益、
 PR、分组规则、组合加权、回归和写文件都用 momentum 的函数，口径与单排序完全相同。
 
 行业      申万一级行业（2021，industry.xlsx 的沪深 A 股，补 manual_industry）。
@@ -124,6 +124,6 @@ def run(cfg):
                                         cls=c, K=k, weighting=w, ind_group=ig, pr_group=pg)
     det = pd.DataFrame(rows)
     tab = double_table(det, cfg, p.holds)
-    f_tab, f_det = save(cfg, 'double_sort', tab, det)
+    f_tab = save(cfg, 'double_sort', tab)
     one = det[det.ind_group.isin(I) & det.pr_group.isin(P)].mean_n_stocks
-    print(f'  每格每期平均股票数 {one.min():.2f} … {one.max():.2f}；{f_tab.name} {len(tab)} 行，{f_det.name} {len(det)} 行')
+    print(f'  每格每期平均股票数 {one.min():.2f} … {one.max():.2f}；{f_tab.name} {len(tab)} 行')

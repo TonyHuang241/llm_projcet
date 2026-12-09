@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F74F1E42-DFE4-5AD0-80AA-22A9AD746710",{"meta":{"report_id":"F74F1E42-DFE4-5AD0-80AA-22A9AD746710","company":"中国移动","stock_code":"600941.SH","date":"20241023","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

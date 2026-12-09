@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("02211824-6B00-5463-AAF8-C62A026A51D5",{"meta":{"report_id":"02211824-6B00-5463-AAF8-C62A026A51D5","company":"兖矿能源","stock_code":"600188.SH","date":"20240611","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D413A82F-2714-5222-AAC7-295DA2065641",{"meta":{"report_id":"D413A82F-2714-5222-AAC7-295DA2065641","company":"比亚迪","stock_code":"002594.SZ","date":"20240911","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

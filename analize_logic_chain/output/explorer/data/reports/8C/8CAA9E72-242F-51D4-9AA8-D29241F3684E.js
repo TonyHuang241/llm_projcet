@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8CAA9E72-242F-51D4-9AA8-D29241F3684E",{"meta":{"report_id":"8CAA9E72-242F-51D4-9AA8-D29241F3684E","company":"温氏股份","stock_code":"300498.SZ","date":"20240410","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

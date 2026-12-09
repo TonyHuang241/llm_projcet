@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5FB549B4-AFE8-5FD0-9916-C56B58E41ED3",{"meta":{"report_id":"5FB549B4-AFE8-5FD0-9916-C56B58E41ED3","company":"成都银行","stock_code":"601838.SH","date":"20241218","broker":"华泰证券","report_type":"公司","n_sentences":29,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

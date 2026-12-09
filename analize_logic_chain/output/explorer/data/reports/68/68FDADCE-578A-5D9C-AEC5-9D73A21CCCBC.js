@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("68FDADCE-578A-5D9C-AEC5-9D73A21CCCBC",{"meta":{"report_id":"68FDADCE-578A-5D9C-AEC5-9D73A21CCCBC","company":"阿特斯","stock_code":"688472.SH","date":"20240823","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

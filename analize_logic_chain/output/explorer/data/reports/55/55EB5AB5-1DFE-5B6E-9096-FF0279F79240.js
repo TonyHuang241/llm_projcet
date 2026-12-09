@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("55EB5AB5-1DFE-5B6E-9096-FF0279F79240",{"meta":{"report_id":"55EB5AB5-1DFE-5B6E-9096-FF0279F79240","company":"宁波银行","stock_code":"002142.SZ","date":"20240430","broker":"兴业证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

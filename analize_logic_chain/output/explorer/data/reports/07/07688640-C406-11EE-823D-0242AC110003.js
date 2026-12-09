@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07688640-C406-11EE-823D-0242AC110003",{"meta":{"report_id":"07688640-C406-11EE-823D-0242AC110003","company":"万华化学","stock_code":"600309.SH","date":"20240205","broker":"华安证券","report_type":"公司","n_sentences":14,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("97B31606-D537-11EE-A362-0242AC110003",{"meta":{"report_id":"97B31606-D537-11EE-A362-0242AC110003","company":"银泰黄金","stock_code":"000975.SZ","date":"20240227","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5825D3C0-7E64-5031-BA8B-EAA5F626797B",{"meta":{"report_id":"5825D3C0-7E64-5031-BA8B-EAA5F626797B","company":"平安银行","stock_code":"000001.SZ","date":"20240822","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

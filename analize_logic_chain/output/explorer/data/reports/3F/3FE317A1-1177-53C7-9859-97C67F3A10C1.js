@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3FE317A1-1177-53C7-9859-97C67F3A10C1",{"meta":{"report_id":"3FE317A1-1177-53C7-9859-97C67F3A10C1","company":"华电国际","stock_code":"600027.SH","date":"20240825","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

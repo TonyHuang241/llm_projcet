@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("50E4D514-9755-5103-9C71-7443957B215B",{"meta":{"report_id":"50E4D514-9755-5103-9C71-7443957B215B","company":"科大讯飞","stock_code":"002230.SZ","date":"20241020","broker":"财通证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

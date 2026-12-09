@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9E37491-6297-4900-847C-351497795F68",{"meta":{"report_id":"A9E37491-6297-4900-847C-351497795F68","company":"隆基绿能","stock_code":"601012.SH","date":"20241105","broker":"东方财富证券","report_type":"未知","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

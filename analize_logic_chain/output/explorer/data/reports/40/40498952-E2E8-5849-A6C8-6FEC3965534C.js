@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("40498952-E2E8-5849-A6C8-6FEC3965534C",{"meta":{"report_id":"40498952-E2E8-5849-A6C8-6FEC3965534C","company":"宁德时代","stock_code":"300750.SZ","date":"20240319","broker":"东海证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

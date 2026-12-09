@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("783BEC76-3D51-5BD2-B617-DBCE7F904653",{"meta":{"report_id":"783BEC76-3D51-5BD2-B617-DBCE7F904653","company":"国投电力","stock_code":"600886.SH","date":"20240829","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

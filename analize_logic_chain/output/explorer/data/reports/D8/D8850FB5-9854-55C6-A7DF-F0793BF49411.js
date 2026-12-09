@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D8850FB5-9854-55C6-A7DF-F0793BF49411",{"meta":{"report_id":"D8850FB5-9854-55C6-A7DF-F0793BF49411","company":"三花智控","stock_code":"002050.SZ","date":"20240901","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

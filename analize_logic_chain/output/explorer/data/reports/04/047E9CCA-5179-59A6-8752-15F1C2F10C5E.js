@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("047E9CCA-5179-59A6-8752-15F1C2F10C5E",{"meta":{"report_id":"047E9CCA-5179-59A6-8752-15F1C2F10C5E","company":"中国化学","stock_code":"601117.SH","date":"20240709","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

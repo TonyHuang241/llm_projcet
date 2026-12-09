@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B9927C3-5825-56F9-BA43-90DCA8591CB3",{"meta":{"report_id":"8B9927C3-5825-56F9-BA43-90DCA8591CB3","company":"中国移动","stock_code":"600941.SH","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

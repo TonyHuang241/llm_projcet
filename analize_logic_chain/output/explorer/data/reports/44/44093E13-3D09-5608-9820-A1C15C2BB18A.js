@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("44093E13-3D09-5608-9820-A1C15C2BB18A",{"meta":{"report_id":"44093E13-3D09-5608-9820-A1C15C2BB18A","company":"石头科技","stock_code":"688169.SH","date":"20240826","broker":"财通证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

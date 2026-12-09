@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF7644AC-1CE5-49F2-A48E-87F9DF5F5C7C",{"meta":{"report_id":"FF7644AC-1CE5-49F2-A48E-87F9DF5F5C7C","company":"今世缘","stock_code":"603369.SH","date":"20240229","broker":"平安证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

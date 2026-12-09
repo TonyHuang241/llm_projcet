@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90757C36-B80D-11EE-AEE0-0242AC110003",{"meta":{"report_id":"90757C36-B80D-11EE-AEE0-0242AC110003","company":"潍柴动力","stock_code":"000338.SZ","date":"20240120","broker":"海通证券","report_type":"公司","n_sentences":71,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

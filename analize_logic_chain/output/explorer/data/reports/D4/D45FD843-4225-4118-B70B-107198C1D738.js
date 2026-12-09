@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D45FD843-4225-4118-B70B-107198C1D738",{"meta":{"report_id":"D45FD843-4225-4118-B70B-107198C1D738","company":"新城控股","stock_code":"601155.SH","date":"20241217","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

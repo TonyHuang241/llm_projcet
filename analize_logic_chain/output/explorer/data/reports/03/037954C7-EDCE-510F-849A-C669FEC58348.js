@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("037954C7-EDCE-510F-849A-C669FEC58348",{"meta":{"report_id":"037954C7-EDCE-510F-849A-C669FEC58348","company":"大秦铁路","stock_code":"601006.SH","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("055D38D7-AE19-453B-9E41-1091C24A4EDA",{"meta":{"report_id":"055D38D7-AE19-453B-9E41-1091C24A4EDA","company":"浙商银行","stock_code":"601916.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("75524C48-832F-5383-8880-5CBFB9E334EE",{"meta":{"report_id":"75524C48-832F-5383-8880-5CBFB9E334EE","company":"洛阳钼业","stock_code":"603993.SH","date":"20240407","broker":"首创证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7FAF6D9-0DFA-5905-971E-EBA213A59C35",{"meta":{"report_id":"B7FAF6D9-0DFA-5905-971E-EBA213A59C35","company":"凯莱英","stock_code":"002821.SZ","date":"20241107","broker":"招商证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

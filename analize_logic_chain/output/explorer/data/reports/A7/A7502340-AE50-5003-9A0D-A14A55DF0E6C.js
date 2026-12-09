@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7502340-AE50-5003-9A0D-A14A55DF0E6C",{"meta":{"report_id":"A7502340-AE50-5003-9A0D-A14A55DF0E6C","company":"新易盛","stock_code":"300502.SZ","date":"20240831","broker":"国联证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

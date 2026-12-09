@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EAF921F2-C9E2-59D5-B610-9E3A4E07E60E",{"meta":{"report_id":"EAF921F2-C9E2-59D5-B610-9E3A4E07E60E","company":"中国中车","stock_code":"601766.SH","date":"20241103","broker":"长江证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

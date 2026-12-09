@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92D8839E-B206-52AC-94A7-FEBC669E9894",{"meta":{"report_id":"92D8839E-B206-52AC-94A7-FEBC669E9894","company":"贵州茅台","stock_code":"600519.SH","date":"20240921","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

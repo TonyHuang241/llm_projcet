@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54BC9F0E-F568-44E2-92FA-CB2217A186F9",{"meta":{"report_id":"54BC9F0E-F568-44E2-92FA-CB2217A186F9","company":"华熙生物","stock_code":"688363.SH","date":"20241031","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

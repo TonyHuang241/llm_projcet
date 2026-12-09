@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("213C3A05-5E57-5771-8CC9-04E77B8E7283",{"meta":{"report_id":"213C3A05-5E57-5771-8CC9-04E77B8E7283","company":"今世缘","stock_code":"603369.SH","date":"20240923","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

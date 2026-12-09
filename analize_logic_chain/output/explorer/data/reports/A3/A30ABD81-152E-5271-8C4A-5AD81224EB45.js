@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A30ABD81-152E-5271-8C4A-5AD81224EB45",{"meta":{"report_id":"A30ABD81-152E-5271-8C4A-5AD81224EB45","company":"润泽科技","stock_code":"300442.SZ","date":"20240824","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56F04BCB-2890-59DF-AD95-B1E8D1356021",{"meta":{"report_id":"56F04BCB-2890-59DF-AD95-B1E8D1356021","company":"爱美客","stock_code":"300896.SZ","date":"20240428","broker":"上海证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

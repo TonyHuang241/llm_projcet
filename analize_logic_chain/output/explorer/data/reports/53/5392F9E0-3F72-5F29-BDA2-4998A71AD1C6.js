@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5392F9E0-3F72-5F29-BDA2-4998A71AD1C6",{"meta":{"report_id":"5392F9E0-3F72-5F29-BDA2-4998A71AD1C6","company":"中信证券","stock_code":"600030.SH","date":"20240325","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

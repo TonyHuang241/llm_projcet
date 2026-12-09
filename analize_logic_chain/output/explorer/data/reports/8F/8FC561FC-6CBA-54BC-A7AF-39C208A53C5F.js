@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8FC561FC-6CBA-54BC-A7AF-39C208A53C5F",{"meta":{"report_id":"8FC561FC-6CBA-54BC-A7AF-39C208A53C5F","company":"海光信息","stock_code":"688041.SH","date":"20240717","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

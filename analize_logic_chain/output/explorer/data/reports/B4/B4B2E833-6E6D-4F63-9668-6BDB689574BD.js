@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4B2E833-6E6D-4F63-9668-6BDB689574BD",{"meta":{"report_id":"B4B2E833-6E6D-4F63-9668-6BDB689574BD","company":"中国建筑","stock_code":"601668.SH","date":"20240425","broker":"长江证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

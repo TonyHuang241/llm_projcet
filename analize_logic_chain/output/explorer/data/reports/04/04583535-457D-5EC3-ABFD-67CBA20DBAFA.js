@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("04583535-457D-5EC3-ABFD-67CBA20DBAFA",{"meta":{"report_id":"04583535-457D-5EC3-ABFD-67CBA20DBAFA","company":"中国巨石","stock_code":"600176.SH","date":"20240320","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

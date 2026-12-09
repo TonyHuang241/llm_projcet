@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("797585E8-6307-568C-A524-6C2014A3EBD1",{"meta":{"report_id":"797585E8-6307-568C-A524-6C2014A3EBD1","company":"海尔智家","stock_code":"600690.SH","date":"20240828","broker":"华安证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF36D865-6326-5E52-BA7C-320435E4CCC1",{"meta":{"report_id":"BF36D865-6326-5E52-BA7C-320435E4CCC1","company":"三一重工","stock_code":"600031.SH","date":"20240910","broker":"民生证券","report_type":"未知","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

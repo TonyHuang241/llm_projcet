@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B408E99A-BD7E-593F-B2C6-DF9C68DD6330",{"meta":{"report_id":"B408E99A-BD7E-593F-B2C6-DF9C68DD6330","company":"中国电信","stock_code":"601728.SH","date":"20240821","broker":"招商证券","report_type":"公司","n_sentences":25,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

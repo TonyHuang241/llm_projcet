@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B6A47BE-62CF-5264-ACCF-8856E466426B",{"meta":{"report_id":"0B6A47BE-62CF-5264-ACCF-8856E466426B","company":"中国移动","stock_code":"600941.SH","date":"20241022","broker":"招商证券","report_type":"公司","n_sentences":21,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

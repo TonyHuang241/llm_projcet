@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("33F69BEE-DA6A-5A83-B380-4CEEBFF421F8",{"meta":{"report_id":"33F69BEE-DA6A-5A83-B380-4CEEBFF421F8","company":"药明康德","stock_code":"603259.SH","date":"20240430","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

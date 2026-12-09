@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF6000A3-8FF3-4818-9D11-AC792BC02A30",{"meta":{"report_id":"CF6000A3-8FF3-4818-9D11-AC792BC02A30","company":"纳思达","stock_code":"002180.SZ","date":"20240715","broker":"国联证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

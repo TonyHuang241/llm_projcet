@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE2ACCD2-3CB5-5E8D-8650-57F1A04F0FF5",{"meta":{"report_id":"FE2ACCD2-3CB5-5E8D-8650-57F1A04F0FF5","company":"中国电建","stock_code":"601669.SH","date":"20240426","broker":"中国银河","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

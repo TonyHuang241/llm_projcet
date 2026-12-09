@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7FA79A88-B65F-11EE-AEE0-0242AC110003",{"meta":{"report_id":"7FA79A88-B65F-11EE-AEE0-0242AC110003","company":"中微公司","stock_code":"688012.SH","date":"20240118","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3AD5DB23-0665-513C-9C85-0CE15DD18083",{"meta":{"report_id":"3AD5DB23-0665-513C-9C85-0CE15DD18083","company":"国投电力","stock_code":"600886.SH","date":"20241106","broker":"华源证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

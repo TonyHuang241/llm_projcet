@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8C62D09-352E-5D55-993C-290264742A20",{"meta":{"report_id":"B8C62D09-352E-5D55-993C-290264742A20","company":"中航西飞","stock_code":"000768.SZ","date":"20240409","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

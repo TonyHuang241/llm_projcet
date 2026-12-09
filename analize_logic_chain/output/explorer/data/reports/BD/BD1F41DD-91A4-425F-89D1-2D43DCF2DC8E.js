@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD1F41DD-91A4-425F-89D1-2D43DCF2DC8E",{"meta":{"report_id":"BD1F41DD-91A4-425F-89D1-2D43DCF2DC8E","company":"中国联通","stock_code":"600050.SH","date":"20241111","broker":"长江证券","report_type":"公司","n_sentences":31,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

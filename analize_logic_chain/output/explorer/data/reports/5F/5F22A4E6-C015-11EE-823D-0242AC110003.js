@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F22A4E6-C015-11EE-823D-0242AC110003",{"meta":{"report_id":"5F22A4E6-C015-11EE-823D-0242AC110003","company":"盐湖股份","stock_code":"000792.SZ","date":"20240131","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

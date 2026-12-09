@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9C2B2B5B-C612-5BC5-9B9D-0D1C25675AB0",{"meta":{"report_id":"9C2B2B5B-C612-5BC5-9B9D-0D1C25675AB0","company":"德业股份","stock_code":"605117.SH","date":"20240829","broker":"中银证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE35F7E3-1876-53CA-91A6-05C95720ED08",{"meta":{"report_id":"FE35F7E3-1876-53CA-91A6-05C95720ED08","company":"中国石化","stock_code":"600028.SH","date":"20240428","broker":"国金证券","report_type":"公司","n_sentences":19,"n_queries":11,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

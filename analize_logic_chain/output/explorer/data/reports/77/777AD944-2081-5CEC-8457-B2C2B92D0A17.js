@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("777AD944-2081-5CEC-8457-B2C2B92D0A17",{"meta":{"report_id":"777AD944-2081-5CEC-8457-B2C2B92D0A17","company":"美的集团","stock_code":"000333.SZ","date":"20241101","broker":"东莞证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

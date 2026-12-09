@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C24CB27-3B68-55F1-AB16-BFDBFA2AE231",{"meta":{"report_id":"1C24CB27-3B68-55F1-AB16-BFDBFA2AE231","company":"紫光股份","stock_code":"000938.SZ","date":"20240502","broker":"民生证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

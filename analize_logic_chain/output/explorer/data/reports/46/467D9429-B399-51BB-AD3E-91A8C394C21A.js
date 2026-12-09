@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("467D9429-B399-51BB-AD3E-91A8C394C21A",{"meta":{"report_id":"467D9429-B399-51BB-AD3E-91A8C394C21A","company":"用友网络","stock_code":"600588.SH","date":"20240825","broker":"国泰君安","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

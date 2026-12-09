@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7C9EBD3-0BBF-54F0-A5C1-DB69A46E8A21",{"meta":{"report_id":"A7C9EBD3-0BBF-54F0-A5C1-DB69A46E8A21","company":"时代电气","stock_code":"688187.SH","date":"20240329","broker":"中国银河","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

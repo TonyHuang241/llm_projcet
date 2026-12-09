@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2A96602E-430C-5026-A37F-732309F1C39F",{"meta":{"report_id":"2A96602E-430C-5026-A37F-732309F1C39F","company":"中海油服","stock_code":"601808.SH","date":"20240827","broker":"西南证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

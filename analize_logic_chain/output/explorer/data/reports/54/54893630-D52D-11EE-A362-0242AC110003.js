@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54893630-D52D-11EE-A362-0242AC110003",{"meta":{"report_id":"54893630-D52D-11EE-A362-0242AC110003","company":"招商蛇口","stock_code":"001979.SZ","date":"20240227","broker":"中信建投","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

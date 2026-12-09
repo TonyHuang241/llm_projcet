@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("177DDC10-C631-11EE-856A-0242AC110003",{"meta":{"report_id":"177DDC10-C631-11EE-856A-0242AC110003","company":"北方华创","stock_code":"002371.SZ","date":"20240207","broker":"广发证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

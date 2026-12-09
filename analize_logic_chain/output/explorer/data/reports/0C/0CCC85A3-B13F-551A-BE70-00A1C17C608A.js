@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0CCC85A3-B13F-551A-BE70-00A1C17C608A",{"meta":{"report_id":"0CCC85A3-B13F-551A-BE70-00A1C17C608A","company":"兴业银行","stock_code":"601166.SH","date":"20240428","broker":"国联证券","report_type":"公司","n_sentences":26,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

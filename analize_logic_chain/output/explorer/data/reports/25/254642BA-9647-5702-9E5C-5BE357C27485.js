@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("254642BA-9647-5702-9E5C-5BE357C27485",{"meta":{"report_id":"254642BA-9647-5702-9E5C-5BE357C27485","company":"亿联网络","stock_code":"300628.SZ","date":"20240717","broker":"东方财富证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

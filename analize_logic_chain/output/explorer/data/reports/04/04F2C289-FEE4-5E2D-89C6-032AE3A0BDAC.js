@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("04F2C289-FEE4-5E2D-89C6-032AE3A0BDAC",{"meta":{"report_id":"04F2C289-FEE4-5E2D-89C6-032AE3A0BDAC","company":"拓普集团","stock_code":"601689.SH","date":"20241028","broker":"德邦证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

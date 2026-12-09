@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("44A3326D-0EA0-560C-8094-1E7CE4BE7742",{"meta":{"report_id":"44A3326D-0EA0-560C-8094-1E7CE4BE7742","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240506","broker":"招商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

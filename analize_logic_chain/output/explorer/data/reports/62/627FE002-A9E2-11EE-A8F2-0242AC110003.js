@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("627FE002-A9E2-11EE-A8F2-0242AC110003",{"meta":{"report_id":"627FE002-A9E2-11EE-A8F2-0242AC110003","company":"北新建材","stock_code":"000786.SZ","date":"20240102","broker":"招商证券","report_type":"公司","n_sentences":26,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

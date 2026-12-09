@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6953A2F0-FB61-5A37-800D-D7206DF14060",{"meta":{"report_id":"6953A2F0-FB61-5A37-800D-D7206DF14060","company":"南京银行","stock_code":"601009.SH","date":"20240801","broker":"广发证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

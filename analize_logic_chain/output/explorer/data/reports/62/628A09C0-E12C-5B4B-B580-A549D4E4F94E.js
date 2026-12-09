@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("628A09C0-E12C-5B4B-B580-A549D4E4F94E",{"meta":{"report_id":"628A09C0-E12C-5B4B-B580-A549D4E4F94E","company":"华利集团","stock_code":"300979.SZ","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

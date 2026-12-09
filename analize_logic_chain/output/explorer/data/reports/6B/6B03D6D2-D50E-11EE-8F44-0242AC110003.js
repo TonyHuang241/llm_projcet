@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B03D6D2-D50E-11EE-8F44-0242AC110003",{"meta":{"report_id":"6B03D6D2-D50E-11EE-8F44-0242AC110003","company":"银泰黄金","stock_code":"000975.SZ","date":"20240226","broker":"首创证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

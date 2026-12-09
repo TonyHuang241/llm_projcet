@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F3AF136E-C0CF-49BC-85D4-3A0C09BFCB05",{"meta":{"report_id":"F3AF136E-C0CF-49BC-85D4-3A0C09BFCB05","company":"长城汽车","stock_code":"601633.SH","date":"20241113","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60D61B59-ACBB-551C-AE29-F7CE5EFD2D14",{"meta":{"report_id":"60D61B59-ACBB-551C-AE29-F7CE5EFD2D14","company":"中国中铁","stock_code":"601390.SH","date":"20240331","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C2E205D9-AC2B-49B4-B6AE-059F437FF4C7",{"meta":{"report_id":"C2E205D9-AC2B-49B4-B6AE-059F437FF4C7","company":"中国化学","stock_code":"601117.SH","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

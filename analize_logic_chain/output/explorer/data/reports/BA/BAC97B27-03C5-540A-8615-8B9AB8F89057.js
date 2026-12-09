@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BAC97B27-03C5-540A-8615-8B9AB8F89057",{"meta":{"report_id":"BAC97B27-03C5-540A-8615-8B9AB8F89057","company":"中国电信","stock_code":"601728.SH","date":"20240331","broker":"长城证券","report_type":"公司","n_sentences":27,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

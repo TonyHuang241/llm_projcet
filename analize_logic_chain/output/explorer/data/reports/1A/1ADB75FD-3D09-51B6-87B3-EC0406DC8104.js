@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1ADB75FD-3D09-51B6-87B3-EC0406DC8104",{"meta":{"report_id":"1ADB75FD-3D09-51B6-87B3-EC0406DC8104","company":"中联重科","stock_code":"000157.SZ","date":"20240331","broker":"华鑫证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

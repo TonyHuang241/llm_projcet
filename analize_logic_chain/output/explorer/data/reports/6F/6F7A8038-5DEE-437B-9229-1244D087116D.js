@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6F7A8038-5DEE-437B-9229-1244D087116D",{"meta":{"report_id":"6F7A8038-5DEE-437B-9229-1244D087116D","company":"华能水电","stock_code":"600025.SH","date":"20240429","broker":"国投证券","report_type":"公司","n_sentences":16,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

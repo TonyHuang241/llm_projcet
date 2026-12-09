@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AA2484F0-A436-418F-B675-13597632F41C",{"meta":{"report_id":"AA2484F0-A436-418F-B675-13597632F41C","company":"潞安环能","stock_code":"601699.SH","date":"20241031","broker":"中泰证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

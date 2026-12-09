@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5CFCBE53-A655-5184-A014-1FB9EA485CE3",{"meta":{"report_id":"5CFCBE53-A655-5184-A014-1FB9EA485CE3","company":"中国移动","stock_code":"600941.SH","date":"20240324","broker":"天风证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

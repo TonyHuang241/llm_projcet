@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F7AAB5B2-EA5F-5F8A-90DD-39227C2F5C9D",{"meta":{"report_id":"F7AAB5B2-EA5F-5F8A-90DD-39227C2F5C9D","company":"三七互娱","stock_code":"002555.SZ","date":"20240901","broker":"东莞证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

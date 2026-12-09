@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("752F152E-867B-5442-AA9B-4EFFA76E0AB5",{"meta":{"report_id":"752F152E-867B-5442-AA9B-4EFFA76E0AB5","company":"兴业证券","stock_code":"601377.SH","date":"20241101","broker":"西部证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

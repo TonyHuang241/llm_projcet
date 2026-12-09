@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BED06C36-1875-5216-82E7-AF3A1F1A94D6",{"meta":{"report_id":"BED06C36-1875-5216-82E7-AF3A1F1A94D6","company":"宁德时代","stock_code":"300750.SZ","date":"20240516","broker":"太平洋证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

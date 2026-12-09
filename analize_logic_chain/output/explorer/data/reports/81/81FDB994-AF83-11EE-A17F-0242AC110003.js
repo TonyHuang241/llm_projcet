@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("81FDB994-AF83-11EE-A17F-0242AC110003",{"meta":{"report_id":"81FDB994-AF83-11EE-A17F-0242AC110003","company":"万华化学","stock_code":"600309.SH","date":"20240110","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

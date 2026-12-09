@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9597C4C6-B041-57ED-8C80-4061C0CB9794",{"meta":{"report_id":"9597C4C6-B041-57ED-8C80-4061C0CB9794","company":"中国石油","stock_code":"601857.SH","date":"20240730","broker":"光大证券","report_type":"公司","n_sentences":32,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

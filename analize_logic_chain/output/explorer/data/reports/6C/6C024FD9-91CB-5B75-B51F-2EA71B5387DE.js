@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6C024FD9-91CB-5B75-B51F-2EA71B5387DE",{"meta":{"report_id":"6C024FD9-91CB-5B75-B51F-2EA71B5387DE","company":"南京银行","stock_code":"601009.SH","date":"20241024","broker":"招商证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

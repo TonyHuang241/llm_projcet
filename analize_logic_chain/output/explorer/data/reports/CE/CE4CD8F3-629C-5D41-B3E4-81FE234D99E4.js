@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE4CD8F3-629C-5D41-B3E4-81FE234D99E4",{"meta":{"report_id":"CE4CD8F3-629C-5D41-B3E4-81FE234D99E4","company":"美的集团","stock_code":"000333.SZ","date":"20240403","broker":"海通证券","report_type":"公司","n_sentences":35,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

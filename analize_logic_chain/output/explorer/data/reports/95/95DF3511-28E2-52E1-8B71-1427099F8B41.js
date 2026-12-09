@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("95DF3511-28E2-52E1-8B71-1427099F8B41",{"meta":{"report_id":"95DF3511-28E2-52E1-8B71-1427099F8B41","company":"贵州茅台","stock_code":"600519.SH","date":"20241227","broker":"东方证券","report_type":"公司","n_sentences":31,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

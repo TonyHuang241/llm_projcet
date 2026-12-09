@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("856CBFAE-15CE-59AD-8C5E-10A3A2475269",{"meta":{"report_id":"856CBFAE-15CE-59AD-8C5E-10A3A2475269","company":"中国交建","stock_code":"601800.SH","date":"20240922","broker":"天风证券","report_type":"公司","n_sentences":135,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

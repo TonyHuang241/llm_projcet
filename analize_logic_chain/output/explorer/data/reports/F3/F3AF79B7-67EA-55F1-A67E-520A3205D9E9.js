@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F3AF79B7-67EA-55F1-A67E-520A3205D9E9",{"meta":{"report_id":"F3AF79B7-67EA-55F1-A67E-520A3205D9E9","company":"阳光电源","stock_code":"300274.SZ","date":"20240426","broker":"浙商证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

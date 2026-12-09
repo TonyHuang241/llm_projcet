@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8700AE5D-4934-4976-99BC-E49C5993B64F",{"meta":{"report_id":"8700AE5D-4934-4976-99BC-E49C5993B64F","company":"贵州茅台","stock_code":"600519.SH","date":"20240411","broker":"长城证券","report_type":"公司","n_sentences":37,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

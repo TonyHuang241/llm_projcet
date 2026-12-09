@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87D0DA4D-7D77-4A15-A56D-7BE2B0FE806B",{"meta":{"report_id":"87D0DA4D-7D77-4A15-A56D-7BE2B0FE806B","company":"片仔癀","stock_code":"600436.SH","date":"20240512","broker":"海通证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

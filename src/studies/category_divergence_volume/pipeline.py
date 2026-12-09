@@ -428,7 +428,8 @@ def run(sample, version, out):
 def annual_date_check(ds, codes):
     """财务表的年报披露日与 forecast_errors.parquet 的 actual_ann（同一公司同一目标年度唯一）逐个比较。"""
     import pyarrow.parquet as pq
-    fe = pq.read_table('data/forecast_errors.parquet', columns=['sec', 'target_year', 'actual_ann'],
+    from src.config import FORECAST_ERRORS
+    fe = pq.read_table(FORECAST_ERRORS, columns=['sec', 'target_year', 'actual_ann'],
                        filters=[('target_year', 'in', [2023, 2024])]).to_pandas()
     fe = fe[fe.sec.isin(set(codes)) & fe.actual_ann.notna()]
     g = fe.groupby(['sec', 'target_year']).actual_ann.agg(['nunique', 'first']).reset_index()

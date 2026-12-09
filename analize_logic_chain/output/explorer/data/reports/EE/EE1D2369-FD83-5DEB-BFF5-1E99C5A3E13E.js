@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE1D2369-FD83-5DEB-BFF5-1E99C5A3E13E",{"meta":{"report_id":"EE1D2369-FD83-5DEB-BFF5-1E99C5A3E13E","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240331","broker":"开源证券","report_type":"公司","n_sentences":8,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

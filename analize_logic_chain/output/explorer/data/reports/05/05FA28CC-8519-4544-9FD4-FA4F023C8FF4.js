@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("05FA28CC-8519-4544-9FD4-FA4F023C8FF4",{"meta":{"report_id":"05FA28CC-8519-4544-9FD4-FA4F023C8FF4","company":"兆易创新","stock_code":"603986.SH","date":"20241025","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

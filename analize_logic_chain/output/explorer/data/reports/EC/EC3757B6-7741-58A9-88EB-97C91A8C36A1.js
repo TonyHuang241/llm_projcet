@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC3757B6-7741-58A9-88EB-97C91A8C36A1",{"meta":{"report_id":"EC3757B6-7741-58A9-88EB-97C91A8C36A1","company":"中国巨石","stock_code":"600176.SH","date":"20240322","broker":"申万宏源","report_type":"公司","n_sentences":24,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

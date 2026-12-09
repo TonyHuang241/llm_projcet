@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("649AF06C-4902-52B7-B482-7E2EBF12B840",{"meta":{"report_id":"649AF06C-4902-52B7-B482-7E2EBF12B840","company":"万科A","stock_code":"000002.SZ","date":"20240417","broker":"海通证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

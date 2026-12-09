@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62237EDD-59D0-5979-A3FD-542F0E27957A",{"meta":{"report_id":"62237EDD-59D0-5979-A3FD-542F0E27957A","company":"中微公司","stock_code":"688012.SH","date":"20240320","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

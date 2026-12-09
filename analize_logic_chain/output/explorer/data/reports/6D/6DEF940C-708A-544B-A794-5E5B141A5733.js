@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6DEF940C-708A-544B-A794-5E5B141A5733",{"meta":{"report_id":"6DEF940C-708A-544B-A794-5E5B141A5733","company":"拓普集团","stock_code":"601689.SH","date":"20241029","broker":"民生证券","report_type":"未知","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

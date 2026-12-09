@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A86B5350-B6A7-5D05-8218-05BC676B1A47",{"meta":{"report_id":"A86B5350-B6A7-5D05-8218-05BC676B1A47","company":"海康威视","stock_code":"002415.SZ","date":"20240822","broker":"民生证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

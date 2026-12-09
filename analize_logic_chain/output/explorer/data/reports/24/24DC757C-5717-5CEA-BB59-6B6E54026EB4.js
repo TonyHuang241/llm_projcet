@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24DC757C-5717-5CEA-BB59-6B6E54026EB4",{"meta":{"report_id":"24DC757C-5717-5CEA-BB59-6B6E54026EB4","company":"海康威视","stock_code":"002415.SZ","date":"20240422","broker":"东方证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

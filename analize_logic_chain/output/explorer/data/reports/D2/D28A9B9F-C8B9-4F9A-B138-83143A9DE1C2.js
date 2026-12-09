@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D28A9B9F-C8B9-4F9A-B138-83143A9DE1C2",{"meta":{"report_id":"D28A9B9F-C8B9-4F9A-B138-83143A9DE1C2","company":"天合光能","stock_code":"688599.SH","date":"20240429","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

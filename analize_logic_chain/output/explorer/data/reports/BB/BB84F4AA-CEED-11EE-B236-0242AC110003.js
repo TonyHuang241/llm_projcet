@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BB84F4AA-CEED-11EE-B236-0242AC110003",{"meta":{"report_id":"BB84F4AA-CEED-11EE-B236-0242AC110003","company":"中际旭创","stock_code":"300308.SZ","date":"20240218","broker":"广发证券","report_type":"公司","n_sentences":80,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

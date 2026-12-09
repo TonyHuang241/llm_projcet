@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A03AB766-782F-571C-B559-2B3D0B1A2072",{"meta":{"report_id":"A03AB766-782F-571C-B559-2B3D0B1A2072","company":"中国铁建","stock_code":"601186.SH","date":"20240401","broker":"财通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

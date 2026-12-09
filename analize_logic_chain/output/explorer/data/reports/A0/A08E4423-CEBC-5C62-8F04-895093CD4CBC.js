@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A08E4423-CEBC-5C62-8F04-895093CD4CBC",{"meta":{"report_id":"A08E4423-CEBC-5C62-8F04-895093CD4CBC","company":"中国广核","stock_code":"003816.SZ","date":"20240409","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

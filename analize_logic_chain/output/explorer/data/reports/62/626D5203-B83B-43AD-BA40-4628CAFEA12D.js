@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("626D5203-B83B-43AD-BA40-4628CAFEA12D",{"meta":{"report_id":"626D5203-B83B-43AD-BA40-4628CAFEA12D","company":"华勤技术","stock_code":"603296.SH","date":"20240808","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

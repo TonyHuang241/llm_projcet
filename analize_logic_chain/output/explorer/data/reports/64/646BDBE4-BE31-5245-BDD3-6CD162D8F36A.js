@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("646BDBE4-BE31-5245-BDD3-6CD162D8F36A",{"meta":{"report_id":"646BDBE4-BE31-5245-BDD3-6CD162D8F36A","company":"海光信息","stock_code":"688041.SH","date":"20240427","broker":"华西证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

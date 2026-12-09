@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7E39A7E1-E5D0-5F37-8810-4118C8D7564C",{"meta":{"report_id":"7E39A7E1-E5D0-5F37-8810-4118C8D7564C","company":"上海莱士","stock_code":"002252.SZ","date":"20241031","broker":"国海证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

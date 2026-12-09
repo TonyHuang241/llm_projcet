@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBC73B72-7408-5BC4-913F-76030C6C3160",{"meta":{"report_id":"EBC73B72-7408-5BC4-913F-76030C6C3160","company":"南方航空","stock_code":"600029.SH","date":"20240401","broker":"兴业证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2EA17C14-220D-4372-9940-8862BA52D8EE",{"meta":{"report_id":"2EA17C14-220D-4372-9940-8862BA52D8EE","company":"新奥股份","stock_code":"600803.SH","date":"20240323","broker":"海通证券","report_type":"公司","n_sentences":24,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

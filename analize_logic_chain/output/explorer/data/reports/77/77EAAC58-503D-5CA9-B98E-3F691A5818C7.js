@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77EAAC58-503D-5CA9-B98E-3F691A5818C7",{"meta":{"report_id":"77EAAC58-503D-5CA9-B98E-3F691A5818C7","company":"海尔智家","stock_code":"600690.SH","date":"20240430","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

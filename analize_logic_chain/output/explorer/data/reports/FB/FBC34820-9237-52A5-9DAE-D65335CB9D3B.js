@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FBC34820-9237-52A5-9DAE-D65335CB9D3B",{"meta":{"report_id":"FBC34820-9237-52A5-9DAE-D65335CB9D3B","company":"石头科技","stock_code":"688169.SH","date":"20241101","broker":"东方财富证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

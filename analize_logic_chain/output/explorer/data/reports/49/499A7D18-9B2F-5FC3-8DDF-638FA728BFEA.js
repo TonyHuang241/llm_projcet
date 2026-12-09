@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("499A7D18-9B2F-5FC3-8DDF-638FA728BFEA",{"meta":{"report_id":"499A7D18-9B2F-5FC3-8DDF-638FA728BFEA","company":"亿联网络","stock_code":"300628.SZ","date":"20241023","broker":"海通证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

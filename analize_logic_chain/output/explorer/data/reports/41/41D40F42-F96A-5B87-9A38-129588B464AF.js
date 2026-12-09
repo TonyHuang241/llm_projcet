@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("41D40F42-F96A-5B87-9A38-129588B464AF",{"meta":{"report_id":"41D40F42-F96A-5B87-9A38-129588B464AF","company":"青岛啤酒","stock_code":"600600.SH","date":"20240505","broker":"国泰君安","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE0447FC-7644-55A7-9608-D018B196F10B",{"meta":{"report_id":"EE0447FC-7644-55A7-9608-D018B196F10B","company":"工商银行","stock_code":"601398.SH","date":"20240414","broker":"海通证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

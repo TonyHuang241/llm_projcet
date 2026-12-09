@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90A89005-294C-5291-B471-BAA51FA77EBE",{"meta":{"report_id":"90A89005-294C-5291-B471-BAA51FA77EBE","company":"科沃斯","stock_code":"603486.SH","date":"20240428","broker":"国盛证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

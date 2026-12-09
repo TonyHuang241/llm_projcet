@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2FE34BE2-E85D-4FCC-AFB8-01B651B71D59",{"meta":{"report_id":"2FE34BE2-E85D-4FCC-AFB8-01B651B71D59","company":"中国银河","stock_code":"601881.SH","date":"20240830","broker":"华泰证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

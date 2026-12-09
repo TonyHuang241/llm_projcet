@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C508DE80-247B-5BD0-A0F4-7519647AA17F",{"meta":{"report_id":"C508DE80-247B-5BD0-A0F4-7519647AA17F","company":"宁德时代","stock_code":"300750.SZ","date":"20240323","broker":"国盛证券","report_type":"公司","n_sentences":26,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

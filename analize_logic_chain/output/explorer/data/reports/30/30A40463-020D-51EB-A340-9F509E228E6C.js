@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("30A40463-020D-51EB-A340-9F509E228E6C",{"meta":{"report_id":"30A40463-020D-51EB-A340-9F509E228E6C","company":"潍柴动力","stock_code":"000338.SZ","date":"20240903","broker":"广发证券","report_type":"公司","n_sentences":33,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

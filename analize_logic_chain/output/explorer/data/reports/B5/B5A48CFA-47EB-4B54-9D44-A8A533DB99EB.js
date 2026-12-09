@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5A48CFA-47EB-4B54-9D44-A8A533DB99EB",{"meta":{"report_id":"B5A48CFA-47EB-4B54-9D44-A8A533DB99EB","company":"中国巨石","stock_code":"600176.SH","date":"20240426","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

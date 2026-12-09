@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("885633C7-01C7-5513-9F07-01BE44C05BC3",{"meta":{"report_id":"885633C7-01C7-5513-9F07-01BE44C05BC3","company":"新城控股","stock_code":"601155.SH","date":"20240910","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

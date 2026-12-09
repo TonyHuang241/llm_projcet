@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F97F1033-B0AC-504B-B3AA-74B3091F7D47",{"meta":{"report_id":"F97F1033-B0AC-504B-B3AA-74B3091F7D47","company":"中煤能源","stock_code":"601898.SH","date":"20240824","broker":"国泰君安","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

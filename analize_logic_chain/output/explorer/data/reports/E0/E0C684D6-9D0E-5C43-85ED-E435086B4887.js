@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E0C684D6-9D0E-5C43-85ED-E435086B4887",{"meta":{"report_id":"E0C684D6-9D0E-5C43-85ED-E435086B4887","company":"中国平安","stock_code":"601318.SH","date":"20240716","broker":"海通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

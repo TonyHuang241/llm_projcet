@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8534B03F-E152-5784-A984-A7FEE4CFD23B",{"meta":{"report_id":"8534B03F-E152-5784-A984-A7FEE4CFD23B","company":"圆通速递","stock_code":"600233.SH","date":"20241030","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9E01FC13-8A93-55A3-80AC-63BADC292B93",{"meta":{"report_id":"9E01FC13-8A93-55A3-80AC-63BADC292B93","company":"长江电力","stock_code":"600900.SH","date":"20240831","broker":"华福证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

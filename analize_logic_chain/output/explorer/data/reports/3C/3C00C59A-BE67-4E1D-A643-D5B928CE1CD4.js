@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3C00C59A-BE67-4E1D-A643-D5B928CE1CD4",{"meta":{"report_id":"3C00C59A-BE67-4E1D-A643-D5B928CE1CD4","company":"国电电力","stock_code":"600795.SH","date":"20241028","broker":"浙商证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

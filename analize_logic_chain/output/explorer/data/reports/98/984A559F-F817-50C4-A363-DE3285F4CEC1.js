@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("984A559F-F817-50C4-A363-DE3285F4CEC1",{"meta":{"report_id":"984A559F-F817-50C4-A363-DE3285F4CEC1","company":"卫星化学","stock_code":"002648.SZ","date":"20240719","broker":"山西证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

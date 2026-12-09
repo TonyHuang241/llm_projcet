@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("15E94481-E330-542B-87F3-B4DAA5EBF40A",{"meta":{"report_id":"15E94481-E330-542B-87F3-B4DAA5EBF40A","company":"中国巨石","stock_code":"600176.SH","date":"20241230","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

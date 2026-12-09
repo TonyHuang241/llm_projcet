@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA408763-EB44-5895-9C74-E7E91DA43202",{"meta":{"report_id":"DA408763-EB44-5895-9C74-E7E91DA43202","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20241012","broker":"申万宏源","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

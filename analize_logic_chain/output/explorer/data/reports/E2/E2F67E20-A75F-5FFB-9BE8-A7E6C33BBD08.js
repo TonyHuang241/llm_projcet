@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E2F67E20-A75F-5FFB-9BE8-A7E6C33BBD08",{"meta":{"report_id":"E2F67E20-A75F-5FFB-9BE8-A7E6C33BBD08","company":"宁波银行","stock_code":"002142.SZ","date":"20240412","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

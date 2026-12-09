@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E0F4467-FE6A-53BC-8D1E-CDC71B390580",{"meta":{"report_id":"4E0F4467-FE6A-53BC-8D1E-CDC71B390580","company":"璞泰来","stock_code":"603659.SH","date":"20241104","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E6C852BE-E646-5CD2-AD87-72955BDE192A",{"meta":{"report_id":"E6C852BE-E646-5CD2-AD87-72955BDE192A","company":"徐工机械","stock_code":"000425.SZ","date":"20240430","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

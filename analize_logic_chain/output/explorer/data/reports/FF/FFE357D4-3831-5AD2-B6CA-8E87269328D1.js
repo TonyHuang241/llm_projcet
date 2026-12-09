@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFE357D4-3831-5AD2-B6CA-8E87269328D1",{"meta":{"report_id":"FFE357D4-3831-5AD2-B6CA-8E87269328D1","company":"海光信息","stock_code":"688041.SH","date":"20240821","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

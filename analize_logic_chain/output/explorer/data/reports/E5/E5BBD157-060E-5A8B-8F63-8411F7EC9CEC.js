@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5BBD157-060E-5A8B-8F63-8411F7EC9CEC",{"meta":{"report_id":"E5BBD157-060E-5A8B-8F63-8411F7EC9CEC","company":"方正证券","stock_code":"601901.SH","date":"20240918","broker":"中原证券","report_type":"公司","n_sentences":47,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

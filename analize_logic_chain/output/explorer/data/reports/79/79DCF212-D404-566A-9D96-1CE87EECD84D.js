@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("79DCF212-D404-566A-9D96-1CE87EECD84D",{"meta":{"report_id":"79DCF212-D404-566A-9D96-1CE87EECD84D","company":"晶盛机电","stock_code":"300316.SZ","date":"20240612","broker":"国元证券","report_type":"公司","n_sentences":76,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

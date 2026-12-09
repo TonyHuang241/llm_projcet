@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D18BE3B0-AD57-11EE-8D2F-000C29503700",{"meta":{"report_id":"D18BE3B0-AD57-11EE-8D2F-000C29503700","company":"保利发展","stock_code":"600048.SH","date":"20240107","broker":"兴业证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

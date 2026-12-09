@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61CE866E-D50B-11EE-8F44-0242AC110003",{"meta":{"report_id":"61CE866E-D50B-11EE-8F44-0242AC110003","company":"天合光能","stock_code":"688599.SH","date":"20240227","broker":"长江证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

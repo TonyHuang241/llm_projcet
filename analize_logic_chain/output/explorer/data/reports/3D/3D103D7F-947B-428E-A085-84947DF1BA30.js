@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3D103D7F-947B-428E-A085-84947DF1BA30",{"meta":{"report_id":"3D103D7F-947B-428E-A085-84947DF1BA30","company":"中国船舶","stock_code":"600150.SH","date":"20240428","broker":"申万宏源","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

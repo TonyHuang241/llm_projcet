@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91C30E76-AA85-549D-9C5C-070740AA670F",{"meta":{"report_id":"91C30E76-AA85-549D-9C5C-070740AA670F","company":"古井贡酒","stock_code":"000596.SZ","date":"20240522","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

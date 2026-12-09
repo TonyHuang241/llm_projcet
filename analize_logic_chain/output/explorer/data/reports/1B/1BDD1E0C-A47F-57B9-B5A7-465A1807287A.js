@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1BDD1E0C-A47F-57B9-B5A7-465A1807287A",{"meta":{"report_id":"1BDD1E0C-A47F-57B9-B5A7-465A1807287A","company":"中国平安","stock_code":"601318.SH","date":"20240716","broker":"广发证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51F3077A-B822-11EE-AEE0-0242AC110003",{"meta":{"report_id":"51F3077A-B822-11EE-AEE0-0242AC110003","company":"中航沈飞","stock_code":"600760.SH","date":"20240119","broker":"西部证券","report_type":"公司","n_sentences":9,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

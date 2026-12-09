@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A915436D-0191-5727-8B66-0FDBB0309010",{"meta":{"report_id":"A915436D-0191-5727-8B66-0FDBB0309010","company":"温氏股份","stock_code":"300498.SZ","date":"20241024","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23C37E25-D761-551C-82F5-F768515BF027",{"meta":{"report_id":"23C37E25-D761-551C-82F5-F768515BF027","company":"中国石化","stock_code":"600028.SH","date":"20240429","broker":"信达证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C9857804-10D5-5B64-B2BC-7FB296099433",{"meta":{"report_id":"C9857804-10D5-5B64-B2BC-7FB296099433","company":"三六零","stock_code":"601360.SH","date":"20240131","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

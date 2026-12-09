@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E62D17BE-36A0-5E0B-A976-585DDD65F6AB",{"meta":{"report_id":"E62D17BE-36A0-5E0B-A976-585DDD65F6AB","company":"华润微","stock_code":"688396.SH","date":"20240904","broker":"国联证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

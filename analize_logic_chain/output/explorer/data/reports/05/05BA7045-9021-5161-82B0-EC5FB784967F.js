@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("05BA7045-9021-5161-82B0-EC5FB784967F",{"meta":{"report_id":"05BA7045-9021-5161-82B0-EC5FB784967F","company":"韦尔股份","stock_code":"603501.SH","date":"20240829","broker":"华安证券","report_type":"未知","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

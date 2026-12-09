@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DED67C25-C3DE-5B83-BA1D-3F63A858B337",{"meta":{"report_id":"DED67C25-C3DE-5B83-BA1D-3F63A858B337","company":"北新建材","stock_code":"000786.SZ","date":"20240321","broker":"招商证券","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

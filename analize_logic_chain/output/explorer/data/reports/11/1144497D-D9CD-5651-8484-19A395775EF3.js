@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1144497D-D9CD-5651-8484-19A395775EF3",{"meta":{"report_id":"1144497D-D9CD-5651-8484-19A395775EF3","company":"歌尔股份","stock_code":"002241.SZ","date":"20241024","broker":"申万宏源","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

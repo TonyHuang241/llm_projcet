@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6310D6DD-85DC-55B9-B0A8-933906BA410F",{"meta":{"report_id":"6310D6DD-85DC-55B9-B0A8-933906BA410F","company":"海大集团","stock_code":"002311.SZ","date":"20240425","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

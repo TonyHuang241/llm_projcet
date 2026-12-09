@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F74D12A7-A985-5698-A198-8FF3DF788701",{"meta":{"report_id":"F74D12A7-A985-5698-A198-8FF3DF788701","company":"拓普集团","stock_code":"601689.SH","date":"20240318","broker":"中泰证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9E695DF7-94EC-59AB-855B-E46A35CA6AC3",{"meta":{"report_id":"9E695DF7-94EC-59AB-855B-E46A35CA6AC3","company":"卫星化学","stock_code":"002648.SZ","date":"20240122","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

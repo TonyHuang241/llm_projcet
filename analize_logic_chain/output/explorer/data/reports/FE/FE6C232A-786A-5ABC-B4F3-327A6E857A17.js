@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE6C232A-786A-5ABC-B4F3-327A6E857A17",{"meta":{"report_id":"FE6C232A-786A-5ABC-B4F3-327A6E857A17","company":"长电科技","stock_code":"600584.SH","date":"20241010","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

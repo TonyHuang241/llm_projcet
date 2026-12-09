@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A063A09A-7A24-4F9F-B0CB-E2907844C858",{"meta":{"report_id":"A063A09A-7A24-4F9F-B0CB-E2907844C858","company":"牧原股份","stock_code":"002714.SZ","date":"20240927","broker":"国都证券","report_type":"公司","n_sentences":4,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

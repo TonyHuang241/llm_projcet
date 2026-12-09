@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07E5009D-0AF7-5559-A015-2B133E4D1A88",{"meta":{"report_id":"07E5009D-0AF7-5559-A015-2B133E4D1A88","company":"比亚迪","stock_code":"002594.SZ","date":"20240606","broker":"国海证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

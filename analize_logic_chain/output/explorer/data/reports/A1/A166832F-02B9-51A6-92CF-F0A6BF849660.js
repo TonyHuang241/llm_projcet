@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A166832F-02B9-51A6-92CF-F0A6BF849660",{"meta":{"report_id":"A166832F-02B9-51A6-92CF-F0A6BF849660","company":"盛美上海","stock_code":"688082.SH","date":"20240624","broker":"中邮证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

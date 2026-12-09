@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB145D86-5C40-5D69-AB4F-3C736C951833",{"meta":{"report_id":"DB145D86-5C40-5D69-AB4F-3C736C951833","company":"立讯精密","stock_code":"002475.SZ","date":"20240825","broker":"国投证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

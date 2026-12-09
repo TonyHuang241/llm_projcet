@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07AD59C2-9225-596F-8478-63DABE154C65",{"meta":{"report_id":"07AD59C2-9225-596F-8478-63DABE154C65","company":"时代电气","stock_code":"688187.SH","date":"20240401","broker":"中邮证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

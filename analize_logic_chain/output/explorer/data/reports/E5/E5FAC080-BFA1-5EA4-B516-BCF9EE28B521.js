@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5FAC080-BFA1-5EA4-B516-BCF9EE28B521",{"meta":{"report_id":"E5FAC080-BFA1-5EA4-B516-BCF9EE28B521","company":"华友钴业","stock_code":"603799.SH","date":"20240822","broker":"光大证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

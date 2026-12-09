@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26A36384-C65B-11EE-856A-0242AC110003",{"meta":{"report_id":"26A36384-C65B-11EE-856A-0242AC110003","company":"汇川技术","stock_code":"300124.SZ","date":"20240208","broker":"长江证券","report_type":"公司","n_sentences":33,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

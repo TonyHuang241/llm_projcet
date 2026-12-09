@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60CF4238-B65E-51E6-8F6A-5AF174C69B0B",{"meta":{"report_id":"60CF4238-B65E-51E6-8F6A-5AF174C69B0B","company":"比亚迪","stock_code":"002594.SZ","date":"20241008","broker":"华泰证券","report_type":"未知","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

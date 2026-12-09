@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46F5BD35-112A-5291-9700-A94DAB962AEB",{"meta":{"report_id":"46F5BD35-112A-5291-9700-A94DAB962AEB","company":"华大九天","stock_code":"301269.SZ","date":"20241114","broker":"中泰证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

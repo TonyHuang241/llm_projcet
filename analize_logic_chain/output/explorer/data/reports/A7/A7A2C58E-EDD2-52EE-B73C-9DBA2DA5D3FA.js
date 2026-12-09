@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7A2C58E-EDD2-52EE-B73C-9DBA2DA5D3FA",{"meta":{"report_id":"A7A2C58E-EDD2-52EE-B73C-9DBA2DA5D3FA","company":"中微公司","stock_code":"688012.SH","date":"20241029","broker":"财通证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

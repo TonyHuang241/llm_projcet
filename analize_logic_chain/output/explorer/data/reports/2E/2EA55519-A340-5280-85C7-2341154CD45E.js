@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2EA55519-A340-5280-85C7-2341154CD45E",{"meta":{"report_id":"2EA55519-A340-5280-85C7-2341154CD45E","company":"徐工机械","stock_code":"000425.SZ","date":"20240505","broker":"东莞证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

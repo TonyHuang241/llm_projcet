@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3ACA1452-B303-5997-844A-976C4153301F",{"meta":{"report_id":"3ACA1452-B303-5997-844A-976C4153301F","company":"药明康德","stock_code":"603259.SH","date":"20241118","broker":"中原证券","report_type":"公司","n_sentences":38,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

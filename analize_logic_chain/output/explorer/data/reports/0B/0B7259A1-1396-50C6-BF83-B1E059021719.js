@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B7259A1-1396-50C6-BF83-B1E059021719",{"meta":{"report_id":"0B7259A1-1396-50C6-BF83-B1E059021719","company":"东方电气","stock_code":"600875.SH","date":"20241104","broker":"长城证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

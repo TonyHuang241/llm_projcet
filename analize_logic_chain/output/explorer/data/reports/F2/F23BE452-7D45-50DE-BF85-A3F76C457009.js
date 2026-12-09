@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F23BE452-7D45-50DE-BF85-A3F76C457009",{"meta":{"report_id":"F23BE452-7D45-50DE-BF85-A3F76C457009","company":"宇通客车","stock_code":"600066.SH","date":"20240905","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

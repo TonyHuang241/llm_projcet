@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D47FE3E1-1241-5133-9D27-C5D01E695051",{"meta":{"report_id":"D47FE3E1-1241-5133-9D27-C5D01E695051","company":"华勤技术","stock_code":"603296.SH","date":"20240827","broker":"方正证券","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

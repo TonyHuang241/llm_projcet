@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D2F8EF7E-CDD1-5F4A-A0FC-00FD565035C2",{"meta":{"report_id":"D2F8EF7E-CDD1-5F4A-A0FC-00FD565035C2","company":"兴业证券","stock_code":"601377.SH","date":"20240904","broker":"海通证券","report_type":"公司","n_sentences":41,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

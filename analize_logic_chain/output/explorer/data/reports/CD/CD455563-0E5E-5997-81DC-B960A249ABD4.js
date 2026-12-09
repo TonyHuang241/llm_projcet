@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD455563-0E5E-5997-81DC-B960A249ABD4",{"meta":{"report_id":"CD455563-0E5E-5997-81DC-B960A249ABD4","company":"中信证券","stock_code":"600030.SH","date":"20240426","broker":"方正证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

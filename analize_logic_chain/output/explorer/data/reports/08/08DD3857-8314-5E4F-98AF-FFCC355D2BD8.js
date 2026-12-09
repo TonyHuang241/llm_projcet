@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08DD3857-8314-5E4F-98AF-FFCC355D2BD8",{"meta":{"report_id":"08DD3857-8314-5E4F-98AF-FFCC355D2BD8","company":"华鲁恒升","stock_code":"600426.SH","date":"20240523","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

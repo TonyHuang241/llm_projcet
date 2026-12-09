@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E56E0015-EB32-51F0-A378-7B582C576339",{"meta":{"report_id":"E56E0015-EB32-51F0-A378-7B582C576339","company":"分众传媒","stock_code":"002027.SZ","date":"20241029","broker":"华福证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

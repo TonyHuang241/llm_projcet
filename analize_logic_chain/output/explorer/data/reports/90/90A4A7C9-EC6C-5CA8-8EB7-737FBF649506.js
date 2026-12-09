@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90A4A7C9-EC6C-5CA8-8EB7-737FBF649506",{"meta":{"report_id":"90A4A7C9-EC6C-5CA8-8EB7-737FBF649506","company":"海光信息","stock_code":"688041.SH","date":"20240426","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

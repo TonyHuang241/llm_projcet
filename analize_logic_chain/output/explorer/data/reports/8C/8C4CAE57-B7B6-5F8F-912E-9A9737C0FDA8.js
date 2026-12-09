@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8C4CAE57-B7B6-5F8F-912E-9A9737C0FDA8",{"meta":{"report_id":"8C4CAE57-B7B6-5F8F-912E-9A9737C0FDA8","company":"沪电股份","stock_code":"002463.SZ","date":"20240424","broker":"长城证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

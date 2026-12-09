@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDB56DA8-DE5D-5B06-9115-2E8D09FC5B2B",{"meta":{"report_id":"DDB56DA8-DE5D-5B06-9115-2E8D09FC5B2B","company":"荣盛石化","stock_code":"002493.SZ","date":"20240901","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

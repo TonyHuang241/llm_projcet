@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB04BD72-13EA-5BAE-992B-B7739A526AF9",{"meta":{"report_id":"AB04BD72-13EA-5BAE-992B-B7739A526AF9","company":"公牛集团","stock_code":"603195.SH","date":"20241031","broker":"东方财富证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

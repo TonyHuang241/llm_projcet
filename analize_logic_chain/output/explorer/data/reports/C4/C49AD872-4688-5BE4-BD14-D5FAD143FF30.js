@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C49AD872-4688-5BE4-BD14-D5FAD143FF30",{"meta":{"report_id":"C49AD872-4688-5BE4-BD14-D5FAD143FF30","company":"拓普集团","stock_code":"601689.SH","date":"20240724","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

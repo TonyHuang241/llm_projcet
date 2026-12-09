@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("980A2C5F-FD51-5E25-AD56-A9F6A098418E",{"meta":{"report_id":"980A2C5F-FD51-5E25-AD56-A9F6A098418E","company":"中金黄金","stock_code":"600489.SH","date":"20241030","broker":"国信证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90F8E054-983A-5BFF-B394-7B013AE321CE",{"meta":{"report_id":"90F8E054-983A-5BFF-B394-7B013AE321CE","company":"卓胜微","stock_code":"300782.SZ","date":"20240430","broker":"国信证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AC15CC08-72AF-5E7A-8743-EED9580AC479",{"meta":{"report_id":"AC15CC08-72AF-5E7A-8743-EED9580AC479","company":"华兰生物","stock_code":"002007.SZ","date":"20240916","broker":"德邦证券","report_type":"公司","n_sentences":7,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4A979B3-341B-5D48-A5A0-6BED634F650B",{"meta":{"report_id":"A4A979B3-341B-5D48-A5A0-6BED634F650B","company":"京沪高铁","stock_code":"601816.SH","date":"20240430","broker":"申万宏源","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

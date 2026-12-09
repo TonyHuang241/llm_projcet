@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1819514D-3BFE-5B40-8DAC-456E305314EE",{"meta":{"report_id":"1819514D-3BFE-5B40-8DAC-456E305314EE","company":"华东医药","stock_code":"000963.SZ","date":"20240418","broker":"西部证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

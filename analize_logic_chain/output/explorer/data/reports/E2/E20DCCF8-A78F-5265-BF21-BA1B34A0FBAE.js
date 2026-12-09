@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E20DCCF8-A78F-5265-BF21-BA1B34A0FBAE",{"meta":{"report_id":"E20DCCF8-A78F-5265-BF21-BA1B34A0FBAE","company":"中科创达","stock_code":"300496.SZ","date":"20240523","broker":"东方证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

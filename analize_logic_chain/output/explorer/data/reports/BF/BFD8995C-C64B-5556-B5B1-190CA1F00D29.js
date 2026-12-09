@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BFD8995C-C64B-5556-B5B1-190CA1F00D29",{"meta":{"report_id":"BFD8995C-C64B-5556-B5B1-190CA1F00D29","company":"今世缘","stock_code":"603369.SH","date":"20241211","broker":"华西证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ECD8D21D-4001-57FE-B99C-D69B5A1E4355",{"meta":{"report_id":"ECD8D21D-4001-57FE-B99C-D69B5A1E4355","company":"中国核电","stock_code":"601985.SH","date":"20240521","broker":"天风证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8FD4B859-4D49-5EF2-9089-68ADA78B2EB2",{"meta":{"report_id":"8FD4B859-4D49-5EF2-9089-68ADA78B2EB2","company":"中国联通","stock_code":"600050.SH","date":"20240818","broker":"国联证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

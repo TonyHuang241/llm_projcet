@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E39F5F65-46BF-5580-9E8B-A6E23EA81836",{"meta":{"report_id":"E39F5F65-46BF-5580-9E8B-A6E23EA81836","company":"比亚迪","stock_code":"002594.SZ","date":"20240603","broker":"群益证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

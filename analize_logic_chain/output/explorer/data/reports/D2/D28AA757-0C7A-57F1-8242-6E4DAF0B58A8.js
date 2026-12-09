@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D28AA757-0C7A-57F1-8242-6E4DAF0B58A8",{"meta":{"report_id":"D28AA757-0C7A-57F1-8242-6E4DAF0B58A8","company":"洋河股份","stock_code":"002304.SZ","date":"20240328","broker":"国信证券","report_type":"公司","n_sentences":13,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

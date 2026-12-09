@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5340CADF-2A49-4BDE-8FDB-E276E2A8DB08",{"meta":{"report_id":"5340CADF-2A49-4BDE-8FDB-E276E2A8DB08","company":"拓普集团","stock_code":"601689.SH","date":"20241029","broker":"中泰证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

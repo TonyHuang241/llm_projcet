@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ABDF2DA2-3F47-5263-94D9-2635314B1EF5",{"meta":{"report_id":"ABDF2DA2-3F47-5263-94D9-2635314B1EF5","company":"中远海能","stock_code":"600026.SH","date":"20241030","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

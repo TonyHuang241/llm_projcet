@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("80C2706F-7DD4-5257-8795-6C82E4F5A703",{"meta":{"report_id":"80C2706F-7DD4-5257-8795-6C82E4F5A703","company":"盐湖股份","stock_code":"000792.SZ","date":"20240910","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

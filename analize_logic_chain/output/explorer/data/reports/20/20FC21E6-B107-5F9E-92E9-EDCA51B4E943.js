@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("20FC21E6-B107-5F9E-92E9-EDCA51B4E943",{"meta":{"report_id":"20FC21E6-B107-5F9E-92E9-EDCA51B4E943","company":"宝信软件","stock_code":"600845.SH","date":"20241226","broker":"方正证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

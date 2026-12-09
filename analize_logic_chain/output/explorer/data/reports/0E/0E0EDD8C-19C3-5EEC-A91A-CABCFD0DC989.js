@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0E0EDD8C-19C3-5EEC-A91A-CABCFD0DC989",{"meta":{"report_id":"0E0EDD8C-19C3-5EEC-A91A-CABCFD0DC989","company":"今世缘","stock_code":"603369.SH","date":"20240819","broker":"东方证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

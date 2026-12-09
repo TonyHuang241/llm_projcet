@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1771160D-9189-5069-A2D5-18DA2CAECEF9",{"meta":{"report_id":"1771160D-9189-5069-A2D5-18DA2CAECEF9","company":"用友网络","stock_code":"600588.SH","date":"20240827","broker":"太平洋证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

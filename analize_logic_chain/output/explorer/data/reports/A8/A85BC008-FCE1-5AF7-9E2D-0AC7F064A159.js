@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A85BC008-FCE1-5AF7-9E2D-0AC7F064A159",{"meta":{"report_id":"A85BC008-FCE1-5AF7-9E2D-0AC7F064A159","company":"亿联网络","stock_code":"300628.SZ","date":"20240829","broker":"东北证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

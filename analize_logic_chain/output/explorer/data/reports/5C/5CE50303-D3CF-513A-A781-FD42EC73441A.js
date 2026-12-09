@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5CE50303-D3CF-513A-A781-FD42EC73441A",{"meta":{"report_id":"5CE50303-D3CF-513A-A781-FD42EC73441A","company":"立讯精密","stock_code":"002475.SZ","date":"20241027","broker":"华安证券","report_type":"未知","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

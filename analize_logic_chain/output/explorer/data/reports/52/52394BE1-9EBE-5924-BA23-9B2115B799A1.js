@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52394BE1-9EBE-5924-BA23-9B2115B799A1",{"meta":{"report_id":"52394BE1-9EBE-5924-BA23-9B2115B799A1","company":"中国平安","stock_code":"601318.SH","date":"20240718","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

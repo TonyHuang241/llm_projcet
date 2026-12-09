@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("94B1F5DE-A9EB-11EE-A8F2-0242AC110003",{"meta":{"report_id":"94B1F5DE-A9EB-11EE-A8F2-0242AC110003","company":"海光信息","stock_code":"688041.SH","date":"20240103","broker":"平安证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

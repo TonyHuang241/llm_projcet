@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B99BA70-CEBA-5A42-879A-31A4A7D8ED17",{"meta":{"report_id":"6B99BA70-CEBA-5A42-879A-31A4A7D8ED17","company":"恒力石化","stock_code":"600346.SH","date":"20240423","broker":"中信建投","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

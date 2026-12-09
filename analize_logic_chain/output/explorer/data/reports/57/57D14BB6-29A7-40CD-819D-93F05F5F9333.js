@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("57D14BB6-29A7-40CD-819D-93F05F5F9333",{"meta":{"report_id":"57D14BB6-29A7-40CD-819D-93F05F5F9333","company":"爱旭股份","stock_code":"600732.SH","date":"20240506","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

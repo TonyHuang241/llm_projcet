@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0808C57-1B16-52DC-BC1A-0D3A84147EAF",{"meta":{"report_id":"B0808C57-1B16-52DC-BC1A-0D3A84147EAF","company":"中金公司","stock_code":"601995.SH","date":"20241031","broker":"国信证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

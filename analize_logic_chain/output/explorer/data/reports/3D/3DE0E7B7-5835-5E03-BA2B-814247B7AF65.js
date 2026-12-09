@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3DE0E7B7-5835-5E03-BA2B-814247B7AF65",{"meta":{"report_id":"3DE0E7B7-5835-5E03-BA2B-814247B7AF65","company":"陕西煤业","stock_code":"601225.SH","date":"20241030","broker":"光大证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

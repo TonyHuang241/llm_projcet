@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("424966D9-0611-52C2-B61A-F1EF69270D69",{"meta":{"report_id":"424966D9-0611-52C2-B61A-F1EF69270D69","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20241214","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

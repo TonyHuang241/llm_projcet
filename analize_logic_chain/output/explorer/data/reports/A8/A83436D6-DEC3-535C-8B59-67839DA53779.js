@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A83436D6-DEC3-535C-8B59-67839DA53779",{"meta":{"report_id":"A83436D6-DEC3-535C-8B59-67839DA53779","company":"山西焦煤","stock_code":"000983.SZ","date":"20240831","broker":"方正证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

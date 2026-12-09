@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BA22A485-5ED8-589B-B3D7-3B4B3F9A63CC",{"meta":{"report_id":"BA22A485-5ED8-589B-B3D7-3B4B3F9A63CC","company":"三花智控","stock_code":"002050.SZ","date":"20240603","broker":"国投证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

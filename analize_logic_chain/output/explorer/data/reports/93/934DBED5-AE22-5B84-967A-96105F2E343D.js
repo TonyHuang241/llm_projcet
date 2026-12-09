@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("934DBED5-AE22-5B84-967A-96105F2E343D",{"meta":{"report_id":"934DBED5-AE22-5B84-967A-96105F2E343D","company":"亿联网络","stock_code":"300628.SZ","date":"20240115","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

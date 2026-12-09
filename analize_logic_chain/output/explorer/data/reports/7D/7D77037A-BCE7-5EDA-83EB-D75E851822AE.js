@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7D77037A-BCE7-5EDA-83EB-D75E851822AE",{"meta":{"report_id":"7D77037A-BCE7-5EDA-83EB-D75E851822AE","company":"海螺水泥","stock_code":"600585.SH","date":"20240402","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

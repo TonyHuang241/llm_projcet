@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("80689B0C-62C3-5695-A83F-E51EC37F6A57",{"meta":{"report_id":"80689B0C-62C3-5695-A83F-E51EC37F6A57","company":"招商蛇口","stock_code":"001979.SZ","date":"20240612","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

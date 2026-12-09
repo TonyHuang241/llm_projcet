@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25713CB5-BC09-5193-B7EF-89896175C82A",{"meta":{"report_id":"25713CB5-BC09-5193-B7EF-89896175C82A","company":"中国铝业","stock_code":"601600.SH","date":"20241030","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

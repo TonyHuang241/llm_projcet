@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0E1A32B-EEFA-570D-94DF-FA24AA0FAC06",{"meta":{"report_id":"C0E1A32B-EEFA-570D-94DF-FA24AA0FAC06","company":"盐湖股份","stock_code":"000792.SZ","date":"20240830","broker":"浙商证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

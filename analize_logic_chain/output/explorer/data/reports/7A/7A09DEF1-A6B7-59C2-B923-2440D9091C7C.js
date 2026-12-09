@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7A09DEF1-A6B7-59C2-B923-2440D9091C7C",{"meta":{"report_id":"7A09DEF1-A6B7-59C2-B923-2440D9091C7C","company":"恒立液压","stock_code":"601100.SH","date":"20241102","broker":"天风证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

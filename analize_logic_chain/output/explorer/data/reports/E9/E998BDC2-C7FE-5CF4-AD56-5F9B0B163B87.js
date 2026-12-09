@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E998BDC2-C7FE-5CF4-AD56-5F9B0B163B87",{"meta":{"report_id":"E998BDC2-C7FE-5CF4-AD56-5F9B0B163B87","company":"中国石化","stock_code":"600028.SH","date":"20240827","broker":"华鑫证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

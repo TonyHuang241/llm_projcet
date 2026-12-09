@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("411DBC76-2645-5441-83F4-485EA9BFC018",{"meta":{"report_id":"411DBC76-2645-5441-83F4-485EA9BFC018","company":"温氏股份","stock_code":"300498.SZ","date":"20240424","broker":"东海证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

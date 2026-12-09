@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD197363-8F29-5173-9E3E-A7B50DEE7019",{"meta":{"report_id":"BD197363-8F29-5173-9E3E-A7B50DEE7019","company":"恩捷股份","stock_code":"002812.SZ","date":"20240913","broker":"山西证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

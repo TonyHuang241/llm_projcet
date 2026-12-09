@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("96C622FB-77DF-5AF6-9F87-0795A7AD1407",{"meta":{"report_id":"96C622FB-77DF-5AF6-9F87-0795A7AD1407","company":"爱美客","stock_code":"300896.SZ","date":"20241030","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

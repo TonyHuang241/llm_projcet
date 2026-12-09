@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0486398-B051-11EE-A17F-0242AC110003",{"meta":{"report_id":"B0486398-B051-11EE-A17F-0242AC110003","company":"招商蛇口","stock_code":"001979.SZ","date":"20240111","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60700C01-B979-5D24-934D-91B32476A008",{"meta":{"report_id":"60700C01-B979-5D24-934D-91B32476A008","company":"爱美客","stock_code":"300896.SZ","date":"20240916","broker":"长江证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

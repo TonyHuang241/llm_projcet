@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DAFAB2DE-F9EB-51CF-8F68-CC16E5794835",{"meta":{"report_id":"DAFAB2DE-F9EB-51CF-8F68-CC16E5794835","company":"恒瑞医药","stock_code":"600276.SH","date":"20241026","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

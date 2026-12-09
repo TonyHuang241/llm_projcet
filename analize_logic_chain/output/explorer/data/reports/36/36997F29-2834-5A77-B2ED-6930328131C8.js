@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36997F29-2834-5A77-B2ED-6930328131C8",{"meta":{"report_id":"36997F29-2834-5A77-B2ED-6930328131C8","company":"福斯特","stock_code":"603806.SH","date":"20241031","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("03CAC29E-D5D3-11EE-9170-0242AC110003",{"meta":{"report_id":"03CAC29E-D5D3-11EE-9170-0242AC110003","company":"银泰黄金","stock_code":"000975.SZ","date":"20240227","broker":"招商证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

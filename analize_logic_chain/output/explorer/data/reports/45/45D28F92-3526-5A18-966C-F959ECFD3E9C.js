@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45D28F92-3526-5A18-966C-F959ECFD3E9C",{"meta":{"report_id":"45D28F92-3526-5A18-966C-F959ECFD3E9C","company":"阿特斯","stock_code":"688472.SH","date":"20241116","broker":"山西证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

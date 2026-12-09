@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0D5F1F32-AE0D-11EE-A8F2-0242AC110003",{"meta":{"report_id":"0D5F1F32-AE0D-11EE-A8F2-0242AC110003","company":"航发动力","stock_code":"600893.SH","date":"20240107","broker":"广发证券","report_type":"未知","n_sentences":8,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

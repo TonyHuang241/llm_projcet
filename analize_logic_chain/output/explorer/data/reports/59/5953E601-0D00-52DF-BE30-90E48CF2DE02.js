@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5953E601-0D00-52DF-BE30-90E48CF2DE02",{"meta":{"report_id":"5953E601-0D00-52DF-BE30-90E48CF2DE02","company":"工商银行","stock_code":"601398.SH","date":"20240328","broker":"国信证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

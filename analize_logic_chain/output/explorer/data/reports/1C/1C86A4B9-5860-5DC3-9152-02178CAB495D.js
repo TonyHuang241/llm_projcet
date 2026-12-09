@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C86A4B9-5860-5DC3-9152-02178CAB495D",{"meta":{"report_id":"1C86A4B9-5860-5DC3-9152-02178CAB495D","company":"海螺水泥","stock_code":"600585.SH","date":"20241030","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

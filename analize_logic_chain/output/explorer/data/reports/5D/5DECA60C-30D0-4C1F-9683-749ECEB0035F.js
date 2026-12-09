@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5DECA60C-30D0-4C1F-9683-749ECEB0035F",{"meta":{"report_id":"5DECA60C-30D0-4C1F-9683-749ECEB0035F","company":"重庆啤酒","stock_code":"600132.SH","date":"20241031","broker":"平安证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("421EFA36-20E1-5266-8EA9-C88D847B9949",{"meta":{"report_id":"421EFA36-20E1-5266-8EA9-C88D847B9949","company":"华能水电","stock_code":"600025.SH","date":"20240830","broker":"山西证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

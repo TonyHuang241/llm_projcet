@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5AB37534-4334-5F95-9F69-A043D66E32DA",{"meta":{"report_id":"5AB37534-4334-5F95-9F69-A043D66E32DA","company":"美的集团","stock_code":"000333.SZ","date":"20240819","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

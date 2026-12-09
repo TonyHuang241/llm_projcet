@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("247C30DE-17AA-56BB-93D9-1A1D934FAFE7",{"meta":{"report_id":"247C30DE-17AA-56BB-93D9-1A1D934FAFE7","company":"北新建材","stock_code":"000786.SZ","date":"20240512","broker":"长江证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

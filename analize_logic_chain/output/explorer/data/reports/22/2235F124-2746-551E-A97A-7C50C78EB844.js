@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2235F124-2746-551E-A97A-7C50C78EB844",{"meta":{"report_id":"2235F124-2746-551E-A97A-7C50C78EB844","company":"泸州老窖","stock_code":"000568.SZ","date":"20240901","broker":"德邦证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

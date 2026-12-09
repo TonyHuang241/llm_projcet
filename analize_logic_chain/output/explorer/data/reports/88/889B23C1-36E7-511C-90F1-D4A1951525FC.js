@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("889B23C1-36E7-511C-90F1-D4A1951525FC",{"meta":{"report_id":"889B23C1-36E7-511C-90F1-D4A1951525FC","company":"宁德时代","stock_code":"300750.SZ","date":"20241023","broker":"太平洋证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

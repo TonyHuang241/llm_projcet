@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("242C6C67-7462-5CC1-AF52-8225052786ED",{"meta":{"report_id":"242C6C67-7462-5CC1-AF52-8225052786ED","company":"紫光国微","stock_code":"002049.SZ","date":"20240507","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

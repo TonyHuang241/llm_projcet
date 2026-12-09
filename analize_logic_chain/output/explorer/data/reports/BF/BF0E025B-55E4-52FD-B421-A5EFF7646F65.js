@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF0E025B-55E4-52FD-B421-A5EFF7646F65",{"meta":{"report_id":"BF0E025B-55E4-52FD-B421-A5EFF7646F65","company":"深南电路","stock_code":"002916.SZ","date":"20240319","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

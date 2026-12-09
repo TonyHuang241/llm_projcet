@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B11E24E8-B39D-11EE-A17F-0242AC110003",{"meta":{"report_id":"B11E24E8-B39D-11EE-A17F-0242AC110003","company":"中微公司","stock_code":"688012.SH","date":"20240115","broker":"国投证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

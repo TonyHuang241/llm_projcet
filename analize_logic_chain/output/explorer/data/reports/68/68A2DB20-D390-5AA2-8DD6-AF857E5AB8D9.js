@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("68A2DB20-D390-5AA2-8DD6-AF857E5AB8D9",{"meta":{"report_id":"68A2DB20-D390-5AA2-8DD6-AF857E5AB8D9","company":"新产业","stock_code":"300832.SZ","date":"20240903","broker":"华福证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

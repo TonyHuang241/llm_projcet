@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4BC705AF-1A46-52D5-A2BD-1E74E6982AA5",{"meta":{"report_id":"4BC705AF-1A46-52D5-A2BD-1E74E6982AA5","company":"招商轮船","stock_code":"601872.SH","date":"20240906","broker":"中银证券","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

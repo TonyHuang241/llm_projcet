@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62AD211E-1494-50A6-82A8-7357B597DE95",{"meta":{"report_id":"62AD211E-1494-50A6-82A8-7357B597DE95","company":"中国化学","stock_code":"601117.SH","date":"20241031","broker":"天风证券","report_type":"公司","n_sentences":12,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

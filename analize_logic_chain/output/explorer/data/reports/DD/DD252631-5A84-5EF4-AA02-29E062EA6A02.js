@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD252631-5A84-5EF4-AA02-29E062EA6A02",{"meta":{"report_id":"DD252631-5A84-5EF4-AA02-29E062EA6A02","company":"山东黄金","stock_code":"600547.SH","date":"20240829","broker":"国信证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

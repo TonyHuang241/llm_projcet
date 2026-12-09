@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("760B5510-CD49-5ECB-A0F9-3658DE9B2F5D",{"meta":{"report_id":"760B5510-CD49-5ECB-A0F9-3658DE9B2F5D","company":"中远海控","stock_code":"601919.SH","date":"20241103","broker":"招商证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

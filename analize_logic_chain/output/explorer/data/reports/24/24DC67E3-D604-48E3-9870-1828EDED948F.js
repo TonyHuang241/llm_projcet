@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24DC67E3-D604-48E3-9870-1828EDED948F",{"meta":{"report_id":"24DC67E3-D604-48E3-9870-1828EDED948F","company":"奇安信","stock_code":"688561.SH","date":"20240901","broker":"招商证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

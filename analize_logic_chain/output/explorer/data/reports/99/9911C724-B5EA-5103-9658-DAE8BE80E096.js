@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9911C724-B5EA-5103-9658-DAE8BE80E096",{"meta":{"report_id":"9911C724-B5EA-5103-9658-DAE8BE80E096","company":"立讯精密","stock_code":"002475.SZ","date":"20240919","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

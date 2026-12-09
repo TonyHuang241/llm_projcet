@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("361EC858-7259-5BBF-B7D2-6BD53F0CEBD2",{"meta":{"report_id":"361EC858-7259-5BBF-B7D2-6BD53F0CEBD2","company":"杭州银行","stock_code":"600926.SH","date":"20240804","broker":"华泰证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

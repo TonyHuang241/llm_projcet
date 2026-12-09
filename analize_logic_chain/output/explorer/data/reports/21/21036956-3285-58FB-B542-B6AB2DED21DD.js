@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("21036956-3285-58FB-B542-B6AB2DED21DD",{"meta":{"report_id":"21036956-3285-58FB-B542-B6AB2DED21DD","company":"招商银行","stock_code":"600036.SH","date":"20240328","broker":"东兴证券","report_type":"公司","n_sentences":54,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE589CB7-F38E-51F6-B120-6E82842642F4",{"meta":{"report_id":"DE589CB7-F38E-51F6-B120-6E82842642F4","company":"中国中铁","stock_code":"601390.SH","date":"20241110","broker":"光大证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("55711D0C-C636-11EE-856A-0242AC110003",{"meta":{"report_id":"55711D0C-C636-11EE-856A-0242AC110003","company":"宁波银行","stock_code":"002142.SZ","date":"20240208","broker":"中泰证券","report_type":"公司","n_sentences":41,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

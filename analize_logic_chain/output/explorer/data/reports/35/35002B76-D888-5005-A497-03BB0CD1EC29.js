@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("35002B76-D888-5005-A497-03BB0CD1EC29",{"meta":{"report_id":"35002B76-D888-5005-A497-03BB0CD1EC29","company":"中国化学","stock_code":"601117.SH","date":"20240224","broker":"国盛证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

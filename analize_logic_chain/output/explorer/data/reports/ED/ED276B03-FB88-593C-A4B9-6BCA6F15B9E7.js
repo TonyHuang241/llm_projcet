@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED276B03-FB88-593C-A4B9-6BCA6F15B9E7",{"meta":{"report_id":"ED276B03-FB88-593C-A4B9-6BCA6F15B9E7","company":"中海油服","stock_code":"601808.SH","date":"20240327","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBA1679D-5EB2-573C-8B6E-0A723A11ED44",{"meta":{"report_id":"DBA1679D-5EB2-573C-8B6E-0A723A11ED44","company":"中远海能","stock_code":"600026.SH","date":"20241101","broker":"光大证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

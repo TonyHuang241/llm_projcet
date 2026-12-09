@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72C43566-8383-5719-AEC0-B1B8E1BEF8F9",{"meta":{"report_id":"72C43566-8383-5719-AEC0-B1B8E1BEF8F9","company":"三一重工","stock_code":"600031.SH","date":"20241102","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

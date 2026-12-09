@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("229BDB14-63AD-5CA1-B45C-0C64A46DEAB7",{"meta":{"report_id":"229BDB14-63AD-5CA1-B45C-0C64A46DEAB7","company":"新城控股","stock_code":"601155.SH","date":"20240715","broker":"光大证券","report_type":"公司","n_sentences":14,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

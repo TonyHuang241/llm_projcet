@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("370DA612-B5DA-11EE-AEE0-0242AC110003",{"meta":{"report_id":"370DA612-B5DA-11EE-AEE0-0242AC110003","company":"华能国际","stock_code":"600011.SH","date":"20240118","broker":"长江证券","report_type":"公司","n_sentences":23,"n_queries":12,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

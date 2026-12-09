@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C6AD6D63-0B76-5526-80E0-DF6A1F5D414C",{"meta":{"report_id":"C6AD6D63-0B76-5526-80E0-DF6A1F5D414C","company":"隆基绿能","stock_code":"601012.SH","date":"20240512","broker":"德邦证券","report_type":"公司","n_sentences":29,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

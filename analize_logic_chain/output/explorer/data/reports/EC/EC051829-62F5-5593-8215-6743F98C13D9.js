@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC051829-62F5-5593-8215-6743F98C13D9",{"meta":{"report_id":"EC051829-62F5-5593-8215-6743F98C13D9","company":"长城汽车","stock_code":"601633.SH","date":"20241026","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

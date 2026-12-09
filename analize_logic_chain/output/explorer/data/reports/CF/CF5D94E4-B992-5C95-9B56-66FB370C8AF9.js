@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF5D94E4-B992-5C95-9B56-66FB370C8AF9",{"meta":{"report_id":"CF5D94E4-B992-5C95-9B56-66FB370C8AF9","company":"万华化学","stock_code":"600309.SH","date":"20240813","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

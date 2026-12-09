@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E67E39B5-2DF2-4B07-8CA4-C78D3663C713",{"meta":{"report_id":"E67E39B5-2DF2-4B07-8CA4-C78D3663C713","company":"国轩高科","stock_code":"002074.SZ","date":"20240206","broker":"长江证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

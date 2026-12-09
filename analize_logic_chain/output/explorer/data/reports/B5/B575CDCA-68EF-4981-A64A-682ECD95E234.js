@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B575CDCA-68EF-4981-A64A-682ECD95E234",{"meta":{"report_id":"B575CDCA-68EF-4981-A64A-682ECD95E234","company":"公牛集团","stock_code":"603195.SH","date":"20240901","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

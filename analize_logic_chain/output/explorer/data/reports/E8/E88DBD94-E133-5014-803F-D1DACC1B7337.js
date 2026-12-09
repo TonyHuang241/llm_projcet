@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E88DBD94-E133-5014-803F-D1DACC1B7337",{"meta":{"report_id":"E88DBD94-E133-5014-803F-D1DACC1B7337","company":"卫星化学","stock_code":"002648.SZ","date":"20241018","broker":"海通证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

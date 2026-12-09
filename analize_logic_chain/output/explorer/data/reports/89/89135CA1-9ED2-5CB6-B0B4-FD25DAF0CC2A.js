@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89135CA1-9ED2-5CB6-B0B4-FD25DAF0CC2A",{"meta":{"report_id":"89135CA1-9ED2-5CB6-B0B4-FD25DAF0CC2A","company":"洛阳钼业","stock_code":"603993.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

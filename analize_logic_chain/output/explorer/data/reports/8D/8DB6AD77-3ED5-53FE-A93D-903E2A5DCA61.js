@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8DB6AD77-3ED5-53FE-A93D-903E2A5DCA61",{"meta":{"report_id":"8DB6AD77-3ED5-53FE-A93D-903E2A5DCA61","company":"比亚迪","stock_code":"002594.SZ","date":"20241004","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

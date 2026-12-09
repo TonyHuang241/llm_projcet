@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("58D54015-6A57-5E53-9886-630FBBC8E702",{"meta":{"report_id":"58D54015-6A57-5E53-9886-630FBBC8E702","company":"华兰生物","stock_code":"002007.SZ","date":"20240405","broker":"西南证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

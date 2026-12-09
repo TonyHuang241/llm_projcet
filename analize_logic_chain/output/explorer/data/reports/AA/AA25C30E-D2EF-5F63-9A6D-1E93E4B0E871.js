@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AA25C30E-D2EF-5F63-9A6D-1E93E4B0E871",{"meta":{"report_id":"AA25C30E-D2EF-5F63-9A6D-1E93E4B0E871","company":"三一重工","stock_code":"600031.SH","date":"20241031","broker":"财通证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

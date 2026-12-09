@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4889E664-778B-5974-8178-2C8C983486D0",{"meta":{"report_id":"4889E664-778B-5974-8178-2C8C983486D0","company":"京东方A","stock_code":"000725.SZ","date":"20240829","broker":"民生证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

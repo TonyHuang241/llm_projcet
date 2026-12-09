@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07735C6F-1632-5185-911B-17FE8A74F38C",{"meta":{"report_id":"07735C6F-1632-5185-911B-17FE8A74F38C","company":"中科曙光","stock_code":"603019.SH","date":"20240826","broker":"平安证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E530CCAC-440D-5311-B1F8-C2F8C94E5935",{"meta":{"report_id":"E530CCAC-440D-5311-B1F8-C2F8C94E5935","company":"陕西煤业","stock_code":"601225.SH","date":"20241030","broker":"信达证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

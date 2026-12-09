@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88C37B0F-F251-5BFE-AE3E-296BB44E0384",{"meta":{"report_id":"88C37B0F-F251-5BFE-AE3E-296BB44E0384","company":"中国银河","stock_code":"601881.SH","date":"20240329","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

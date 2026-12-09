@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB909858-BD9B-11EE-823D-0242AC110003",{"meta":{"report_id":"CB909858-BD9B-11EE-823D-0242AC110003","company":"中航机载","stock_code":"600372.SH","date":"20240126","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

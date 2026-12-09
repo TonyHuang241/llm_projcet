@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("681DD03F-855B-526C-8AE5-29E88187BB2B",{"meta":{"report_id":"681DD03F-855B-526C-8AE5-29E88187BB2B","company":"用友网络","stock_code":"600588.SH","date":"20240827","broker":"国联证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

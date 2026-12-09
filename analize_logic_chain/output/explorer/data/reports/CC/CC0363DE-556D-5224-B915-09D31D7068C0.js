@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CC0363DE-556D-5224-B915-09D31D7068C0",{"meta":{"report_id":"CC0363DE-556D-5224-B915-09D31D7068C0","company":"阿特斯","stock_code":"688472.SH","date":"20240719","broker":"太平洋证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

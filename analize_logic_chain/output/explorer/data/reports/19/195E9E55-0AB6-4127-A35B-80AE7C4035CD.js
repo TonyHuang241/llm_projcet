@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("195E9E55-0AB6-4127-A35B-80AE7C4035CD",{"meta":{"report_id":"195E9E55-0AB6-4127-A35B-80AE7C4035CD","company":"中国国航","stock_code":"601111.SH","date":"20240331","broker":"招商证券","report_type":"公司","n_sentences":27,"n_queries":12,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

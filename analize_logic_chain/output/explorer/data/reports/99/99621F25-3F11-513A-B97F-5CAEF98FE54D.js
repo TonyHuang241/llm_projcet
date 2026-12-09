@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99621F25-3F11-513A-B97F-5CAEF98FE54D",{"meta":{"report_id":"99621F25-3F11-513A-B97F-5CAEF98FE54D","company":"华电国际","stock_code":"600027.SH","date":"20240823","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

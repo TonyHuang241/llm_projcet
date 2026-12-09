@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DAE30F27-8754-59C5-990E-86BE9F6D6507",{"meta":{"report_id":"DAE30F27-8754-59C5-990E-86BE9F6D6507","company":"洋河股份","stock_code":"002304.SZ","date":"20240427","broker":"兴业证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

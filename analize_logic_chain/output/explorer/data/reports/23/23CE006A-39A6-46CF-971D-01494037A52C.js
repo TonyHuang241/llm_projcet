@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23CE006A-39A6-46CF-971D-01494037A52C",{"meta":{"report_id":"23CE006A-39A6-46CF-971D-01494037A52C","company":"贵州茅台","stock_code":"600519.SH","date":"20240814","broker":"方正证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

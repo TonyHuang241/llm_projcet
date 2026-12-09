@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7D755937-88AA-5B1D-8BE4-38286235A3A2",{"meta":{"report_id":"7D755937-88AA-5B1D-8BE4-38286235A3A2","company":"紫光国微","stock_code":"002049.SZ","date":"20240418","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

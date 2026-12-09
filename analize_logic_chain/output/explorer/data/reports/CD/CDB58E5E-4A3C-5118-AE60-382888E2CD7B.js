@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CDB58E5E-4A3C-5118-AE60-382888E2CD7B",{"meta":{"report_id":"CDB58E5E-4A3C-5118-AE60-382888E2CD7B","company":"荣盛石化","stock_code":"002493.SZ","date":"20241030","broker":"国联证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

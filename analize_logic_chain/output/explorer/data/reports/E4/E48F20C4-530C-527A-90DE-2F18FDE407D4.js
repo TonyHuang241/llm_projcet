@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E48F20C4-530C-527A-90DE-2F18FDE407D4",{"meta":{"report_id":"E48F20C4-530C-527A-90DE-2F18FDE407D4","company":"华鲁恒升","stock_code":"600426.SH","date":"20240503","broker":"长江证券","report_type":"公司","n_sentences":15,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

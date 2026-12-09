@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("637220F6-3347-5907-B5EC-C1F18473CF1D",{"meta":{"report_id":"637220F6-3347-5907-B5EC-C1F18473CF1D","company":"中信特钢","stock_code":"000708.SZ","date":"20240820","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE508B75-CFA8-435D-8121-82AE97F753FB",{"meta":{"report_id":"FE508B75-CFA8-435D-8121-82AE97F753FB","company":"欧派家居","stock_code":"603833.SH","date":"20240506","broker":"国信证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

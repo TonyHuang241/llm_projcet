@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("300F6C6A-F107-5B03-8F50-5E705E6EA705",{"meta":{"report_id":"300F6C6A-F107-5B03-8F50-5E705E6EA705","company":"联影医疗","stock_code":"688271.SH","date":"20241105","broker":"华安证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

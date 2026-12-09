@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A6257ED8-8E74-53BE-B1DA-2516269D9516",{"meta":{"report_id":"A6257ED8-8E74-53BE-B1DA-2516269D9516","company":"海光信息","stock_code":"688041.SH","date":"20241104","broker":"太平洋证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

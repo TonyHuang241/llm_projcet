@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E0B89CB2-0419-49E1-BDAA-DE3768890D95",{"meta":{"report_id":"E0B89CB2-0419-49E1-BDAA-DE3768890D95","company":"用友网络","stock_code":"600588.SH","date":"20240914","broker":"兴业证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

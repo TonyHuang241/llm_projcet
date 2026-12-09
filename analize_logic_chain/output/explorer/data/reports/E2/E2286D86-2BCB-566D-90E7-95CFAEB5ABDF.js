@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E2286D86-2BCB-566D-90E7-95CFAEB5ABDF",{"meta":{"report_id":"E2286D86-2BCB-566D-90E7-95CFAEB5ABDF","company":"迈为股份","stock_code":"300751.SZ","date":"20240430","broker":"西部证券","report_type":"公司","n_sentences":16,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

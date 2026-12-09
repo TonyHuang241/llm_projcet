@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0645F568-6119-5AC0-BCBE-9ECE824A75F5",{"meta":{"report_id":"0645F568-6119-5AC0-BCBE-9ECE824A75F5","company":"宝信软件","stock_code":"600845.SH","date":"20240711","broker":"开源证券","report_type":"公司","n_sentences":6,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

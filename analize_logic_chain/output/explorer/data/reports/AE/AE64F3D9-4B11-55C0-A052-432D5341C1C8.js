@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE64F3D9-4B11-55C0-A052-432D5341C1C8",{"meta":{"report_id":"AE64F3D9-4B11-55C0-A052-432D5341C1C8","company":"交通银行","stock_code":"601328.SH","date":"20240722","broker":"民生证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

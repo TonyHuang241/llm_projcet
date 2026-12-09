@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51AA0A04-CEB7-5ECD-81A6-D98E3F536ECC",{"meta":{"report_id":"51AA0A04-CEB7-5ECD-81A6-D98E3F536ECC","company":"北新建材","stock_code":"000786.SZ","date":"20241026","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

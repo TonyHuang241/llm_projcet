@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38886CB2-38B1-50DB-BCB1-E46352AE350E",{"meta":{"report_id":"38886CB2-38B1-50DB-BCB1-E46352AE350E","company":"三花智控","stock_code":"002050.SZ","date":"20240605","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

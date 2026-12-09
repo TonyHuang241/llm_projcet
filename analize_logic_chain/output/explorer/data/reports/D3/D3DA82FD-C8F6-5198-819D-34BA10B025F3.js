@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D3DA82FD-C8F6-5198-819D-34BA10B025F3",{"meta":{"report_id":"D3DA82FD-C8F6-5198-819D-34BA10B025F3","company":"中国石化","stock_code":"600028.SH","date":"20241111","broker":"国海证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

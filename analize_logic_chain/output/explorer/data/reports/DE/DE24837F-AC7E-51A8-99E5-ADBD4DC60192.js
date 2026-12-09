@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE24837F-AC7E-51A8-99E5-ADBD4DC60192",{"meta":{"report_id":"DE24837F-AC7E-51A8-99E5-ADBD4DC60192","company":"德业股份","stock_code":"605117.SH","date":"20240901","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

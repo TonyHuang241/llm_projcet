@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC070D27-2370-540C-9601-B7690F5DB9A7",{"meta":{"report_id":"FC070D27-2370-540C-9601-B7690F5DB9A7","company":"中煤能源","stock_code":"601898.SH","date":"20240425","broker":"中泰证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C8756C58-964C-53DD-AD63-8499CB2B49DB",{"meta":{"report_id":"C8756C58-964C-53DD-AD63-8499CB2B49DB","company":"海螺水泥","stock_code":"600585.SH","date":"20240325","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

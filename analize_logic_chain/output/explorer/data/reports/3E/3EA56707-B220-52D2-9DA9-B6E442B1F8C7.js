@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3EA56707-B220-52D2-9DA9-B6E442B1F8C7",{"meta":{"report_id":"3EA56707-B220-52D2-9DA9-B6E442B1F8C7","company":"华润微","stock_code":"688396.SH","date":"20240901","broker":"国海证券","report_type":"公司","n_sentences":34,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

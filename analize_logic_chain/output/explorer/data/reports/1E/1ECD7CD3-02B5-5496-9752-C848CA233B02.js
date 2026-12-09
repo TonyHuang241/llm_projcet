@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1ECD7CD3-02B5-5496-9752-C848CA233B02",{"meta":{"report_id":"1ECD7CD3-02B5-5496-9752-C848CA233B02","company":"中国太保","stock_code":"601601.SH","date":"20240428","broker":"开源证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB3DB0A5-23EA-5769-A09D-33EFAE55DE7B",{"meta":{"report_id":"DB3DB0A5-23EA-5769-A09D-33EFAE55DE7B","company":"拓普集团","stock_code":"601689.SH","date":"20240506","broker":"广发证券","report_type":"公司","n_sentences":32,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

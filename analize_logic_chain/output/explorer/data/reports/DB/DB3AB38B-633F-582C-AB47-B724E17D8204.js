@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB3AB38B-633F-582C-AB47-B724E17D8204",{"meta":{"report_id":"DB3AB38B-633F-582C-AB47-B724E17D8204","company":"格力电器","stock_code":"000651.SZ","date":"20240501","broker":"兴业证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

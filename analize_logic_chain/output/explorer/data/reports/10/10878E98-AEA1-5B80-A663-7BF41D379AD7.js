@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("10878E98-AEA1-5B80-A663-7BF41D379AD7",{"meta":{"report_id":"10878E98-AEA1-5B80-A663-7BF41D379AD7","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240830","broker":"中银证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C555F7DE-1E5F-5EAD-AD15-009B5C2BD657",{"meta":{"report_id":"C555F7DE-1E5F-5EAD-AD15-009B5C2BD657","company":"公牛集团","stock_code":"603195.SH","date":"20240429","broker":"东方证券","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

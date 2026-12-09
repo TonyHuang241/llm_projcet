@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("15A16864-E1DA-5307-AD44-D952F31C8026",{"meta":{"report_id":"15A16864-E1DA-5307-AD44-D952F31C8026","company":"紫光股份","stock_code":"000938.SZ","date":"20240827","broker":"华创证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

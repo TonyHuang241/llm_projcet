@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3C251879-BD80-5A33-8922-DB5770EC90A2",{"meta":{"report_id":"3C251879-BD80-5A33-8922-DB5770EC90A2","company":"龙佰集团","stock_code":"002601.SZ","date":"20240424","broker":"兴业证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

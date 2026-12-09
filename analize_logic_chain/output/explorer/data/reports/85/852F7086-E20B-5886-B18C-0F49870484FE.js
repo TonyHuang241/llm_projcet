@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("852F7086-E20B-5886-B18C-0F49870484FE",{"meta":{"report_id":"852F7086-E20B-5886-B18C-0F49870484FE","company":"三环集团","stock_code":"300408.SZ","date":"20240829","broker":"华安证券","report_type":"未知","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

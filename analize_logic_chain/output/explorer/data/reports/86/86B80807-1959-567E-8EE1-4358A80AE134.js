@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("86B80807-1959-567E-8EE1-4358A80AE134",{"meta":{"report_id":"86B80807-1959-567E-8EE1-4358A80AE134","company":"汇川技术","stock_code":"300124.SZ","date":"20241029","broker":"信达证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

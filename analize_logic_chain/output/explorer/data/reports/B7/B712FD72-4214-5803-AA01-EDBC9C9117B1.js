@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B712FD72-4214-5803-AA01-EDBC9C9117B1",{"meta":{"report_id":"B712FD72-4214-5803-AA01-EDBC9C9117B1","company":"山东黄金","stock_code":"600547.SH","date":"20240830","broker":"招商证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

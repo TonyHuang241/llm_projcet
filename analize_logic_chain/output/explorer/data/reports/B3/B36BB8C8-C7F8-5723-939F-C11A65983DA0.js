@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B36BB8C8-C7F8-5723-939F-C11A65983DA0",{"meta":{"report_id":"B36BB8C8-C7F8-5723-939F-C11A65983DA0","company":"士兰微","stock_code":"600460.SH","date":"20241104","broker":"开源证券","report_type":"公司","n_sentences":4,"n_queries":11,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC0B421A-5100-5F07-B60D-DD2FA9942793",{"meta":{"report_id":"FC0B421A-5100-5F07-B60D-DD2FA9942793","company":"海螺水泥","stock_code":"600585.SH","date":"20240320","broker":"华泰证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

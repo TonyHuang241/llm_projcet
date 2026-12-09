@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AFC76DA5-CBC3-5043-AAFA-447EA25E8768",{"meta":{"report_id":"AFC76DA5-CBC3-5043-AAFA-447EA25E8768","company":"中国电建","stock_code":"601669.SH","date":"20241104","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4C1D1F02-613B-49F8-AD8E-8FF5375EA2FC",{"meta":{"report_id":"4C1D1F02-613B-49F8-AD8E-8FF5375EA2FC","company":"浙商证券","stock_code":"601878.SH","date":"20240330","broker":"方正证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

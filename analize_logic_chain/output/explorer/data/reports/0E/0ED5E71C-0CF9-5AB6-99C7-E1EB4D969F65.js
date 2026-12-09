@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0ED5E71C-0CF9-5AB6-99C7-E1EB4D969F65",{"meta":{"report_id":"0ED5E71C-0CF9-5AB6-99C7-E1EB4D969F65","company":"云南白药","stock_code":"000538.SZ","date":"20240607","broker":"海通证券","report_type":"公司","n_sentences":35,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

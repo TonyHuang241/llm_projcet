@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6E04149A-C0AB-11EE-823D-0242AC110003",{"meta":{"report_id":"6E04149A-C0AB-11EE-823D-0242AC110003","company":"紫金矿业","stock_code":"601899.SH","date":"20240129","broker":"华福证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

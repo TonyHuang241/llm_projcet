@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DC316FD1-046A-50B6-B4CC-80D6B82D9F2D",{"meta":{"report_id":"DC316FD1-046A-50B6-B4CC-80D6B82D9F2D","company":"三花智控","stock_code":"002050.SZ","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C2BCD4AD-3504-5042-96E3-14336597FD59",{"meta":{"report_id":"C2BCD4AD-3504-5042-96E3-14336597FD59","company":"兴业银行","stock_code":"601166.SH","date":"20241031","broker":"信达证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

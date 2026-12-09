@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5DF11604-6DAC-4338-9028-4CD7FAB056E1",{"meta":{"report_id":"5DF11604-6DAC-4338-9028-4CD7FAB056E1","company":"古井贡酒","stock_code":"000596.SZ","date":"20240427","broker":"招商证券","report_type":"公司","n_sentences":29,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A59A4289-DB2F-5D3D-8F1C-5135F4A8F344",{"meta":{"report_id":"A59A4289-DB2F-5D3D-8F1C-5135F4A8F344","company":"立讯精密","stock_code":"002475.SZ","date":"20240826","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

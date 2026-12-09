@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C42148F5-D070-51A0-98C4-08A966DE2FA6",{"meta":{"report_id":"C42148F5-D070-51A0-98C4-08A966DE2FA6","company":"通威股份","stock_code":"600438.SH","date":"20240904","broker":"光大证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

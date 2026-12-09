@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D584FAB6-ABB2-11EE-A8F2-0242AC110003",{"meta":{"report_id":"D584FAB6-ABB2-11EE-A8F2-0242AC110003","company":"拓普集团","stock_code":"601689.SH","date":"20240105","broker":"首创证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

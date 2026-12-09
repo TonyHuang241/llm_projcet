@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("31A69CA8-D001-544C-B2D2-E4EA48E14A34",{"meta":{"report_id":"31A69CA8-D001-544C-B2D2-E4EA48E14A34","company":"中国巨石","stock_code":"600176.SH","date":"20240325","broker":"中银证券","report_type":"公司","n_sentences":27,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("773B3043-3AA1-5488-A265-35C982671C03",{"meta":{"report_id":"773B3043-3AA1-5488-A265-35C982671C03","company":"南山铝业","stock_code":"600219.SH","date":"20241028","broker":"德邦证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D972719E-D4D4-449E-9F23-9583F5757DA8",{"meta":{"report_id":"D972719E-D4D4-449E-9F23-9583F5757DA8","company":"中国核电","stock_code":"601985.SH","date":"20240427","broker":"华泰证券","report_type":"未知","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

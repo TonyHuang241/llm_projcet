@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E56752A1-AF24-5000-9103-69B166CE58A2",{"meta":{"report_id":"E56752A1-AF24-5000-9103-69B166CE58A2","company":"南京银行","stock_code":"601009.SH","date":"20241024","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

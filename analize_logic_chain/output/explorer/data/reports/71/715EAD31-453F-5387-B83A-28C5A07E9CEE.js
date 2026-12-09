@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("715EAD31-453F-5387-B83A-28C5A07E9CEE",{"meta":{"report_id":"715EAD31-453F-5387-B83A-28C5A07E9CEE","company":"三环集团","stock_code":"300408.SZ","date":"20240808","broker":"甬兴证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0F26EC3-C024-5756-BA05-CBC4B4C8CD41",{"meta":{"report_id":"C0F26EC3-C024-5756-BA05-CBC4B4C8CD41","company":"陕西煤业","stock_code":"601225.SH","date":"20240911","broker":"海通证券","report_type":"公司","n_sentences":8,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D836D9DA-633C-54FE-B4CB-B7E30013D23B",{"meta":{"report_id":"D836D9DA-633C-54FE-B4CB-B7E30013D23B","company":"中科曙光","stock_code":"603019.SH","date":"20240419","broker":"国盛证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

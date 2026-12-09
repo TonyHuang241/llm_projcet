@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ACACF617-01C6-5DE2-B04B-9B5C1D9538E2",{"meta":{"report_id":"ACACF617-01C6-5DE2-B04B-9B5C1D9538E2","company":"上海医药","stock_code":"601607.SH","date":"20240410","broker":"西南证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

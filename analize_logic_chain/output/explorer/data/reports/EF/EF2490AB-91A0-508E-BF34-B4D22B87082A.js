@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF2490AB-91A0-508E-BF34-B4D22B87082A",{"meta":{"report_id":"EF2490AB-91A0-508E-BF34-B4D22B87082A","company":"建设银行","stock_code":"601939.SH","date":"20241105","broker":"天风证券","report_type":"公司","n_sentences":36,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

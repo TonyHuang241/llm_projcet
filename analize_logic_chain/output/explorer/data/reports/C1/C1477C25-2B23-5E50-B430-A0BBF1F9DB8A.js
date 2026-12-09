@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C1477C25-2B23-5E50-B430-A0BBF1F9DB8A",{"meta":{"report_id":"C1477C25-2B23-5E50-B430-A0BBF1F9DB8A","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240430","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

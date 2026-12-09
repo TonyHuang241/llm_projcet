@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9660BD6-C0D5-11EE-823D-0242AC110003",{"meta":{"report_id":"A9660BD6-C0D5-11EE-823D-0242AC110003","company":"晶科能源","stock_code":"688223.SH","date":"20240201","broker":"东方财富证券","report_type":"未知","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CFAD1C6C-4B95-4169-B9B9-FDEB592285AB",{"meta":{"report_id":"CFAD1C6C-4B95-4169-B9B9-FDEB592285AB","company":"荣盛石化","stock_code":"002493.SZ","date":"20240301","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

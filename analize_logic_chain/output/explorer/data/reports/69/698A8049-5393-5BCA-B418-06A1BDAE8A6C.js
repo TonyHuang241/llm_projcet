@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("698A8049-5393-5BCA-B418-06A1BDAE8A6C",{"meta":{"report_id":"698A8049-5393-5BCA-B418-06A1BDAE8A6C","company":"工业富联","stock_code":"601138.SH","date":"20240506","broker":"长江证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51D50F94-86B0-5FD1-990E-8C99999AC796",{"meta":{"report_id":"51D50F94-86B0-5FD1-990E-8C99999AC796","company":"纳思达","stock_code":"002180.SZ","date":"20240902","broker":"国联证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3A3AA659-E76A-41FD-B296-C1CA0DDE8889",{"meta":{"report_id":"3A3AA659-E76A-41FD-B296-C1CA0DDE8889","company":"长春高新","stock_code":"000661.SZ","date":"20240320","broker":"中泰证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

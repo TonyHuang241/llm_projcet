@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A31A1DCF-BE4A-5065-BF82-373A17F7DC42",{"meta":{"report_id":"A31A1DCF-BE4A-5065-BF82-373A17F7DC42","company":"宇通客车","stock_code":"600066.SH","date":"20241009","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

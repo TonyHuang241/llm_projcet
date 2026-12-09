@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A155CED-8A4E-408E-8CA6-928CA823449A",{"meta":{"report_id":"8A155CED-8A4E-408E-8CA6-928CA823449A","company":"中国移动","stock_code":"600941.SH","date":"20240428","broker":"长江证券","report_type":"公司","n_sentences":28,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

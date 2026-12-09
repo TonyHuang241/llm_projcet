@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3360001A-AD8C-5619-85F1-855ADB3D6FFF",{"meta":{"report_id":"3360001A-AD8C-5619-85F1-855ADB3D6FFF","company":"中国通号","stock_code":"688009.SH","date":"20240902","broker":"光大证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

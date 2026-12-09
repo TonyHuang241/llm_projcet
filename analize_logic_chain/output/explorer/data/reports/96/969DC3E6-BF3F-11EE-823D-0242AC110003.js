@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("969DC3E6-BF3F-11EE-823D-0242AC110003",{"meta":{"report_id":"969DC3E6-BF3F-11EE-823D-0242AC110003","company":"赛力斯","stock_code":"601127.SH","date":"20240129","broker":"东吴证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

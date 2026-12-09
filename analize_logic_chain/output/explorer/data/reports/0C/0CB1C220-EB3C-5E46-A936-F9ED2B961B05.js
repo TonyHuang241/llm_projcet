@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0CB1C220-EB3C-5E46-A936-F9ED2B961B05",{"meta":{"report_id":"0CB1C220-EB3C-5E46-A936-F9ED2B961B05","company":"贵州茅台","stock_code":"600519.SH","date":"20240403","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9F609D29-6460-4C90-BFE0-9366E57B3E20",{"meta":{"report_id":"9F609D29-6460-4C90-BFE0-9366E57B3E20","company":"华润微","stock_code":"688396.SH","date":"20240229","broker":"华泰证券","report_type":"公司","n_sentences":23,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

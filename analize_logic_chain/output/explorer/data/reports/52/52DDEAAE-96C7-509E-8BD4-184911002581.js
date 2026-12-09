@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52DDEAAE-96C7-509E-8BD4-184911002581",{"meta":{"report_id":"52DDEAAE-96C7-509E-8BD4-184911002581","company":"浙商证券","stock_code":"601878.SH","date":"20240825","broker":"华创证券","report_type":"公司","n_sentences":32,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

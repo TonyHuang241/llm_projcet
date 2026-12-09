@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE6023AA-BF14-11EE-823D-0242AC110003",{"meta":{"report_id":"AE6023AA-BF14-11EE-823D-0242AC110003","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240129","broker":"中泰证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B102ECEE-AA3D-11EE-880F-000C29503700",{"meta":{"report_id":"B102ECEE-AA3D-11EE-880F-000C29503700","company":"荣盛石化","stock_code":"002493.SZ","date":"20240103","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

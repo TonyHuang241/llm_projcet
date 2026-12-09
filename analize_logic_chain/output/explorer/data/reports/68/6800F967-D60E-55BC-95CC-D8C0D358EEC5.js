@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6800F967-D60E-55BC-95CC-D8C0D358EEC5",{"meta":{"report_id":"6800F967-D60E-55BC-95CC-D8C0D358EEC5","company":"招商证券","stock_code":"600999.SH","date":"20240831","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

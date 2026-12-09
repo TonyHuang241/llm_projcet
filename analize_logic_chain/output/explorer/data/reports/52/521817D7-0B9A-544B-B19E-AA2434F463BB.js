@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("521817D7-0B9A-544B-B19E-AA2434F463BB",{"meta":{"report_id":"521817D7-0B9A-544B-B19E-AA2434F463BB","company":"宝钢股份","stock_code":"600019.SH","date":"20240831","broker":"国泰君安","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

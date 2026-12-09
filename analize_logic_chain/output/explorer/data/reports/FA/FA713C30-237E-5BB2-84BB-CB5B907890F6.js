@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA713C30-237E-5BB2-84BB-CB5B907890F6",{"meta":{"report_id":"FA713C30-237E-5BB2-84BB-CB5B907890F6","company":"招商银行","stock_code":"600036.SH","date":"20240327","broker":"海通证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

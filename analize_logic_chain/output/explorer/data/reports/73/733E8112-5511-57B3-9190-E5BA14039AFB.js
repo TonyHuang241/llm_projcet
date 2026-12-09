@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("733E8112-5511-57B3-9190-E5BA14039AFB",{"meta":{"report_id":"733E8112-5511-57B3-9190-E5BA14039AFB","company":"美的集团","stock_code":"000333.SZ","date":"20240611","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

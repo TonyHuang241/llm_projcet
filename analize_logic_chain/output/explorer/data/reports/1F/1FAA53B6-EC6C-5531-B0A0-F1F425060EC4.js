@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1FAA53B6-EC6C-5531-B0A0-F1F425060EC4",{"meta":{"report_id":"1FAA53B6-EC6C-5531-B0A0-F1F425060EC4","company":"德业股份","stock_code":"605117.SH","date":"20240425","broker":"兴业证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

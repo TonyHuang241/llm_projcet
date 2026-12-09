@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("278DC984-BAA7-11EE-823D-0242AC110003",{"meta":{"report_id":"278DC984-BAA7-11EE-823D-0242AC110003","company":"卫星化学","stock_code":"002648.SZ","date":"20240124","broker":"华安证券","report_type":"未知","n_sentences":22,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

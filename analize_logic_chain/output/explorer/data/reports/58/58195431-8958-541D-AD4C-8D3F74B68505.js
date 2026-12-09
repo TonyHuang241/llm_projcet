@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("58195431-8958-541D-AD4C-8D3F74B68505",{"meta":{"report_id":"58195431-8958-541D-AD4C-8D3F74B68505","company":"分众传媒","stock_code":"002027.SZ","date":"20240507","broker":"东吴证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

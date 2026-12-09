@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B1F86C1-3408-5F12-BBC5-88180BBD9903",{"meta":{"report_id":"8B1F86C1-3408-5F12-BBC5-88180BBD9903","company":"金山办公","stock_code":"688111.SH","date":"20240410","broker":"华泰证券","report_type":"公司","n_sentences":27,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

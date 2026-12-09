@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EB46783A-C55B-11EE-AC38-0242AC110003",{"meta":{"report_id":"EB46783A-C55B-11EE-AC38-0242AC110003","company":"迈为股份","stock_code":"300751.SZ","date":"20240206","broker":"华泰证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4255EEB8-AA26-11EE-A8F2-0242AC110003",{"meta":{"report_id":"4255EEB8-AA26-11EE-A8F2-0242AC110003","company":"海光信息","stock_code":"688041.SH","date":"20240103","broker":"德邦证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

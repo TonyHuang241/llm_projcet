@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E4A6F044-8438-4B66-BFE1-988977E491C2",{"meta":{"report_id":"E4A6F044-8438-4B66-BFE1-988977E491C2","company":"药明康德","stock_code":"603259.SH","date":"20240320","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

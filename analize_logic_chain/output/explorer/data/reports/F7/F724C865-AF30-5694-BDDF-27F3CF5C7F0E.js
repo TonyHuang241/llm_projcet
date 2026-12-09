@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F724C865-AF30-5694-BDDF-27F3CF5C7F0E",{"meta":{"report_id":"F724C865-AF30-5694-BDDF-27F3CF5C7F0E","company":"沪电股份","stock_code":"002463.SZ","date":"20240417","broker":"国元证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

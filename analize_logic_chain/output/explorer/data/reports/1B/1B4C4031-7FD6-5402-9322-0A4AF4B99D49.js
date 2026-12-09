@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1B4C4031-7FD6-5402-9322-0A4AF4B99D49",{"meta":{"report_id":"1B4C4031-7FD6-5402-9322-0A4AF4B99D49","company":"中国人寿","stock_code":"601628.SH","date":"20240830","broker":"华泰证券","report_type":"公司","n_sentences":43,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

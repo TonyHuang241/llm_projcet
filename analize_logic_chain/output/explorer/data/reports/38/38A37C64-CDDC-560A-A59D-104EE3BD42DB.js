@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38A37C64-CDDC-560A-A59D-104EE3BD42DB",{"meta":{"report_id":"38A37C64-CDDC-560A-A59D-104EE3BD42DB","company":"爱美客","stock_code":"300896.SZ","date":"20240822","broker":"山西证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

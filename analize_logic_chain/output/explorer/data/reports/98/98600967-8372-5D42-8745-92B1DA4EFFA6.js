@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98600967-8372-5D42-8745-92B1DA4EFFA6",{"meta":{"report_id":"98600967-8372-5D42-8745-92B1DA4EFFA6","company":"徐工机械","stock_code":"000425.SZ","date":"20240825","broker":"浙商证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

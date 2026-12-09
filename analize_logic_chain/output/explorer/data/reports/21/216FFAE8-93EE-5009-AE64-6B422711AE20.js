@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("216FFAE8-93EE-5009-AE64-6B422711AE20",{"meta":{"report_id":"216FFAE8-93EE-5009-AE64-6B422711AE20","company":"中国石油","stock_code":"601857.SH","date":"20240326","broker":"海通证券","report_type":"公司","n_sentences":44,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

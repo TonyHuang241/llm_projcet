@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B247F062-C194-513E-A877-BF980C4291D0",{"meta":{"report_id":"B247F062-C194-513E-A877-BF980C4291D0","company":"南京银行","stock_code":"601009.SH","date":"20241110","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

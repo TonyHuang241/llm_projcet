@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("42F8C1A1-27D6-4961-B867-465F52B5ED50",{"meta":{"report_id":"42F8C1A1-27D6-4961-B867-465F52B5ED50","company":"歌尔股份","stock_code":"002241.SZ","date":"20240429","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

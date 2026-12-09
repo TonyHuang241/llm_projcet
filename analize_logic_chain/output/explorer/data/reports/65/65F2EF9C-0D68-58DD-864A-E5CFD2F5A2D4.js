@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("65F2EF9C-0D68-58DD-864A-E5CFD2F5A2D4",{"meta":{"report_id":"65F2EF9C-0D68-58DD-864A-E5CFD2F5A2D4","company":"海天味业","stock_code":"603288.SH","date":"20240906","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

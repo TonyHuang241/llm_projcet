@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F03D2F1-D3C1-5846-9BC2-298C79C15D75",{"meta":{"report_id":"8F03D2F1-D3C1-5846-9BC2-298C79C15D75","company":"紫金矿业","stock_code":"601899.SH","date":"20240628","broker":"民生证券","report_type":"公司","n_sentences":48,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

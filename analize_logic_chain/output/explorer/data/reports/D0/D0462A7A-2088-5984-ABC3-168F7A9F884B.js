@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D0462A7A-2088-5984-ABC3-168F7A9F884B",{"meta":{"report_id":"D0462A7A-2088-5984-ABC3-168F7A9F884B","company":"金山办公","stock_code":"688111.SH","date":"20240822","broker":"东方证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

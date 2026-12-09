@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8522054-B106-59FB-B2E9-86EACC89C599",{"meta":{"report_id":"B8522054-B106-59FB-B2E9-86EACC89C599","company":"比亚迪","stock_code":"002594.SZ","date":"20240603","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E8D9BA37-4ED1-5BF6-8C9F-94F63A394B52",{"meta":{"report_id":"E8D9BA37-4ED1-5BF6-8C9F-94F63A394B52","company":"中科创达","stock_code":"300496.SZ","date":"20241105","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8259AB94-154B-5855-87D6-EAA8C5885B2C",{"meta":{"report_id":"8259AB94-154B-5855-87D6-EAA8C5885B2C","company":"工商银行","stock_code":"601398.SH","date":"20240430","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

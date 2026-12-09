@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BFBE92F8-26EB-5477-8EC6-90E65C61D1CE",{"meta":{"report_id":"BFBE92F8-26EB-5477-8EC6-90E65C61D1CE","company":"国轩高科","stock_code":"002074.SZ","date":"20240321","broker":"中邮证券","report_type":"公司","n_sentences":115,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

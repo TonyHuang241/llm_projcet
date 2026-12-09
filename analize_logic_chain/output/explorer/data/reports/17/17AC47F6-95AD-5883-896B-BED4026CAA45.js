@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("17AC47F6-95AD-5883-896B-BED4026CAA45",{"meta":{"report_id":"17AC47F6-95AD-5883-896B-BED4026CAA45","company":"新易盛","stock_code":"300502.SZ","date":"20240602","broker":"国盛证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

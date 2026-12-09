@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1574970A-EEF8-5937-B8FC-7724C2D6DBBC",{"meta":{"report_id":"1574970A-EEF8-5937-B8FC-7724C2D6DBBC","company":"沪电股份","stock_code":"002463.SZ","date":"20240423","broker":"华创证券","report_type":"公司","n_sentences":14,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF237F16-2BCC-5CB9-9574-1DC33F25A9BF",{"meta":{"report_id":"EF237F16-2BCC-5CB9-9574-1DC33F25A9BF","company":"天孚通信","stock_code":"300394.SZ","date":"20240826","broker":"东吴证券","report_type":"公司","n_sentences":7,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

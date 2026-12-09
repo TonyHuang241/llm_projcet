@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("118B21CA-A924-11EE-A8F2-0242AC110003",{"meta":{"report_id":"118B21CA-A924-11EE-A8F2-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240102","broker":"国投证券","report_type":"公司","n_sentences":20,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

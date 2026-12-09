@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("169C2B92-5E71-4E0B-B224-62A8F7744CB1",{"meta":{"report_id":"169C2B92-5E71-4E0B-B224-62A8F7744CB1","company":"山西焦煤","stock_code":"000983.SZ","date":"20240424","broker":"长城证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

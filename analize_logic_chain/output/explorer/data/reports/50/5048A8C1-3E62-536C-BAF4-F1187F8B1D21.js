@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5048A8C1-3E62-536C-BAF4-F1187F8B1D21",{"meta":{"report_id":"5048A8C1-3E62-536C-BAF4-F1187F8B1D21","company":"深南电路","stock_code":"002916.SZ","date":"20240828","broker":"平安证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

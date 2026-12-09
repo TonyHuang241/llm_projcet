@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("79840FB0-4722-5CAA-B76B-1ACE4FBB61BB",{"meta":{"report_id":"79840FB0-4722-5CAA-B76B-1ACE4FBB61BB","company":"海尔智家","stock_code":"600690.SH","date":"20240828","broker":"华西证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

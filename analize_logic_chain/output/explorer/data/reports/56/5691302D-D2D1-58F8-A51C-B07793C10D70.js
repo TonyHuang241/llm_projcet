@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5691302D-D2D1-58F8-A51C-B07793C10D70",{"meta":{"report_id":"5691302D-D2D1-58F8-A51C-B07793C10D70","company":"中兴通讯","stock_code":"000063.SZ","date":"20241217","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

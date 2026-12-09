@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB510544-30DD-51DD-8C67-486A6F756303",{"meta":{"report_id":"DB510544-30DD-51DD-8C67-486A6F756303","company":"百利天恒","stock_code":"688506.SH","date":"20240920","broker":"华创证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

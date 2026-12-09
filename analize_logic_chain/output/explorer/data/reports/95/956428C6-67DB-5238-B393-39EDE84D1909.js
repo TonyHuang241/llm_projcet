@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("956428C6-67DB-5238-B393-39EDE84D1909",{"meta":{"report_id":"956428C6-67DB-5238-B393-39EDE84D1909","company":"龙佰集团","stock_code":"002601.SZ","date":"20240902","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

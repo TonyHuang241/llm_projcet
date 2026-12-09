@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("79CC3030-705F-5CB1-8707-24288C4912A7",{"meta":{"report_id":"79CC3030-705F-5CB1-8707-24288C4912A7","company":"晨光股份","stock_code":"603899.SH","date":"20240331","broker":"国盛证券","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

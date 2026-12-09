@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B69FA94C-B5E7-5E3E-A19F-38A5480A9D05",{"meta":{"report_id":"B69FA94C-B5E7-5E3E-A19F-38A5480A9D05","company":"华润三九","stock_code":"000999.SZ","date":"20240806","broker":"东北证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

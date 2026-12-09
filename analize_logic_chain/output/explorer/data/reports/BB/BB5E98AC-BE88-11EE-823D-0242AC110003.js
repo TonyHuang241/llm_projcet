@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BB5E98AC-BE88-11EE-823D-0242AC110003",{"meta":{"report_id":"BB5E98AC-BE88-11EE-823D-0242AC110003","company":"京沪高铁","stock_code":"601816.SH","date":"20240129","broker":"华创证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

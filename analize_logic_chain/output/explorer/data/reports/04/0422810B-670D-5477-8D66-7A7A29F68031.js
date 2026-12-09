@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0422810B-670D-5477-8D66-7A7A29F68031",{"meta":{"report_id":"0422810B-670D-5477-8D66-7A7A29F68031","company":"四川路桥","stock_code":"600039.SH","date":"20240725","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

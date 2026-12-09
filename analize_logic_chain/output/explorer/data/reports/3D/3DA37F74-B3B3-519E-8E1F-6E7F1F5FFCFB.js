@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3DA37F74-B3B3-519E-8E1F-6E7F1F5FFCFB",{"meta":{"report_id":"3DA37F74-B3B3-519E-8E1F-6E7F1F5FFCFB","company":"中国核电","stock_code":"601985.SH","date":"20240727","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

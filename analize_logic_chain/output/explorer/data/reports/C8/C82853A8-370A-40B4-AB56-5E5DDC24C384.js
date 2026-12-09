@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C82853A8-370A-40B4-AB56-5E5DDC24C384",{"meta":{"report_id":"C82853A8-370A-40B4-AB56-5E5DDC24C384","company":"康龙化成","stock_code":"300759.SZ","date":"20240428","broker":"中泰证券","report_type":"公司","n_sentences":24,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7141F976-2605-53A2-90E3-FC2965F855DD",{"meta":{"report_id":"7141F976-2605-53A2-90E3-FC2965F855DD","company":"华熙生物","stock_code":"688363.SH","date":"20241103","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

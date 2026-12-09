@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE19E067-D9CA-4834-B7A8-B210F32DAA7F",{"meta":{"report_id":"CE19E067-D9CA-4834-B7A8-B210F32DAA7F","company":"伊利股份","stock_code":"600887.SH","date":"20240927","broker":"国都证券","report_type":"公司","n_sentences":2,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

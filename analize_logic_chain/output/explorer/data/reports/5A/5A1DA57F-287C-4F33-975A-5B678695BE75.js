@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5A1DA57F-287C-4F33-975A-5B678695BE75",{"meta":{"report_id":"5A1DA57F-287C-4F33-975A-5B678695BE75","company":"圆通速递","stock_code":"600233.SH","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

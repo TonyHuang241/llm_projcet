@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2A08FC03-3B07-5678-A841-BE468ECF1A96",{"meta":{"report_id":"2A08FC03-3B07-5678-A841-BE468ECF1A96","company":"大华股份","stock_code":"002236.SZ","date":"20240110","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

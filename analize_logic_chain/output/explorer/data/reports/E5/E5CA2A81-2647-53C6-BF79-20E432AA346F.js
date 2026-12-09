@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5CA2A81-2647-53C6-BF79-20E432AA346F",{"meta":{"report_id":"E5CA2A81-2647-53C6-BF79-20E432AA346F","company":"中国铁建","stock_code":"601186.SH","date":"20240402","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

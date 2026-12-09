@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("50F8B60A-5136-4944-A3D6-CD6E56A31BFD",{"meta":{"report_id":"50F8B60A-5136-4944-A3D6-CD6E56A31BFD","company":"卫星化学","stock_code":"002648.SZ","date":"20241130","broker":"国泰君安","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

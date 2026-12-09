@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4E48677-2184-41FF-8514-F6894263D48A",{"meta":{"report_id":"D4E48677-2184-41FF-8514-F6894263D48A","company":"拓普集团","stock_code":"601689.SH","date":"20240316","broker":"国海证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

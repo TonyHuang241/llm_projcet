@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DC9E10A0-BFD3-11EE-823D-0242AC110003",{"meta":{"report_id":"DC9E10A0-BFD3-11EE-823D-0242AC110003","company":"海康威视","stock_code":"002415.SZ","date":"20240130","broker":"德邦证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD46E386-DB32-591A-A917-E19E2BBE5442",{"meta":{"report_id":"BD46E386-DB32-591A-A917-E19E2BBE5442","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240603","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

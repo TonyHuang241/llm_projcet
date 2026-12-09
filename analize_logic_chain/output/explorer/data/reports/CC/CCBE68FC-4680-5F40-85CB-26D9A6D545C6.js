@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCBE68FC-4680-5F40-85CB-26D9A6D545C6",{"meta":{"report_id":"CCBE68FC-4680-5F40-85CB-26D9A6D545C6","company":"天赐材料","stock_code":"002709.SZ","date":"20240617","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

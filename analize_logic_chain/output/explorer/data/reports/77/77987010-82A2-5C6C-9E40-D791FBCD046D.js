@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77987010-82A2-5C6C-9E40-D791FBCD046D",{"meta":{"report_id":"77987010-82A2-5C6C-9E40-D791FBCD046D","company":"中国中铁","stock_code":"601390.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

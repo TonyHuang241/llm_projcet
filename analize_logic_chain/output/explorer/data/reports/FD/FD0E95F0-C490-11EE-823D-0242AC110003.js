@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD0E95F0-C490-11EE-823D-0242AC110003",{"meta":{"report_id":"FD0E95F0-C490-11EE-823D-0242AC110003","company":"锦浪科技","stock_code":"300763.SZ","date":"20240205","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

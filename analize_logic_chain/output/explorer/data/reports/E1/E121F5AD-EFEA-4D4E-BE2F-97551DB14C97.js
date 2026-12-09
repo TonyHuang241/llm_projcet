@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E121F5AD-EFEA-4D4E-BE2F-97551DB14C97",{"meta":{"report_id":"E121F5AD-EFEA-4D4E-BE2F-97551DB14C97","company":"中国东航","stock_code":"600115.SH","date":"20240401","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

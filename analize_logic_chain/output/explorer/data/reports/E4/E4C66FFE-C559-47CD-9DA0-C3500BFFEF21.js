@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E4C66FFE-C559-47CD-9DA0-C3500BFFEF21",{"meta":{"report_id":"E4C66FFE-C559-47CD-9DA0-C3500BFFEF21","company":"东方财富","stock_code":"300059.SZ","date":"20240301","broker":"华创证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

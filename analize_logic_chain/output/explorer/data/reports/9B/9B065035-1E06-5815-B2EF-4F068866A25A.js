@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B065035-1E06-5815-B2EF-4F068866A25A",{"meta":{"report_id":"9B065035-1E06-5815-B2EF-4F068866A25A","company":"金山办公","stock_code":"688111.SH","date":"20240321","broker":"东吴证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

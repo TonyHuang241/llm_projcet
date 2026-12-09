@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("052A1C1E-CB01-5490-ADA3-C6049DA125D1",{"meta":{"report_id":"052A1C1E-CB01-5490-ADA3-C6049DA125D1","company":"中伟股份","stock_code":"300919.SZ","date":"20240715","broker":"东吴证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

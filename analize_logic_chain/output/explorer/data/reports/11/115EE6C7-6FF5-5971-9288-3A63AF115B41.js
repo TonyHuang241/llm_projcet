@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("115EE6C7-6FF5-5971-9288-3A63AF115B41",{"meta":{"report_id":"115EE6C7-6FF5-5971-9288-3A63AF115B41","company":"恒瑞医药","stock_code":"600276.SH","date":"20241030","broker":"国海证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

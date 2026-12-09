@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A906300F-7B5C-5224-9C5E-8920E55F1A7E",{"meta":{"report_id":"A906300F-7B5C-5224-9C5E-8920E55F1A7E","company":"中国太保","stock_code":"601601.SH","date":"20240427","broker":"国信证券","report_type":"公司","n_sentences":25,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

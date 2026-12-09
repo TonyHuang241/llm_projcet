@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A806F073-B41E-5E8C-AB51-CF27F579F712",{"meta":{"report_id":"A806F073-B41E-5E8C-AB51-CF27F579F712","company":"浪潮信息","stock_code":"000977.SZ","date":"20240426","broker":"信达证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("35F48224-8640-5A0E-B67E-39C3F38ECA54",{"meta":{"report_id":"35F48224-8640-5A0E-B67E-39C3F38ECA54","company":"山西汾酒","stock_code":"600809.SH","date":"20240428","broker":"德邦证券","report_type":"公司","n_sentences":14,"n_queries":12,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

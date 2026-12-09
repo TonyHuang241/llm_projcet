@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7E477AC5-FAC9-4DFB-AFFF-890B56B33984",{"meta":{"report_id":"7E477AC5-FAC9-4DFB-AFFF-890B56B33984","company":"中国海油","stock_code":"600938.SH","date":"20240829","broker":"中泰证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

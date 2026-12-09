@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1E19F341-09A7-594D-B185-5C3D8A7FA2C3",{"meta":{"report_id":"1E19F341-09A7-594D-B185-5C3D8A7FA2C3","company":"紫光股份","stock_code":"000938.SZ","date":"20240905","broker":"招商证券","report_type":"公司","n_sentences":15,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

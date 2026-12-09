@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3FD2B870-3592-573A-8174-019301D40DD5",{"meta":{"report_id":"3FD2B870-3592-573A-8174-019301D40DD5","company":"万华化学","stock_code":"600309.SH","date":"20240725","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

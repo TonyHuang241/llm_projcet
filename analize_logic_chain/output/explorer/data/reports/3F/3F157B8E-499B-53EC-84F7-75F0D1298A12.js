@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3F157B8E-499B-53EC-84F7-75F0D1298A12",{"meta":{"report_id":"3F157B8E-499B-53EC-84F7-75F0D1298A12","company":"恒生电子","stock_code":"600570.SH","date":"20241030","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

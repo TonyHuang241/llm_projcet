@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD6B46A2-6ECA-527C-9EDE-14DEFDC42265",{"meta":{"report_id":"CD6B46A2-6ECA-527C-9EDE-14DEFDC42265","company":"华勤技术","stock_code":"603296.SH","date":"20240717","broker":"东方财富证券","report_type":"未知","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

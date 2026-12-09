@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("696D6326-46A5-5A7D-89B5-92FE6E4D3EC4",{"meta":{"report_id":"696D6326-46A5-5A7D-89B5-92FE6E4D3EC4","company":"明阳智能","stock_code":"601615.SH","date":"20240908","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3CB1882C-963A-5B89-AAB3-A818D2A7511A",{"meta":{"report_id":"3CB1882C-963A-5B89-AAB3-A818D2A7511A","company":"中国巨石","stock_code":"600176.SH","date":"20240826","broker":"东北证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

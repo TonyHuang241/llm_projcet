@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7DAC3D0E-1FF5-5CA0-8A57-2D588A69708D",{"meta":{"report_id":"7DAC3D0E-1FF5-5CA0-8A57-2D588A69708D","company":"洋河股份","stock_code":"002304.SZ","date":"20240428","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

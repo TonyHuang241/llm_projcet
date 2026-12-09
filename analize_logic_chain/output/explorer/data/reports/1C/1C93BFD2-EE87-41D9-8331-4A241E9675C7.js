@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C93BFD2-EE87-41D9-8331-4A241E9675C7",{"meta":{"report_id":"1C93BFD2-EE87-41D9-8331-4A241E9675C7","company":"拓普集团","stock_code":"601689.SH","date":"20240430","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

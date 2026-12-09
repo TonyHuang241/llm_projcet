@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("709BFF24-E14F-4C78-A877-9BC47F78A02D",{"meta":{"report_id":"709BFF24-E14F-4C78-A877-9BC47F78A02D","company":"中联重科","stock_code":"000157.SZ","date":"20240304","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

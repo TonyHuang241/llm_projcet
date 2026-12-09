@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5E1E0FB-0493-53AA-8678-8669D64F2A44",{"meta":{"report_id":"E5E1E0FB-0493-53AA-8678-8669D64F2A44","company":"中国银河","stock_code":"601881.SH","date":"20240329","broker":"方正证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

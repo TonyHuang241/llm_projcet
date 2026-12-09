@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AA931DF0-D04D-5500-949C-016D396F7352",{"meta":{"report_id":"AA931DF0-D04D-5500-949C-016D396F7352","company":"新华保险","stock_code":"601336.SH","date":"20241116","broker":"东吴证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

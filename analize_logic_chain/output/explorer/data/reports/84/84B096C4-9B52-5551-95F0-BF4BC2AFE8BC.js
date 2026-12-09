@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("84B096C4-9B52-5551-95F0-BF4BC2AFE8BC",{"meta":{"report_id":"84B096C4-9B52-5551-95F0-BF4BC2AFE8BC","company":"牧原股份","stock_code":"002714.SZ","date":"20240804","broker":"华鑫证券","report_type":"公司","n_sentences":21,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

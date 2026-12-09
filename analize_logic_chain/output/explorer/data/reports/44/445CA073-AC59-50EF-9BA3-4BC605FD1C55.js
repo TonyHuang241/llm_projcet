@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("445CA073-AC59-50EF-9BA3-4BC605FD1C55",{"meta":{"report_id":"445CA073-AC59-50EF-9BA3-4BC605FD1C55","company":"华东医药","stock_code":"000963.SZ","date":"20241112","broker":"浙商证券","report_type":"公司","n_sentences":30,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

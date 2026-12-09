@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5540ECC-0EE4-5092-8171-9CDABB8AEEA5",{"meta":{"report_id":"E5540ECC-0EE4-5092-8171-9CDABB8AEEA5","company":"宁德时代","stock_code":"300750.SZ","date":"20240410","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

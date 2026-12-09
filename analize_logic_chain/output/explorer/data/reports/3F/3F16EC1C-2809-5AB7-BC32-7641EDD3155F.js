@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3F16EC1C-2809-5AB7-BC32-7641EDD3155F",{"meta":{"report_id":"3F16EC1C-2809-5AB7-BC32-7641EDD3155F","company":"中国电信","stock_code":"601728.SH","date":"20241027","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

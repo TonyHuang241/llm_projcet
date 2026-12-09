@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87A70010-BA57-11EE-823D-0242AC110003",{"meta":{"report_id":"87A70010-BA57-11EE-823D-0242AC110003","company":"石头科技","stock_code":"688169.SH","date":"20240124","broker":"信达证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

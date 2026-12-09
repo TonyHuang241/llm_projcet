@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBD1C18C-E1A1-5C76-8002-0EB45073A37B",{"meta":{"report_id":"DBD1C18C-E1A1-5C76-8002-0EB45073A37B","company":"拓普集团","stock_code":"601689.SH","date":"20240423","broker":"德邦证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

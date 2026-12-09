@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3230BA51-8E2A-4B48-AA6A-F5834335FF07",{"meta":{"report_id":"3230BA51-8E2A-4B48-AA6A-F5834335FF07","company":"铜陵有色","stock_code":"000630.SZ","date":"20240828","broker":"德邦证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

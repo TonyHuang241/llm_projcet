@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("02E5C162-D1DD-5158-AF47-F838034899E9",{"meta":{"report_id":"02E5C162-D1DD-5158-AF47-F838034899E9","company":"中国巨石","stock_code":"600176.SH","date":"20241025","broker":"天风证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AAC84284-EBBF-57F6-94C8-E27B927A374D",{"meta":{"report_id":"AAC84284-EBBF-57F6-94C8-E27B927A374D","company":"华熙生物","stock_code":"688363.SH","date":"20241104","broker":"国元证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

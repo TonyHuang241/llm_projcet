@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3C79BD4F-AEF1-50AF-923D-E758859BFCBE",{"meta":{"report_id":"3C79BD4F-AEF1-50AF-923D-E758859BFCBE","company":"中国海油","stock_code":"600938.SH","date":"20240318","broker":"民生证券","report_type":"未知","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6422AE2A-E9FC-5BC7-9D8F-1CC8104D75C9",{"meta":{"report_id":"6422AE2A-E9FC-5BC7-9D8F-1CC8104D75C9","company":"温氏股份","stock_code":"300498.SZ","date":"20240829","broker":"西南证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

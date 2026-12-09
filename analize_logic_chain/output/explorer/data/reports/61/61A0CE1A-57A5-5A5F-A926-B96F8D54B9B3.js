@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61A0CE1A-57A5-5A5F-A926-B96F8D54B9B3",{"meta":{"report_id":"61A0CE1A-57A5-5A5F-A926-B96F8D54B9B3","company":"光大银行","stock_code":"601818.SH","date":"20240911","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

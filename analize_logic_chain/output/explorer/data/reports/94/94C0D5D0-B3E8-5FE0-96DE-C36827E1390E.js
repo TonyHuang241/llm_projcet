@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("94C0D5D0-B3E8-5FE0-96DE-C36827E1390E",{"meta":{"report_id":"94C0D5D0-B3E8-5FE0-96DE-C36827E1390E","company":"中国中铁","stock_code":"601390.SH","date":"20240604","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

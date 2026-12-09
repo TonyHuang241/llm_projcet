@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4B1B8E0-BC47-5652-88C0-70166DC8E0D9",{"meta":{"report_id":"D4B1B8E0-BC47-5652-88C0-70166DC8E0D9","company":"中国移动","stock_code":"600941.SH","date":"20240717","broker":"长城证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

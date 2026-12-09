@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("12A44B2D-A0E3-4BA4-ABF7-20C1BAFC10BB",{"meta":{"report_id":"12A44B2D-A0E3-4BA4-ABF7-20C1BAFC10BB","company":"汇川技术","stock_code":"300124.SZ","date":"20240304","broker":"长江证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

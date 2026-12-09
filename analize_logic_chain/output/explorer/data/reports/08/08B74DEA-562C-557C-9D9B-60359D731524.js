@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08B74DEA-562C-557C-9D9B-60359D731524",{"meta":{"report_id":"08B74DEA-562C-557C-9D9B-60359D731524","company":"歌尔股份","stock_code":"002241.SZ","date":"20241215","broker":"国泰君安","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

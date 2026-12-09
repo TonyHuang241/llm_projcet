@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF42318A-0D66-542C-84A8-E11F61E060B0",{"meta":{"report_id":"BF42318A-0D66-542C-84A8-E11F61E060B0","company":"华域汽车","stock_code":"600741.SH","date":"20240430","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

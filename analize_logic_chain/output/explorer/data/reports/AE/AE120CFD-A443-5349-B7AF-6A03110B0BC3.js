@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE120CFD-A443-5349-B7AF-6A03110B0BC3",{"meta":{"report_id":"AE120CFD-A443-5349-B7AF-6A03110B0BC3","company":"赛力斯","stock_code":"601127.SH","date":"20240827","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

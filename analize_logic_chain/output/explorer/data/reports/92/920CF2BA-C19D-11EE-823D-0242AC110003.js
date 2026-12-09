@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("920CF2BA-C19D-11EE-823D-0242AC110003",{"meta":{"report_id":"920CF2BA-C19D-11EE-823D-0242AC110003","company":"润泽科技","stock_code":"300442.SZ","date":"20240202","broker":"东方财富证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

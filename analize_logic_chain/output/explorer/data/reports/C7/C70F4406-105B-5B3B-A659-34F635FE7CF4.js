@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C70F4406-105B-5B3B-A659-34F635FE7CF4",{"meta":{"report_id":"C70F4406-105B-5B3B-A659-34F635FE7CF4","company":"徐工机械","stock_code":"000425.SZ","date":"20240506","broker":"申万宏源","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

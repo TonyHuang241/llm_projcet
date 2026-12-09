@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F12190EA-28C4-5772-AA03-2F33980EA067",{"meta":{"report_id":"F12190EA-28C4-5772-AA03-2F33980EA067","company":"赛力斯","stock_code":"601127.SH","date":"20240623","broker":"信达证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

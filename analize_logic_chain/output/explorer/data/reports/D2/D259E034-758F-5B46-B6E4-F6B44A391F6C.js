@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D259E034-758F-5B46-B6E4-F6B44A391F6C",{"meta":{"report_id":"D259E034-758F-5B46-B6E4-F6B44A391F6C","company":"拓普集团","stock_code":"601689.SH","date":"20240828","broker":"西南证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

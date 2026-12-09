@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3A8FD0FA-FDDA-5AC4-A61A-3616FDDD364E",{"meta":{"report_id":"3A8FD0FA-FDDA-5AC4-A61A-3616FDDD364E","company":"华能国际","stock_code":"600011.SH","date":"20240801","broker":"德邦证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

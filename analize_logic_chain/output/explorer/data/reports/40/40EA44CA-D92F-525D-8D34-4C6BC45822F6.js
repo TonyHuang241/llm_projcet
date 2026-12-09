@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("40EA44CA-D92F-525D-8D34-4C6BC45822F6",{"meta":{"report_id":"40EA44CA-D92F-525D-8D34-4C6BC45822F6","company":"爱美客","stock_code":"300896.SZ","date":"20241024","broker":"平安证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

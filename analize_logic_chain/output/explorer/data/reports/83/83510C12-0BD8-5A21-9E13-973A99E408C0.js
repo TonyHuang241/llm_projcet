@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83510C12-0BD8-5A21-9E13-973A99E408C0",{"meta":{"report_id":"83510C12-0BD8-5A21-9E13-973A99E408C0","company":"牧原股份","stock_code":"002714.SZ","date":"20241030","broker":"国联证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("20478788-A4BB-56DB-A8A7-9ACBDB3C86C4",{"meta":{"report_id":"20478788-A4BB-56DB-A8A7-9ACBDB3C86C4","company":"农业银行","stock_code":"601288.SH","date":"20240407","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

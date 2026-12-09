@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE6E7CD2-9410-5CE1-944F-331FA4B40D0D",{"meta":{"report_id":"DE6E7CD2-9410-5CE1-944F-331FA4B40D0D","company":"华熙生物","stock_code":"688363.SH","date":"20241106","broker":"华创证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

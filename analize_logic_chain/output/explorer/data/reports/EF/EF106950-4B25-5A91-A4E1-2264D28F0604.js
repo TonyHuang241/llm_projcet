@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF106950-4B25-5A91-A4E1-2264D28F0604",{"meta":{"report_id":"EF106950-4B25-5A91-A4E1-2264D28F0604","company":"康龙化成","stock_code":"300759.SZ","date":"20240401","broker":"东吴证券","report_type":"公司","n_sentences":5,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

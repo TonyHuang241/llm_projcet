@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92784328-9271-572D-ACC9-CAB91B4FFE3F",{"meta":{"report_id":"92784328-9271-572D-ACC9-CAB91B4FFE3F","company":"恒瑞医药","stock_code":"600276.SH","date":"20240704","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

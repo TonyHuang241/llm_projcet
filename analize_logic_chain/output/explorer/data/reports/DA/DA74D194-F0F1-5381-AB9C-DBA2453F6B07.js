@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA74D194-F0F1-5381-AB9C-DBA2453F6B07",{"meta":{"report_id":"DA74D194-F0F1-5381-AB9C-DBA2453F6B07","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20241203","broker":"西部证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

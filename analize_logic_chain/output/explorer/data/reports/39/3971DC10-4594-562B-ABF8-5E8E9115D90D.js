@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3971DC10-4594-562B-ABF8-5E8E9115D90D",{"meta":{"report_id":"3971DC10-4594-562B-ABF8-5E8E9115D90D","company":"科大讯飞","stock_code":"002230.SZ","date":"20240827","broker":"光大证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D765C425-25FF-5568-8192-C3667A6D78EE",{"meta":{"report_id":"D765C425-25FF-5568-8192-C3667A6D78EE","company":"银泰黄金","stock_code":"000975.SZ","date":"20240424","broker":"浙商证券","report_type":"公司","n_sentences":6,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BAC01B24-9495-5378-888C-70631EB501EC",{"meta":{"report_id":"BAC01B24-9495-5378-888C-70631EB501EC","company":"卫星化学","stock_code":"002648.SZ","date":"20240719","broker":"海通证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

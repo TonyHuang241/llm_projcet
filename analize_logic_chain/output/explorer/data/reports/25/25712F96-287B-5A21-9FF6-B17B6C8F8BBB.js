@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25712F96-287B-5A21-9FF6-B17B6C8F8BBB",{"meta":{"report_id":"25712F96-287B-5A21-9FF6-B17B6C8F8BBB","company":"亿联网络","stock_code":"300628.SZ","date":"20241023","broker":"华西证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

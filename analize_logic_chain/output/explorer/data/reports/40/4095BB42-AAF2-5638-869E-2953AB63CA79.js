@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4095BB42-AAF2-5638-869E-2953AB63CA79",{"meta":{"report_id":"4095BB42-AAF2-5638-869E-2953AB63CA79","company":"宇通客车","stock_code":"600066.SH","date":"20241016","broker":"中原证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

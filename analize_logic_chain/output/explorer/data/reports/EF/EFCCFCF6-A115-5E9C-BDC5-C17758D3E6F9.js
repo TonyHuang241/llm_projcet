@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EFCCFCF6-A115-5E9C-BDC5-C17758D3E6F9",{"meta":{"report_id":"EFCCFCF6-A115-5E9C-BDC5-C17758D3E6F9","company":"北方华创","stock_code":"002371.SZ","date":"20240713","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

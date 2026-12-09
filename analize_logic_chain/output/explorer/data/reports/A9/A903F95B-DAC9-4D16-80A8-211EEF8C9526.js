@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A903F95B-DAC9-4D16-80A8-211EEF8C9526",{"meta":{"report_id":"A903F95B-DAC9-4D16-80A8-211EEF8C9526","company":"阿特斯","stock_code":"688472.SH","date":"20241105","broker":"东方财富证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

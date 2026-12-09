@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13408C50-40E9-5D39-B472-37F491F53548",{"meta":{"report_id":"13408C50-40E9-5D39-B472-37F491F53548","company":"三七互娱","stock_code":"002555.SZ","date":"20240424","broker":"东北证券","report_type":"公司","n_sentences":38,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

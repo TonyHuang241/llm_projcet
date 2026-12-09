@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC601E5D-6705-5D72-9E60-E0637D6BB696",{"meta":{"report_id":"EC601E5D-6705-5D72-9E60-E0637D6BB696","company":"德赛西威","stock_code":"002920.SZ","date":"20240828","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

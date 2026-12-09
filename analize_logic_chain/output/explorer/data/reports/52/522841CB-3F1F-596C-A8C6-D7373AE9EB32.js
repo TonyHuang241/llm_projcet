@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("522841CB-3F1F-596C-A8C6-D7373AE9EB32",{"meta":{"report_id":"522841CB-3F1F-596C-A8C6-D7373AE9EB32","company":"中国人寿","stock_code":"601628.SH","date":"20240831","broker":"华创证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

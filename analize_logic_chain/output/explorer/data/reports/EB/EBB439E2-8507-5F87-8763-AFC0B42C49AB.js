@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBB439E2-8507-5F87-8763-AFC0B42C49AB",{"meta":{"report_id":"EBB439E2-8507-5F87-8763-AFC0B42C49AB","company":"圆通速递","stock_code":"600233.SH","date":"20241108","broker":"光大证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

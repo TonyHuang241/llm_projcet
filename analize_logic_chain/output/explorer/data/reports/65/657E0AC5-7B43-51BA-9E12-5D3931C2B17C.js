@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("657E0AC5-7B43-51BA-9E12-5D3931C2B17C",{"meta":{"report_id":"657E0AC5-7B43-51BA-9E12-5D3931C2B17C","company":"阿特斯","stock_code":"688472.SH","date":"20240902","broker":"山西证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

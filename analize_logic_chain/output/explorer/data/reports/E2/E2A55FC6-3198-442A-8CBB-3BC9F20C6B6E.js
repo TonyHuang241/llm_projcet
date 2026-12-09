@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E2A55FC6-3198-442A-8CBB-3BC9F20C6B6E",{"meta":{"report_id":"E2A55FC6-3198-442A-8CBB-3BC9F20C6B6E","company":"中国巨石","stock_code":"600176.SH","date":"20240324","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

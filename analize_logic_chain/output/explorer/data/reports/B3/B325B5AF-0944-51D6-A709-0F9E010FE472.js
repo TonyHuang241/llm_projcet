@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B325B5AF-0944-51D6-A709-0F9E010FE472",{"meta":{"report_id":"B325B5AF-0944-51D6-A709-0F9E010FE472","company":"牧原股份","stock_code":"002714.SZ","date":"20241101","broker":"国海证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6E779667-0524-596D-824A-E44AF3D0B575",{"meta":{"report_id":"6E779667-0524-596D-824A-E44AF3D0B575","company":"中国能建","stock_code":"601868.SH","date":"20240403","broker":"国泰君安","report_type":"公司","n_sentences":33,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("096E253C-C0C6-11EE-823D-0242AC110003",{"meta":{"report_id":"096E253C-C0C6-11EE-823D-0242AC110003","company":"康龙化成","stock_code":"300759.SZ","date":"20240130","broker":"中泰证券","report_type":"公司","n_sentences":16,"n_queries":13,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

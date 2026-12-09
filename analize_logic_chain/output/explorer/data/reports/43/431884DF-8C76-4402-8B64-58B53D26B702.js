@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("431884DF-8C76-4402-8B64-58B53D26B702",{"meta":{"report_id":"431884DF-8C76-4402-8B64-58B53D26B702","company":"赛力斯","stock_code":"601127.SH","date":"20240910","broker":"方正证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

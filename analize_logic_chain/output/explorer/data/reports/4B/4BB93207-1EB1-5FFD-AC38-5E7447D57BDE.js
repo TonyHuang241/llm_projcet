@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4BB93207-1EB1-5FFD-AC38-5E7447D57BDE",{"meta":{"report_id":"4BB93207-1EB1-5FFD-AC38-5E7447D57BDE","company":"京东方A","stock_code":"000725.SZ","date":"20241104","broker":"国信证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E72D8220-0A85-57D8-98A3-B85C29C660A8",{"meta":{"report_id":"E72D8220-0A85-57D8-98A3-B85C29C660A8","company":"药明康德","stock_code":"603259.SH","date":"20241029","broker":"国投证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

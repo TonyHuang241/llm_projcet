@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFE87A46-B452-11EE-AEE0-0242AC110003",{"meta":{"report_id":"FFE87A46-B452-11EE-AEE0-0242AC110003","company":"大华股份","stock_code":"002236.SZ","date":"20240116","broker":"海通证券","report_type":"公司","n_sentences":62,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

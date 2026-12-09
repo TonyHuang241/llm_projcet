@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("845878A1-283F-5A50-9548-EE404B2A419B",{"meta":{"report_id":"845878A1-283F-5A50-9548-EE404B2A419B","company":"康龙化成","stock_code":"300759.SZ","date":"20241031","broker":"华西证券","report_type":"公司","n_sentences":6,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

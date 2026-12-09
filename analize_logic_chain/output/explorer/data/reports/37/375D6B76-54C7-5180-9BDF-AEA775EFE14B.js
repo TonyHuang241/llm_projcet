@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("375D6B76-54C7-5180-9BDF-AEA775EFE14B",{"meta":{"report_id":"375D6B76-54C7-5180-9BDF-AEA775EFE14B","company":"成都银行","stock_code":"601838.SH","date":"20240830","broker":"万联证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

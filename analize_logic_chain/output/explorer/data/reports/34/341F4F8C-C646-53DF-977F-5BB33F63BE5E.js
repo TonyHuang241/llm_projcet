@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("341F4F8C-C646-53DF-977F-5BB33F63BE5E",{"meta":{"report_id":"341F4F8C-C646-53DF-977F-5BB33F63BE5E","company":"圆通速递","stock_code":"600233.SH","date":"20241105","broker":"华福证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

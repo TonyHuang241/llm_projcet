@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89E2B6FF-B834-491B-BEF0-4D1BA2227A27",{"meta":{"report_id":"89E2B6FF-B834-491B-BEF0-4D1BA2227A27","company":"康龙化成","stock_code":"300759.SZ","date":"20240520","broker":"招商证券","report_type":"公司","n_sentences":9,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

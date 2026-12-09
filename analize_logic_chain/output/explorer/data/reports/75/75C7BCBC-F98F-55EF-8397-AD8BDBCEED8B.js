@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("75C7BCBC-F98F-55EF-8397-AD8BDBCEED8B",{"meta":{"report_id":"75C7BCBC-F98F-55EF-8397-AD8BDBCEED8B","company":"南京银行","stock_code":"601009.SH","date":"20241116","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

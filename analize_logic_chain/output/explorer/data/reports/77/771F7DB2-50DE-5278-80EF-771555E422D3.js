@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("771F7DB2-50DE-5278-80EF-771555E422D3",{"meta":{"report_id":"771F7DB2-50DE-5278-80EF-771555E422D3","company":"德业股份","stock_code":"605117.SH","date":"20240707","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

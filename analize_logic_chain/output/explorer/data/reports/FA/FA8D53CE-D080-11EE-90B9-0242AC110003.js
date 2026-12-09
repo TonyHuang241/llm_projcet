@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA8D53CE-D080-11EE-90B9-0242AC110003",{"meta":{"report_id":"FA8D53CE-D080-11EE-90B9-0242AC110003","company":"福斯特","stock_code":"603806.SH","date":"20240220","broker":"方正证券","report_type":"公司","n_sentences":22,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

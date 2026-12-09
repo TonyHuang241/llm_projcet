@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E38B9015-CD22-5C34-8F62-5E623D38AADB",{"meta":{"report_id":"E38B9015-CD22-5C34-8F62-5E623D38AADB","company":"紫金矿业","stock_code":"601899.SH","date":"20240629","broker":"西部证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

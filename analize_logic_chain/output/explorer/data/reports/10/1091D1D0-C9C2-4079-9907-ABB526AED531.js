@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1091D1D0-C9C2-4079-9907-ABB526AED531",{"meta":{"report_id":"1091D1D0-C9C2-4079-9907-ABB526AED531","company":"思源电气","stock_code":"002028.SZ","date":"20241028","broker":"太平洋证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

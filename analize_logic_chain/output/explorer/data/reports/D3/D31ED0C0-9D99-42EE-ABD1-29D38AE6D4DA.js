@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D31ED0C0-9D99-42EE-ABD1-29D38AE6D4DA",{"meta":{"report_id":"D31ED0C0-9D99-42EE-ABD1-29D38AE6D4DA","company":"宝信软件","stock_code":"600845.SH","date":"20240206","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

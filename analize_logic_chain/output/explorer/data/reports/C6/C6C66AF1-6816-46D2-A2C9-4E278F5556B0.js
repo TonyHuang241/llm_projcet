@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C6C66AF1-6816-46D2-A2C9-4E278F5556B0",{"meta":{"report_id":"C6C66AF1-6816-46D2-A2C9-4E278F5556B0","company":"东方证券","stock_code":"600958.SH","date":"20240429","broker":"西部证券","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

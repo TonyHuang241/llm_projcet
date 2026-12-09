@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA7141E0-32B0-5606-B0F9-A7EB32D4C9E4",{"meta":{"report_id":"DA7141E0-32B0-5606-B0F9-A7EB32D4C9E4","company":"农业银行","stock_code":"601288.SH","date":"20240406","broker":"中泰证券","report_type":"公司","n_sentences":44,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

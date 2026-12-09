@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("044D2169-68AB-5E3C-A6C9-A348E8CB8034",{"meta":{"report_id":"044D2169-68AB-5E3C-A6C9-A348E8CB8034","company":"伊利股份","stock_code":"600887.SH","date":"20240830","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

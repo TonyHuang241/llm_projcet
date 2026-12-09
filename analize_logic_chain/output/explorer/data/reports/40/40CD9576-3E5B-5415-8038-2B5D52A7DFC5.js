@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("40CD9576-3E5B-5415-8038-2B5D52A7DFC5",{"meta":{"report_id":"40CD9576-3E5B-5415-8038-2B5D52A7DFC5","company":"同花顺","stock_code":"300033.SZ","date":"20240501","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

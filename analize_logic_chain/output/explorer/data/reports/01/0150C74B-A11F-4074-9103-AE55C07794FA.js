@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0150C74B-A11F-4074-9103-AE55C07794FA",{"meta":{"report_id":"0150C74B-A11F-4074-9103-AE55C07794FA","company":"招商蛇口","stock_code":"001979.SZ","date":"20240312","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0FBC5995-A76B-5741-880C-0DEC1958F435",{"meta":{"report_id":"0FBC5995-A76B-5741-880C-0DEC1958F435","company":"天赐材料","stock_code":"002709.SZ","date":"20240329","broker":"东方财富证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

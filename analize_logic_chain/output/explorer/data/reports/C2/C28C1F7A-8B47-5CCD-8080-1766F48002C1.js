@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C28C1F7A-8B47-5CCD-8080-1766F48002C1",{"meta":{"report_id":"C28C1F7A-8B47-5CCD-8080-1766F48002C1","company":"科大讯飞","stock_code":"002230.SZ","date":"20240710","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D88427EE-54B3-5B03-B589-0B34A85E8FF8",{"meta":{"report_id":"D88427EE-54B3-5B03-B589-0B34A85E8FF8","company":"京东方A","stock_code":"000725.SZ","date":"20240408","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

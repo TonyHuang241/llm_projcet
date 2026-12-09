@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8BF900BB-145D-520F-BAB6-6B510F38A0F5",{"meta":{"report_id":"8BF900BB-145D-520F-BAB6-6B510F38A0F5","company":"招商证券","stock_code":"600999.SH","date":"20240329","broker":"国信证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

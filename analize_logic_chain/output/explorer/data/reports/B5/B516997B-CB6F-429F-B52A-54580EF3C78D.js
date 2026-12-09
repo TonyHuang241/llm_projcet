@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B516997B-CB6F-429F-B52A-54580EF3C78D",{"meta":{"report_id":"B516997B-CB6F-429F-B52A-54580EF3C78D","company":"万科A","stock_code":"000002.SZ","date":"20240330","broker":"申万宏源","report_type":"公司","n_sentences":28,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

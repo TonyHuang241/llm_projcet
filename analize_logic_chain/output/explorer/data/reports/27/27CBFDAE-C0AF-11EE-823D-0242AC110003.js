@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27CBFDAE-C0AF-11EE-823D-0242AC110003",{"meta":{"report_id":"27CBFDAE-C0AF-11EE-823D-0242AC110003","company":"华能国际","stock_code":"600011.SH","date":"20240201","broker":"国泰君安","report_type":"未知","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

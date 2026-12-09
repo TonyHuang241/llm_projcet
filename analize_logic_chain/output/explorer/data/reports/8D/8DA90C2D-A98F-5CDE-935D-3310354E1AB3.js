@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8DA90C2D-A98F-5CDE-935D-3310354E1AB3",{"meta":{"report_id":"8DA90C2D-A98F-5CDE-935D-3310354E1AB3","company":"长春高新","stock_code":"000661.SZ","date":"20240311","broker":"海通证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

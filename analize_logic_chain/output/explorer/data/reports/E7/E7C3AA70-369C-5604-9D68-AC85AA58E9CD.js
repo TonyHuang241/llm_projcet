@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E7C3AA70-369C-5604-9D68-AC85AA58E9CD",{"meta":{"report_id":"E7C3AA70-369C-5604-9D68-AC85AA58E9CD","company":"国电电力","stock_code":"600795.SH","date":"20241030","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

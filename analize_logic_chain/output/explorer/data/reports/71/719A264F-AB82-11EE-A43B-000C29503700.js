@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("719A264F-AB82-11EE-A43B-000C29503700",{"meta":{"report_id":"719A264F-AB82-11EE-A43B-000C29503700","company":"拓普集团","stock_code":"601689.SH","date":"20240105","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

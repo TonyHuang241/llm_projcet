@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4D466CF-C224-5802-B729-A5D724D15DB1",{"meta":{"report_id":"A4D466CF-C224-5802-B729-A5D724D15DB1","company":"华利集团","stock_code":"300979.SZ","date":"20240314","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

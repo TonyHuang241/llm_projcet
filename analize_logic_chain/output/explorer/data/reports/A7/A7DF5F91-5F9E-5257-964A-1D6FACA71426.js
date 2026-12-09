@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7DF5F91-5F9E-5257-964A-1D6FACA71426",{"meta":{"report_id":"A7DF5F91-5F9E-5257-964A-1D6FACA71426","company":"中国神华","stock_code":"601088.SH","date":"20240423","broker":"国泰君安","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

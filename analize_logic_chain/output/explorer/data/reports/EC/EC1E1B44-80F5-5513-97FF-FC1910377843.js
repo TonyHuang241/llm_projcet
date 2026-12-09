@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC1E1B44-80F5-5513-97FF-FC1910377843",{"meta":{"report_id":"EC1E1B44-80F5-5513-97FF-FC1910377843","company":"新华保险","stock_code":"601336.SH","date":"20241205","broker":"方正证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("281E673D-5553-5CAA-A2D8-8F1FEFBAC143",{"meta":{"report_id":"281E673D-5553-5CAA-A2D8-8F1FEFBAC143","company":"杭州银行","stock_code":"600926.SH","date":"20241109","broker":"太平洋证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

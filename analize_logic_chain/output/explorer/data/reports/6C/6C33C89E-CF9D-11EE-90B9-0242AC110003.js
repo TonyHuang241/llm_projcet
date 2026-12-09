@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6C33C89E-CF9D-11EE-90B9-0242AC110003",{"meta":{"report_id":"6C33C89E-CF9D-11EE-90B9-0242AC110003","company":"潞安环能","stock_code":"601699.SH","date":"20240220","broker":"广发证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C7AD6ED2-0BE0-5BE1-8D70-926362FFC090",{"meta":{"report_id":"C7AD6ED2-0BE0-5BE1-8D70-926362FFC090","company":"中伟股份","stock_code":"300919.SZ","date":"20240429","broker":"兴业证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D9DB60DE-4002-498D-94D2-AAF2CB4DBCF0",{"meta":{"report_id":"D9DB60DE-4002-498D-94D2-AAF2CB4DBCF0","company":"新城控股","stock_code":"601155.SH","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

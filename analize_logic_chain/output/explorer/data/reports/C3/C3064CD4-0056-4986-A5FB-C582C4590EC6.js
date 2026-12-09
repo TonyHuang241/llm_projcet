@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3064CD4-0056-4986-A5FB-C582C4590EC6",{"meta":{"report_id":"C3064CD4-0056-4986-A5FB-C582C4590EC6","company":"长电科技","stock_code":"600584.SH","date":"20240305","broker":"华安证券","report_type":"未知","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

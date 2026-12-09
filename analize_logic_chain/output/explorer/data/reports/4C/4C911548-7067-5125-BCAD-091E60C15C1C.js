@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4C911548-7067-5125-BCAD-091E60C15C1C",{"meta":{"report_id":"4C911548-7067-5125-BCAD-091E60C15C1C","company":"华利集团","stock_code":"300979.SZ","date":"20241230","broker":"天风证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

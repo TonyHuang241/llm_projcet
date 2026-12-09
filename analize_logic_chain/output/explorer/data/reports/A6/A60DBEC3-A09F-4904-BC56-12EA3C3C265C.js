@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A60DBEC3-A09F-4904-BC56-12EA3C3C265C",{"meta":{"report_id":"A60DBEC3-A09F-4904-BC56-12EA3C3C265C","company":"国泰君安","stock_code":"601211.SH","date":"20240429","broker":"华泰证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

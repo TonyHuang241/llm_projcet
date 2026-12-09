@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23EA54D8-B732-509D-8D9D-0DB7C82DB662",{"meta":{"report_id":"23EA54D8-B732-509D-8D9D-0DB7C82DB662","company":"中远海能","stock_code":"600026.SH","date":"20240331","broker":"兴业证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

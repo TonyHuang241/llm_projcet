@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB58DAD2-6FFC-55E2-8EA3-C789C18DB143",{"meta":{"report_id":"AB58DAD2-6FFC-55E2-8EA3-C789C18DB143","company":"中科曙光","stock_code":"603019.SH","date":"20240826","broker":"西南证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

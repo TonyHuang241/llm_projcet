@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9E2485D0-6E15-5ABB-A87C-C31BB4CB64BD",{"meta":{"report_id":"9E2485D0-6E15-5ABB-A87C-C31BB4CB64BD","company":"立讯精密","stock_code":"002475.SZ","date":"20240530","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

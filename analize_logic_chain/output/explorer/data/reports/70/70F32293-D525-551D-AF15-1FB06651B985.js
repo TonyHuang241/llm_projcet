@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("70F32293-D525-551D-AF15-1FB06651B985",{"meta":{"report_id":"70F32293-D525-551D-AF15-1FB06651B985","company":"兆易创新","stock_code":"603986.SH","date":"20241029","broker":"东北证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

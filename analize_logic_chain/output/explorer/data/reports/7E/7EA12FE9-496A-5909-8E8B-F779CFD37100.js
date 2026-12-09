@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7EA12FE9-496A-5909-8E8B-F779CFD37100",{"meta":{"report_id":"7EA12FE9-496A-5909-8E8B-F779CFD37100","company":"恒力石化","stock_code":"600346.SH","date":"20240424","broker":"国海证券","report_type":"公司","n_sentences":21,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

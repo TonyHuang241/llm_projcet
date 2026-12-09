@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6EADCC78-9048-520A-897E-F7AE86690DCA",{"meta":{"report_id":"6EADCC78-9048-520A-897E-F7AE86690DCA","company":"拓普集团","stock_code":"601689.SH","date":"20240829","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

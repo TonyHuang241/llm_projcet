@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2ED17E69-842E-5A69-988F-A34A27B463F9",{"meta":{"report_id":"2ED17E69-842E-5A69-988F-A34A27B463F9","company":"卫星化学","stock_code":"002648.SZ","date":"20240424","broker":"民生证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A8E4AC54-F578-4FEF-8EB0-93723950F44C",{"meta":{"report_id":"A8E4AC54-F578-4FEF-8EB0-93723950F44C","company":"新易盛","stock_code":"300502.SZ","date":"20240804","broker":"中信建投","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

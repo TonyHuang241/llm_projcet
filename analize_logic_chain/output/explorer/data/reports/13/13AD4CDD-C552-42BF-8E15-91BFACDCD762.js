@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13AD4CDD-C552-42BF-8E15-91BFACDCD762",{"meta":{"report_id":"13AD4CDD-C552-42BF-8E15-91BFACDCD762","company":"中兴通讯","stock_code":"000063.SZ","date":"20240513","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

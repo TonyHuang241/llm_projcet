@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("14E30186-DFB0-5F36-82E3-ABFAAB055443",{"meta":{"report_id":"14E30186-DFB0-5F36-82E3-ABFAAB055443","company":"德业股份","stock_code":"605117.SH","date":"20240927","broker":"东方证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

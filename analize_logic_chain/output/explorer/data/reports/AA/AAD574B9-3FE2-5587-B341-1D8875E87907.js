@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AAD574B9-3FE2-5587-B341-1D8875E87907",{"meta":{"report_id":"AAD574B9-3FE2-5587-B341-1D8875E87907","company":"泰格医药","stock_code":"300347.SZ","date":"20240831","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

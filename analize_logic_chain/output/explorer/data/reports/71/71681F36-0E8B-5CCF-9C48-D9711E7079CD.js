@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("71681F36-0E8B-5CCF-9C48-D9711E7079CD",{"meta":{"report_id":"71681F36-0E8B-5CCF-9C48-D9711E7079CD","company":"中国铝业","stock_code":"601600.SH","date":"20240130","broker":"华鑫证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FB0A20D3-9CA4-5F97-9355-695BE16D6855",{"meta":{"report_id":"FB0A20D3-9CA4-5F97-9355-695BE16D6855","company":"徐工机械","stock_code":"000425.SZ","date":"20240902","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

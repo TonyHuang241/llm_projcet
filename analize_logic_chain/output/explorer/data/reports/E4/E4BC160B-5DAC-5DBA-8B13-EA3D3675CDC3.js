@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E4BC160B-5DAC-5DBA-8B13-EA3D3675CDC3",{"meta":{"report_id":"E4BC160B-5DAC-5DBA-8B13-EA3D3675CDC3","company":"浦发银行","stock_code":"600000.SH","date":"20240430","broker":"华泰证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

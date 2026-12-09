@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52A91DC3-1FB4-53A8-BB4B-047F3F0424CD",{"meta":{"report_id":"52A91DC3-1FB4-53A8-BB4B-047F3F0424CD","company":"今世缘","stock_code":"603369.SH","date":"20241101","broker":"华安证券","report_type":"未知","n_sentences":14,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash、deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

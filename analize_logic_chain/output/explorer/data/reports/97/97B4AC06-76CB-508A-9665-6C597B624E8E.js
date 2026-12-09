@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("97B4AC06-76CB-508A-9665-6C597B624E8E",{"meta":{"report_id":"97B4AC06-76CB-508A-9665-6C597B624E8E","company":"中国联通","stock_code":"600050.SH","date":"20240725","broker":"国盛证券","report_type":"公司","n_sentences":33,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

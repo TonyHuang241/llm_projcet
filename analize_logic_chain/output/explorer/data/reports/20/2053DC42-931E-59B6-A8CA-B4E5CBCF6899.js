@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2053DC42-931E-59B6-A8CA-B4E5CBCF6899",{"meta":{"report_id":"2053DC42-931E-59B6-A8CA-B4E5CBCF6899","company":"京东方A","stock_code":"000725.SZ","date":"20241101","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3917F33-FBF3-5324-9030-F7EBC1E13951",{"meta":{"report_id":"A3917F33-FBF3-5324-9030-F7EBC1E13951","company":"中微公司","stock_code":"688012.SH","date":"20240922","broker":"华金证券","report_type":"公司","n_sentences":31,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

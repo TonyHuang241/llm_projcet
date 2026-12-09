@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBA7CE1A-5E1B-512B-BECA-0B2BD4BAC3A3",{"meta":{"report_id":"DBA7CE1A-5E1B-512B-BECA-0B2BD4BAC3A3","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240425","broker":"东吴证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

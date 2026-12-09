@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC1E2E50-B9B7-11EE-823D-0242AC110003",{"meta":{"report_id":"FC1E2E50-B9B7-11EE-823D-0242AC110003","company":"中信银行","stock_code":"601998.SH","date":"20240123","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

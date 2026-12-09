@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EADB0DE3-68D7-4138-A052-379111486098",{"meta":{"report_id":"EADB0DE3-68D7-4138-A052-379111486098","company":"中国人寿","stock_code":"601628.SH","date":"20240428","broker":"国联证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

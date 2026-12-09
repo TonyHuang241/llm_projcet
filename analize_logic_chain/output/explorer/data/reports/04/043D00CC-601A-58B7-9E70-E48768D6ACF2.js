@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("043D00CC-601A-58B7-9E70-E48768D6ACF2",{"meta":{"report_id":"043D00CC-601A-58B7-9E70-E48768D6ACF2","company":"工商银行","stock_code":"601398.SH","date":"20240503","broker":"兴业证券","report_type":"公司","n_sentences":28,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BAF2B2D3-F388-5D8F-9468-8B3C05D96E3B",{"meta":{"report_id":"BAF2B2D3-F388-5D8F-9468-8B3C05D96E3B","company":"中科曙光","stock_code":"603019.SH","date":"20241006","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

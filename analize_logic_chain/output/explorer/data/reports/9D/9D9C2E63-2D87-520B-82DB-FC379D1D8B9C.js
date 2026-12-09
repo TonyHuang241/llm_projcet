@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9D9C2E63-2D87-520B-82DB-FC379D1D8B9C",{"meta":{"report_id":"9D9C2E63-2D87-520B-82DB-FC379D1D8B9C","company":"先导智能","stock_code":"300450.SZ","date":"20240320","broker":"国开证券","report_type":"未知","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

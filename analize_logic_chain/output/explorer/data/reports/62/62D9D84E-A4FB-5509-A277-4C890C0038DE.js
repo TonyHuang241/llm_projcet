@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62D9D84E-A4FB-5509-A277-4C890C0038DE",{"meta":{"report_id":"62D9D84E-A4FB-5509-A277-4C890C0038DE","company":"宁德时代","stock_code":"300750.SZ","date":"20241025","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

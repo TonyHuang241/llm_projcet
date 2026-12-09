@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98949629-C3BA-47B7-ACAF-D25597150A56",{"meta":{"report_id":"98949629-C3BA-47B7-ACAF-D25597150A56","company":"潞安环能","stock_code":"601699.SH","date":"20240823","broker":"长城证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

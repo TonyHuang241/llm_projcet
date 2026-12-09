@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F37E6CAC-F4AF-5C61-81A8-662254F24279",{"meta":{"report_id":"F37E6CAC-F4AF-5C61-81A8-662254F24279","company":"科大讯飞","stock_code":"002230.SZ","date":"20240708","broker":"国信证券","report_type":"未知","n_sentences":78,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

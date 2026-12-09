@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D0DB662-C582-11EE-9594-0242AC110003",{"meta":{"report_id":"8D0DB662-C582-11EE-9594-0242AC110003","company":"中际旭创","stock_code":"300308.SZ","date":"20240206","broker":"招商证券","report_type":"公司","n_sentences":37,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

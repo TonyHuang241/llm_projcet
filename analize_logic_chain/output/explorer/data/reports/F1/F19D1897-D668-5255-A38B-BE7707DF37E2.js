@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F19D1897-D668-5255-A38B-BE7707DF37E2",{"meta":{"report_id":"F19D1897-D668-5255-A38B-BE7707DF37E2","company":"东方盛虹","stock_code":"000301.SZ","date":"20241110","broker":"国海证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

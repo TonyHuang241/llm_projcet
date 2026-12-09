@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5EAB5F24-BA74-4AE1-BE1C-5D6A9468AFB2",{"meta":{"report_id":"5EAB5F24-BA74-4AE1-BE1C-5D6A9468AFB2","company":"云铝股份","stock_code":"000807.SZ","date":"20240828","broker":"西部证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

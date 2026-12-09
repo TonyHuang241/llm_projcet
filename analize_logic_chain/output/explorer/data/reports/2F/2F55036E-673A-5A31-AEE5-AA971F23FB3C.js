@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F55036E-673A-5A31-AEE5-AA971F23FB3C",{"meta":{"report_id":"2F55036E-673A-5A31-AEE5-AA971F23FB3C","company":"中国海油","stock_code":"600938.SH","date":"20240902","broker":"中信建投","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

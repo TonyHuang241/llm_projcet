@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("632BE564-0350-530F-948E-CCBCA92B11D3",{"meta":{"report_id":"632BE564-0350-530F-948E-CCBCA92B11D3","company":"星宇股份","stock_code":"601799.SH","date":"20240330","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

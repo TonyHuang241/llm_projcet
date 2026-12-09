@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6E605B3E-6A8F-557F-A9CA-C7DFFB0D55F8",{"meta":{"report_id":"6E605B3E-6A8F-557F-A9CA-C7DFFB0D55F8","company":"中国联通","stock_code":"600050.SH","date":"20240324","broker":"天风证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

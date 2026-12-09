@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36911EEA-49BF-501B-81BF-BAF43F243921",{"meta":{"report_id":"36911EEA-49BF-501B-81BF-BAF43F243921","company":"金山办公","stock_code":"688111.SH","date":"20240228","broker":"东北证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46A1BCAB-A949-5AB4-A793-1FFB8067B88C",{"meta":{"report_id":"46A1BCAB-A949-5AB4-A793-1FFB8067B88C","company":"中国移动","stock_code":"600941.SH","date":"20240323","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

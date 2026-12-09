@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A4611AF-AC53-5246-B081-4E553FEE952B",{"meta":{"report_id":"1A4611AF-AC53-5246-B081-4E553FEE952B","company":"药明康德","stock_code":"603259.SH","date":"20240320","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC0D8211-3D78-5B5D-88E0-B15DEE4EBFA4",{"meta":{"report_id":"EC0D8211-3D78-5B5D-88E0-B15DEE4EBFA4","company":"成都银行","stock_code":"601838.SH","date":"20241111","broker":"招商证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

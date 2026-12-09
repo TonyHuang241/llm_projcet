@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DADC1F8A-F75F-54AE-9897-CF796A24CE32",{"meta":{"report_id":"DADC1F8A-F75F-54AE-9897-CF796A24CE32","company":"金山办公","stock_code":"688111.SH","date":"20240322","broker":"东兴证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EAF5E692-8C51-5DC0-A25C-E576828CEF6E",{"meta":{"report_id":"EAF5E692-8C51-5DC0-A25C-E576828CEF6E","company":"浙商证券","stock_code":"601878.SH","date":"20240414","broker":"海通证券","report_type":"公司","n_sentences":27,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

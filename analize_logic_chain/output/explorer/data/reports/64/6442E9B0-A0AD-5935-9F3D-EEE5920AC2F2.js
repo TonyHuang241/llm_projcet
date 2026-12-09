@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6442E9B0-A0AD-5935-9F3D-EEE5920AC2F2",{"meta":{"report_id":"6442E9B0-A0AD-5935-9F3D-EEE5920AC2F2","company":"德赛西威","stock_code":"002920.SZ","date":"20241103","broker":"国海证券","report_type":"公司","n_sentences":9,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

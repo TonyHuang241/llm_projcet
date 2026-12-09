@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B2812C33-7507-43F4-9DA1-A7A930527BF3",{"meta":{"report_id":"B2812C33-7507-43F4-9DA1-A7A930527BF3","company":"沪电股份","stock_code":"002463.SZ","date":"20241025","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

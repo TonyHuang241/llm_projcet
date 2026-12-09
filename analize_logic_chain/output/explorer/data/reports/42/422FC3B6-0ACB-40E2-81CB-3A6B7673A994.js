@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("422FC3B6-0ACB-40E2-81CB-3A6B7673A994",{"meta":{"report_id":"422FC3B6-0ACB-40E2-81CB-3A6B7673A994","company":"大华股份","stock_code":"002236.SZ","date":"20241028","broker":"西部证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("130F9D1B-F2E2-59EA-9AD2-FD9A3C1B2077",{"meta":{"report_id":"130F9D1B-F2E2-59EA-9AD2-FD9A3C1B2077","company":"圆通速递","stock_code":"600233.SH","date":"20241106","broker":"国联证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

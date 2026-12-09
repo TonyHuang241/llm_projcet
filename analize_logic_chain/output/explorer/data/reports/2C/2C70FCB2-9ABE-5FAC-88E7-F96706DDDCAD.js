@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C70FCB2-9ABE-5FAC-88E7-F96706DDDCAD",{"meta":{"report_id":"2C70FCB2-9ABE-5FAC-88E7-F96706DDDCAD","company":"海康威视","stock_code":"002415.SZ","date":"20240820","broker":"国元证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8EC58597-A67C-5FD4-BA4F-C40B936D7B9A",{"meta":{"report_id":"8EC58597-A67C-5FD4-BA4F-C40B936D7B9A","company":"盐湖股份","stock_code":"000792.SZ","date":"20240409","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

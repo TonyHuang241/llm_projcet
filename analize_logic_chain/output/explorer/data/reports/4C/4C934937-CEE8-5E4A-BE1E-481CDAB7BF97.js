@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4C934937-CEE8-5E4A-BE1E-481CDAB7BF97",{"meta":{"report_id":"4C934937-CEE8-5E4A-BE1E-481CDAB7BF97","company":"卓胜微","stock_code":"300782.SZ","date":"20240505","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

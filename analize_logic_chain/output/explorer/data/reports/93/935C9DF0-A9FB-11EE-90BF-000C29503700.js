@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("935C9DF0-A9FB-11EE-90BF-000C29503700",{"meta":{"report_id":"935C9DF0-A9FB-11EE-90BF-000C29503700","company":"海光信息","stock_code":"688041.SH","date":"20240102","broker":"东北证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

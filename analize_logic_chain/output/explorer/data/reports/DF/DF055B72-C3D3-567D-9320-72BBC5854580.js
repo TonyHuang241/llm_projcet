@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DF055B72-C3D3-567D-9320-72BBC5854580",{"meta":{"report_id":"DF055B72-C3D3-567D-9320-72BBC5854580","company":"龙佰集团","stock_code":"002601.SZ","date":"20240528","broker":"国泰君安","report_type":"未知","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F23F89A3-9749-55BF-8438-5A91D6FED51E",{"meta":{"report_id":"F23F89A3-9749-55BF-8438-5A91D6FED51E","company":"江西铜业","stock_code":"600362.SH","date":"20240412","broker":"首创证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

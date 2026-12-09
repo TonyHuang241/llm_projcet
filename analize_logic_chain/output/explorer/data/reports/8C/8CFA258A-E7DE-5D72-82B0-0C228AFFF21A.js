@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8CFA258A-E7DE-5D72-82B0-0C228AFFF21A",{"meta":{"report_id":"8CFA258A-E7DE-5D72-82B0-0C228AFFF21A","company":"中国化学","stock_code":"601117.SH","date":"20240517","broker":"光大证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

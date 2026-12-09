@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3894A4A3-A18B-51C9-BF57-FB8D7BFCA9C6",{"meta":{"report_id":"3894A4A3-A18B-51C9-BF57-FB8D7BFCA9C6","company":"南方航空","stock_code":"600029.SH","date":"20240915","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C625706B-23EE-5494-BDEC-C364D58C7203",{"meta":{"report_id":"C625706B-23EE-5494-BDEC-C364D58C7203","company":"华电国际","stock_code":"600027.SH","date":"20240418","broker":"山西证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

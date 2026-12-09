@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9487C1F5-70A5-48F3-ADE2-7CB4FEB6FF2F",{"meta":{"report_id":"9487C1F5-70A5-48F3-ADE2-7CB4FEB6FF2F","company":"天山股份","stock_code":"000877.SZ","date":"20240327","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

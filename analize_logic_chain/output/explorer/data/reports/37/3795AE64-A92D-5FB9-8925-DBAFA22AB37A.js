@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3795AE64-A92D-5FB9-8925-DBAFA22AB37A",{"meta":{"report_id":"3795AE64-A92D-5FB9-8925-DBAFA22AB37A","company":"正泰电器","stock_code":"601877.SH","date":"20241104","broker":"民生证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

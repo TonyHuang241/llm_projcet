@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85079DE5-CE53-5B7B-A139-2039CAD5A65B",{"meta":{"report_id":"85079DE5-CE53-5B7B-A139-2039CAD5A65B","company":"天孚通信","stock_code":"300394.SZ","date":"20240717","broker":"浙商证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

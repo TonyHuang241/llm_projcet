@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DFBE26BF-A492-5282-91C3-384843D3E2C1",{"meta":{"report_id":"DFBE26BF-A492-5282-91C3-384843D3E2C1","company":"伊利股份","stock_code":"600887.SH","date":"20241031","broker":"平安证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

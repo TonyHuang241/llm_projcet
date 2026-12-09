@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7811616B-662A-5078-813C-23A8A455E48A",{"meta":{"report_id":"7811616B-662A-5078-813C-23A8A455E48A","company":"星宇股份","stock_code":"601799.SH","date":"20241108","broker":"浙商证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

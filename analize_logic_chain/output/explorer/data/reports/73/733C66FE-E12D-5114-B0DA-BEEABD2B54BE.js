@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("733C66FE-E12D-5114-B0DA-BEEABD2B54BE",{"meta":{"report_id":"733C66FE-E12D-5114-B0DA-BEEABD2B54BE","company":"四川路桥","stock_code":"600039.SH","date":"20241014","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

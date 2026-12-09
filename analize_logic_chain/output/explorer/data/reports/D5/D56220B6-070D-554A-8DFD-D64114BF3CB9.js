@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D56220B6-070D-554A-8DFD-D64114BF3CB9",{"meta":{"report_id":"D56220B6-070D-554A-8DFD-D64114BF3CB9","company":"金山办公","stock_code":"688111.SH","date":"20240821","broker":"中银证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

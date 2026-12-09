@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E399B18A-C948-5B21-B7B3-D621D3D6B8E8",{"meta":{"report_id":"E399B18A-C948-5B21-B7B3-D621D3D6B8E8","company":"石头科技","stock_code":"688169.SH","date":"20240429","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

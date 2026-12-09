@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1EB3863C-C0C4-11EE-823D-0242AC110003",{"meta":{"report_id":"1EB3863C-C0C4-11EE-823D-0242AC110003","company":"中海油服","stock_code":"601808.SH","date":"20240201","broker":"光大证券","report_type":"公司","n_sentences":22,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

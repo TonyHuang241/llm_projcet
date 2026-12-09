@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("84286409-5A82-5914-9676-C9F5B6DDF629",{"meta":{"report_id":"84286409-5A82-5914-9676-C9F5B6DDF629","company":"贵州茅台","stock_code":"600519.SH","date":"20241025","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

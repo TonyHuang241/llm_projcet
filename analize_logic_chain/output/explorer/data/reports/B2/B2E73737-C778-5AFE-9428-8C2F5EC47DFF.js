@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B2E73737-C778-5AFE-9428-8C2F5EC47DFF",{"meta":{"report_id":"B2E73737-C778-5AFE-9428-8C2F5EC47DFF","company":"中国中车","stock_code":"601766.SH","date":"20240731","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FDB39A47-1D90-58A3-80FB-877EC4C2B28E",{"meta":{"report_id":"FDB39A47-1D90-58A3-80FB-877EC4C2B28E","company":"中国银行","stock_code":"601988.SH","date":"20240430","broker":"国信证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("672402AF-6442-5C17-AAF4-CB2D6E4FB0E4",{"meta":{"report_id":"672402AF-6442-5C17-AAF4-CB2D6E4FB0E4","company":"杭州银行","stock_code":"600926.SH","date":"20241022","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

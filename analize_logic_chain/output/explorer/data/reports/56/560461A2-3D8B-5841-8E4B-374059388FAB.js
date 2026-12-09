@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("560461A2-3D8B-5841-8E4B-374059388FAB",{"meta":{"report_id":"560461A2-3D8B-5841-8E4B-374059388FAB","company":"建设银行","stock_code":"601939.SH","date":"20240831","broker":"华泰证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AD83B269-B56D-56D8-AB04-5CE463D7BEFD",{"meta":{"report_id":"AD83B269-B56D-56D8-AB04-5CE463D7BEFD","company":"凯莱英","stock_code":"002821.SZ","date":"20240829","broker":"平安证券","report_type":"公司","n_sentences":13,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

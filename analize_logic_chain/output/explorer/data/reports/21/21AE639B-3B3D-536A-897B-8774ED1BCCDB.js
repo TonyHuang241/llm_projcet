@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("21AE639B-3B3D-536A-897B-8774ED1BCCDB",{"meta":{"report_id":"21AE639B-3B3D-536A-897B-8774ED1BCCDB","company":"三花智控","stock_code":"002050.SZ","date":"20240430","broker":"民生证券","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

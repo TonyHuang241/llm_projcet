@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E530054B-2196-406A-B8F7-1390F7976421",{"meta":{"report_id":"E530054B-2196-406A-B8F7-1390F7976421","company":"中航机载","stock_code":"600372.SH","date":"20240408","broker":"长城证券","report_type":"公司","n_sentences":40,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

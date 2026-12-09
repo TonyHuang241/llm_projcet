@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E75626E2-C661-11EE-856A-0242AC110003",{"meta":{"report_id":"E75626E2-C661-11EE-856A-0242AC110003","company":"宁波银行","stock_code":"002142.SZ","date":"20240208","broker":"东海证券","report_type":"公司","n_sentences":31,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

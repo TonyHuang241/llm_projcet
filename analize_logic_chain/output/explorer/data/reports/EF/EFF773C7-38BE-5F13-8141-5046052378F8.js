@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EFF773C7-38BE-5F13-8141-5046052378F8",{"meta":{"report_id":"EFF773C7-38BE-5F13-8141-5046052378F8","company":"兆易创新","stock_code":"603986.SH","date":"20241028","broker":"国元证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

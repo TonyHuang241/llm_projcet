@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D03A01B1-5CCB-565F-8CE1-E01701E95926",{"meta":{"report_id":"D03A01B1-5CCB-565F-8CE1-E01701E95926","company":"立讯精密","stock_code":"002475.SZ","date":"20240425","broker":"国投证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

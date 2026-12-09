@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("513FD08F-07D4-507C-A174-BBFB99FE83BE",{"meta":{"report_id":"513FD08F-07D4-507C-A174-BBFB99FE83BE","company":"银泰黄金","stock_code":"000975.SZ","date":"20240326","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

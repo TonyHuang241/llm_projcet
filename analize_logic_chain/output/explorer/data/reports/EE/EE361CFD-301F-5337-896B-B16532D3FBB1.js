@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE361CFD-301F-5337-896B-B16532D3FBB1",{"meta":{"report_id":"EE361CFD-301F-5337-896B-B16532D3FBB1","company":"国电南瑞","stock_code":"600406.SH","date":"20240903","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

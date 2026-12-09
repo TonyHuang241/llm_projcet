@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6194A71C-4765-5B16-9400-304F89D67E14",{"meta":{"report_id":"6194A71C-4765-5B16-9400-304F89D67E14","company":"德赛西威","stock_code":"002920.SZ","date":"20241101","broker":"浙商证券","report_type":"公司","n_sentences":9,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

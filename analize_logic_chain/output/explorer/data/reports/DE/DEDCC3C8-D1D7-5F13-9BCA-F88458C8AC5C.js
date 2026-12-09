@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DEDCC3C8-D1D7-5F13-9BCA-F88458C8AC5C",{"meta":{"report_id":"DEDCC3C8-D1D7-5F13-9BCA-F88458C8AC5C","company":"斯达半导","stock_code":"603290.SH","date":"20240410","broker":"中泰证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

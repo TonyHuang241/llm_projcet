@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F656C66-DDAA-5370-943F-9B230EC8D04F",{"meta":{"report_id":"1F656C66-DDAA-5370-943F-9B230EC8D04F","company":"天孚通信","stock_code":"300394.SZ","date":"20240722","broker":"国联证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

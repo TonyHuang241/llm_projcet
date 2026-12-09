@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4454E168-4348-5ABC-AF29-19BD21443F7B",{"meta":{"report_id":"4454E168-4348-5ABC-AF29-19BD21443F7B","company":"中国东航","stock_code":"600115.SH","date":"20240521","broker":"天风证券","report_type":"公司","n_sentences":29,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

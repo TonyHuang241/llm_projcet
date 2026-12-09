@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A476D68F-DB36-5E46-95F2-ED1A2631F31C",{"meta":{"report_id":"A476D68F-DB36-5E46-95F2-ED1A2631F31C","company":"恒立液压","stock_code":"601100.SH","date":"20240423","broker":"国联证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC9A5121-9FFE-5F82-8BEC-1A2EB949594F",{"meta":{"report_id":"FC9A5121-9FFE-5F82-8BEC-1A2EB949594F","company":"润泽科技","stock_code":"300442.SZ","date":"20240826","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

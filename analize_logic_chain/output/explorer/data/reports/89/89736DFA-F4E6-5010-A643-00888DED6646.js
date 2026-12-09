@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89736DFA-F4E6-5010-A643-00888DED6646",{"meta":{"report_id":"89736DFA-F4E6-5010-A643-00888DED6646","company":"航发动力","stock_code":"600893.SH","date":"20240911","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

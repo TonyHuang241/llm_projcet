@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BACFF4F9-EB3C-5002-AD94-D6495E64092B",{"meta":{"report_id":"BACFF4F9-EB3C-5002-AD94-D6495E64092B","company":"中国移动","stock_code":"600941.SH","date":"20240426","broker":"长城证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

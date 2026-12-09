@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("181FA0A6-24C5-49E6-BAC1-58D287C74153",{"meta":{"report_id":"181FA0A6-24C5-49E6-BAC1-58D287C74153","company":"农业银行","stock_code":"601288.SH","date":"20240331","broker":"招商证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

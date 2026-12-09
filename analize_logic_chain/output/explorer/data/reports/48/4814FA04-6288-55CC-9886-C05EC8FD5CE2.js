@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4814FA04-6288-55CC-9886-C05EC8FD5CE2",{"meta":{"report_id":"4814FA04-6288-55CC-9886-C05EC8FD5CE2","company":"东鹏饮料","stock_code":"605499.SH","date":"20240904","broker":"东方证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7822AB39-3527-5B76-864E-AE2DFDD21C71",{"meta":{"report_id":"7822AB39-3527-5B76-864E-AE2DFDD21C71","company":"中海油服","stock_code":"601808.SH","date":"20240515","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

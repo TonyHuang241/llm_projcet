@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ECC5E15A-72DA-5624-8718-554843968344",{"meta":{"report_id":"ECC5E15A-72DA-5624-8718-554843968344","company":"天坛生物","stock_code":"600161.SH","date":"20240812","broker":"华福证券","report_type":"公司","n_sentences":123,"n_queries":21,"n_edges":0,"model":"deepseek-v4.1-flash、deepseek-v4-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8921BCDC-A208-4129-A0FE-190C4BE7E1F8",{"meta":{"report_id":"8921BCDC-A208-4129-A0FE-190C4BE7E1F8","company":"中国海油","stock_code":"600938.SH","date":"20241203","broker":"国信证券","report_type":"未知","n_sentences":31,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

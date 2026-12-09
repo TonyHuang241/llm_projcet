@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F035687-BAB0-5E45-A4A3-C6F8DDAD9CBE",{"meta":{"report_id":"1F035687-BAB0-5E45-A4A3-C6F8DDAD9CBE","company":"宁德时代","stock_code":"300750.SZ","date":"20240416","broker":"华福证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

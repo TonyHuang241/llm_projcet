@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E74E57D-BC98-5F01-9197-AE0FC7315F97",{"meta":{"report_id":"4E74E57D-BC98-5F01-9197-AE0FC7315F97","company":"中伟股份","stock_code":"300919.SZ","date":"20240902","broker":"东莞证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

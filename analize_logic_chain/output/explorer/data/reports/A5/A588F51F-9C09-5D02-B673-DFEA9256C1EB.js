@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A588F51F-9C09-5D02-B673-DFEA9256C1EB",{"meta":{"report_id":"A588F51F-9C09-5D02-B673-DFEA9256C1EB","company":"星宇股份","stock_code":"601799.SH","date":"20240403","broker":"国海证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

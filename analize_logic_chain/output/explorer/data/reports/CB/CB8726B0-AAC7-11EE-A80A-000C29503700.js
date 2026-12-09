@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB8726B0-AAC7-11EE-A80A-000C29503700",{"meta":{"report_id":"CB8726B0-AAC7-11EE-A80A-000C29503700","company":"紫金矿业","stock_code":"601899.SH","date":"20240102","broker":"财信证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

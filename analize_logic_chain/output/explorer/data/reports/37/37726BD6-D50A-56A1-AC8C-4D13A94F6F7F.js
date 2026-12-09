@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("37726BD6-D50A-56A1-AC8C-4D13A94F6F7F",{"meta":{"report_id":"37726BD6-D50A-56A1-AC8C-4D13A94F6F7F","company":"阿特斯","stock_code":"688472.SH","date":"20240512","broker":"兴业证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

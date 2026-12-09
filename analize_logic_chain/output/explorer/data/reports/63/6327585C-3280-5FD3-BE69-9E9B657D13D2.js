@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6327585C-3280-5FD3-BE69-9E9B657D13D2",{"meta":{"report_id":"6327585C-3280-5FD3-BE69-9E9B657D13D2","company":"中芯国际","stock_code":"688981.SH","date":"20240511","broker":"国投证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

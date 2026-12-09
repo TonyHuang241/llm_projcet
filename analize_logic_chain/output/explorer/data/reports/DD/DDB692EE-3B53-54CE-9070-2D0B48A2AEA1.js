@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDB692EE-3B53-54CE-9070-2D0B48A2AEA1",{"meta":{"report_id":"DDB692EE-3B53-54CE-9070-2D0B48A2AEA1","company":"美的集团","stock_code":"000333.SZ","date":"20240328","broker":"广发证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

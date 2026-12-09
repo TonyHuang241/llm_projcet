@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4CA86C19-E487-4456-9471-A1B41C415281",{"meta":{"report_id":"4CA86C19-E487-4456-9471-A1B41C415281","company":"传音控股","stock_code":"688036.SH","date":"20240424","broker":"方正证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

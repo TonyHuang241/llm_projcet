@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B4ABD1D-D37D-53BC-9BDA-4C83EC45BA12",{"meta":{"report_id":"9B4ABD1D-D37D-53BC-9BDA-4C83EC45BA12","company":"TCL中环","stock_code":"002129.SZ","date":"20241031","broker":"太平洋证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E565F8EF-ACE2-5B70-9405-AD3F7FCC900A",{"meta":{"report_id":"E565F8EF-ACE2-5B70-9405-AD3F7FCC900A","company":"宁德时代","stock_code":"300750.SZ","date":"20240802","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C27916AE-A85D-5F9C-A1A6-D024C7C9836D",{"meta":{"report_id":"C27916AE-A85D-5F9C-A1A6-D024C7C9836D","company":"恒立液压","stock_code":"601100.SH","date":"20240829","broker":"光大证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D2408706-16A8-52ED-B474-24D90547405A",{"meta":{"report_id":"D2408706-16A8-52ED-B474-24D90547405A","company":"中国石化","stock_code":"600028.SH","date":"20240826","broker":"天风证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

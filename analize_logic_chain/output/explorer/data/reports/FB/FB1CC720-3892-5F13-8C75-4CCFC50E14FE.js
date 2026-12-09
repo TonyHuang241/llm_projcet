@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FB1CC720-3892-5F13-8C75-4CCFC50E14FE",{"meta":{"report_id":"FB1CC720-3892-5F13-8C75-4CCFC50E14FE","company":"海天味业","stock_code":"603288.SH","date":"20240430","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

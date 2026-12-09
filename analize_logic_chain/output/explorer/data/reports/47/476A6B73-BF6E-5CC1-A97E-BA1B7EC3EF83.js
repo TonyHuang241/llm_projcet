@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("476A6B73-BF6E-5CC1-A97E-BA1B7EC3EF83",{"meta":{"report_id":"476A6B73-BF6E-5CC1-A97E-BA1B7EC3EF83","company":"华域汽车","stock_code":"600741.SH","date":"20241102","broker":"东方证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

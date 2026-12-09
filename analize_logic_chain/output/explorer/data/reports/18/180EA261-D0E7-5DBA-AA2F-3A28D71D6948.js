@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("180EA261-D0E7-5DBA-AA2F-3A28D71D6948",{"meta":{"report_id":"180EA261-D0E7-5DBA-AA2F-3A28D71D6948","company":"中信证券","stock_code":"600030.SH","date":"20240427","broker":"中信证券","report_type":"公司","n_sentences":15,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

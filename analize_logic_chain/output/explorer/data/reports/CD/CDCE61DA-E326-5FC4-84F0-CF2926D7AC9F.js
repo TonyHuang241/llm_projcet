@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CDCE61DA-E326-5FC4-84F0-CF2926D7AC9F",{"meta":{"report_id":"CDCE61DA-E326-5FC4-84F0-CF2926D7AC9F","company":"中国中车","stock_code":"601766.SH","date":"20240618","broker":"浙商证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

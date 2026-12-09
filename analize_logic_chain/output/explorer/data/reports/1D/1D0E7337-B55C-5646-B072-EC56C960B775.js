@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1D0E7337-B55C-5646-B072-EC56C960B775",{"meta":{"report_id":"1D0E7337-B55C-5646-B072-EC56C960B775","company":"新易盛","stock_code":"300502.SZ","date":"20241112","broker":"海通证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

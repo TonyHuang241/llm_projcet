@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EA2BE37A-F861-52A9-A95B-4037C7FEDAD5",{"meta":{"report_id":"EA2BE37A-F861-52A9-A95B-4037C7FEDAD5","company":"美的集团","stock_code":"000333.SZ","date":"20240820","broker":"国盛证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

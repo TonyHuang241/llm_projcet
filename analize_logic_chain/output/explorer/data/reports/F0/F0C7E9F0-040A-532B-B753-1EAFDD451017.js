@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0C7E9F0-040A-532B-B753-1EAFDD451017",{"meta":{"report_id":"F0C7E9F0-040A-532B-B753-1EAFDD451017","company":"大全能源","stock_code":"688303.SH","date":"20240903","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

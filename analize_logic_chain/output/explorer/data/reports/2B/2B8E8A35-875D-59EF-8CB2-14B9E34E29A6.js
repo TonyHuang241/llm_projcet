@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B8E8A35-875D-59EF-8CB2-14B9E34E29A6",{"meta":{"report_id":"2B8E8A35-875D-59EF-8CB2-14B9E34E29A6","company":"新希望","stock_code":"000876.SZ","date":"20241031","broker":"华泰证券","report_type":"公司","n_sentences":23,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

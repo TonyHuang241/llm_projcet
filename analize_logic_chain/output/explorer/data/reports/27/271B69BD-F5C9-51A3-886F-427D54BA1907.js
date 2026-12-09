@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("271B69BD-F5C9-51A3-886F-427D54BA1907",{"meta":{"report_id":"271B69BD-F5C9-51A3-886F-427D54BA1907","company":"中国船舶","stock_code":"600150.SH","date":"20240708","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F438EA47-797E-4CCC-BBDC-F9D54AE5DE68",{"meta":{"report_id":"F438EA47-797E-4CCC-BBDC-F9D54AE5DE68","company":"凯赛生物","stock_code":"688065.SH","date":"20240514","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46561B8B-79C3-5D0A-9461-BC1428304600",{"meta":{"report_id":"46561B8B-79C3-5D0A-9461-BC1428304600","company":"紫金矿业","stock_code":"601899.SH","date":"20241009","broker":"招商证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

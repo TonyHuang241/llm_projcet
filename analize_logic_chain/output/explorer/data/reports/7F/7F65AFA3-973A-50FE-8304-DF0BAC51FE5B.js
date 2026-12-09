@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7F65AFA3-973A-50FE-8304-DF0BAC51FE5B",{"meta":{"report_id":"7F65AFA3-973A-50FE-8304-DF0BAC51FE5B","company":"工业富联","stock_code":"601138.SH","date":"20241106","broker":"华安证券","report_type":"未知","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

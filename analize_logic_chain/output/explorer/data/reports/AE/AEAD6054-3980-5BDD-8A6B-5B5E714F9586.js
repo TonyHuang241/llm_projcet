@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AEAD6054-3980-5BDD-8A6B-5B5E714F9586",{"meta":{"report_id":"AEAD6054-3980-5BDD-8A6B-5B5E714F9586","company":"拓普集团","stock_code":"601689.SH","date":"20240428","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

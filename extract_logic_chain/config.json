@@ -1,0 +1,18 @@
+{
+  "data_root": "C:/Users/win11/projects/academic_research/academic_data",
+  "data": {
+    "raw_dir": "cn_analyst_reports",
+    "logic_chain_dir": "cn_analyst_reports_logic_chain",
+    "index_stock": "cn_market_data/index_stock.parquet"
+  },
+  "universe": {
+    "index_code": "000300",
+    "dates": ["20231229", "20240628", "20241231"]
+  },
+  "env_file": "../.env",
+  "output_dir": "output",
+  "workers": null,
+  "adaptive": true,
+  "text_workers": null,
+  "text_shard_files": 2000
+}

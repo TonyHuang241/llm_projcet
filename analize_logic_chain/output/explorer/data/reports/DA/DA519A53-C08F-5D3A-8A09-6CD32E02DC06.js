@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA519A53-C08F-5D3A-8A09-6CD32E02DC06",{"meta":{"report_id":"DA519A53-C08F-5D3A-8A09-6CD32E02DC06","company":"中航西飞","stock_code":"000768.SZ","date":"20240909","broker":"天风证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCAF3177-2D10-5A16-8226-5474F0F9154A",{"meta":{"report_id":"CCAF3177-2D10-5A16-8226-5474F0F9154A","company":"立讯精密","stock_code":"002475.SZ","date":"20240917","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

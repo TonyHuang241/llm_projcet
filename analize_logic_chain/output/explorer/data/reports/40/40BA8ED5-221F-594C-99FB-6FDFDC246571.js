@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("40BA8ED5-221F-594C-99FB-6FDFDC246571",{"meta":{"report_id":"40BA8ED5-221F-594C-99FB-6FDFDC246571","company":"南京银行","stock_code":"601009.SH","date":"20241010","broker":"华泰证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

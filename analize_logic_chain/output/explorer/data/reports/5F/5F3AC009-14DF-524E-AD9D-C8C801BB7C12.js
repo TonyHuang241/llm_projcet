@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F3AC009-14DF-524E-AD9D-C8C801BB7C12",{"meta":{"report_id":"5F3AC009-14DF-524E-AD9D-C8C801BB7C12","company":"中科创达","stock_code":"300496.SZ","date":"20241028","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

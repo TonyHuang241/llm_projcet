@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FEB82D62-A40D-5C05-B47D-F1DB44BE878B",{"meta":{"report_id":"FEB82D62-A40D-5C05-B47D-F1DB44BE878B","company":"中联重科","stock_code":"000157.SZ","date":"20240923","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

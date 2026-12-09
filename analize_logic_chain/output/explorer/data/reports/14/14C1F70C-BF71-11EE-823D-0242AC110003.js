@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("14C1F70C-BF71-11EE-823D-0242AC110003",{"meta":{"report_id":"14C1F70C-BF71-11EE-823D-0242AC110003","company":"上海机场","stock_code":"600009.SH","date":"20240130","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

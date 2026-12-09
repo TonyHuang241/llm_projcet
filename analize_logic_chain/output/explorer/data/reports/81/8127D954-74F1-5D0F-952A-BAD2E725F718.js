@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8127D954-74F1-5D0F-952A-BAD2E725F718",{"meta":{"report_id":"8127D954-74F1-5D0F-952A-BAD2E725F718","company":"海天味业","stock_code":"603288.SH","date":"20240830","broker":"东莞证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

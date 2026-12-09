@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67307A14-6E39-5355-BBAE-FFC1A5D82989",{"meta":{"report_id":"67307A14-6E39-5355-BBAE-FFC1A5D82989","company":"浦发银行","stock_code":"600000.SH","date":"20240807","broker":"中泰证券","report_type":"公司","n_sentences":31,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

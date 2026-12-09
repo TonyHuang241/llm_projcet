@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("09EC4440-25B6-5794-B711-440D3D02ACF0",{"meta":{"report_id":"09EC4440-25B6-5794-B711-440D3D02ACF0","company":"方正证券","stock_code":"601901.SH","date":"20240904","broker":"太平洋证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

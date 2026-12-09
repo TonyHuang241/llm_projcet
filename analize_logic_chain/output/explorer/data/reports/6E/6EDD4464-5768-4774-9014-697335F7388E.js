@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6EDD4464-5768-4774-9014-697335F7388E",{"meta":{"report_id":"6EDD4464-5768-4774-9014-697335F7388E","company":"万华化学","stock_code":"600309.SH","date":"20240303","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BB42F4C9-FD24-5827-B7BA-7818B323CF02",{"meta":{"report_id":"BB42F4C9-FD24-5827-B7BA-7818B323CF02","company":"巨化股份","stock_code":"600160.SH","date":"20241025","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

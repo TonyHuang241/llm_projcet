@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("65593AA1-7D6D-54C1-A414-775F15F05308",{"meta":{"report_id":"65593AA1-7D6D-54C1-A414-775F15F05308","company":"华润三九","stock_code":"000999.SZ","date":"20240421","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

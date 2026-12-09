@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8485968-D145-5816-A248-21A8B6E79393",{"meta":{"report_id":"B8485968-D145-5816-A248-21A8B6E79393","company":"潍柴动力","stock_code":"000338.SZ","date":"20241114","broker":"财通证券","report_type":"公司","n_sentences":5,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

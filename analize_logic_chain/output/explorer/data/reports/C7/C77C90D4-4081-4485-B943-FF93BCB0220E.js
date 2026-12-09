@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C77C90D4-4081-4485-B943-FF93BCB0220E",{"meta":{"report_id":"C77C90D4-4081-4485-B943-FF93BCB0220E","company":"华泰证券","stock_code":"601688.SH","date":"20240429","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7E68FE95-3419-54A1-951C-F7E4B45256BA",{"meta":{"report_id":"7E68FE95-3419-54A1-951C-F7E4B45256BA","company":"用友网络","stock_code":"600588.SH","date":"20240826","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

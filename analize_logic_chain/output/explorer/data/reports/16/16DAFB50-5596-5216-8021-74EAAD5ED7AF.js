@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("16DAFB50-5596-5216-8021-74EAAD5ED7AF",{"meta":{"report_id":"16DAFB50-5596-5216-8021-74EAAD5ED7AF","company":"泰格医药","stock_code":"300347.SZ","date":"20240405","broker":"海通证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

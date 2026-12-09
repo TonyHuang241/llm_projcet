@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("180A58C6-2244-597F-BAA3-90D575271E79",{"meta":{"report_id":"180A58C6-2244-597F-BAA3-90D575271E79","company":"公牛集团","stock_code":"603195.SH","date":"20240928","broker":"华泰证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

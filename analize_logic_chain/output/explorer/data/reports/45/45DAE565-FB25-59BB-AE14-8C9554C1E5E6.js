@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45DAE565-FB25-59BB-AE14-8C9554C1E5E6",{"meta":{"report_id":"45DAE565-FB25-59BB-AE14-8C9554C1E5E6","company":"以岭药业","stock_code":"002603.SZ","date":"20241107","broker":"国盛证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

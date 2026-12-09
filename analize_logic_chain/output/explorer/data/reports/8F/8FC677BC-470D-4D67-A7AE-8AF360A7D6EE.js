@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8FC677BC-470D-4D67-A7AE-8AF360A7D6EE",{"meta":{"report_id":"8FC677BC-470D-4D67-A7AE-8AF360A7D6EE","company":"浪潮信息","stock_code":"000977.SZ","date":"20240430","broker":"平安证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

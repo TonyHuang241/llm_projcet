@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0FE83732-90CF-4A46-A955-E20709D56F48",{"meta":{"report_id":"0FE83732-90CF-4A46-A955-E20709D56F48","company":"东方财富","stock_code":"300059.SZ","date":"20240315","broker":"华西证券","report_type":"公司","n_sentences":28,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

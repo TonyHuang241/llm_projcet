@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D8A70C06-D8D8-564B-9B43-615F1658D986",{"meta":{"report_id":"D8A70C06-D8D8-564B-9B43-615F1658D986","company":"分众传媒","stock_code":"002027.SZ","date":"20240715","broker":"信达证券","report_type":"公司","n_sentences":30,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

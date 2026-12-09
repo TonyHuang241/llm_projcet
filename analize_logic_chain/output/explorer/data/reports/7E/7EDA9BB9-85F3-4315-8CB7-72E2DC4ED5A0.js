@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7EDA9BB9-85F3-4315-8CB7-72E2DC4ED5A0",{"meta":{"report_id":"7EDA9BB9-85F3-4315-8CB7-72E2DC4ED5A0","company":"中国石化","stock_code":"600028.SH","date":"20240830","broker":"东方证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

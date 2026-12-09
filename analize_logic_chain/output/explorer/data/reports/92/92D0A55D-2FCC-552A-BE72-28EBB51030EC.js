@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92D0A55D-2FCC-552A-BE72-28EBB51030EC",{"meta":{"report_id":"92D0A55D-2FCC-552A-BE72-28EBB51030EC","company":"立讯精密","stock_code":"002475.SZ","date":"20240708","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

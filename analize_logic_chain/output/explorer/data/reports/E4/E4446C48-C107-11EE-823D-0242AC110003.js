@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E4446C48-C107-11EE-823D-0242AC110003",{"meta":{"report_id":"E4446C48-C107-11EE-823D-0242AC110003","company":"申万宏源","stock_code":"000166.SZ","date":"20240201","broker":"华西证券","report_type":"公司","n_sentences":113,"n_queries":14,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

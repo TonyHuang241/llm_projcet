@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2280A6BB-E502-514B-ABA9-5CC4CA530D11",{"meta":{"report_id":"2280A6BB-E502-514B-ABA9-5CC4CA530D11","company":"长电科技","stock_code":"600584.SH","date":"20240824","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E9E5AB73-431E-58F1-900E-1134754AA212",{"meta":{"report_id":"E9E5AB73-431E-58F1-900E-1134754AA212","company":"中国铁建","stock_code":"601186.SH","date":"20241104","broker":"国泰君安","report_type":"公司","n_sentences":20,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

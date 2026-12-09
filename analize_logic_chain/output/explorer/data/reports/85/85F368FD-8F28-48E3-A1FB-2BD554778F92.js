@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85F368FD-8F28-48E3-A1FB-2BD554778F92",{"meta":{"report_id":"85F368FD-8F28-48E3-A1FB-2BD554778F92","company":"今世缘","stock_code":"603369.SH","date":"20240229","broker":"华创证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

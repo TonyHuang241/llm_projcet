@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B34E22B4-8019-41A8-B737-334D37E352F2",{"meta":{"report_id":"B34E22B4-8019-41A8-B737-334D37E352F2","company":"晶科能源","stock_code":"688223.SH","date":"20240506","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

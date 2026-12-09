@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D98B3CC-4E04-50FE-948D-76E7B285C6E2",{"meta":{"report_id":"8D98B3CC-4E04-50FE-948D-76E7B285C6E2","company":"华能水电","stock_code":"600025.SH","date":"20240829","broker":"德邦证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

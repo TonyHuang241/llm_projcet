@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("803A8D1C-DA3F-559C-A54F-5FC28A8B123F",{"meta":{"report_id":"803A8D1C-DA3F-559C-A54F-5FC28A8B123F","company":"长电科技","stock_code":"600584.SH","date":"20240825","broker":"国信证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7109B207-2049-59D3-B2DA-FAB2A3A9254C",{"meta":{"report_id":"7109B207-2049-59D3-B2DA-FAB2A3A9254C","company":"国电电力","stock_code":"600795.SH","date":"20241029","broker":"国海证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

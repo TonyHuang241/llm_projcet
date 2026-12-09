@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF1BFC5E-BF5D-11EE-823D-0242AC110003",{"meta":{"report_id":"EF1BFC5E-BF5D-11EE-823D-0242AC110003","company":"澜起科技","stock_code":"688008.SH","date":"20240130","broker":"西部证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

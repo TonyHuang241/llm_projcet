@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C25C8D88-62F8-53FD-8F38-9B5B0018B045",{"meta":{"report_id":"C25C8D88-62F8-53FD-8F38-9B5B0018B045","company":"中科曙光","stock_code":"603019.SH","date":"20240823","broker":"东兴证券","report_type":"公司","n_sentences":27,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

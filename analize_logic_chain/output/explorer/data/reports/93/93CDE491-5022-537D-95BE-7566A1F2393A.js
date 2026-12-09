@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93CDE491-5022-537D-95BE-7566A1F2393A",{"meta":{"report_id":"93CDE491-5022-537D-95BE-7566A1F2393A","company":"中国国航","stock_code":"601111.SH","date":"20240429","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

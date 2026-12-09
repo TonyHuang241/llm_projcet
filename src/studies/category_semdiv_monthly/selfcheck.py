@@ -6,7 +6,7 @@ category_earnsem_event 的向量缓存）和 h12 的输出（比对用），用 
   一  面板的公司月与 h12 相同；被解释变量、LN_MKCAP、sw、CD 等共用列与 h12 面板逐格相同；
   二  五类各自：自选当月入选研报（每家券商最新一份）、K^c、NF^c、AGE^c、LN_K、LN_NF、发布日范围、自算 mu_c 和研报向量后的 SIM^c，全部公司月；
       K^c、NF^c 与 reports.parquet 的 m_c 列按同样选法得到的篇数、均值一致；DIV = −SIM 和门槛构造；
-  三  EARN 一类的面板列、全部回归（主、门槛、恒等、稳健性）、控制变量系数、逐月截面与 h12 当前输出逐格相同；
+  三  EARN 一类与向量无关的面板列（K、NF、AGE、LN_K、LN_NF、发布日范围）与 h12 当前输出逐格相同（SIM、DIV 和回归因向量口径不同，不比对）；
   四  五类主回归 DIV_c_K3 × 8 × ②③④（共 120 个）的系数、t、观测数、聚类数用 numpy 重算（h12 自检的 own_reg，它不依赖任何 pipeline）；
       不可估计的行确实样本不足；EXRET 恒等；五类 DIV 两两相关系数重算。
 
@@ -49,7 +49,7 @@ def my_class(c, edges, nodes, texts, Vf, sel):
     nmiss = int(e.i.isna().sum())
     e = e.dropna(subset=['i'])
     mu = Vf[e.i.to_numpy(int)].mean(axis=0)
-    Cc = unit(Vf - mu)
+    Cc = Vf - mu  # 去中心后不单位化（研报向量只在算余弦时单位化）
     rv = {r: g.to_numpy(int) for r, g in e.groupby('report_id').i}
     mcol = f'm_{c}'
     sel = sel.assign(_in=sel.report_id.isin(set(rv)))
@@ -95,9 +95,6 @@ def run_checks(out, sample='hs300_full', version='v3'):
     corr = pd.read_csv(out / 'desc_corr.csv', encoding='utf-8-sig')
     hd = study_dir('category_earnsem_monthly_h12', sample, version)
     Hp = pd.read_parquet(hd / 'panel.parquet')
-    Hr = pd.read_csv(hd / 'reg.csv', encoding='utf-8-sig')
-    Ht = pd.read_csv(hd / 'reg_terms.csv', encoding='utf-8-sig')
-    Hf = pd.read_csv(hd / 'fm.csv', encoding='utf-8-sig')
 
     # 一 面板与共用列
     ok = len(P) == 3912 and P.code.nunique() == 326 and not P.duplicated(['code', 'month']).any() and \
@@ -161,34 +158,11 @@ def run_checks(out, sample='hs300_full', version='v3'):
         det.append(f'{c} K2/K3/K5 = {int(P[cn("DIV_K2", c)].notna().sum())}/{int(P[cn("DIV_K3", c)].notna().sum())}/{int(P[cn("DIV_K5", c)].notna().sum())}')
     chk('二 五类 DIV = −SIM，DIV_c_K2 / K3 / K5 的门槛构造正确', dok, '；'.join(det))
 
-    # 三 EARN 与 h12
+    # 三 EARN 与 h12：研报向量改为“因素去中心、不单位化”后，SIM / DIV 及全部回归按设计与 h12（因素单位化）不同，只比对与向量无关的列
+    nv = [g for g in GEN if g[:3] not in ('SIM', 'DIV')]
     nb = {g: int((~same(P[cn(g, 'EARN')], Hp[g], 0)[0]).sum()) if g[:3] != 'SEL' else
-          int(((P[cn(g, 'EARN')].isna() != Hp[g].isna()) | (Hp[g].notna() & (P[cn(g, 'EARN')].astype(str) != Hp[g].astype(str)))).sum()) for g in GEN}
-    chk('三 EARN 的面板列（SIM、DIV、DIV_K2 / K3 / K5、K、NF、AGE、LN_K、LN_NF、发布日范围）与 h12 面板逐格相同（差为 0）', not any(nb.values()), str(nb))
-    key = ['group', 'threshold', 'case', 'spec', 'y']
-    hr = Hr[Hr.group != 'measure']
-    er = reg[reg.cls == 'EARN']
-    j = hr.merge(er, on=key, suffixes=('_h', ''), how='outer', validate='1:1', indicator=True)
-    cols = ['coef', 'se', 't', 'p', 'n', 'n_firms', 'n_months', 'n_clusters', 'n_singletons', 'r2', 'adj_r2', 'r2_within', 'y_mean', 'y_sd', 'add_coef', 'add_t', 'add_p']
-    bad = {c: int((~same(j[c], j[f'{c}_h'], 1e-12)[0]).sum()) for c in cols}
-    md = max(float(np.nanmax(np.abs(j[c] - j[f'{c}_h']))) if j[c].notna().any() else 0.0 for c in cols)
-    chk('三 EARN 的全部回归（主、门槛、恒等、稳健性）与 h12 的 reg.csv 逐格相同（系数、标准误、t、p、观测数、聚类数、单例、R²、附加项）',
-        (j._merge == 'both').all() and len(j) == len(hr) and not any(bad.values()) and er.estimable.all(),
-        f'{len(j)} 个回归、两边都有 {int((j._merge == "both").sum())}；不同的格 {sum(bad.values())}；最大差 {md:.1e}')
-    kt = ['group', 'threshold', 'case', 'spec', 'y', 'term']
-    ht = Ht[Ht.group != 'measure'].assign(term=lambda t: t.term.replace({'LN_K': 'LN_K_EARN', 'LN_NF': 'LN_NF_EARN', 'AGE': 'AGE_EARN', 'DIV_K3': 'DIV_EARN_K3',
-                                                                          'DIV_K2': 'DIV_EARN_K2', 'DIV_K5': 'DIV_EARN_K5'}))
-    jt = ht.merge(terms[terms.cls == 'EARN'], on=kt, suffixes=('_h', ''), how='outer', validate='1:1', indicator=True)
-    tb = sum(int((~same(jt[c], jt[f'{c}_h'], 1e-12)[0]).sum()) for c in ('coef', 'se', 't', 'p', 'n'))
-    chk('三 EARN 的 reg_terms（含全部控制变量）与 h12 逐格相同', (jt._merge == 'both').all() and tb == 0, f'{len(jt)} 行，不同的格 {tb}')
-    hf = Hf.copy()
-    ef = fm[fm.cls == 'EARN']
-    jf = hf.merge(ef, on=['y', 'row', 'month'], suffixes=('_h', ''), how='outer', validate='1:1', indicator=True)
-    fcols = ['coef', 'se', 't', 'p', 'n', 'n_obs_month', 'n_months', 'n_pos', 'n_neg', 'n_min', 'n_max']
-    fb = sum(int((~same(jf[c], jf[f'{c}_h'], 1e-12)[0]).sum()) for c in fcols)
-    ub = int((jf.loc[jf.row == 'month', 'used'].astype(bool) != jf.loc[jf.row == 'month', 'used_h'].astype(bool)).sum())
-    chk('三 EARN 的逐月截面（逐月系数、所用月份、汇总均值、t、正负月数）与 h12 的 fm.csv 逐格相同', (jf._merge == 'both').all() and fb == 0 and ub == 0,
-        f'{len(jf)} 行，不同的格 {fb}，所用月份不同 {ub}')
+          int(((P[cn(g, 'EARN')].isna() != Hp[g].isna()) | (Hp[g].notna() & (P[cn(g, 'EARN')].astype(str) != Hp[g].astype(str)))).sum()) for g in nv}
+    chk('三 EARN 与向量无关的面板列（K、NF、AGE、LN_K、LN_NF、发布日范围）与 h12 面板逐格相同（差为 0）', not any(nb.values()), str(nb))
 
     # 四 回归重算
     ctrl_g = ['LN_MKCAP', 'LN_K', 'LN_NF', 'AGE']

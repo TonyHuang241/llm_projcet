@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("41FC79C6-12B3-5D9A-A5B1-79CB5D20D776",{"meta":{"report_id":"41FC79C6-12B3-5D9A-A5B1-79CB5D20D776","company":"思源电气","stock_code":"002028.SZ","date":"20240510","broker":"太平洋证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

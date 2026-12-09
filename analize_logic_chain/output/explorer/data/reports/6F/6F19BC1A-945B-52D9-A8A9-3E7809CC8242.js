@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6F19BC1A-945B-52D9-A8A9-3E7809CC8242",{"meta":{"report_id":"6F19BC1A-945B-52D9-A8A9-3E7809CC8242","company":"中航机载","stock_code":"600372.SH","date":"20241101","broker":"华安证券","report_type":"未知","n_sentences":5,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67FB6E2C-0A69-53EF-A7D4-0012496DBFC1",{"meta":{"report_id":"67FB6E2C-0A69-53EF-A7D4-0012496DBFC1","company":"中国电信","stock_code":"601728.SH","date":"20240331","broker":"长江证券","report_type":"公司","n_sentences":31,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

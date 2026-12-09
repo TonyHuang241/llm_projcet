@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9481F4D6-964A-5444-972E-8E428459B5B4",{"meta":{"report_id":"9481F4D6-964A-5444-972E-8E428459B5B4","company":"闻泰科技","stock_code":"600745.SH","date":"20240904","broker":"东方证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

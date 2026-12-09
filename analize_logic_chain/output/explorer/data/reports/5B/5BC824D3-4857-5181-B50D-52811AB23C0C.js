@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5BC824D3-4857-5181-B50D-52811AB23C0C",{"meta":{"report_id":"5BC824D3-4857-5181-B50D-52811AB23C0C","company":"洋河股份","stock_code":"002304.SZ","date":"20240830","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

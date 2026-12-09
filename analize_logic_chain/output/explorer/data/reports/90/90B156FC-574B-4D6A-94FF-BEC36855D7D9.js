@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90B156FC-574B-4D6A-94FF-BEC36855D7D9",{"meta":{"report_id":"90B156FC-574B-4D6A-94FF-BEC36855D7D9","company":"东方雨虹","stock_code":"002271.SZ","date":"20240727","broker":"方正证券","report_type":"公司","n_sentences":18,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

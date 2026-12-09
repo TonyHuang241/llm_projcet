@@ -1,0 +1,12 @@
+{
+  "data_root": "C:/Users/win11/projects/academic_research/academic_data",
+  "data": {
+    "logic_chain_dir": "cn_analyst_reports_logic_chain",
+    "est_dir": "cn_analyst_reports_forecasts/EST_COMP_TN",
+    "forecast_errors": "cn_analyst_reports_forecasts/forecast_errors.parquet",
+    "daily": "cn_market_data/daily_stock_data.parquet",
+    "financial": "cn_financial_data/financial_data.parquet"
+  },
+  "horizons": [1, 2],
+  "output_dir": "output"
+}

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("388E5C04-FC41-586A-A5BF-267380035823",{"meta":{"report_id":"388E5C04-FC41-586A-A5BF-267380035823","company":"光大银行","stock_code":"601818.SH","date":"20241031","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":6,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

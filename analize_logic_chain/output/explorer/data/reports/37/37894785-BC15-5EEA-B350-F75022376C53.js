@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("37894785-BC15-5EEA-B350-F75022376C53",{"meta":{"report_id":"37894785-BC15-5EEA-B350-F75022376C53","company":"京沪高铁","stock_code":"601816.SH","date":"20240430","broker":"光大证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE0842EA-A7E0-5728-9389-E7F2F6253C91",{"meta":{"report_id":"EE0842EA-A7E0-5728-9389-E7F2F6253C91","company":"东方盛虹","stock_code":"000301.SZ","date":"20241114","broker":"长江证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

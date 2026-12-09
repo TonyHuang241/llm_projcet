@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D408FC4F-3164-4459-AA77-40C5D21E7918",{"meta":{"report_id":"D408FC4F-3164-4459-AA77-40C5D21E7918","company":"中联重科","stock_code":"000157.SZ","date":"20240301","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

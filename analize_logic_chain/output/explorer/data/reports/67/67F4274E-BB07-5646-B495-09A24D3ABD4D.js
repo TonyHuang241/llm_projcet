@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67F4274E-BB07-5646-B495-09A24D3ABD4D",{"meta":{"report_id":"67F4274E-BB07-5646-B495-09A24D3ABD4D","company":"新和成","stock_code":"002001.SZ","date":"20240423","broker":"招商证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

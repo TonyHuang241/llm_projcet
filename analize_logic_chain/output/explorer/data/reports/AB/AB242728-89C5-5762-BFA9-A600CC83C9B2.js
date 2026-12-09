@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB242728-89C5-5762-BFA9-A600CC83C9B2",{"meta":{"report_id":"AB242728-89C5-5762-BFA9-A600CC83C9B2","company":"卫星化学","stock_code":"002648.SZ","date":"20240325","broker":"华泰证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

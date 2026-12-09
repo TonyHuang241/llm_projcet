@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8BF4A35A-E5B5-5777-A253-6D696936EB7C",{"meta":{"report_id":"8BF4A35A-E5B5-5777-A253-6D696936EB7C","company":"华勤技术","stock_code":"603296.SH","date":"20240312","broker":"南京证券","report_type":"未知","n_sentences":52,"n_queries":1,"n_edges":0,"model":"deepseek-v4-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

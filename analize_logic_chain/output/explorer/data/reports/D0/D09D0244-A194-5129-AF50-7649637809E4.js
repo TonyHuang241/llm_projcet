@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D09D0244-A194-5129-AF50-7649637809E4",{"meta":{"report_id":"D09D0244-A194-5129-AF50-7649637809E4","company":"沪硅产业","stock_code":"688126.SH","date":"20240616","broker":"华金证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

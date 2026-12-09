@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBF95B6A-3EA0-50EE-97D5-69C943F78AE0",{"meta":{"report_id":"DBF95B6A-3EA0-50EE-97D5-69C943F78AE0","company":"交通银行","stock_code":"601328.SH","date":"20240829","broker":"华泰证券","report_type":"公司","n_sentences":29,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

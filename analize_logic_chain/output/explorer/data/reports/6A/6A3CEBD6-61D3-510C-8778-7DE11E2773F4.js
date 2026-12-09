@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A3CEBD6-61D3-510C-8778-7DE11E2773F4",{"meta":{"report_id":"6A3CEBD6-61D3-510C-8778-7DE11E2773F4","company":"招商证券","stock_code":"600999.SH","date":"20240409","broker":"中原证券","report_type":"公司","n_sentences":61,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

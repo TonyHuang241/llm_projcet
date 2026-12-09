@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B79DB509-C9D9-5A0F-B92F-1EA1AFCC9A03",{"meta":{"report_id":"B79DB509-C9D9-5A0F-B92F-1EA1AFCC9A03","company":"德业股份","stock_code":"605117.SH","date":"20240425","broker":"开源证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

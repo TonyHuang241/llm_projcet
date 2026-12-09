@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2E10EC14-9CE5-50A2-A102-12CDE13CFAA7",{"meta":{"report_id":"2E10EC14-9CE5-50A2-A102-12CDE13CFAA7","company":"爱旭股份","stock_code":"600732.SH","date":"20240515","broker":"山西证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

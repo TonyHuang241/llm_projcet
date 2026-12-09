@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A99028E1-ED3A-5033-8990-394D7F95BB71",{"meta":{"report_id":"A99028E1-ED3A-5033-8990-394D7F95BB71","company":"紫金矿业","stock_code":"601899.SH","date":"20240827","broker":"中信建投","report_type":"公司","n_sentences":22,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

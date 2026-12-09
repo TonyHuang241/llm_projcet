@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93F5F787-0964-5BAA-B692-13357FD7A140",{"meta":{"report_id":"93F5F787-0964-5BAA-B692-13357FD7A140","company":"宁波银行","stock_code":"002142.SZ","date":"20241029","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

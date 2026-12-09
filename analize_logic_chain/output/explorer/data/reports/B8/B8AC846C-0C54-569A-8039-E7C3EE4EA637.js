@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8AC846C-0C54-569A-8039-E7C3EE4EA637",{"meta":{"report_id":"B8AC846C-0C54-569A-8039-E7C3EE4EA637","company":"新华保险","stock_code":"601336.SH","date":"20240901","broker":"海通证券","report_type":"公司","n_sentences":34,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

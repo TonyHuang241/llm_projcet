@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ACB981DA-C8AE-5681-B28D-7DD16FD04A6F",{"meta":{"report_id":"ACB981DA-C8AE-5681-B28D-7DD16FD04A6F","company":"贵州茅台","stock_code":"600519.SH","date":"20241109","broker":"华鑫证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

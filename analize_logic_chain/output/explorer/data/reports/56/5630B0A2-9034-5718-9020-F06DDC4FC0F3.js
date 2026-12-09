@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5630B0A2-9034-5718-9020-F06DDC4FC0F3",{"meta":{"report_id":"5630B0A2-9034-5718-9020-F06DDC4FC0F3","company":"中国铁建","stock_code":"601186.SH","date":"20240329","broker":"广发证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

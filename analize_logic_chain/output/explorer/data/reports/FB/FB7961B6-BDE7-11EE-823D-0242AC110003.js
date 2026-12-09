@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FB7961B6-BDE7-11EE-823D-0242AC110003",{"meta":{"report_id":"FB7961B6-BDE7-11EE-823D-0242AC110003","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240128","broker":"国联证券","report_type":"公司","n_sentences":7,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

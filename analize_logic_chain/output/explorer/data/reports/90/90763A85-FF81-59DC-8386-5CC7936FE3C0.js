@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90763A85-FF81-59DC-8386-5CC7936FE3C0",{"meta":{"report_id":"90763A85-FF81-59DC-8386-5CC7936FE3C0","company":"东方盛虹","stock_code":"000301.SZ","date":"20241120","broker":"中信建投","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

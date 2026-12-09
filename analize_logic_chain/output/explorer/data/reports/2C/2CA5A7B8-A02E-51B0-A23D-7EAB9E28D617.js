@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2CA5A7B8-A02E-51B0-A23D-7EAB9E28D617",{"meta":{"report_id":"2CA5A7B8-A02E-51B0-A23D-7EAB9E28D617","company":"中国石油","stock_code":"601857.SH","date":"20241030","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

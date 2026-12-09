@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8034C69F-4319-5505-A4D2-05F805DEA31A",{"meta":{"report_id":"8034C69F-4319-5505-A4D2-05F805DEA31A","company":"中科创达","stock_code":"300496.SZ","date":"20240205","broker":"国盛证券","report_type":"公司","n_sentences":73,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

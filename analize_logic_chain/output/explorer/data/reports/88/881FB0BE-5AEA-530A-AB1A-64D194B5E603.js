@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("881FB0BE-5AEA-530A-AB1A-64D194B5E603",{"meta":{"report_id":"881FB0BE-5AEA-530A-AB1A-64D194B5E603","company":"通威股份","stock_code":"600438.SH","date":"20240814","broker":"西部证券","report_type":"公司","n_sentences":8,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

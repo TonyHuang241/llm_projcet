@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A8469D2C-AD3C-5C72-BB00-DAB87D36ED10",{"meta":{"report_id":"A8469D2C-AD3C-5C72-BB00-DAB87D36ED10","company":"华鲁恒升","stock_code":"600426.SH","date":"20240822","broker":"民生证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

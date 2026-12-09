@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("877648DE-C4AD-11EE-823D-0242AC110003",{"meta":{"report_id":"877648DE-C4AD-11EE-823D-0242AC110003","company":"金风科技","stock_code":"002202.SZ","date":"20240206","broker":"平安证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

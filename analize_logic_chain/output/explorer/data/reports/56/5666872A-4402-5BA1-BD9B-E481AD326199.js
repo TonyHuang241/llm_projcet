@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5666872A-4402-5BA1-BD9B-E481AD326199",{"meta":{"report_id":"5666872A-4402-5BA1-BD9B-E481AD326199","company":"兴业银行","stock_code":"601166.SH","date":"20240426","broker":"招商证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

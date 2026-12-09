@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F4DED00D-5FAF-5547-A88D-720FE393673F",{"meta":{"report_id":"F4DED00D-5FAF-5547-A88D-720FE393673F","company":"沪电股份","stock_code":"002463.SZ","date":"20241028","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4A2313A7-22F4-5433-983E-56885C88B2EE",{"meta":{"report_id":"4A2313A7-22F4-5433-983E-56885C88B2EE","company":"星宇股份","stock_code":"601799.SH","date":"20240818","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

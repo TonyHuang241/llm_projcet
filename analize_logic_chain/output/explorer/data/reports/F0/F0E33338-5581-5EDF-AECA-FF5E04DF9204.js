@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0E33338-5581-5EDF-AECA-FF5E04DF9204",{"meta":{"report_id":"F0E33338-5581-5EDF-AECA-FF5E04DF9204","company":"国电南瑞","stock_code":"600406.SH","date":"20240830","broker":"西部证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

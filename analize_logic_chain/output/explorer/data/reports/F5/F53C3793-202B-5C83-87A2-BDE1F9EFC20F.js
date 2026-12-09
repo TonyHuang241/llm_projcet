@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F53C3793-202B-5C83-87A2-BDE1F9EFC20F",{"meta":{"report_id":"F53C3793-202B-5C83-87A2-BDE1F9EFC20F","company":"中海油服","stock_code":"601808.SH","date":"20240426","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

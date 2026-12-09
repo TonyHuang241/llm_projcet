@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("320D667F-F736-565E-BC85-E3B57931D900",{"meta":{"report_id":"320D667F-F736-565E-BC85-E3B57931D900","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240418","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

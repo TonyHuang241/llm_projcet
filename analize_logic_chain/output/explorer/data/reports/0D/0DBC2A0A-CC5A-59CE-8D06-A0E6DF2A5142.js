@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0DBC2A0A-CC5A-59CE-8D06-A0E6DF2A5142",{"meta":{"report_id":"0DBC2A0A-CC5A-59CE-8D06-A0E6DF2A5142","company":"中国建筑","stock_code":"601668.SH","date":"20240831","broker":"东吴证券","report_type":"公司","n_sentences":7,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

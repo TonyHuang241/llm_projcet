@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9E4C951-A95B-5DA5-AC25-49E75031E968",{"meta":{"report_id":"A9E4C951-A95B-5DA5-AC25-49E75031E968","company":"兆易创新","stock_code":"603986.SH","date":"20241026","broker":"华福证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

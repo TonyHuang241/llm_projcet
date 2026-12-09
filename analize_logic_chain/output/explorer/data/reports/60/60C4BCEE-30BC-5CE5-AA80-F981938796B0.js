@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60C4BCEE-30BC-5CE5-AA80-F981938796B0",{"meta":{"report_id":"60C4BCEE-30BC-5CE5-AA80-F981938796B0","company":"中科创达","stock_code":"300496.SZ","date":"20240320","broker":"平安证券","report_type":"公司","n_sentences":39,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

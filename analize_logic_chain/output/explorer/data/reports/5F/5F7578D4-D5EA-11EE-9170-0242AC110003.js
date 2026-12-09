@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F7578D4-D5EA-11EE-9170-0242AC110003",{"meta":{"report_id":"5F7578D4-D5EA-11EE-9170-0242AC110003","company":"中国中免","stock_code":"601888.SH","date":"20240228","broker":"群益金鼎证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

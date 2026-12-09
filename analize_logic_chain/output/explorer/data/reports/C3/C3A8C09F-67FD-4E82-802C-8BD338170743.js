@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3A8C09F-67FD-4E82-802C-8BD338170743",{"meta":{"report_id":"C3A8C09F-67FD-4E82-802C-8BD338170743","company":"圆通速递","stock_code":"600233.SH","date":"20240828","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

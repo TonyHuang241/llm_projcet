@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("248DC89E-2571-50C5-BC49-0A268446062B",{"meta":{"report_id":"248DC89E-2571-50C5-BC49-0A268446062B","company":"隆基绿能","stock_code":"601012.SH","date":"20240902","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

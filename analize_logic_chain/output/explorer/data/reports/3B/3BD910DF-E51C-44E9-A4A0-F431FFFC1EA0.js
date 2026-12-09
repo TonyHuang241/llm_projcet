@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3BD910DF-E51C-44E9-A4A0-F431FFFC1EA0",{"meta":{"report_id":"3BD910DF-E51C-44E9-A4A0-F431FFFC1EA0","company":"恒立液压","stock_code":"601100.SH","date":"20240712","broker":"湘财证券","report_type":"未知","n_sentences":23,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

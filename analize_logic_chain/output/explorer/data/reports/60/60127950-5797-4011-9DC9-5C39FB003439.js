@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60127950-5797-4011-9DC9-5C39FB003439",{"meta":{"report_id":"60127950-5797-4011-9DC9-5C39FB003439","company":"今世缘","stock_code":"603369.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F59C105C-C172-11EE-823D-0242AC110003",{"meta":{"report_id":"F59C105C-C172-11EE-823D-0242AC110003","company":"欧派家居","stock_code":"603833.SH","date":"20240201","broker":"国投证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4EC49BC-82EA-5783-82E9-4C271FC914F8",{"meta":{"report_id":"B4EC49BC-82EA-5783-82E9-4C271FC914F8","company":"潞安环能","stock_code":"601699.SH","date":"20240419","broker":"德邦证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

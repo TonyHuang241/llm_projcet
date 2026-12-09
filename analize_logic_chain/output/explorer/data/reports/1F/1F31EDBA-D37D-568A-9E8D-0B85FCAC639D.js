@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F31EDBA-D37D-568A-9E8D-0B85FCAC639D",{"meta":{"report_id":"1F31EDBA-D37D-568A-9E8D-0B85FCAC639D","company":"新城控股","stock_code":"601155.SH","date":"20240331","broker":"开源证券","report_type":"公司","n_sentences":14,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

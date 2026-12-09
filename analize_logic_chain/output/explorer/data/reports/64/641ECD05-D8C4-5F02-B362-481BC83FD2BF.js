@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("641ECD05-D8C4-5F02-B362-481BC83FD2BF",{"meta":{"report_id":"641ECD05-D8C4-5F02-B362-481BC83FD2BF","company":"三花智控","stock_code":"002050.SZ","date":"20241106","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

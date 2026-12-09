@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("09A61797-C301-59C0-8436-B1836886F4CC",{"meta":{"report_id":"09A61797-C301-59C0-8436-B1836886F4CC","company":"百利天恒","stock_code":"688506.SH","date":"20240918","broker":"广发证券","report_type":"未知","n_sentences":46,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

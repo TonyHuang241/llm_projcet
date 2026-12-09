@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D48DDAAC-1C18-52DC-A2B6-CCF5CA8CB330",{"meta":{"report_id":"D48DDAAC-1C18-52DC-A2B6-CCF5CA8CB330","company":"卫星化学","stock_code":"002648.SZ","date":"20241230","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B4FE14A-101B-44ED-850E-27F62B0F12F4",{"meta":{"report_id":"6B4FE14A-101B-44ED-850E-27F62B0F12F4","company":"天赐材料","stock_code":"002709.SZ","date":"20240914","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

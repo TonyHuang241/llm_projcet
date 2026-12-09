@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCAB1B74-B4BC-555A-9A88-7048356D16AC",{"meta":{"report_id":"DCAB1B74-B4BC-555A-9A88-7048356D16AC","company":"顺丰控股","stock_code":"002352.SZ","date":"20240329","broker":"兴业证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

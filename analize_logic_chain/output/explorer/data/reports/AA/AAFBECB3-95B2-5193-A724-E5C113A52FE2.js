@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AAFBECB3-95B2-5193-A724-E5C113A52FE2",{"meta":{"report_id":"AAFBECB3-95B2-5193-A724-E5C113A52FE2","company":"京沪高铁","stock_code":"601816.SH","date":"20240505","broker":"中邮证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

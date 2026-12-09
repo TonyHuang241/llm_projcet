@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5DD9DBF-556B-5595-A00D-99F464C3CA0B",{"meta":{"report_id":"B5DD9DBF-556B-5595-A00D-99F464C3CA0B","company":"中国国航","stock_code":"601111.SH","date":"20240401","broker":"兴业证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

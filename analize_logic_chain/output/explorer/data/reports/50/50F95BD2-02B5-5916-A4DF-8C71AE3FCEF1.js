@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("50F95BD2-02B5-5916-A4DF-8C71AE3FCEF1",{"meta":{"report_id":"50F95BD2-02B5-5916-A4DF-8C71AE3FCEF1","company":"京东方A","stock_code":"000725.SZ","date":"20240409","broker":"兴业证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

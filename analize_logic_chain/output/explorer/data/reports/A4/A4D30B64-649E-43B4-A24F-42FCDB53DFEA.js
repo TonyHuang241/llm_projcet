@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4D30B64-649E-43B4-A24F-42FCDB53DFEA",{"meta":{"report_id":"A4D30B64-649E-43B4-A24F-42FCDB53DFEA","company":"万科A","stock_code":"000002.SZ","date":"20240307","broker":"东方证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

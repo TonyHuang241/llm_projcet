@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("045DBD7D-C8DF-51B1-B2A9-DCE167FEE7A0",{"meta":{"report_id":"045DBD7D-C8DF-51B1-B2A9-DCE167FEE7A0","company":"长江电力","stock_code":"600900.SH","date":"20241215","broker":"国泰君安","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

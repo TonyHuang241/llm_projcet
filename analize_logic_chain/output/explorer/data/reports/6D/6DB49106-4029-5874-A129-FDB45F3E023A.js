@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6DB49106-4029-5874-A129-FDB45F3E023A",{"meta":{"report_id":"6DB49106-4029-5874-A129-FDB45F3E023A","company":"中国电信","stock_code":"601728.SH","date":"20240821","broker":"华创证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

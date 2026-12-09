@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("229CD126-C174-11EE-823D-0242AC110003",{"meta":{"report_id":"229CD126-C174-11EE-823D-0242AC110003","company":"华能国际","stock_code":"600011.SH","date":"20240201","broker":"长江证券","report_type":"公司","n_sentences":26,"n_queries":13,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

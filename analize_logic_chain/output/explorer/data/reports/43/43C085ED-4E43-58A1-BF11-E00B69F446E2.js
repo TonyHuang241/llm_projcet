@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("43C085ED-4E43-58A1-BF11-E00B69F446E2",{"meta":{"report_id":"43C085ED-4E43-58A1-BF11-E00B69F446E2","company":"亿联网络","stock_code":"300628.SZ","date":"20240908","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CEE7E5F8-88F5-4055-95C0-17922A7DC7F2",{"meta":{"report_id":"CEE7E5F8-88F5-4055-95C0-17922A7DC7F2","company":"万华化学","stock_code":"600309.SH","date":"20240320","broker":"华创证券","report_type":"公司","n_sentences":23,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

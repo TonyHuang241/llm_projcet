@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("63940036-3A0E-5100-AD87-C0B379C86BBE",{"meta":{"report_id":"63940036-3A0E-5100-AD87-C0B379C86BBE","company":"振华科技","stock_code":"000733.SZ","date":"20240428","broker":"民生证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

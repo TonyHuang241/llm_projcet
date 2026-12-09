@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3FEDD71-99E3-5100-B9F3-DBC5EDDE78C3",{"meta":{"report_id":"A3FEDD71-99E3-5100-B9F3-DBC5EDDE78C3","company":"凯莱英","stock_code":"002821.SZ","date":"20240521","broker":"国投证券","report_type":"公司","n_sentences":7,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

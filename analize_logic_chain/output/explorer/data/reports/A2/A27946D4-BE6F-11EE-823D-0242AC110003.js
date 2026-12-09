@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A27946D4-BE6F-11EE-823D-0242AC110003",{"meta":{"report_id":"A27946D4-BE6F-11EE-823D-0242AC110003","company":"中国太保","stock_code":"601601.SH","date":"20240125","broker":"中邮证券","report_type":"公司","n_sentences":12,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

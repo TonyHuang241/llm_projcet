@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4315DA21-9368-5E55-BE04-1AF3BB9D8E75",{"meta":{"report_id":"4315DA21-9368-5E55-BE04-1AF3BB9D8E75","company":"阳光电源","stock_code":"300274.SZ","date":"20240907","broker":"浙商证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

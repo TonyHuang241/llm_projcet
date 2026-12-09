@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("536D8A2F-4ADE-5C9B-B464-F4E43766DC6B",{"meta":{"report_id":"536D8A2F-4ADE-5C9B-B464-F4E43766DC6B","company":"恒立液压","stock_code":"601100.SH","date":"20240828","broker":"华安证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

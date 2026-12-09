@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E345BF2-36E4-41CE-A390-3BA20EF4F12A",{"meta":{"report_id":"4E345BF2-36E4-41CE-A390-3BA20EF4F12A","company":"欧派家居","stock_code":"603833.SH","date":"20240425","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC6BD493-5741-4912-B55A-6982506A993C",{"meta":{"report_id":"FC6BD493-5741-4912-B55A-6982506A993C","company":"中国银河","stock_code":"601881.SH","date":"20240401","broker":"中国银河","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

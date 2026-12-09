@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7001BAE-AAEC-11EE-B6ED-000C29503700",{"meta":{"report_id":"A7001BAE-AAEC-11EE-B6ED-000C29503700","company":"上汽集团","stock_code":"600104.SH","date":"20240104","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E478C289-C3E5-4703-8886-4457CA4161E0",{"meta":{"report_id":"E478C289-C3E5-4703-8886-4457CA4161E0","company":"圆通速递","stock_code":"600233.SH","date":"20240428","broker":"兴业证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

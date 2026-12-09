@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FBB601A1-73D6-555C-AC4A-93EFEB23DA3A",{"meta":{"report_id":"FBB601A1-73D6-555C-AC4A-93EFEB23DA3A","company":"中航西飞","stock_code":"000768.SZ","date":"20241031","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

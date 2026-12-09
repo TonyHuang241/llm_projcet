@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7D9B1BD1-B65C-5CCC-99B9-2C307140E704",{"meta":{"report_id":"7D9B1BD1-B65C-5CCC-99B9-2C307140E704","company":"海光信息","stock_code":"688041.SH","date":"20240817","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

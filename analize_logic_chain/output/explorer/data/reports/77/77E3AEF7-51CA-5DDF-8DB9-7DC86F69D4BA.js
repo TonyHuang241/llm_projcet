@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77E3AEF7-51CA-5DDF-8DB9-7DC86F69D4BA",{"meta":{"report_id":"77E3AEF7-51CA-5DDF-8DB9-7DC86F69D4BA","company":"合盛硅业","stock_code":"603260.SH","date":"20240901","broker":"东北证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

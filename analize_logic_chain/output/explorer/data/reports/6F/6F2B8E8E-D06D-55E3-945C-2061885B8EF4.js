@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6F2B8E8E-D06D-55E3-945C-2061885B8EF4",{"meta":{"report_id":"6F2B8E8E-D06D-55E3-945C-2061885B8EF4","company":"徐工机械","stock_code":"000425.SZ","date":"20240430","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

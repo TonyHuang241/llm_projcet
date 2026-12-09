@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("544BC9CF-2662-58EF-8147-1A39FB5FA976",{"meta":{"report_id":"544BC9CF-2662-58EF-8147-1A39FB5FA976","company":"中信银行","stock_code":"601998.SH","date":"20240418","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

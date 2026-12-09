@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF5B6D11-12CE-440E-9CDD-143E4D4C034D",{"meta":{"report_id":"EF5B6D11-12CE-440E-9CDD-143E4D4C034D","company":"兴业银行","stock_code":"601166.SH","date":"20240426","broker":"广发证券","report_type":"公司","n_sentences":20,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

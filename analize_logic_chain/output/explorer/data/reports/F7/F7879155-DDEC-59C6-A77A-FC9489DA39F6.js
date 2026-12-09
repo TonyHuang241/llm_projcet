@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F7879155-DDEC-59C6-A77A-FC9489DA39F6",{"meta":{"report_id":"F7879155-DDEC-59C6-A77A-FC9489DA39F6","company":"比亚迪","stock_code":"002594.SZ","date":"20241002","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E553C0A-5E30-5F8C-995E-96093855732E",{"meta":{"report_id":"4E553C0A-5E30-5F8C-995E-96093855732E","company":"阿特斯","stock_code":"688472.SH","date":"20240718","broker":"长城证券","report_type":"公司","n_sentences":9,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD10AB88-5804-5B17-A6C5-5264E580C934",{"meta":{"report_id":"FD10AB88-5804-5B17-A6C5-5264E580C934","company":"中信证券","stock_code":"600030.SH","date":"20240327","broker":"中信证券","report_type":"公司","n_sentences":14,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

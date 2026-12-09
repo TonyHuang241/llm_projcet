@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("718E77ED-8A62-5D27-BC2A-7EC781C1CFF7",{"meta":{"report_id":"718E77ED-8A62-5D27-BC2A-7EC781C1CFF7","company":"圆通速递","stock_code":"600233.SH","date":"20240827","broker":"浙商证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

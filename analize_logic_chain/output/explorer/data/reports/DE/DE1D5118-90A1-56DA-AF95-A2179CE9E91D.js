@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE1D5118-90A1-56DA-AF95-A2179CE9E91D",{"meta":{"report_id":"DE1D5118-90A1-56DA-AF95-A2179CE9E91D","company":"联影医疗","stock_code":"688271.SH","date":"20240505","broker":"信达证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

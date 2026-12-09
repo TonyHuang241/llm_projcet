@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3AF37B71-4E0C-5386-9B23-8D1FF6834C9A",{"meta":{"report_id":"3AF37B71-4E0C-5386-9B23-8D1FF6834C9A","company":"通威股份","stock_code":"600438.SH","date":"20240903","broker":"东方财富证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

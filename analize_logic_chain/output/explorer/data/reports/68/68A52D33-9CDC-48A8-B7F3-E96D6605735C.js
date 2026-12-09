@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("68A52D33-9CDC-48A8-B7F3-E96D6605735C",{"meta":{"report_id":"68A52D33-9CDC-48A8-B7F3-E96D6605735C","company":"华利集团","stock_code":"300979.SZ","date":"20241029","broker":"招商证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

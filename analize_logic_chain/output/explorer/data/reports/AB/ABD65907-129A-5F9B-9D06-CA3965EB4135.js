@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ABD65907-129A-5F9B-9D06-CA3965EB4135",{"meta":{"report_id":"ABD65907-129A-5F9B-9D06-CA3965EB4135","company":"韦尔股份","stock_code":"603501.SH","date":"20240705","broker":"方正证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

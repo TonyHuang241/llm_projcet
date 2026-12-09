@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE3F4D45-1410-5760-9684-D2E9C02DD949",{"meta":{"report_id":"CE3F4D45-1410-5760-9684-D2E9C02DD949","company":"中国能建","stock_code":"601868.SH","date":"20240917","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

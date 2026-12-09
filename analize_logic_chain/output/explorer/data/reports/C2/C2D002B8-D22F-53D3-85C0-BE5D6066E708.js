@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C2D002B8-D22F-53D3-85C0-BE5D6066E708",{"meta":{"report_id":"C2D002B8-D22F-53D3-85C0-BE5D6066E708","company":"韦尔股份","stock_code":"603501.SH","date":"20240128","broker":"华金证券","report_type":"公司","n_sentences":16,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

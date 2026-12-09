@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("858016EC-1C4A-509A-9142-5E02AA74B68E",{"meta":{"report_id":"858016EC-1C4A-509A-9142-5E02AA74B68E","company":"中国电信","stock_code":"601728.SH","date":"20240822","broker":"天风证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

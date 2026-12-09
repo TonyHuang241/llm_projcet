@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BFA7D774-8CF3-5229-B5AB-9AE689F08F35",{"meta":{"report_id":"BFA7D774-8CF3-5229-B5AB-9AE689F08F35","company":"云南白药","stock_code":"000538.SZ","date":"20241118","broker":"海通证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

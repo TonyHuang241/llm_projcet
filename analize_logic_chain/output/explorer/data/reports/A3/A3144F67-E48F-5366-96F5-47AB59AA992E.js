@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3144F67-E48F-5366-96F5-47AB59AA992E",{"meta":{"report_id":"A3144F67-E48F-5366-96F5-47AB59AA992E","company":"纳思达","stock_code":"002180.SZ","date":"20240903","broker":"信达证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

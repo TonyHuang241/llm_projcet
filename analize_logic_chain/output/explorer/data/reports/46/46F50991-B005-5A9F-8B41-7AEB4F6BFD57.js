@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46F50991-B005-5A9F-8B41-7AEB4F6BFD57",{"meta":{"report_id":"46F50991-B005-5A9F-8B41-7AEB4F6BFD57","company":"智飞生物","stock_code":"300122.SZ","date":"20240509","broker":"兴业证券","report_type":"公司","n_sentences":51,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

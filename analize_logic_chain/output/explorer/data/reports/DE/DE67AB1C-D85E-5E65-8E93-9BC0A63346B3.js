@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE67AB1C-D85E-5E65-8E93-9BC0A63346B3",{"meta":{"report_id":"DE67AB1C-D85E-5E65-8E93-9BC0A63346B3","company":"中国神华","stock_code":"601088.SH","date":"20241025","broker":"民生证券","report_type":"公司","n_sentences":33,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

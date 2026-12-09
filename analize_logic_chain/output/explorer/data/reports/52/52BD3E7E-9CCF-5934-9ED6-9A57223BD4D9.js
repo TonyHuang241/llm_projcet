@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52BD3E7E-9CCF-5934-9ED6-9A57223BD4D9",{"meta":{"report_id":"52BD3E7E-9CCF-5934-9ED6-9A57223BD4D9","company":"海光信息","stock_code":"688041.SH","date":"20241224","broker":"民生证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

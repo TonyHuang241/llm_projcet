@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("66B2EA18-994E-508E-80E2-DD9292C80CE3",{"meta":{"report_id":"66B2EA18-994E-508E-80E2-DD9292C80CE3","company":"海光信息","stock_code":"688041.SH","date":"20240612","broker":"海通证券","report_type":"公司","n_sentences":28,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

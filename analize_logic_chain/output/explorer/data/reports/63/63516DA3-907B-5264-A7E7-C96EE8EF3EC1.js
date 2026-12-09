@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("63516DA3-907B-5264-A7E7-C96EE8EF3EC1",{"meta":{"report_id":"63516DA3-907B-5264-A7E7-C96EE8EF3EC1","company":"天合光能","stock_code":"688599.SH","date":"20240513","broker":"兴业证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

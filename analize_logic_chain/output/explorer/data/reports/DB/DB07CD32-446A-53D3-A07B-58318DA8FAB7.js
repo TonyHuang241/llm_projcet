@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB07CD32-446A-53D3-A07B-58318DA8FAB7",{"meta":{"report_id":"DB07CD32-446A-53D3-A07B-58318DA8FAB7","company":"中国化学","stock_code":"601117.SH","date":"20241030","broker":"财通证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

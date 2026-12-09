@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B15FB74B-9A22-5730-856D-D4FBF2E75C3F",{"meta":{"report_id":"B15FB74B-9A22-5730-856D-D4FBF2E75C3F","company":"中航沈飞","stock_code":"600760.SH","date":"20240331","broker":"国盛证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

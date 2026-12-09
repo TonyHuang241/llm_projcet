@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A592C8C2-6016-5CF6-8280-068DB0193486",{"meta":{"report_id":"A592C8C2-6016-5CF6-8280-068DB0193486","company":"中国核电","stock_code":"601985.SH","date":"20241030","broker":"东吴证券","report_type":"公司","n_sentences":25,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

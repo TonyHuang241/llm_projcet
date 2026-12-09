@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6303DE63-601C-5556-90E5-BD918F375F6D",{"meta":{"report_id":"6303DE63-601C-5556-90E5-BD918F375F6D","company":"招商轮船","stock_code":"601872.SH","date":"20240529","broker":"申万宏源","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

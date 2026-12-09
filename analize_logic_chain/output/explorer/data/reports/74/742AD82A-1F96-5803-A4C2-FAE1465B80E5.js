@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("742AD82A-1F96-5803-A4C2-FAE1465B80E5",{"meta":{"report_id":"742AD82A-1F96-5803-A4C2-FAE1465B80E5","company":"药明康德","stock_code":"603259.SH","date":"20240325","broker":"国泰君安","report_type":"未知","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D0428239-5466-5BF2-B793-7042F4F52E7E",{"meta":{"report_id":"D0428239-5466-5BF2-B793-7042F4F52E7E","company":"中芯国际","stock_code":"688981.SH","date":"20240822","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

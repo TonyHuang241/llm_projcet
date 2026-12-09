@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("30FE6892-0236-5813-A633-0875B9DAC733",{"meta":{"report_id":"30FE6892-0236-5813-A633-0875B9DAC733","company":"科沃斯","stock_code":"603486.SH","date":"20240430","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

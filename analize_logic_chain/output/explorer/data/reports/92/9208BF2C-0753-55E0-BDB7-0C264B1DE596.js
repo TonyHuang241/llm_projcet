@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9208BF2C-0753-55E0-BDB7-0C264B1DE596",{"meta":{"report_id":"9208BF2C-0753-55E0-BDB7-0C264B1DE596","company":"中国移动","stock_code":"600941.SH","date":"20240809","broker":"光大证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

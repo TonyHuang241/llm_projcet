@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9720EF7C-5799-58AF-AB9F-CE8C11415256",{"meta":{"report_id":"9720EF7C-5799-58AF-AB9F-CE8C11415256","company":"沪电股份","stock_code":"002463.SZ","date":"20240327","broker":"国投证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

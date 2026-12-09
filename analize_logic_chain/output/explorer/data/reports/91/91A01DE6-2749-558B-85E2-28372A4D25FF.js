@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91A01DE6-2749-558B-85E2-28372A4D25FF",{"meta":{"report_id":"91A01DE6-2749-558B-85E2-28372A4D25FF","company":"同花顺","stock_code":"300033.SZ","date":"20241024","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

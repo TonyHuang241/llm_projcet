@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("49A3DA61-71CB-589D-9662-8EB51C186581",{"meta":{"report_id":"49A3DA61-71CB-589D-9662-8EB51C186581","company":"京东方A","stock_code":"000725.SZ","date":"20240411","broker":"国信证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

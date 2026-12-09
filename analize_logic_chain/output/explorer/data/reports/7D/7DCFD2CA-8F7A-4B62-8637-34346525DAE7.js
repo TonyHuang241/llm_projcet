@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7DCFD2CA-8F7A-4B62-8637-34346525DAE7",{"meta":{"report_id":"7DCFD2CA-8F7A-4B62-8637-34346525DAE7","company":"中国建筑","stock_code":"601668.SH","date":"20240520","broker":"国泰君安","report_type":"公司","n_sentences":26,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B11D8E18-AA13-11EE-A8F2-0242AC110003",{"meta":{"report_id":"B11D8E18-AA13-11EE-A8F2-0242AC110003","company":"同花顺","stock_code":"300033.SZ","date":"20240103","broker":"广发证券","report_type":"未知","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

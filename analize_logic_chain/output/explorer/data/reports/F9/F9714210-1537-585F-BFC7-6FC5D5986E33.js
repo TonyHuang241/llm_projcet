@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F9714210-1537-585F-BFC7-6FC5D5986E33",{"meta":{"report_id":"F9714210-1537-585F-BFC7-6FC5D5986E33","company":"TCL科技","stock_code":"000100.SZ","date":"20241114","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

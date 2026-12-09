@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9ADB9631-0F60-5FAD-8D3C-459146007917",{"meta":{"report_id":"9ADB9631-0F60-5FAD-8D3C-459146007917","company":"北方华创","stock_code":"002371.SZ","date":"20241018","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

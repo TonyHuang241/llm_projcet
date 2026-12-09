@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6128373A-C0AE-11EE-823D-0242AC110003",{"meta":{"report_id":"6128373A-C0AE-11EE-823D-0242AC110003","company":"天坛生物","stock_code":"600161.SH","date":"20240201","broker":"国泰君安","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

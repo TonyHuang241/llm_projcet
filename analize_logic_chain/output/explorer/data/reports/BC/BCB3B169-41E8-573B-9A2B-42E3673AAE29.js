@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCB3B169-41E8-573B-9A2B-42E3673AAE29",{"meta":{"report_id":"BCB3B169-41E8-573B-9A2B-42E3673AAE29","company":"中远海能","stock_code":"600026.SH","date":"20240902","broker":"国联证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

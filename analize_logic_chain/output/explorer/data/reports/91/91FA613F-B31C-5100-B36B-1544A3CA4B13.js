@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91FA613F-B31C-5100-B36B-1544A3CA4B13",{"meta":{"report_id":"91FA613F-B31C-5100-B36B-1544A3CA4B13","company":"时代电气","stock_code":"688187.SH","date":"20240417","broker":"上海证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

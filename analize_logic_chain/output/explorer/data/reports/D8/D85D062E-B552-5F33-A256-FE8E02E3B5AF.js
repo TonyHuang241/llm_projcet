@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D85D062E-B552-5F33-A256-FE8E02E3B5AF",{"meta":{"report_id":"D85D062E-B552-5F33-A256-FE8E02E3B5AF","company":"奇安信","stock_code":"688561.SH","date":"20240506","broker":"信达证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

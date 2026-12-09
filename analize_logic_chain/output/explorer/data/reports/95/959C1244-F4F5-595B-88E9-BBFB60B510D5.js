@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("959C1244-F4F5-595B-88E9-BBFB60B510D5",{"meta":{"report_id":"959C1244-F4F5-595B-88E9-BBFB60B510D5","company":"中伟股份","stock_code":"300919.SZ","date":"20240908","broker":"国泰君安","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

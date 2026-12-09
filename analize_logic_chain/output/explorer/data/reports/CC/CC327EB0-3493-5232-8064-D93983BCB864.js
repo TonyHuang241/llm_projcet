@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CC327EB0-3493-5232-8064-D93983BCB864",{"meta":{"report_id":"CC327EB0-3493-5232-8064-D93983BCB864","company":"山西焦煤","stock_code":"000983.SZ","date":"20240424","broker":"东北证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

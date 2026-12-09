@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE16668B-3C8F-53FF-9B32-B4F63AA15C5F",{"meta":{"report_id":"FE16668B-3C8F-53FF-9B32-B4F63AA15C5F","company":"招商轮船","stock_code":"601872.SH","date":"20241101","broker":"方正证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

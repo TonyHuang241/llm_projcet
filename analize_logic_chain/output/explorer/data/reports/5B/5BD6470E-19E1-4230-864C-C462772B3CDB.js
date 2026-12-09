@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5BD6470E-19E1-4230-864C-C462772B3CDB",{"meta":{"report_id":"5BD6470E-19E1-4230-864C-C462772B3CDB","company":"歌尔股份","stock_code":"002241.SZ","date":"20240913","broker":"中泰证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

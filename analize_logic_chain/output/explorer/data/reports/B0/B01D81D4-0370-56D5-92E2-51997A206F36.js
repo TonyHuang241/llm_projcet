@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B01D81D4-0370-56D5-92E2-51997A206F36",{"meta":{"report_id":"B01D81D4-0370-56D5-92E2-51997A206F36","company":"芒果超媒","stock_code":"300413.SZ","date":"20240823","broker":"东吴证券","report_type":"公司","n_sentences":21,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

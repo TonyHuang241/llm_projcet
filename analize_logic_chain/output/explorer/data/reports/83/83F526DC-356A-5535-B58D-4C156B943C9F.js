@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83F526DC-356A-5535-B58D-4C156B943C9F",{"meta":{"report_id":"83F526DC-356A-5535-B58D-4C156B943C9F","company":"中航西飞","stock_code":"000768.SZ","date":"20241031","broker":"民生证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

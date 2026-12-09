@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("569EAF70-5B98-5F28-B7B7-18B463F58C1E",{"meta":{"report_id":"569EAF70-5B98-5F28-B7B7-18B463F58C1E","company":"中国广核","stock_code":"003816.SZ","date":"20240930","broker":"中原证券","report_type":"公司","n_sentences":27,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

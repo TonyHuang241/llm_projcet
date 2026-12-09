@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B8B7905-C618-56A9-AAF2-3DA17E6C81FB",{"meta":{"report_id":"0B8B7905-C618-56A9-AAF2-3DA17E6C81FB","company":"用友网络","stock_code":"600588.SH","date":"20240827","broker":"国海证券","report_type":"公司","n_sentences":21,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

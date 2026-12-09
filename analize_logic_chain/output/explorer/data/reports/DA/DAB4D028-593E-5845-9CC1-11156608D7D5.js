@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DAB4D028-593E-5845-9CC1-11156608D7D5",{"meta":{"report_id":"DAB4D028-593E-5845-9CC1-11156608D7D5","company":"中科曙光","stock_code":"603019.SH","date":"20240823","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

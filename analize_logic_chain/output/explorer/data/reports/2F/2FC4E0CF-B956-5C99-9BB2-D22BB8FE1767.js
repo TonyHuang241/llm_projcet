@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2FC4E0CF-B956-5C99-9BB2-D22BB8FE1767",{"meta":{"report_id":"2FC4E0CF-B956-5C99-9BB2-D22BB8FE1767","company":"歌尔股份","stock_code":"002241.SZ","date":"20240828","broker":"华鑫证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

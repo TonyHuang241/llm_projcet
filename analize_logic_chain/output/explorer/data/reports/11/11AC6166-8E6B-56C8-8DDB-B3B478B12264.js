@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("11AC6166-8E6B-56C8-8DDB-B3B478B12264",{"meta":{"report_id":"11AC6166-8E6B-56C8-8DDB-B3B478B12264","company":"北方华创","stock_code":"002371.SZ","date":"20241106","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

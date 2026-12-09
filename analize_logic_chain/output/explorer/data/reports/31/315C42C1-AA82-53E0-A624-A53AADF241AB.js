@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("315C42C1-AA82-53E0-A624-A53AADF241AB",{"meta":{"report_id":"315C42C1-AA82-53E0-A624-A53AADF241AB","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240524","broker":"华安证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

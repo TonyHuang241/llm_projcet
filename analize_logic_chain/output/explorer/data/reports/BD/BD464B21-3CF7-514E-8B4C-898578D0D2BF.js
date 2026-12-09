@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD464B21-3CF7-514E-8B4C-898578D0D2BF",{"meta":{"report_id":"BD464B21-3CF7-514E-8B4C-898578D0D2BF","company":"恒力石化","stock_code":"600346.SH","date":"20240826","broker":"中银证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

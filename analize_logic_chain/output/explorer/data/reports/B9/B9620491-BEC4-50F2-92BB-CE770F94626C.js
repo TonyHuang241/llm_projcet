@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B9620491-BEC4-50F2-92BB-CE770F94626C",{"meta":{"report_id":"B9620491-BEC4-50F2-92BB-CE770F94626C","company":"分众传媒","stock_code":"002027.SZ","date":"20240811","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

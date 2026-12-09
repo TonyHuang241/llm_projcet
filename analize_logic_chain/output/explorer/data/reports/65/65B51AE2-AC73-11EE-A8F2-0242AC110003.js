@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("65B51AE2-AC73-11EE-A8F2-0242AC110003",{"meta":{"report_id":"65B51AE2-AC73-11EE-A8F2-0242AC110003","company":"拓普集团","stock_code":"601689.SH","date":"20240105","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

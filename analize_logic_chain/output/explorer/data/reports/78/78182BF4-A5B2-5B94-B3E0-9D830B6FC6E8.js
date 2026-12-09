@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("78182BF4-A5B2-5B94-B3E0-9D830B6FC6E8",{"meta":{"report_id":"78182BF4-A5B2-5B94-B3E0-9D830B6FC6E8","company":"中国石油","stock_code":"601857.SH","date":"20240327","broker":"东吴证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDEB09EB-F05D-5D4E-AC38-FAA9B3404138",{"meta":{"report_id":"BDEB09EB-F05D-5D4E-AC38-FAA9B3404138","company":"天坛生物","stock_code":"600161.SH","date":"20241029","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

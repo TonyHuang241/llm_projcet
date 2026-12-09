@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("17914BA4-2CE8-58DD-8A87-4877D36F84C6",{"meta":{"report_id":"17914BA4-2CE8-58DD-8A87-4877D36F84C6","company":"国轩高科","stock_code":"002074.SZ","date":"20240909","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

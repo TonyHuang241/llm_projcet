@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("75047E7F-1D75-47D8-897B-0EFC314D01D7",{"meta":{"report_id":"75047E7F-1D75-47D8-897B-0EFC314D01D7","company":"华熙生物","stock_code":"688363.SH","date":"20240506","broker":"国投证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

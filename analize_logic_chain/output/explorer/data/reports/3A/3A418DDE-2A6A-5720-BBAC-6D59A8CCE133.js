@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3A418DDE-2A6A-5720-BBAC-6D59A8CCE133",{"meta":{"report_id":"3A418DDE-2A6A-5720-BBAC-6D59A8CCE133","company":"宁波银行","stock_code":"002142.SZ","date":"20240410","broker":"招商证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBC7825D-2CF0-5528-A10B-4379957B5D30",{"meta":{"report_id":"DBC7825D-2CF0-5528-A10B-4379957B5D30","company":"东方电气","stock_code":"600875.SH","date":"20241031","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2161BB5B-6777-5C0F-A40E-36F8B5F23096",{"meta":{"report_id":"2161BB5B-6777-5C0F-A40E-36F8B5F23096","company":"同花顺","stock_code":"300033.SZ","date":"20241025","broker":"华安证券","report_type":"未知","n_sentences":9,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

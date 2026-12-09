@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61081A0B-4707-5038-8920-9AA2036D5542",{"meta":{"report_id":"61081A0B-4707-5038-8920-9AA2036D5542","company":"金山办公","stock_code":"688111.SH","date":"20240321","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0394536D-25A2-52A7-A2F7-B2EE58B74F69",{"meta":{"report_id":"0394536D-25A2-52A7-A2F7-B2EE58B74F69","company":"科大讯飞","stock_code":"002230.SZ","date":"20241022","broker":"申万宏源","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

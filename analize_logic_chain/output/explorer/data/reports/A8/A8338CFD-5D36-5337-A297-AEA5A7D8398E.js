@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A8338CFD-5D36-5337-A297-AEA5A7D8398E",{"meta":{"report_id":"A8338CFD-5D36-5337-A297-AEA5A7D8398E","company":"华兰生物","stock_code":"002007.SZ","date":"20240403","broker":"东海证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

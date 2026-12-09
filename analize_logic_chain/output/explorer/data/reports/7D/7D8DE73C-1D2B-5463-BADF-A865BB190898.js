@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7D8DE73C-1D2B-5463-BADF-A865BB190898",{"meta":{"report_id":"7D8DE73C-1D2B-5463-BADF-A865BB190898","company":"中微公司","stock_code":"688012.SH","date":"20240322","broker":"国信证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

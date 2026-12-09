@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38CC9491-E8A7-4C20-87C8-2BC320C6C425",{"meta":{"report_id":"38CC9491-E8A7-4C20-87C8-2BC320C6C425","company":"联影医疗","stock_code":"688271.SH","date":"20240514","broker":"星展证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

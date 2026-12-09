@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF760B62-E320-568D-9855-2F96A655B474",{"meta":{"report_id":"FF760B62-E320-568D-9855-2F96A655B474","company":"浙商银行","stock_code":"601916.SH","date":"20240816","broker":"国信证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

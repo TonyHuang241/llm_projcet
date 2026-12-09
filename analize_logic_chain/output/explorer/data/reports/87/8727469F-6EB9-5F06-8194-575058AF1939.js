@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8727469F-6EB9-5F06-8194-575058AF1939",{"meta":{"report_id":"8727469F-6EB9-5F06-8194-575058AF1939","company":"工商银行","stock_code":"601398.SH","date":"20240831","broker":"华泰证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

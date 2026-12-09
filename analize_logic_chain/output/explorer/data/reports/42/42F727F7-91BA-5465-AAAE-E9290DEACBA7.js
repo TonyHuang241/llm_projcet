@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("42F727F7-91BA-5465-AAAE-E9290DEACBA7",{"meta":{"report_id":"42F727F7-91BA-5465-AAAE-E9290DEACBA7","company":"中微公司","stock_code":"688012.SH","date":"20240321","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

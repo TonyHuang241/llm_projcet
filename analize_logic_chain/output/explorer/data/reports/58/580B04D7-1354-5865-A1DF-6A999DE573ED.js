@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("580B04D7-1354-5865-A1DF-6A999DE573ED",{"meta":{"report_id":"580B04D7-1354-5865-A1DF-6A999DE573ED","company":"紫光股份","stock_code":"000938.SZ","date":"20240527","broker":"国信证券","report_type":"公司","n_sentences":61,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7C37D70F-A6B2-55C9-9193-6C5D07AF275E",{"meta":{"report_id":"7C37D70F-A6B2-55C9-9193-6C5D07AF275E","company":"分众传媒","stock_code":"002027.SZ","date":"20241104","broker":"东方财富证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

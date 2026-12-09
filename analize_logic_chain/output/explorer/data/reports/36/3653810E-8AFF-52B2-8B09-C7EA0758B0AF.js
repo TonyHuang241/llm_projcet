@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3653810E-8AFF-52B2-8B09-C7EA0758B0AF",{"meta":{"report_id":"3653810E-8AFF-52B2-8B09-C7EA0758B0AF","company":"宝信软件","stock_code":"600845.SH","date":"20240922","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

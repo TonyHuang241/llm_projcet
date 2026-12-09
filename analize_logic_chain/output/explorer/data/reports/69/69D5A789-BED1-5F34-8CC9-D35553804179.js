@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("69D5A789-BED1-5F34-8CC9-D35553804179",{"meta":{"report_id":"69D5A789-BED1-5F34-8CC9-D35553804179","company":"万科A","stock_code":"000002.SZ","date":"20240910","broker":"开源证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

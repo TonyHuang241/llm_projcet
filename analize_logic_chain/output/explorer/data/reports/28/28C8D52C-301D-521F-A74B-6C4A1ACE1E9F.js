@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("28C8D52C-301D-521F-A74B-6C4A1ACE1E9F",{"meta":{"report_id":"28C8D52C-301D-521F-A74B-6C4A1ACE1E9F","company":"广发证券","stock_code":"000776.SZ","date":"20241031","broker":"申万宏源","report_type":"公司","n_sentences":27,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

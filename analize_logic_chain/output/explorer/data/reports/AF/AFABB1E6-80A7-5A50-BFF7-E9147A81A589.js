@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AFABB1E6-80A7-5A50-BFF7-E9147A81A589",{"meta":{"report_id":"AFABB1E6-80A7-5A50-BFF7-E9147A81A589","company":"三环集团","stock_code":"300408.SZ","date":"20240123","broker":"华金证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

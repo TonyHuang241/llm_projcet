@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26466B4C-B28B-5DC7-B4BE-6FE0BE6BF441",{"meta":{"report_id":"26466B4C-B28B-5DC7-B4BE-6FE0BE6BF441","company":"中国中铁","stock_code":"601390.SH","date":"20241104","broker":"国泰君安","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

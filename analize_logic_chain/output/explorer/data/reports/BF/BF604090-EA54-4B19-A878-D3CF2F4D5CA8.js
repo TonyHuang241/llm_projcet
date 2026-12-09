@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF604090-EA54-4B19-A878-D3CF2F4D5CA8",{"meta":{"report_id":"BF604090-EA54-4B19-A878-D3CF2F4D5CA8","company":"今世缘","stock_code":"603369.SH","date":"20240228","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

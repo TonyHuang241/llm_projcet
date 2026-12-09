@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D9D34160-A793-5659-883D-55073978703A",{"meta":{"report_id":"D9D34160-A793-5659-883D-55073978703A","company":"云南白药","stock_code":"000538.SZ","date":"20240803","broker":"浙商证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

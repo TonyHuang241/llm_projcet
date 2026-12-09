@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62AD938B-042E-5983-84F4-FB7097C6B348",{"meta":{"report_id":"62AD938B-042E-5983-84F4-FB7097C6B348","company":"东方雨虹","stock_code":"002271.SZ","date":"20240314","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

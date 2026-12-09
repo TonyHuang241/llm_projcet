@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6394B010-3143-570D-A332-55EC44EAE50F",{"meta":{"report_id":"6394B010-3143-570D-A332-55EC44EAE50F","company":"青岛啤酒","stock_code":"600600.SH","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":12,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

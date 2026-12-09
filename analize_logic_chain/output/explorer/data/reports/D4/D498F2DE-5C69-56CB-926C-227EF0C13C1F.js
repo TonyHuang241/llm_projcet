@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D498F2DE-5C69-56CB-926C-227EF0C13C1F",{"meta":{"report_id":"D498F2DE-5C69-56CB-926C-227EF0C13C1F","company":"亿纬锂能","stock_code":"300014.SZ","date":"20241121","broker":"中泰证券","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

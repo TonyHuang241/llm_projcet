@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64DB8FF5-F208-5D4E-9ABC-48E2F86468CE",{"meta":{"report_id":"64DB8FF5-F208-5D4E-9ABC-48E2F86468CE","company":"中国联通","stock_code":"600050.SH","date":"20240819","broker":"山西证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

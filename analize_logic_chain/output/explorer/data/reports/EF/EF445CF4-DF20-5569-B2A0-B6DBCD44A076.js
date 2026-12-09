@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF445CF4-DF20-5569-B2A0-B6DBCD44A076",{"meta":{"report_id":"EF445CF4-DF20-5569-B2A0-B6DBCD44A076","company":"华润微","stock_code":"688396.SH","date":"20241106","broker":"申万宏源","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

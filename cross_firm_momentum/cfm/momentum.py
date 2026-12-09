@@ -1,5 +1,6 @@
-"""第二步 momentum：读 output/peers.csv、日行情、因子文件，按 config 的 frequency（month 或 week）算 PR 信号、五分组、组合收益（只在
-内存里）、时间序列 α，写 alpha_table_<频率>.csv（论文格式的展示表，每个 K 下每类 × 等权 / 市值加权各一张）、alpha_details_<频率>.csv（明细表）。
+"""第二步 momentum：读 cache/peers.csv、日行情、因子文件，按 config 的 frequency（month 或 week）算 PR 信号、五分组、组合收益（只在
+内存里）、时间序列 α，写 alpha_table_<频率>.csv（论文格式的展示表，每个 K 下每类 × 等权 / 市值加权各一张），
+以及多空组合对六因子回归的 ff6_table_<频率>.csv（每个 K 一张）。
 月、周共用同一条流程，只在期末日期列表（period_sequence）和因子取法（data.load_factor_files）两处按频率分支。读数据到算出信号这一段
 （prepare）、分组（form_groups）、组合（portfolios）、回归（regress、records）和写文件（save）也给双重排序（double_sort.py）用。
 
@@ -14,7 +15,9 @@
 α         每个 类别 × K × 加权 × 组 × 模型，持有期的时间序列 OLS：G1…G5 为 R_p,m − RF_m = α + β'F_m + ε_m，H-L 为
           R_5,m − R_1,m = α + β'F_m + ε_m（左边不减 RF）；F = MKT − RF 和该模型其余因子，RF 取该模型文件的 RF。模型 MEAN 不含因子
           （α 即均值，RF 取 CAPM 文件的 RF）。明细表同时报普通 OLS t 和 NW t（滞后 nw_lag 阶）及各自的 p（自由度 n − k − 1）；展示表
-          用哪种 t 由 t_stat 按频率指定，星号按同一种 t 的 p。"""
+          用哪种 t 由 t_stat 按频率指定，星号按同一种 t 的 p。
+六因子    每个 类别 × K × 加权 的 H-L 序列（不减 RF）对 ff6_factors 指定的六个因子（FF5 文件的 MKT − RF、SMB、HML、RMW、CMA 和 Carhart
+          文件的 UMD）做 OLS，t 和星号同上（自由度 n − 7），另报调整 R²、观测数。"""
 import csv
 import math
 from types import SimpleNamespace
@@ -22,7 +25,7 @@ from types import SimpleNamespace
 import numpy as np
 import pandas as pd
 
-from . import CSV_KW, data, stats
+from . import data, stats
 from .data import MKT_X, ymd
 
 HL = 'H-L'
@@ -213,10 +216,73 @@ def alpha_table(det, cfg, holds):
     return rows
 
 
+# ---------------------------------------------------------------- 多空组合的六因子回归
+def ff6_factors(cfg, fm):
+    """六因子表（持有期 × 因子，列按 ff6_factors 的书写顺序）：各列取自 ff6_factors 指定的模型文件，各文件的持有期标签要完全相同。"""
+    parts = [fm[m][fs] for m, fs in cfg.ff6.items()]
+    if any(not x.index.equals(parts[0].index) for x in parts):
+        raise SystemExit(f'ff6_factors：{list(cfg.ff6)} 的因子表日期对不上')
+    return pd.concat(parts, axis=1)
+
+
+def ff6_regress(cfg, y, F):
+    """H-L 序列 y 对六因子 F 的 OLS（左边不减 RF）：coef（α 在前，α 为 %／期）、所选 t（t_stat）、按该 t 的 p（自由度 n − k − 1）、调整 R²、n。"""
+    o = stats.ols_nw(y, F.to_numpy(), cfg.nw_lag)
+    n, k = o['n'], o['k']
+    t = o['coef'] / (o['nw_se'] if cfg.t_stat == 'nw' else o['se'])
+    return dict(coef=o['coef'] * np.r_[100, np.ones(k)], t=t, p=[stats.t_pvalue(x, n - k - 1) for x in t],
+                adj_r2=1 - (1 - o['r2']) * (n - 1) / (n - k - 1), n=n)
+
+
+def ff6_table(cfg, res, cols, holds):
+    """多空组合六因子回归的展示表：每个 K 一张（ks 的顺序），列为五个类别，Panel A 等权、Panel B 市值加权；每个 Panel 内 α 和各因子
+    系数各两行（系数加星号、括号 t），再加调整 R²、观测数。res = {(类, K, 加权): ff6_regress 的结果}，cols 为因子名。返回行的列表。"""
+    unit, count, adj = UNIT[cfg.frequency]
+    hl = f'{cfg.groups[-1]} − {cfg.groups[0]}'
+    nf = '零一二三四五六七八九十'[len(cols)]
+    show = {MKT_X: 'MKT − RF'}
+    w = cfg.signal_periods
+    window = f'当{unit}收益' if w == 1 else f'过去 {w} {count}累计收益'
+    src = ' 与 '.join(f'{m} 文件的 {"、".join(show.get(f, f) for f in fs)}' for m, fs in cfg.ff6.items())
+    freq = '月收益率' if cfg.frequency == 'month' else '日收益率，每个因子在持有周的交易日上逐日连乘，MKT − RF 为连乘后的 MKT 减连乘后的 RF'
+    rows = []
+    for i, k in enumerate(cfg.ks, 1):
+        rows.append([f'表 {i}  逻辑链同伴动量多空组合（{hl}）对{nf}因子的回归：{adj}，K = {k}'])
+        rows.append(['变量'] + [f'{cfg.cls_cat[c]}（{c}）' for c in cfg.cls])
+        for panel, wt, wname in (('A', 'EW', '等权'), ('B', 'VW', '市值加权')):
+            rows.append([f'Panel {panel}：{wname}'])
+            r = [res[c, k, wt] for c in cfg.cls]
+            for j, name in enumerate(['α'] + [show.get(f, f) for f in cols]):
+                rows.append([name] + [xl_text(f'{x["coef"][j]:.3f}{stars(x["p"][j])}') for x in r])
+                rows.append([''] + [xl_text(f'({x["t"][j]:.2f})') for x in r])
+            rows.append(['调整 R²'] + [xl_text(f'{x["adj_r2"]:.2f}') for x in r])
+            rows.append(['观测数'] + [xl_text(f'{x["n"]}') for x in r])
+        rows.append([f'注：被解释变量为逻辑链同伴动量多空组合的{unit}收益（{hl}，不减 RF）：每{unit}末按 {k} 家逻辑链同伴{window}的等权均值'
+                     f'将公司分为五组，持有下一{unit}，G{cfg.n_groups} 为最高组、G1 为最低组；持有{unit} {holds[0]} 至 {holds[-1]}'
+                     f'（{len(holds)} {count}）。{nf}个因子取自 cn_market_factors（经典算法）中 {src}，{freq}。'
+                     f'α 为截距，单位为 %／{unit}；因子系数无单位。括号内为{t_name(cfg)}；***、**、* 分别表示按该 t 在 1%、5%、10% 水平上显著'
+                     f'（自由度 n − {len(cols) + 1}）。'])
+        rows.append([])
+    return rows
+
+
+def ff6_run(cfg, p, hls):
+    """hls = {(类, K, 加权): H-L 持有期收益}：做六因子回归、写 ff6_table_<频率>.csv。返回 (文件路径, 表的行, 回归结果)。"""
+    F = ff6_factors(cfg, p.fm)
+    if list(F.index) != p.holds:
+        raise SystemExit('六因子表的日期与持有期对不上')
+    res = {key: ff6_regress(cfg, y, F) for key, y in hls.items()}
+    tab = ff6_table(cfg, res, list(F.columns), p.holds)
+    f = cfg.out / f'ff6_table_{cfg.frequency}.csv'
+    write_rows(f, tab)
+    return f, tab, res
+
+
 # ---------------------------------------------------------------- 主流程
 def prepare(cfg, extra=()):
     """momentum 和 double 共用的准备：读 peers.csv、日行情 → 期序列 → 因子 → 期收益（同伴表里的公司和同伴，再加 extra 里的代码）
-    → 窗口累计收益 → PR 信号。返回 SimpleNamespace：pe、skipped、forms（排序期）、holds（持有期）、fm、sr、win、sig。"""
+    → 窗口累计收益 → PR 信号。返回 SimpleNamespace：pe、skipped、forms（排序期）、holds（持有期）、fm、sr、win、sig，以及日行情 d、
+    交易日历 cal（fm 用来算更长的月收益）。"""
     if not cfg.peers_csv.exists():
         raise SystemExit(f'缺少 {cfg.peers_csv}。请先运行 --step peers')
     if 'CAPM' not in cfg.models:
@@ -230,24 +296,26 @@ def prepare(cfg, extra=()):
     fm = data.load_factor_files(cfg, seq[nw + 1:], cal)
     sr = stock_returns(d, labels, ends, set(pe.code) | set(pe.peer) | set(extra))
     win = window_returns(sr, labels, forms, nw)
-    return SimpleNamespace(pe=pe, skipped=skipped, forms=forms, holds=labels[nw + 1:], fm=fm, sr=sr, win=win, sig=signals(pe, win, forms))
+    return SimpleNamespace(pe=pe, skipped=skipped, forms=forms, holds=labels[nw + 1:], fm=fm, sr=sr, win=win, sig=signals(pe, win, forms),
+                           d=d, cal=cal)
 
 
-def save(cfg, name, tab, det):
-    """展示表 tab（行的列表）写 <name>_table_<频率>.csv，明细表 det（β 列按 MKT_RF、各模型因子的顺序排到最后）写
-    <name>_details_<频率>.csv。返回两个文件的路径。"""
-    xs = [MKT_X] + list(dict.fromkeys(f for _, fs in cfg.models.values() for f in fs))
-    det = det[[c for c in det.columns if not c.startswith('beta_')] + [f'beta_{x}{s}' for x in xs for s in ('', '_nw_t')]]
-    f_tab, f_det = cfg.out / f'{name}_table_{cfg.frequency}.csv', cfg.out / f'{name}_details_{cfg.frequency}.csv'
-    with open(f_tab, 'w', encoding='utf-8-sig', newline='') as fh:
-        csv.writer(fh).writerows(tab)
-    det.to_csv(f_det, **CSV_KW)
-    return f_tab, f_det
+def write_rows(f, rows):
+    """展示表（行的列表）写成 utf-8-sig 的 csv。"""
+    with open(f, 'w', encoding='utf-8-sig', newline='') as fh:
+        csv.writer(fh).writerows(rows)
+
+
+def save(cfg, name, tab):
+    """展示表 tab（行的列表）写 <name>_table_<频率>.csv，返回文件路径。回归明细只在内存里用来生成展示表，不写文件。"""
+    f = cfg.out / f'{name}_table_{cfg.frequency}.csv'
+    write_rows(f, tab)
+    return f
 
 
 def run(cfg):
     p = prepare(cfg)
-    rows = []
+    rows, hls = [], {}
     for c in cfg.cls:
         for k in cfg.ks:
             mem = form_groups(cfg, p.sig[c, k].merge(p.sr, on=['code', 'period'], how='inner', validate='1:1'), c)
@@ -255,12 +323,15 @@ def run(cfg):
             if list(pn.index) != p.forms or pn.isna().any().any():
                 raise SystemExit(f'{c} K={k}：有排序期没有分组')
             for w in WEIGHTINGS:
+                hls[c, k, w] = pr[w][HL].to_numpy()
                 for g in cfg.groups + [HL]:
                     rows += records(cfg, p, pr[w][g].to_numpy(), g == HL, pn[g].mean(), cls=c, K=k, weighting=w, group=g)
 
     det = pd.DataFrame(rows)
     tab = alpha_table(det, cfg, p.holds)
-    f_tab, f_det = save(cfg, 'alpha', tab, det)
+    f_tab = save(cfg, 'alpha', tab)
+    f_ff6, tab6, _ = ff6_run(cfg, p, hls)
     unit, count, _ = UNIT[cfg.frequency]
     print(f'  持有{unit} {p.holds[0]} … {p.holds[-1]}（{len(p.holds)} {count}）；跳过没有交易日的{unit}：'
-          f'{[str(x) for x in p.skipped] or "无"}；{f_tab.name} {len(tab)} 行，{f_det.name} {len(det)} 行')
+          f'{[str(x) for x in p.skipped] or "无"}；{f_tab.name} {len(tab)} 行，'
+          f'{f_ff6.name} {len(tab6)} 行')

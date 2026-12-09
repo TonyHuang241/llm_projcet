@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DC33D6D1-DB94-47E6-B856-EFA175820EA2",{"meta":{"report_id":"DC33D6D1-DB94-47E6-B856-EFA175820EA2","company":"晶科能源","stock_code":"688223.SH","date":"20240422","broker":"中泰证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

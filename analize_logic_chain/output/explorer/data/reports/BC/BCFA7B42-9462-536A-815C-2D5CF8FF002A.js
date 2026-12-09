@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCFA7B42-9462-536A-815C-2D5CF8FF002A",{"meta":{"report_id":"BCFA7B42-9462-536A-815C-2D5CF8FF002A","company":"TCL科技","stock_code":"000100.SZ","date":"20240716","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5780F22E-0D8B-570A-AF4F-0020CF4F56A3",{"meta":{"report_id":"5780F22E-0D8B-570A-AF4F-0020CF4F56A3","company":"平安银行","stock_code":"000001.SZ","date":"20240315","broker":"华泰证券","report_type":"公司","n_sentences":29,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

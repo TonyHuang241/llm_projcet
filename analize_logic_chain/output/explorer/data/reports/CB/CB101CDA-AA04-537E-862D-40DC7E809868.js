@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB101CDA-AA04-537E-862D-40DC7E809868",{"meta":{"report_id":"CB101CDA-AA04-537E-862D-40DC7E809868","company":"川投能源","stock_code":"600674.SH","date":"20241015","broker":"国泰君安","report_type":"公司","n_sentences":16,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

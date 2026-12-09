@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C92CB27B-C690-5DBD-9E5D-FEF74EA5315B",{"meta":{"report_id":"C92CB27B-C690-5DBD-9E5D-FEF74EA5315B","company":"澜起科技","stock_code":"688008.SH","date":"20240426","broker":"中银证券","report_type":"公司","n_sentences":19,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

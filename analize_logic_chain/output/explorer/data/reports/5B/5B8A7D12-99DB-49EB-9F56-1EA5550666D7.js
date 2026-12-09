@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5B8A7D12-99DB-49EB-9F56-1EA5550666D7",{"meta":{"report_id":"5B8A7D12-99DB-49EB-9F56-1EA5550666D7","company":"顺丰控股","stock_code":"002352.SZ","date":"20240430","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

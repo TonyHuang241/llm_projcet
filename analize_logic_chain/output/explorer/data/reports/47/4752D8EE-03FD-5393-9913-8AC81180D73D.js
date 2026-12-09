@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4752D8EE-03FD-5393-9913-8AC81180D73D",{"meta":{"report_id":"4752D8EE-03FD-5393-9913-8AC81180D73D","company":"中国中免","stock_code":"601888.SH","date":"20240223","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

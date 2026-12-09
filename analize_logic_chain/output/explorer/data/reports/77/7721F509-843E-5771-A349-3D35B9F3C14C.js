@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7721F509-843E-5771-A349-3D35B9F3C14C",{"meta":{"report_id":"7721F509-843E-5771-A349-3D35B9F3C14C","company":"龙源电力","stock_code":"001289.SZ","date":"20240508","broker":"海通证券","report_type":"公司","n_sentences":44,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

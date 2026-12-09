@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0C99E2AD-24F3-43F3-B367-2DDA19408559",{"meta":{"report_id":"0C99E2AD-24F3-43F3-B367-2DDA19408559","company":"东方盛虹","stock_code":"000301.SZ","date":"20240302","broker":"国海证券","report_type":"公司","n_sentences":24,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

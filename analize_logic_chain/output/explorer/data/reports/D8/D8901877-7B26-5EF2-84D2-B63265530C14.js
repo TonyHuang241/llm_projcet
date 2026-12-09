@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D8901877-7B26-5EF2-84D2-B63265530C14",{"meta":{"report_id":"D8901877-7B26-5EF2-84D2-B63265530C14","company":"天赐材料","stock_code":"002709.SZ","date":"20241112","broker":"太平洋证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

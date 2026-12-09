@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C279D2B5-D82C-5816-8800-DE48755F2553",{"meta":{"report_id":"C279D2B5-D82C-5816-8800-DE48755F2553","company":"山西汾酒","stock_code":"600809.SH","date":"20241118","broker":"诚通证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

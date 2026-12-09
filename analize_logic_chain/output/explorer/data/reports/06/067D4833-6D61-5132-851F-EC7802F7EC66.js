@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("067D4833-6D61-5132-851F-EC7802F7EC66",{"meta":{"report_id":"067D4833-6D61-5132-851F-EC7802F7EC66","company":"中国平安","stock_code":"601318.SH","date":"20240507","broker":"方正证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("693CA3C6-5A75-5316-9ACA-3BF0D6363ABD",{"meta":{"report_id":"693CA3C6-5A75-5316-9ACA-3BF0D6363ABD","company":"德赛西威","stock_code":"002920.SZ","date":"20240821","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

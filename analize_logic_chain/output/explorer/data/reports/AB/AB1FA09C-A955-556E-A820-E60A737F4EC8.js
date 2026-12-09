@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB1FA09C-A955-556E-A820-E60A737F4EC8",{"meta":{"report_id":"AB1FA09C-A955-556E-A820-E60A737F4EC8","company":"青岛啤酒","stock_code":"600600.SH","date":"20240916","broker":"华西证券","report_type":"公司","n_sentences":16,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B11144CF-AA3D-11EE-AEC0-000C29503700",{"meta":{"report_id":"B11144CF-AA3D-11EE-AEC0-000C29503700","company":"万科A","stock_code":"000002.SZ","date":"20240103","broker":"兴业证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

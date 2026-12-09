@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2634AF82-B192-518C-BB20-AC19937B89C3",{"meta":{"report_id":"2634AF82-B192-518C-BB20-AC19937B89C3","company":"招商轮船","stock_code":"601872.SH","date":"20240430","broker":"国海证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

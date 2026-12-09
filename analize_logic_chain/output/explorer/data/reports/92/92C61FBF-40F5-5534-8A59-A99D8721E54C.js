@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92C61FBF-40F5-5534-8A59-A99D8721E54C",{"meta":{"report_id":"92C61FBF-40F5-5534-8A59-A99D8721E54C","company":"浪潮信息","stock_code":"000977.SZ","date":"20240420","broker":"国海证券","report_type":"公司","n_sentences":25,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

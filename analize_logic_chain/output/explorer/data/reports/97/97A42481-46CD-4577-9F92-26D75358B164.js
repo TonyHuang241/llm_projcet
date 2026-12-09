@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("97A42481-46CD-4577-9F92-26D75358B164",{"meta":{"report_id":"97A42481-46CD-4577-9F92-26D75358B164","company":"三一重工","stock_code":"600031.SH","date":"20240223","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("58E9142D-8773-5F9E-90BC-A167BF5E04E7",{"meta":{"report_id":"58E9142D-8773-5F9E-90BC-A167BF5E04E7","company":"中金黄金","stock_code":"600489.SH","date":"20240506","broker":"财信证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

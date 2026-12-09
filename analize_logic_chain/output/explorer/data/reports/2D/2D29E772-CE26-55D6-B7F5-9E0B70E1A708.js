@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2D29E772-CE26-55D6-B7F5-9E0B70E1A708",{"meta":{"report_id":"2D29E772-CE26-55D6-B7F5-9E0B70E1A708","company":"科伦药业","stock_code":"002422.SZ","date":"20240901","broker":"华福证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

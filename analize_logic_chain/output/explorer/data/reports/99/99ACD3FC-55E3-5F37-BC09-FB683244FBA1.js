@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99ACD3FC-55E3-5F37-BC09-FB683244FBA1",{"meta":{"report_id":"99ACD3FC-55E3-5F37-BC09-FB683244FBA1","company":"今世缘","stock_code":"603369.SH","date":"20240315","broker":"招商证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

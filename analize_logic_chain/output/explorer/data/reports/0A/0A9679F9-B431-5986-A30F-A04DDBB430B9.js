@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0A9679F9-B431-5986-A30F-A04DDBB430B9",{"meta":{"report_id":"0A9679F9-B431-5986-A30F-A04DDBB430B9","company":"今世缘","stock_code":"603369.SH","date":"20240507","broker":"中邮证券","report_type":"公司","n_sentences":26,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("438C561F-97CD-5D73-AB0A-ED29C1AFDC1D",{"meta":{"report_id":"438C561F-97CD-5D73-AB0A-ED29C1AFDC1D","company":"长电科技","stock_code":"600584.SH","date":"20240830","broker":"东方证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

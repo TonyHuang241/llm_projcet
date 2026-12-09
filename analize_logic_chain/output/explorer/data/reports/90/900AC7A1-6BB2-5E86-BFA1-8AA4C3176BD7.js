@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("900AC7A1-6BB2-5E86-BFA1-8AA4C3176BD7",{"meta":{"report_id":"900AC7A1-6BB2-5E86-BFA1-8AA4C3176BD7","company":"宇通客车","stock_code":"600066.SH","date":"20240827","broker":"群益证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

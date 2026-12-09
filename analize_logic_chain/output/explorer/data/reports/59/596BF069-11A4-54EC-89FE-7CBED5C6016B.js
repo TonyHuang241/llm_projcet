@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("596BF069-11A4-54EC-89FE-7CBED5C6016B",{"meta":{"report_id":"596BF069-11A4-54EC-89FE-7CBED5C6016B","company":"华能国际","stock_code":"600011.SH","date":"20240428","broker":"兴业证券","report_type":"公司","n_sentences":9,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E714F8FB-B2B3-5C2C-A4E2-FE12A3265C5B",{"meta":{"report_id":"E714F8FB-B2B3-5C2C-A4E2-FE12A3265C5B","company":"兴业银行","stock_code":"601166.SH","date":"20240826","broker":"万联证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DC90DE5D-1A7C-5FBD-B016-CD26AF521935",{"meta":{"report_id":"DC90DE5D-1A7C-5FBD-B016-CD26AF521935","company":"贵州茅台","stock_code":"600519.SH","date":"20240601","broker":"华福证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B9FBF80-AE83-11EE-A8F2-0242AC110003",{"meta":{"report_id":"2B9FBF80-AE83-11EE-A8F2-0242AC110003","company":"中国中免","stock_code":"601888.SH","date":"20240108","broker":"光大证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

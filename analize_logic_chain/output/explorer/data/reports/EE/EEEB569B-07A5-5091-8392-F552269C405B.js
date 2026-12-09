@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EEEB569B-07A5-5091-8392-F552269C405B",{"meta":{"report_id":"EEEB569B-07A5-5091-8392-F552269C405B","company":"方正证券","stock_code":"601901.SH","date":"20240822","broker":"华创证券","report_type":"公司","n_sentences":35,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

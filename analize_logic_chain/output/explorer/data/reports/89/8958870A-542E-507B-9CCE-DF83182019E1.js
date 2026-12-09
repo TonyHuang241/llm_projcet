@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8958870A-542E-507B-9CCE-DF83182019E1",{"meta":{"report_id":"8958870A-542E-507B-9CCE-DF83182019E1","company":"国电南瑞","stock_code":"600406.SH","date":"20241107","broker":"海通证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

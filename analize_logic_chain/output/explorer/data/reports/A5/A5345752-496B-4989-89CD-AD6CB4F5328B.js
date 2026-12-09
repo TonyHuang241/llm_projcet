@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A5345752-496B-4989-89CD-AD6CB4F5328B",{"meta":{"report_id":"A5345752-496B-4989-89CD-AD6CB4F5328B","company":"思源电气","stock_code":"002028.SZ","date":"20241029","broker":"国海证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

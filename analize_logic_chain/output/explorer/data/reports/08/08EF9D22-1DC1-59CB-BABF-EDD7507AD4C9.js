@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("08EF9D22-1DC1-59CB-BABF-EDD7507AD4C9",{"meta":{"report_id":"08EF9D22-1DC1-59CB-BABF-EDD7507AD4C9","company":"中联重科","stock_code":"000157.SZ","date":"20241020","broker":"长江证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

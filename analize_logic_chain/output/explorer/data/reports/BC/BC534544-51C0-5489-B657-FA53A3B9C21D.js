@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC534544-51C0-5489-B657-FA53A3B9C21D",{"meta":{"report_id":"BC534544-51C0-5489-B657-FA53A3B9C21D","company":"中国核电","stock_code":"601985.SH","date":"20241103","broker":"华源证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

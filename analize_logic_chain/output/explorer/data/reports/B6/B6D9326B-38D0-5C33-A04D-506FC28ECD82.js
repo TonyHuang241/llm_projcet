@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B6D9326B-38D0-5C33-A04D-506FC28ECD82",{"meta":{"report_id":"B6D9326B-38D0-5C33-A04D-506FC28ECD82","company":"中国海油","stock_code":"600938.SH","date":"20240426","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

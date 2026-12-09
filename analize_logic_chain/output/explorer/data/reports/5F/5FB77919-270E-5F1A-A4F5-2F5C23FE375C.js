@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5FB77919-270E-5F1A-A4F5-2F5C23FE375C",{"meta":{"report_id":"5FB77919-270E-5F1A-A4F5-2F5C23FE375C","company":"盐湖股份","stock_code":"000792.SZ","date":"20240909","broker":"申万宏源","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

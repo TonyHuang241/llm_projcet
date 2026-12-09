@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B4CC020-93F2-5A82-A155-B42605DC1392",{"meta":{"report_id":"9B4CC020-93F2-5A82-A155-B42605DC1392","company":"阿特斯","stock_code":"688472.SH","date":"20240828","broker":"华金证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

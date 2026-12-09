@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("087864A7-7BF2-518A-B422-FA30E8622902",{"meta":{"report_id":"087864A7-7BF2-518A-B422-FA30E8622902","company":"中航机载","stock_code":"600372.SH","date":"20240125","broker":"天风证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

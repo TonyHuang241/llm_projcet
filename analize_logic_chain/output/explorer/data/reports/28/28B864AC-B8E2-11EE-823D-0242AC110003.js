@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("28B864AC-B8E2-11EE-823D-0242AC110003",{"meta":{"report_id":"28B864AC-B8E2-11EE-823D-0242AC110003","company":"卓胜微","stock_code":"300782.SZ","date":"20240121","broker":"广发证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

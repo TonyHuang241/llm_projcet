@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("44574764-49E9-503E-A7AC-A3D482D78E26",{"meta":{"report_id":"44574764-49E9-503E-A7AC-A3D482D78E26","company":"晶盛机电","stock_code":"300316.SZ","date":"20240426","broker":"华泰证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

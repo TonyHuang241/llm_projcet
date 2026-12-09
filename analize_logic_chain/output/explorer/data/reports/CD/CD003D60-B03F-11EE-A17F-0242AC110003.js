@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD003D60-B03F-11EE-A17F-0242AC110003",{"meta":{"report_id":"CD003D60-B03F-11EE-A17F-0242AC110003","company":"盛美上海","stock_code":"688082.SH","date":"20240110","broker":"招商证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

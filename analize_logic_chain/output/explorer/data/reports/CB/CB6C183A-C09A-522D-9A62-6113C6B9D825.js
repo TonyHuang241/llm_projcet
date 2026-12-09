@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB6C183A-C09A-522D-9A62-6113C6B9D825",{"meta":{"report_id":"CB6C183A-C09A-522D-9A62-6113C6B9D825","company":"中国建筑","stock_code":"601668.SH","date":"20241016","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

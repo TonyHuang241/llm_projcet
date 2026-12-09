@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("126F0335-1CC5-57BC-A1AB-2FB05B3438A0",{"meta":{"report_id":"126F0335-1CC5-57BC-A1AB-2FB05B3438A0","company":"成都银行","stock_code":"601838.SH","date":"20240524","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

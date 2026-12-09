@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1E10D57A-D413-5061-849A-F08CAE7787CA",{"meta":{"report_id":"1E10D57A-D413-5061-849A-F08CAE7787CA","company":"兖矿能源","stock_code":"600188.SH","date":"20240427","broker":"民生证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

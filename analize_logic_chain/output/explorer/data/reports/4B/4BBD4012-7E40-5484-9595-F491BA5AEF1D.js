@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4BBD4012-7E40-5484-9595-F491BA5AEF1D",{"meta":{"report_id":"4BBD4012-7E40-5484-9595-F491BA5AEF1D","company":"杭州银行","stock_code":"600926.SH","date":"20240829","broker":"国信证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

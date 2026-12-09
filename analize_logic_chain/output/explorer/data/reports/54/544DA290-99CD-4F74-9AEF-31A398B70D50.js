@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("544DA290-99CD-4F74-9AEF-31A398B70D50",{"meta":{"report_id":"544DA290-99CD-4F74-9AEF-31A398B70D50","company":"卫星化学","stock_code":"002648.SZ","date":"20240303","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C126766C-8EC3-5A03-AB75-C9152E1ADF24",{"meta":{"report_id":"C126766C-8EC3-5A03-AB75-C9152E1ADF24","company":"潍柴动力","stock_code":"000338.SZ","date":"20240823","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

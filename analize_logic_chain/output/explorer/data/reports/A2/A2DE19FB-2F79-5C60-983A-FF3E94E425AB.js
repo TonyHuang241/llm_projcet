@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A2DE19FB-2F79-5C60-983A-FF3E94E425AB",{"meta":{"report_id":"A2DE19FB-2F79-5C60-983A-FF3E94E425AB","company":"紫金矿业","stock_code":"601899.SH","date":"20240403","broker":"首创证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

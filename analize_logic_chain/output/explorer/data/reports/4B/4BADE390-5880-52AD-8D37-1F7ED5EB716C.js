@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4BADE390-5880-52AD-8D37-1F7ED5EB716C",{"meta":{"report_id":"4BADE390-5880-52AD-8D37-1F7ED5EB716C","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240425","broker":"东莞证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

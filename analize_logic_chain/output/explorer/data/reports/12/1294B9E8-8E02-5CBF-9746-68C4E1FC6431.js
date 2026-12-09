@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1294B9E8-8E02-5CBF-9746-68C4E1FC6431",{"meta":{"report_id":"1294B9E8-8E02-5CBF-9746-68C4E1FC6431","company":"美的集团","stock_code":"000333.SZ","date":"20241031","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

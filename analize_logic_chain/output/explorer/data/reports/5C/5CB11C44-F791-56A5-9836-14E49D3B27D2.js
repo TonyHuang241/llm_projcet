@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5CB11C44-F791-56A5-9836-14E49D3B27D2",{"meta":{"report_id":"5CB11C44-F791-56A5-9836-14E49D3B27D2","company":"大华股份","stock_code":"002236.SZ","date":"20240422","broker":"国元证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

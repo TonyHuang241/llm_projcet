@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("53CC7855-E254-57D8-BA27-3E9333D8AD06",{"meta":{"report_id":"53CC7855-E254-57D8-BA27-3E9333D8AD06","company":"南方航空","stock_code":"600029.SH","date":"20240401","broker":"华创证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

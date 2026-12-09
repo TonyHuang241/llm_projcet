@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C9D705F6-B928-57D0-85E3-8C6EF08DBBDA",{"meta":{"report_id":"C9D705F6-B928-57D0-85E3-8C6EF08DBBDA","company":"宝钢股份","stock_code":"600019.SH","date":"20240829","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

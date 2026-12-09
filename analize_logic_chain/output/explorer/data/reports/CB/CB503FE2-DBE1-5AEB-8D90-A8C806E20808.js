@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB503FE2-DBE1-5AEB-8D90-A8C806E20808",{"meta":{"report_id":"CB503FE2-DBE1-5AEB-8D90-A8C806E20808","company":"天赐材料","stock_code":"002709.SZ","date":"20240327","broker":"信达证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

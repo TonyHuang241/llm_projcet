@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D3AB1DA4-ED50-44B8-9A2E-C68930878683",{"meta":{"report_id":"D3AB1DA4-ED50-44B8-9A2E-C68930878683","company":"明阳智能","stock_code":"601615.SH","date":"20240430","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

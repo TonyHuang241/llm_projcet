@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0717B468-0D0A-5CDB-B251-166481EDD138",{"meta":{"report_id":"0717B468-0D0A-5CDB-B251-166481EDD138","company":"中国电建","stock_code":"601669.SH","date":"20241120","broker":"华创证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

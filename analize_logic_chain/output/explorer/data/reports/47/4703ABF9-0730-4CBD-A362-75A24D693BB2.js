@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4703ABF9-0730-4CBD-A362-75A24D693BB2",{"meta":{"report_id":"4703ABF9-0730-4CBD-A362-75A24D693BB2","company":"贝泰妮","stock_code":"300957.SZ","date":"20240306","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

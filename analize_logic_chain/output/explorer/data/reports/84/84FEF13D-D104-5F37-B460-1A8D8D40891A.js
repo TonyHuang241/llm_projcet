@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("84FEF13D-D104-5F37-B460-1A8D8D40891A",{"meta":{"report_id":"84FEF13D-D104-5F37-B460-1A8D8D40891A","company":"传音控股","stock_code":"688036.SH","date":"20240830","broker":"国投证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

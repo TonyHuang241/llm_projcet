@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4FFFFF1E-9291-53F5-AE21-50EC0BCFA33D",{"meta":{"report_id":"4FFFFF1E-9291-53F5-AE21-50EC0BCFA33D","company":"华润三九","stock_code":"000999.SZ","date":"20240327","broker":"西部证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

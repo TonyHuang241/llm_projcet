@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1FEB8D28-143C-595C-8CA6-14A08C93AAD4",{"meta":{"report_id":"1FEB8D28-143C-595C-8CA6-14A08C93AAD4","company":"欧派家居","stock_code":"603833.SH","date":"20241028","broker":"浙商证券","report_type":"公司","n_sentences":24,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

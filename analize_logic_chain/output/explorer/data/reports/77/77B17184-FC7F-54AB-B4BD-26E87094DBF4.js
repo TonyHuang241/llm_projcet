@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77B17184-FC7F-54AB-B4BD-26E87094DBF4",{"meta":{"report_id":"77B17184-FC7F-54AB-B4BD-26E87094DBF4","company":"中联重科","stock_code":"000157.SZ","date":"20240329","broker":"民生证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2470F3C3-C916-41DD-AA48-720FC7736FF4",{"meta":{"report_id":"2470F3C3-C916-41DD-AA48-720FC7736FF4","company":"巨化股份","stock_code":"600160.SH","date":"20240429","broker":"国海证券","report_type":"公司","n_sentences":19,"n_queries":10,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

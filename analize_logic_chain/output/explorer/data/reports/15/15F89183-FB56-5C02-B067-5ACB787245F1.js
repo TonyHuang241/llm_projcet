@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("15F89183-FB56-5C02-B067-5ACB787245F1",{"meta":{"report_id":"15F89183-FB56-5C02-B067-5ACB787245F1","company":"中远海控","stock_code":"601919.SH","date":"20240330","broker":"兴业证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC53F5D4-A00B-5218-A7B7-BA366D4496F5",{"meta":{"report_id":"BC53F5D4-A00B-5218-A7B7-BA366D4496F5","company":"银泰黄金","stock_code":"000975.SZ","date":"20241024","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

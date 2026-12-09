@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5C55B453-021B-59AF-AB08-FF4F3B13C107",{"meta":{"report_id":"5C55B453-021B-59AF-AB08-FF4F3B13C107","company":"中国巨石","stock_code":"600176.SH","date":"20240128","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

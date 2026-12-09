@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("73718566-9339-578F-8D95-5AAB521CE728",{"meta":{"report_id":"73718566-9339-578F-8D95-5AAB521CE728","company":"中国交建","stock_code":"601800.SH","date":"20240802","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

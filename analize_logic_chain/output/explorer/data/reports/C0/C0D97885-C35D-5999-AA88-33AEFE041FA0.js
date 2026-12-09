@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0D97885-C35D-5999-AA88-33AEFE041FA0",{"meta":{"report_id":"C0D97885-C35D-5999-AA88-33AEFE041FA0","company":"中信证券","stock_code":"600030.SH","date":"20240830","broker":"华创证券","report_type":"公司","n_sentences":34,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

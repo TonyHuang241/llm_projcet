@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("79D4C54C-148A-551A-9B76-FF9E344A3156",{"meta":{"report_id":"79D4C54C-148A-551A-9B76-FF9E344A3156","company":"中微公司","stock_code":"688012.SH","date":"20240319","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

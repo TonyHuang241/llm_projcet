@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B8C74DD1-0876-5834-8244-42A3AF16E496",{"meta":{"report_id":"B8C74DD1-0876-5834-8244-42A3AF16E496","company":"航发动力","stock_code":"600893.SH","date":"20240330","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

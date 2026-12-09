@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("96A1F379-CD14-5F64-BF7C-38B16340A35D",{"meta":{"report_id":"96A1F379-CD14-5F64-BF7C-38B16340A35D","company":"紫光股份","stock_code":"000938.SZ","date":"20241204","broker":"山西证券","report_type":"公司","n_sentences":63,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

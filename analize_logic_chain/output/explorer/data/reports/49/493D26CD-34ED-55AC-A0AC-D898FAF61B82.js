@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("493D26CD-34ED-55AC-A0AC-D898FAF61B82",{"meta":{"report_id":"493D26CD-34ED-55AC-A0AC-D898FAF61B82","company":"比亚迪","stock_code":"002594.SZ","date":"20241105","broker":"信达证券","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3D491153-437F-54A1-AF0E-83C5340C3565",{"meta":{"report_id":"3D491153-437F-54A1-AF0E-83C5340C3565","company":"中国广核","stock_code":"003816.SZ","date":"20240823","broker":"国投证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

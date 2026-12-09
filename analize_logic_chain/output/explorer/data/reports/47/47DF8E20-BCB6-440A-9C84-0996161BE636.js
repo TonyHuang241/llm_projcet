@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("47DF8E20-BCB6-440A-9C84-0996161BE636",{"meta":{"report_id":"47DF8E20-BCB6-440A-9C84-0996161BE636","company":"徐工机械","stock_code":"000425.SZ","date":"20240207","broker":"中信建投","report_type":"公司","n_sentences":26,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

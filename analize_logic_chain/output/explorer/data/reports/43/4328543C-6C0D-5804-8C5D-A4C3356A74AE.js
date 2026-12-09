@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4328543C-6C0D-5804-8C5D-A4C3356A74AE",{"meta":{"report_id":"4328543C-6C0D-5804-8C5D-A4C3356A74AE","company":"星宇股份","stock_code":"601799.SH","date":"20240823","broker":"信达证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

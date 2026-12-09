@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3EE9865F-4CF2-42E7-8A81-4440E48E2147",{"meta":{"report_id":"3EE9865F-4CF2-42E7-8A81-4440E48E2147","company":"华润三九","stock_code":"000999.SZ","date":"20240804","broker":"方正证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

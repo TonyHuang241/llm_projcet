@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("32340088-579E-50F2-82A5-CDF584A8CE7A",{"meta":{"report_id":"32340088-579E-50F2-82A5-CDF584A8CE7A","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240603","broker":"申万宏源","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

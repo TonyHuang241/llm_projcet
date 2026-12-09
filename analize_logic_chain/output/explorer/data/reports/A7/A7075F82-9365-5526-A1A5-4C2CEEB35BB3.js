@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7075F82-9365-5526-A1A5-4C2CEEB35BB3",{"meta":{"report_id":"A7075F82-9365-5526-A1A5-4C2CEEB35BB3","company":"汇川技术","stock_code":"300124.SZ","date":"20240827","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

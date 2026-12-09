@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5EAEE074-21E0-54F6-BC17-E905B48FA7BB",{"meta":{"report_id":"5EAEE074-21E0-54F6-BC17-E905B48FA7BB","company":"川投能源","stock_code":"600674.SH","date":"20241014","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

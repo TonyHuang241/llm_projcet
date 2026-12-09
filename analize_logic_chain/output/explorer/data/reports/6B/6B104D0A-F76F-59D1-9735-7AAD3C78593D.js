@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B104D0A-F76F-59D1-9735-7AAD3C78593D",{"meta":{"report_id":"6B104D0A-F76F-59D1-9735-7AAD3C78593D","company":"浪潮信息","stock_code":"000977.SZ","date":"20240827","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC30E9C9-3909-50A5-AB35-4CE356202EB8",{"meta":{"report_id":"EC30E9C9-3909-50A5-AB35-4CE356202EB8","company":"爱美客","stock_code":"300896.SZ","date":"20240821","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":10,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

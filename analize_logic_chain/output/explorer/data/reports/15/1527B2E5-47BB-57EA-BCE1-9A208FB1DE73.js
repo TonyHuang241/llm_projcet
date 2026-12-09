@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1527B2E5-47BB-57EA-BCE1-9A208FB1DE73",{"meta":{"report_id":"1527B2E5-47BB-57EA-BCE1-9A208FB1DE73","company":"青岛啤酒","stock_code":"600600.SH","date":"20241113","broker":"长江证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

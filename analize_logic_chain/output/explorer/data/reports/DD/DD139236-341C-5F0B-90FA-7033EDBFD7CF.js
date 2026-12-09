@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD139236-341C-5F0B-90FA-7033EDBFD7CF",{"meta":{"report_id":"DD139236-341C-5F0B-90FA-7033EDBFD7CF","company":"华兰生物","stock_code":"002007.SZ","date":"20241104","broker":"中原证券","report_type":"公司","n_sentences":9,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

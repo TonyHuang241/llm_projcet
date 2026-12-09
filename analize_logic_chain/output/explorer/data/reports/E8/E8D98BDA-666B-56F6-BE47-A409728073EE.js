@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E8D98BDA-666B-56F6-BE47-A409728073EE",{"meta":{"report_id":"E8D98BDA-666B-56F6-BE47-A409728073EE","company":"牧原股份","stock_code":"002714.SZ","date":"20240408","broker":"华泰证券","report_type":"公司","n_sentences":21,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

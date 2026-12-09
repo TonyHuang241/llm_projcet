@@ -1,4 +1,4 @@
-"""第一步 peers：因素向量 → 公司向量 → 同伴，写 output/peers.csv（五类各自单独，缺该类的公司不参与该类）。
+"""第一步 peers：因素向量 → 公司向量 → 同伴，写 cache/peers.csv（五类各自单独，缺该类的公司不参与该类）。
 
 因素向量  因素短语的 bge-base-zh-v1.5 [CLS] 向量（批大小、最长 token 数见 config.json 的 embedding），单位化后转 float16 再转回 float32、
           再单位化。文本清单 = 全部研报因素表中不同 cause 排序后的列表。只在内存里算，不缓存。
@@ -81,6 +81,6 @@ def run(cfg):
     fac = fac[fac.report_id.isin(set(xr.report_id))].drop_duplicates(['report_id', 'category', 'cause'])
     fac = fac.assign(ix=fac.cause.map({t: i for i, t in enumerate(texts)}))
     pe = peer_table(cfg, firm_vectors(cfg, fac, V0, xr.set_index('report_id').code))
-    cfg.out.mkdir(parents=True, exist_ok=True)
+    cfg.cache.mkdir(parents=True, exist_ok=True)
     pe.to_csv(cfg.peers_csv, **CSV_KW)
     print(f'  {len(xr)} 篇研报，{xr.code.nunique()} 家公司；peers.csv {len(pe)} 行')

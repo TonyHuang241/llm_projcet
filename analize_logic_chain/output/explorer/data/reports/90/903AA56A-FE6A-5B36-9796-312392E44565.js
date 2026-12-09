@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("903AA56A-FE6A-5B36-9796-312392E44565",{"meta":{"report_id":"903AA56A-FE6A-5B36-9796-312392E44565","company":"科大讯飞","stock_code":"002230.SZ","date":"20241027","broker":"浙商证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

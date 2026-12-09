@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D520F54D-D1A4-4D41-82BF-F71C0CC95B3B",{"meta":{"report_id":"D520F54D-D1A4-4D41-82BF-F71C0CC95B3B","company":"贝泰妮","stock_code":"300957.SZ","date":"20240429","broker":"国投证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

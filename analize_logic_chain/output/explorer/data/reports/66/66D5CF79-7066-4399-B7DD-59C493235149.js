@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("66D5CF79-7066-4399-B7DD-59C493235149",{"meta":{"report_id":"66D5CF79-7066-4399-B7DD-59C493235149","company":"中国建筑","stock_code":"601668.SH","date":"20240505","broker":"财通证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

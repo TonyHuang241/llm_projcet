@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("650D794D-2CC3-5B31-B225-9C8785EAFF0D",{"meta":{"report_id":"650D794D-2CC3-5B31-B225-9C8785EAFF0D","company":"平安银行","stock_code":"000001.SZ","date":"20240816","broker":"万联证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

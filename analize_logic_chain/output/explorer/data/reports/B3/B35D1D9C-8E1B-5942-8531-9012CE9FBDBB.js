@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B35D1D9C-8E1B-5942-8531-9012CE9FBDBB",{"meta":{"report_id":"B35D1D9C-8E1B-5942-8531-9012CE9FBDBB","company":"平安银行","stock_code":"000001.SZ","date":"20240816","broker":"国信证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

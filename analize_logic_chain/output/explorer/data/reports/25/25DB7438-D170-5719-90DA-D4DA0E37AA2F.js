@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25DB7438-D170-5719-90DA-D4DA0E37AA2F",{"meta":{"report_id":"25DB7438-D170-5719-90DA-D4DA0E37AA2F","company":"中国巨石","stock_code":"600176.SH","date":"20240823","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

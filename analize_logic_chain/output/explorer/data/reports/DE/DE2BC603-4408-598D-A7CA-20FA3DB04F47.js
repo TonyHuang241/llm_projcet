@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE2BC603-4408-598D-A7CA-20FA3DB04F47",{"meta":{"report_id":"DE2BC603-4408-598D-A7CA-20FA3DB04F47","company":"华东医药","stock_code":"000963.SZ","date":"20240419","broker":"长城国瑞证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

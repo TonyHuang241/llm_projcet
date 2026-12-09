@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F970FCF-35F9-5181-BDDB-408B73935F5C",{"meta":{"report_id":"8F970FCF-35F9-5181-BDDB-408B73935F5C","company":"陕西煤业","stock_code":"601225.SH","date":"20241031","broker":"德邦证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

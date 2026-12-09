@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4046253-807C-4DCC-86BA-1A05DCCC0C31",{"meta":{"report_id":"B4046253-807C-4DCC-86BA-1A05DCCC0C31","company":"龙源电力","stock_code":"001289.SZ","date":"20240426","broker":"中信建投","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

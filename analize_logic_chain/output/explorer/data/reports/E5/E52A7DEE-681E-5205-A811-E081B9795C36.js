@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E52A7DEE-681E-5205-A811-E081B9795C36",{"meta":{"report_id":"E52A7DEE-681E-5205-A811-E081B9795C36","company":"中国银河","stock_code":"601881.SH","date":"20240409","broker":"中原证券","report_type":"公司","n_sentences":52,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3CCD3AAA-C434-11EE-823D-0242AC110003",{"meta":{"report_id":"3CCD3AAA-C434-11EE-823D-0242AC110003","company":"国轩高科","stock_code":"002074.SZ","date":"20240205","broker":"中邮证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

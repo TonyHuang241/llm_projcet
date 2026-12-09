@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6AC435D2-A1C1-5704-A273-CF8C6159E7AC",{"meta":{"report_id":"6AC435D2-A1C1-5704-A273-CF8C6159E7AC","company":"万华化学","stock_code":"600309.SH","date":"20241105","broker":"长城证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

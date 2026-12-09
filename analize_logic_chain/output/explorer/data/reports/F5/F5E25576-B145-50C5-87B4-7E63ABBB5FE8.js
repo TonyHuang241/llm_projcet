@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F5E25576-B145-50C5-87B4-7E63ABBB5FE8",{"meta":{"report_id":"F5E25576-B145-50C5-87B4-7E63ABBB5FE8","company":"中联重科","stock_code":"000157.SZ","date":"20240903","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

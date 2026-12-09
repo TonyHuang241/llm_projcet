@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EF89796C-D882-5CD3-9093-299A67648397",{"meta":{"report_id":"EF89796C-D882-5CD3-9093-299A67648397","company":"中国海油","stock_code":"600938.SH","date":"20241029","broker":"华安证券","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

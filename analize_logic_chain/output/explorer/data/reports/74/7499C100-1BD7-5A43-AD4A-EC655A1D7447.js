@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7499C100-1BD7-5A43-AD4A-EC655A1D7447",{"meta":{"report_id":"7499C100-1BD7-5A43-AD4A-EC655A1D7447","company":"华电国际","stock_code":"600027.SH","date":"20240722","broker":"东吴证券","report_type":"公司","n_sentences":10,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

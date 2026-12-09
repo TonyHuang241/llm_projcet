@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("86C8D52E-222A-5B07-B95B-4219704E4C5A",{"meta":{"report_id":"86C8D52E-222A-5B07-B95B-4219704E4C5A","company":"中伟股份","stock_code":"300919.SZ","date":"20240913","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

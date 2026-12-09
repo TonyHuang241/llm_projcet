@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("422F5A23-D17C-5DDC-BF44-2828C2EE7C8F",{"meta":{"report_id":"422F5A23-D17C-5DDC-BF44-2828C2EE7C8F","company":"中国东航","stock_code":"600115.SH","date":"20240401","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

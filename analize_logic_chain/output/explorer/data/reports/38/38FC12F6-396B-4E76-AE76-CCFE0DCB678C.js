@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38FC12F6-396B-4E76-AE76-CCFE0DCB678C",{"meta":{"report_id":"38FC12F6-396B-4E76-AE76-CCFE0DCB678C","company":"江西铜业","stock_code":"600362.SH","date":"20240427","broker":"华泰证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

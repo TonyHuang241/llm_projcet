@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4B82F985-DCB2-5E2D-9C5B-E4E8E2840D5A",{"meta":{"report_id":"4B82F985-DCB2-5E2D-9C5B-E4E8E2840D5A","company":"潞安环能","stock_code":"601699.SH","date":"20241031","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

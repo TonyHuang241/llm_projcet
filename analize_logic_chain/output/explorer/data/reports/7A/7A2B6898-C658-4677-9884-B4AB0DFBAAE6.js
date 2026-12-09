@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7A2B6898-C658-4677-9884-B4AB0DFBAAE6",{"meta":{"report_id":"7A2B6898-C658-4677-9884-B4AB0DFBAAE6","company":"中国太保","stock_code":"601601.SH","date":"20240429","broker":"海通证券","report_type":"公司","n_sentences":29,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

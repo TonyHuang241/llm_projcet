@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DF314601-2DDE-5774-8137-2A9EAAF26526",{"meta":{"report_id":"DF314601-2DDE-5774-8137-2A9EAAF26526","company":"天合光能","stock_code":"688599.SH","date":"20240902","broker":"民生证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

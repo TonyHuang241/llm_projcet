@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A86E7742-D5BF-55C3-8ECB-30D997355612",{"meta":{"report_id":"A86E7742-D5BF-55C3-8ECB-30D997355612","company":"招商轮船","stock_code":"601872.SH","date":"20240516","broker":"长江证券","report_type":"公司","n_sentences":15,"n_queries":11,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

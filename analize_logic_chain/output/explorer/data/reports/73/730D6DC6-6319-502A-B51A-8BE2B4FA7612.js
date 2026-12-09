@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("730D6DC6-6319-502A-B51A-8BE2B4FA7612",{"meta":{"report_id":"730D6DC6-6319-502A-B51A-8BE2B4FA7612","company":"美的集团","stock_code":"000333.SZ","date":"20241101","broker":"天风证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

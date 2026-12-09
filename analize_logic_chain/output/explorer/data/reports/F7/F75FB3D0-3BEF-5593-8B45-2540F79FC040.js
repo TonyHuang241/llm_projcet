@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F75FB3D0-3BEF-5593-8B45-2540F79FC040",{"meta":{"report_id":"F75FB3D0-3BEF-5593-8B45-2540F79FC040","company":"盐湖股份","stock_code":"000792.SZ","date":"20241105","broker":"国投证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

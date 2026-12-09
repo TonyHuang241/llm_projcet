@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A12ED39-2FAC-5329-8764-4B5FD2A37C5D",{"meta":{"report_id":"1A12ED39-2FAC-5329-8764-4B5FD2A37C5D","company":"福斯特","stock_code":"603806.SH","date":"20240826","broker":"招商证券","report_type":"公司","n_sentences":44,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

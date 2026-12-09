@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA04D6C2-C3C4-11EE-823D-0242AC110003",{"meta":{"report_id":"DA04D6C2-C3C4-11EE-823D-0242AC110003","company":"晶盛机电","stock_code":"300316.SZ","date":"20240205","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB3AA09A-5B66-577B-9812-87B6AA65694A",{"meta":{"report_id":"DB3AA09A-5B66-577B-9812-87B6AA65694A","company":"中国神华","stock_code":"601088.SH","date":"20240918","broker":"申万宏源","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

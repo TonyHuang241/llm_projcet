@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF0912B1-7D2B-5F84-BC65-C526AD4768E9",{"meta":{"report_id":"AF0912B1-7D2B-5F84-BC65-C526AD4768E9","company":"纳思达","stock_code":"002180.SZ","date":"20240831","broker":"华泰证券","report_type":"公司","n_sentences":24,"n_queries":16,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

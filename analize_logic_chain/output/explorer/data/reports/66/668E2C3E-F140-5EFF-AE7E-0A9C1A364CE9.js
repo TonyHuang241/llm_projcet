@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("668E2C3E-F140-5EFF-AE7E-0A9C1A364CE9",{"meta":{"report_id":"668E2C3E-F140-5EFF-AE7E-0A9C1A364CE9","company":"传音控股","stock_code":"688036.SH","date":"20240415","broker":"上海证券","report_type":"公司","n_sentences":38,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

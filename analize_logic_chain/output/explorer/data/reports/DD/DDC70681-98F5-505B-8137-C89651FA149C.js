@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDC70681-98F5-505B-8137-C89651FA149C",{"meta":{"report_id":"DDC70681-98F5-505B-8137-C89651FA149C","company":"阳光电源","stock_code":"300274.SZ","date":"20240827","broker":"国海证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

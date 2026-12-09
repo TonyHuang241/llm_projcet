@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("68153BD6-B72A-4473-9EA7-0B0F4FEF3F58",{"meta":{"report_id":"68153BD6-B72A-4473-9EA7-0B0F4FEF3F58","company":"蓝思科技","stock_code":"300433.SZ","date":"20240506","broker":"国信证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

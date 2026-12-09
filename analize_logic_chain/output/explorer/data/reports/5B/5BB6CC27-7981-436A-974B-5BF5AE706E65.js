@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5BB6CC27-7981-436A-974B-5BF5AE706E65",{"meta":{"report_id":"5BB6CC27-7981-436A-974B-5BF5AE706E65","company":"芒果超媒","stock_code":"300413.SZ","date":"20240306","broker":"申万宏源","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

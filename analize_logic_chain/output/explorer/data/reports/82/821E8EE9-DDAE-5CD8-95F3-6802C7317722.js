@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("821E8EE9-DDAE-5CD8-95F3-6802C7317722",{"meta":{"report_id":"821E8EE9-DDAE-5CD8-95F3-6802C7317722","company":"新希望","stock_code":"000876.SZ","date":"20241104","broker":"开源证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

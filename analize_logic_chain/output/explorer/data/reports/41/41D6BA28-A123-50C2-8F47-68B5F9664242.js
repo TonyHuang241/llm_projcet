@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("41D6BA28-A123-50C2-8F47-68B5F9664242",{"meta":{"report_id":"41D6BA28-A123-50C2-8F47-68B5F9664242","company":"寒武纪","stock_code":"688256.SH","date":"20240718","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

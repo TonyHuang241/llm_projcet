@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("58A43328-AA99-5F30-B3BB-31E381D715F2",{"meta":{"report_id":"58A43328-AA99-5F30-B3BB-31E381D715F2","company":"紫金矿业","stock_code":"601899.SH","date":"20240324","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

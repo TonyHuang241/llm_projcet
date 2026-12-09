@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("81176C32-DC0F-5258-80DF-B95C3B4D441A",{"meta":{"report_id":"81176C32-DC0F-5258-80DF-B95C3B4D441A","company":"中微公司","stock_code":"688012.SH","date":"20241222","broker":"申万宏源","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

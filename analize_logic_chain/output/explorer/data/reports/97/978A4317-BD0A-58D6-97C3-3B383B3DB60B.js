@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("978A4317-BD0A-58D6-97C3-3B383B3DB60B",{"meta":{"report_id":"978A4317-BD0A-58D6-97C3-3B383B3DB60B","company":"歌尔股份","stock_code":"002241.SZ","date":"20240916","broker":"东吴证券","report_type":"公司","n_sentences":5,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

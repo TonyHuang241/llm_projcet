@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("578DECEB-6596-5E83-97C8-741E4C2B8357",{"meta":{"report_id":"578DECEB-6596-5E83-97C8-741E4C2B8357","company":"中国动力","stock_code":"600482.SH","date":"20240709","broker":"方正证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AFC2E06E-F25B-5358-8A00-2851150A78CB",{"meta":{"report_id":"AFC2E06E-F25B-5358-8A00-2851150A78CB","company":"宁德时代","stock_code":"300750.SZ","date":"20241210","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

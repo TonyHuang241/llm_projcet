@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7C49326F-EDC2-420E-BF61-E68477BE8453",{"meta":{"report_id":"7C49326F-EDC2-420E-BF61-E68477BE8453","company":"徐工机械","stock_code":"000425.SZ","date":"20240206","broker":"长江证券","report_type":"公司","n_sentences":26,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

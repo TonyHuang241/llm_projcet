@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88FD732C-EA12-5667-8A97-364FFBC63B00",{"meta":{"report_id":"88FD732C-EA12-5667-8A97-364FFBC63B00","company":"中航沈飞","stock_code":"600760.SH","date":"20241031","broker":"国金证券","report_type":"公司","n_sentences":30,"n_queries":6,"n_edges":0,"model":"deepseek-flash、deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

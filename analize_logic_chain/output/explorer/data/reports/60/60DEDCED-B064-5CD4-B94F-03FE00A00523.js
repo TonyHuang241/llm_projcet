@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60DEDCED-B064-5CD4-B94F-03FE00A00523",{"meta":{"report_id":"60DEDCED-B064-5CD4-B94F-03FE00A00523","company":"中信证券","stock_code":"600030.SH","date":"20241030","broker":"国联证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB12F735-7B73-570E-A7FC-71666CBA58DE",{"meta":{"report_id":"DB12F735-7B73-570E-A7FC-71666CBA58DE","company":"长江电力","stock_code":"600900.SH","date":"20241101","broker":"长城证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

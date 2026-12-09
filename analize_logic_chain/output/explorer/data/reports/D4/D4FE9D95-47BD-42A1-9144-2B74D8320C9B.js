@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D4FE9D95-47BD-42A1-9144-2B74D8320C9B",{"meta":{"report_id":"D4FE9D95-47BD-42A1-9144-2B74D8320C9B","company":"招商蛇口","stock_code":"001979.SZ","date":"20241031","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

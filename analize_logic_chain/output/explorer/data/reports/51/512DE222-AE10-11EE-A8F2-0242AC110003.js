@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("512DE222-AE10-11EE-A8F2-0242AC110003",{"meta":{"report_id":"512DE222-AE10-11EE-A8F2-0242AC110003","company":"今世缘","stock_code":"603369.SH","date":"20240107","broker":"浙商证券","report_type":"未知","n_sentences":33,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

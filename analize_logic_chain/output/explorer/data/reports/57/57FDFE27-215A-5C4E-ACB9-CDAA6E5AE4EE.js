@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("57FDFE27-215A-5C4E-ACB9-CDAA6E5AE4EE",{"meta":{"report_id":"57FDFE27-215A-5C4E-ACB9-CDAA6E5AE4EE","company":"赛力斯","stock_code":"601127.SH","date":"20240624","broker":"华鑫证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

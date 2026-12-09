@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("604181F0-4582-4E92-A082-35F2B86D936A",{"meta":{"report_id":"604181F0-4582-4E92-A082-35F2B86D936A","company":"爱美客","stock_code":"300896.SZ","date":"20240425","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

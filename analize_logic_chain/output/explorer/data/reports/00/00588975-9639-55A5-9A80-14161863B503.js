@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("00588975-9639-55A5-9A80-14161863B503",{"meta":{"report_id":"00588975-9639-55A5-9A80-14161863B503","company":"润泽科技","stock_code":"300442.SZ","date":"20240422","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

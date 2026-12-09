@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87CADF9C-3D5F-53A0-A789-2840FF7E9195",{"meta":{"report_id":"87CADF9C-3D5F-53A0-A789-2840FF7E9195","company":"中信特钢","stock_code":"000708.SZ","date":"20240825","broker":"国信证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

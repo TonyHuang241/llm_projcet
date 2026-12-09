@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("144B4B36-E99C-582E-A10B-EDB27C1AC147",{"meta":{"report_id":"144B4B36-E99C-582E-A10B-EDB27C1AC147","company":"国电南瑞","stock_code":"600406.SH","date":"20240429","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

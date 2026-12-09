@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D76197F-F364-5439-BAFE-632F5A7D4CA1",{"meta":{"report_id":"4D76197F-F364-5439-BAFE-632F5A7D4CA1","company":"宝信软件","stock_code":"600845.SH","date":"20240828","broker":"国信证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

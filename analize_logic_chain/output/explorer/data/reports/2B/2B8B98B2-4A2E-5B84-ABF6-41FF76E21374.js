@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B8B98B2-4A2E-5B84-ABF6-41FF76E21374",{"meta":{"report_id":"2B8B98B2-4A2E-5B84-ABF6-41FF76E21374","company":"长安汽车","stock_code":"000625.SZ","date":"20240508","broker":"平安证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

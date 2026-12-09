@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FCA485C5-4FF8-5C9D-A9D7-76AB40F4C880",{"meta":{"report_id":"FCA485C5-4FF8-5C9D-A9D7-76AB40F4C880","company":"紫光股份","stock_code":"000938.SZ","date":"20240828","broker":"华西证券","report_type":"公司","n_sentences":1,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

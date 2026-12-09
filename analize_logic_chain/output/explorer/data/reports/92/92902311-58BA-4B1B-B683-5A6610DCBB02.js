@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92902311-58BA-4B1B-B683-5A6610DCBB02",{"meta":{"report_id":"92902311-58BA-4B1B-B683-5A6610DCBB02","company":"贝泰妮","stock_code":"300957.SZ","date":"20240303","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

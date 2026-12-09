@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E92D6554-6EB1-52F0-983F-6397F5F84D09",{"meta":{"report_id":"E92D6554-6EB1-52F0-983F-6397F5F84D09","company":"晶澳科技","stock_code":"002459.SZ","date":"20240508","broker":"德邦证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

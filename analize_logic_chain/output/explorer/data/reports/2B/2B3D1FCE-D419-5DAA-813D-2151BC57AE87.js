@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B3D1FCE-D419-5DAA-813D-2151BC57AE87",{"meta":{"report_id":"2B3D1FCE-D419-5DAA-813D-2151BC57AE87","company":"万科A","stock_code":"000002.SZ","date":"20240523","broker":"方正证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

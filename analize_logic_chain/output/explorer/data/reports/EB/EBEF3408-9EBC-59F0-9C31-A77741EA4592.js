@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBEF3408-9EBC-59F0-9C31-A77741EA4592",{"meta":{"report_id":"EBEF3408-9EBC-59F0-9C31-A77741EA4592","company":"沪电股份","stock_code":"002463.SZ","date":"20240327","broker":"开源证券","report_type":"公司","n_sentences":8,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

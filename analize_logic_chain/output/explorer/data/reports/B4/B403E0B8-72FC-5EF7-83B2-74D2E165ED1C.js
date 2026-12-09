@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B403E0B8-72FC-5EF7-83B2-74D2E165ED1C",{"meta":{"report_id":"B403E0B8-72FC-5EF7-83B2-74D2E165ED1C","company":"长春高新","stock_code":"000661.SZ","date":"20240818","broker":"德邦证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

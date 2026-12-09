@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F23A4763-A7D0-511E-AA9D-96F386279508",{"meta":{"report_id":"F23A4763-A7D0-511E-AA9D-96F386279508","company":"青岛啤酒","stock_code":"600600.SH","date":"20240429","broker":"华鑫证券","report_type":"公司","n_sentences":7,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

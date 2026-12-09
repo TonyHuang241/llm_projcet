@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45082467-6BE8-58B3-84C3-DA33EC0E6ACF",{"meta":{"report_id":"45082467-6BE8-58B3-84C3-DA33EC0E6ACF","company":"科大讯飞","stock_code":"002230.SZ","date":"20241021","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

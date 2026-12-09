@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D23AA34B-FFC2-55B7-B961-24399B3EAF6F",{"meta":{"report_id":"D23AA34B-FFC2-55B7-B961-24399B3EAF6F","company":"徐工机械","stock_code":"000425.SZ","date":"20240829","broker":"国联证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

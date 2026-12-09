@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5390E24-C6AE-4C94-85D5-71CAE48BE8F2",{"meta":{"report_id":"C5390E24-C6AE-4C94-85D5-71CAE48BE8F2","company":"海尔智家","stock_code":"600690.SH","date":"20241030","broker":"太平洋证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

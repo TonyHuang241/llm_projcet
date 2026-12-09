@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54C914DB-F63F-5C47-BE51-30A4260544FC",{"meta":{"report_id":"54C914DB-F63F-5C47-BE51-30A4260544FC","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240815","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

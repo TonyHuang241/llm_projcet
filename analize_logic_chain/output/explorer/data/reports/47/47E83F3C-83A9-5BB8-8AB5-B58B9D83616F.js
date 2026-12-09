@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("47E83F3C-83A9-5BB8-8AB5-B58B9D83616F",{"meta":{"report_id":"47E83F3C-83A9-5BB8-8AB5-B58B9D83616F","company":"江西铜业","stock_code":"600362.SH","date":"20240730","broker":"海通证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C004C5C4-B3FE-4249-9BD8-0C1395F11217",{"meta":{"report_id":"C004C5C4-B3FE-4249-9BD8-0C1395F11217","company":"万华化学","stock_code":"600309.SH","date":"20240728","broker":"申万宏源","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

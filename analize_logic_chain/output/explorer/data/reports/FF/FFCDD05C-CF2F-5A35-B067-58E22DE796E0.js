@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFCDD05C-CF2F-5A35-B067-58E22DE796E0",{"meta":{"report_id":"FFCDD05C-CF2F-5A35-B067-58E22DE796E0","company":"海螺水泥","stock_code":"600585.SH","date":"20241103","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

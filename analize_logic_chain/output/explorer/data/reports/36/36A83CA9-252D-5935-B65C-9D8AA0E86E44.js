@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36A83CA9-252D-5935-B65C-9D8AA0E86E44",{"meta":{"report_id":"36A83CA9-252D-5935-B65C-9D8AA0E86E44","company":"凯莱英","stock_code":"002821.SZ","date":"20240408","broker":"海通证券","report_type":"公司","n_sentences":28,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3789CE3-2E64-53B4-B7FC-F3816C37C11A",{"meta":{"report_id":"C3789CE3-2E64-53B4-B7FC-F3816C37C11A","company":"长电科技","stock_code":"600584.SH","date":"20241026","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

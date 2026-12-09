@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0A48B742-B9F0-11EE-823D-0242AC110003",{"meta":{"report_id":"0A48B742-B9F0-11EE-823D-0242AC110003","company":"阳光电源","stock_code":"300274.SZ","date":"20240123","broker":"中国银河","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F116AEEC-CE5A-5CF5-B634-E6CB9513CDD8",{"meta":{"report_id":"F116AEEC-CE5A-5CF5-B634-E6CB9513CDD8","company":"分众传媒","stock_code":"002027.SZ","date":"20240811","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

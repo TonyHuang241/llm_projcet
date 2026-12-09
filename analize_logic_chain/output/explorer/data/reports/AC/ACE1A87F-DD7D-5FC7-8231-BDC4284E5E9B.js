@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ACE1A87F-DD7D-5FC7-8231-BDC4284E5E9B",{"meta":{"report_id":"ACE1A87F-DD7D-5FC7-8231-BDC4284E5E9B","company":"中国平安","stock_code":"601318.SH","date":"20241021","broker":"方正证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

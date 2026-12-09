@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64A9B246-C605-52C3-9233-0231A8E489CA",{"meta":{"report_id":"64A9B246-C605-52C3-9233-0231A8E489CA","company":"中国中免","stock_code":"601888.SH","date":"20240409","broker":"东莞证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

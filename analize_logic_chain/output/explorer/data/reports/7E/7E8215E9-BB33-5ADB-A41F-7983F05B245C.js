@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7E8215E9-BB33-5ADB-A41F-7983F05B245C",{"meta":{"report_id":"7E8215E9-BB33-5ADB-A41F-7983F05B245C","company":"赣锋锂业","stock_code":"002460.SZ","date":"20240410","broker":"国投证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

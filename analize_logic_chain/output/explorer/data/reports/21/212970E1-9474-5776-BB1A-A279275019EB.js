@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("212970E1-9474-5776-BB1A-A279275019EB",{"meta":{"report_id":"212970E1-9474-5776-BB1A-A279275019EB","company":"分众传媒","stock_code":"002027.SZ","date":"20240409","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

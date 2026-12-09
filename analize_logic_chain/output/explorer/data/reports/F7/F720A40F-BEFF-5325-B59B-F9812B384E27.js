@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F720A40F-BEFF-5325-B59B-F9812B384E27",{"meta":{"report_id":"F720A40F-BEFF-5325-B59B-F9812B384E27","company":"韦尔股份","stock_code":"603501.SH","date":"20241028","broker":"中银证券","report_type":"公司","n_sentences":26,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

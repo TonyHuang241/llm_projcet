@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5BD3B128-C005-11EE-823D-0242AC110003",{"meta":{"report_id":"5BD3B128-C005-11EE-823D-0242AC110003","company":"锦江酒店","stock_code":"600754.SH","date":"20240130","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

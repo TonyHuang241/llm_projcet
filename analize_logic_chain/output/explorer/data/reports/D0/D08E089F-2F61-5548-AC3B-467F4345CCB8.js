@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D08E089F-2F61-5548-AC3B-467F4345CCB8",{"meta":{"report_id":"D08E089F-2F61-5548-AC3B-467F4345CCB8","company":"中国建筑","stock_code":"601668.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

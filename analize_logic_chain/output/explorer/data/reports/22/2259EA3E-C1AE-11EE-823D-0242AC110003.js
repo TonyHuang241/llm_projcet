@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2259EA3E-C1AE-11EE-823D-0242AC110003",{"meta":{"report_id":"2259EA3E-C1AE-11EE-823D-0242AC110003","company":"中国神华","stock_code":"601088.SH","date":"20240202","broker":"山西证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B75C1801-282E-5510-AA9E-F61FE01F6518",{"meta":{"report_id":"B75C1801-282E-5510-AA9E-F61FE01F6518","company":"北方华创","stock_code":"002371.SZ","date":"20240501","broker":"财通证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

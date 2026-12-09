@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("17061C87-F950-5D4E-AA89-BDB6B3FACFB1",{"meta":{"report_id":"17061C87-F950-5D4E-AA89-BDB6B3FACFB1","company":"银泰黄金","stock_code":"000975.SZ","date":"20240326","broker":"中邮证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

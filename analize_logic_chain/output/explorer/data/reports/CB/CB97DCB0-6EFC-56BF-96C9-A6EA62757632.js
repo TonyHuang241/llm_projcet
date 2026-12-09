@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CB97DCB0-6EFC-56BF-96C9-A6EA62757632",{"meta":{"report_id":"CB97DCB0-6EFC-56BF-96C9-A6EA62757632","company":"今世缘","stock_code":"603369.SH","date":"20240505","broker":"兴业证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

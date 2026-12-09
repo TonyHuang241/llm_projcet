@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE403134-9814-4CB5-ADB3-FE4E76DD8B84",{"meta":{"report_id":"FE403134-9814-4CB5-ADB3-FE4E76DD8B84","company":"巨化股份","stock_code":"600160.SH","date":"20241029","broker":"首创证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

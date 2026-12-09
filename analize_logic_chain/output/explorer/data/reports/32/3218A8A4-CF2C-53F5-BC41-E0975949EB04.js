@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3218A8A4-CF2C-53F5-BC41-E0975949EB04",{"meta":{"report_id":"3218A8A4-CF2C-53F5-BC41-E0975949EB04","company":"中兴通讯","stock_code":"000063.SZ","date":"20241028","broker":"长城证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

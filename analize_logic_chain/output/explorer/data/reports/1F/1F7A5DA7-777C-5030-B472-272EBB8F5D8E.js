@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F7A5DA7-777C-5030-B472-272EBB8F5D8E",{"meta":{"report_id":"1F7A5DA7-777C-5030-B472-272EBB8F5D8E","company":"万科A","stock_code":"000002.SZ","date":"20241115","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

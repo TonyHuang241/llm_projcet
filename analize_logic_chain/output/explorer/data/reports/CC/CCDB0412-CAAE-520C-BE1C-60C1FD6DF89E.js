@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCDB0412-CAAE-520C-BE1C-60C1FD6DF89E",{"meta":{"report_id":"CCDB0412-CAAE-520C-BE1C-60C1FD6DF89E","company":"中国太保","stock_code":"601601.SH","date":"20240426","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

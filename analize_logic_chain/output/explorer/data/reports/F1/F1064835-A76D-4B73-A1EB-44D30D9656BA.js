@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1064835-A76D-4B73-A1EB-44D30D9656BA",{"meta":{"report_id":"F1064835-A76D-4B73-A1EB-44D30D9656BA","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240429","broker":"华西证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF98D0F2-CA0D-5460-93FC-35A7483C270A",{"meta":{"report_id":"CF98D0F2-CA0D-5460-93FC-35A7483C270A","company":"中国广核","stock_code":"003816.SZ","date":"20240427","broker":"国泰君安","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

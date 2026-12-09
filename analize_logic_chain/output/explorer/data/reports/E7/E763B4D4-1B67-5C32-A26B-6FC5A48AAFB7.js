@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E763B4D4-1B67-5C32-A26B-6FC5A48AAFB7",{"meta":{"report_id":"E763B4D4-1B67-5C32-A26B-6FC5A48AAFB7","company":"新华保险","stock_code":"601336.SH","date":"20240903","broker":"国投证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

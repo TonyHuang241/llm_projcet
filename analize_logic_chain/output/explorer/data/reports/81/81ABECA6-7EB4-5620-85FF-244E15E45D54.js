@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("81ABECA6-7EB4-5620-85FF-244E15E45D54",{"meta":{"report_id":"81ABECA6-7EB4-5620-85FF-244E15E45D54","company":"中煤能源","stock_code":"601898.SH","date":"20240321","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("750E391E-CEC0-11EE-856A-0242AC110003",{"meta":{"report_id":"750E391E-CEC0-11EE-856A-0242AC110003","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240218","broker":"太平洋证券","report_type":"公司","n_sentences":33,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

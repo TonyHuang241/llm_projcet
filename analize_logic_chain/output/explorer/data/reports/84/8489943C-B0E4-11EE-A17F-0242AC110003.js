@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8489943C-B0E4-11EE-A17F-0242AC110003",{"meta":{"report_id":"8489943C-B0E4-11EE-A17F-0242AC110003","company":"贵州茅台","stock_code":"600519.SH","date":"20240111","broker":"首创证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

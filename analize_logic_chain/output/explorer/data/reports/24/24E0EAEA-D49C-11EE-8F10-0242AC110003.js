@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24E0EAEA-D49C-11EE-8F10-0242AC110003",{"meta":{"report_id":"24E0EAEA-D49C-11EE-8F10-0242AC110003","company":"恒立液压","stock_code":"601100.SH","date":"20240226","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

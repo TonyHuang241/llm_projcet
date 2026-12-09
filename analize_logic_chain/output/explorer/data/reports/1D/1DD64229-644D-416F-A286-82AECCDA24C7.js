@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1DD64229-644D-416F-A286-82AECCDA24C7",{"meta":{"report_id":"1DD64229-644D-416F-A286-82AECCDA24C7","company":"江苏银行","stock_code":"600919.SH","date":"20241031","broker":"中泰证券","report_type":"公司","n_sentences":54,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

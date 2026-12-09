@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D870609E-85CB-55A8-A6F3-2837E928359E",{"meta":{"report_id":"D870609E-85CB-55A8-A6F3-2837E928359E","company":"中际旭创","stock_code":"300308.SZ","date":"20241022","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

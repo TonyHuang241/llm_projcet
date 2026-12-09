@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD15140B-FB4A-529C-A7DE-68FD31DA101E",{"meta":{"report_id":"FD15140B-FB4A-529C-A7DE-68FD31DA101E","company":"爱美客","stock_code":"300896.SZ","date":"20240321","broker":"海通证券","report_type":"公司","n_sentences":27,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

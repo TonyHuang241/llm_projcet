@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8ACA3F06-185D-5EBE-929F-06550AA33D47",{"meta":{"report_id":"8ACA3F06-185D-5EBE-929F-06550AA33D47","company":"兆易创新","stock_code":"603986.SH","date":"20240420","broker":"国投证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

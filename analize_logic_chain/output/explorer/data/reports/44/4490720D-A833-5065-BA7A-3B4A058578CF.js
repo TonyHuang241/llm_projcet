@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4490720D-A833-5065-BA7A-3B4A058578CF",{"meta":{"report_id":"4490720D-A833-5065-BA7A-3B4A058578CF","company":"浪潮信息","stock_code":"000977.SZ","date":"20240407","broker":"国海证券","report_type":"公司","n_sentences":28,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED79A41C-FB33-552E-905E-9435606C6CEC",{"meta":{"report_id":"ED79A41C-FB33-552E-905E-9435606C6CEC","company":"龙源电力","stock_code":"001289.SZ","date":"20240329","broker":"德邦证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

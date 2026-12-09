@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98745920-51EB-50FE-93CD-1B325CA79DC0",{"meta":{"report_id":"98745920-51EB-50FE-93CD-1B325CA79DC0","company":"中国人寿","stock_code":"601628.SH","date":"20240830","broker":"华西证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("14A58CA2-237A-4D55-B6EE-1395C2267A8C",{"meta":{"report_id":"14A58CA2-237A-4D55-B6EE-1395C2267A8C","company":"亿联网络","stock_code":"300628.SZ","date":"20240424","broker":"华西证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

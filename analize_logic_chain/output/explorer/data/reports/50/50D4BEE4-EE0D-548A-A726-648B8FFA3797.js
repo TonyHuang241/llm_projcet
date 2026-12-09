@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("50D4BEE4-EE0D-548A-A726-648B8FFA3797",{"meta":{"report_id":"50D4BEE4-EE0D-548A-A726-648B8FFA3797","company":"三七互娱","stock_code":"002555.SZ","date":"20240827","broker":"华安证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

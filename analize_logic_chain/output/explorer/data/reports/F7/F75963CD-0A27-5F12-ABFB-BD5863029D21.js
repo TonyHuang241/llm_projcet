@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F75963CD-0A27-5F12-ABFB-BD5863029D21",{"meta":{"report_id":"F75963CD-0A27-5F12-ABFB-BD5863029D21","company":"恒力石化","stock_code":"600346.SH","date":"20240825","broker":"海通证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

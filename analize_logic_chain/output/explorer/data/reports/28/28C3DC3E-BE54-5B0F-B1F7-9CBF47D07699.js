@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("28C3DC3E-BE54-5B0F-B1F7-9CBF47D07699",{"meta":{"report_id":"28C3DC3E-BE54-5B0F-B1F7-9CBF47D07699","company":"藏格矿业","stock_code":"000408.SZ","date":"20240322","broker":"国投证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

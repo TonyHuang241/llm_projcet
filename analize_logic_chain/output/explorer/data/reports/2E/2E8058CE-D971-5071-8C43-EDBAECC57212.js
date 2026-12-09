@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2E8058CE-D971-5071-8C43-EDBAECC57212",{"meta":{"report_id":"2E8058CE-D971-5071-8C43-EDBAECC57212","company":"招商蛇口","stock_code":"001979.SZ","date":"20240319","broker":"平安证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

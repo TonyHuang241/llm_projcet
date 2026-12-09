@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F2EB9763-C515-4A31-B650-93B5DE6633E1",{"meta":{"report_id":"F2EB9763-C515-4A31-B650-93B5DE6633E1","company":"中航西飞","stock_code":"000768.SZ","date":"20240513","broker":"长江证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

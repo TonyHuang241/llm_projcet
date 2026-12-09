@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9A96A2CC-CB9E-11EE-856A-0242AC110003",{"meta":{"report_id":"9A96A2CC-CB9E-11EE-856A-0242AC110003","company":"晶盛机电","stock_code":"300316.SZ","date":"20240209","broker":"浙商证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

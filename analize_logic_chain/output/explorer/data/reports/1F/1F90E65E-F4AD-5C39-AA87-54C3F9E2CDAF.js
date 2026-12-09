@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1F90E65E-F4AD-5C39-AA87-54C3F9E2CDAF",{"meta":{"report_id":"1F90E65E-F4AD-5C39-AA87-54C3F9E2CDAF","company":"天合光能","stock_code":"688599.SH","date":"20240427","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

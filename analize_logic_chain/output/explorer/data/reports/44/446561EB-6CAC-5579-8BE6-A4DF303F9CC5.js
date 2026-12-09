@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("446561EB-6CAC-5579-8BE6-A4DF303F9CC5",{"meta":{"report_id":"446561EB-6CAC-5579-8BE6-A4DF303F9CC5","company":"福斯特","stock_code":"603806.SH","date":"20241106","broker":"长江证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E404AF54-D567-5FFF-84A6-8B2D16E98908",{"meta":{"report_id":"E404AF54-D567-5FFF-84A6-8B2D16E98908","company":"北京君正","stock_code":"300223.SZ","date":"20240901","broker":"华安证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

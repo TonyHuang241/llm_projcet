@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B6ED77A-6DF5-46FD-830C-90C00D265104",{"meta":{"report_id":"0B6ED77A-6DF5-46FD-830C-90C00D265104","company":"潍柴动力","stock_code":"000338.SZ","date":"20240326","broker":"招商证券","report_type":"公司","n_sentences":23,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

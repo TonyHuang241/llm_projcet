@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4ABB947F-A7B8-5EA6-AF67-3F813340B633",{"meta":{"report_id":"4ABB947F-A7B8-5EA6-AF67-3F813340B633","company":"金山办公","stock_code":"688111.SH","date":"20240326","broker":"海通证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

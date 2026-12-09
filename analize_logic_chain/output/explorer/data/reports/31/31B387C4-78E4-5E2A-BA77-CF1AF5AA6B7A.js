@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("31B387C4-78E4-5E2A-BA77-CF1AF5AA6B7A",{"meta":{"report_id":"31B387C4-78E4-5E2A-BA77-CF1AF5AA6B7A","company":"古井贡酒","stock_code":"000596.SZ","date":"20240602","broker":"东吴证券","report_type":"公司","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

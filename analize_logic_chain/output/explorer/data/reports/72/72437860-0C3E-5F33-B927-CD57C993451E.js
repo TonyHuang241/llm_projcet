@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72437860-0C3E-5F33-B927-CD57C993451E",{"meta":{"report_id":"72437860-0C3E-5F33-B927-CD57C993451E","company":"华兰生物","stock_code":"002007.SZ","date":"20240401","broker":"西部证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

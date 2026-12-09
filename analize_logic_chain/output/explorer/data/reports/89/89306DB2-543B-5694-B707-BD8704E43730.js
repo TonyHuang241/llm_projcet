@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89306DB2-543B-5694-B707-BD8704E43730",{"meta":{"report_id":"89306DB2-543B-5694-B707-BD8704E43730","company":"宝信软件","stock_code":"600845.SH","date":"20240822","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

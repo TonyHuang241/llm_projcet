@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CDF3743B-A625-5DB7-A769-A9EC3299A0D4",{"meta":{"report_id":"CDF3743B-A625-5DB7-A769-A9EC3299A0D4","company":"招商蛇口","stock_code":"001979.SZ","date":"20240410","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("20EFF265-D728-5C08-99FC-F3EAA7938CA1",{"meta":{"report_id":"20EFF265-D728-5C08-99FC-F3EAA7938CA1","company":"拓普集团","stock_code":"601689.SH","date":"20240901","broker":"太平洋证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

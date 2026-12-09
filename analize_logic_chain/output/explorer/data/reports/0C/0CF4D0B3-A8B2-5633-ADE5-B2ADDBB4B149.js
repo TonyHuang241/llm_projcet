@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0CF4D0B3-A8B2-5633-ADE5-B2ADDBB4B149",{"meta":{"report_id":"0CF4D0B3-A8B2-5633-ADE5-B2ADDBB4B149","company":"民生银行","stock_code":"600016.SH","date":"20241113","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

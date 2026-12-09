@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6937BC09-B54A-57E7-A1AE-0D763C48B721",{"meta":{"report_id":"6937BC09-B54A-57E7-A1AE-0D763C48B721","company":"德业股份","stock_code":"605117.SH","date":"20240617","broker":"东方财富证券","report_type":"未知","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

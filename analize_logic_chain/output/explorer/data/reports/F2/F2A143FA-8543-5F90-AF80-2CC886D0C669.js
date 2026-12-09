@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F2A143FA-8543-5F90-AF80-2CC886D0C669",{"meta":{"report_id":"F2A143FA-8543-5F90-AF80-2CC886D0C669","company":"浪潮信息","stock_code":"000977.SZ","date":"20241108","broker":"财信证券","report_type":"公司","n_sentences":10,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

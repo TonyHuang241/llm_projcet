@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("100F2A56-1354-5A64-8984-DE21B8DAE581",{"meta":{"report_id":"100F2A56-1354-5A64-8984-DE21B8DAE581","company":"国投资本","stock_code":"600061.SH","date":"20240401","broker":"海通证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

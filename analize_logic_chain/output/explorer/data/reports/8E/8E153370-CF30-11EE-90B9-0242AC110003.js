@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8E153370-CF30-11EE-90B9-0242AC110003",{"meta":{"report_id":"8E153370-CF30-11EE-90B9-0242AC110003","company":"广汽集团","stock_code":"601238.SH","date":"20240219","broker":"东吴证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

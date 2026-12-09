@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7099CECD-915B-548C-A9D3-81EF38686911",{"meta":{"report_id":"7099CECD-915B-548C-A9D3-81EF38686911","company":"爱旭股份","stock_code":"600732.SH","date":"20241129","broker":"西部证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

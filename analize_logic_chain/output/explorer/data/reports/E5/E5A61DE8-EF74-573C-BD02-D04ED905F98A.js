@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5A61DE8-EF74-573C-BD02-D04ED905F98A",{"meta":{"report_id":"E5A61DE8-EF74-573C-BD02-D04ED905F98A","company":"宝信软件","stock_code":"600845.SH","date":"20240718","broker":"开源证券","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

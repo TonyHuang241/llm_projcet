@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB01D9E6-34AB-48EA-B883-0808AAE158D0",{"meta":{"report_id":"DB01D9E6-34AB-48EA-B883-0808AAE158D0","company":"五粮液","stock_code":"000858.SZ","date":"20240901","broker":"长城证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

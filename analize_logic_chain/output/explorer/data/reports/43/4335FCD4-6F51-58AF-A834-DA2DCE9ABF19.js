@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4335FCD4-6F51-58AF-A834-DA2DCE9ABF19",{"meta":{"report_id":"4335FCD4-6F51-58AF-A834-DA2DCE9ABF19","company":"浪潮信息","stock_code":"000977.SZ","date":"20240507","broker":"兴业证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C746C2E-89DD-4D96-B25D-5A1136D7EA95",{"meta":{"report_id":"1C746C2E-89DD-4D96-B25D-5A1136D7EA95","company":"中国东航","stock_code":"600115.SH","date":"20241102","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

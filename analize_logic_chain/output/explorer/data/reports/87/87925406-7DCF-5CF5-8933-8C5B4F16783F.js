@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87925406-7DCF-5CF5-8933-8C5B4F16783F",{"meta":{"report_id":"87925406-7DCF-5CF5-8933-8C5B4F16783F","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240826","broker":"光大证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

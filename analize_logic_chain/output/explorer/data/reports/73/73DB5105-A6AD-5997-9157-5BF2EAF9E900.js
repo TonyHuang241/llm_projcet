@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("73DB5105-A6AD-5997-9157-5BF2EAF9E900",{"meta":{"report_id":"73DB5105-A6AD-5997-9157-5BF2EAF9E900","company":"洛阳钼业","stock_code":"603993.SH","date":"20240911","broker":"华源证券","report_type":"公司","n_sentences":64,"n_queries":17,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

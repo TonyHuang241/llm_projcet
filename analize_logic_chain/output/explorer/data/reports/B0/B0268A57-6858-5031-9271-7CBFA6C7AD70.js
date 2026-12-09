@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0268A57-6858-5031-9271-7CBFA6C7AD70",{"meta":{"report_id":"B0268A57-6858-5031-9271-7CBFA6C7AD70","company":"新易盛","stock_code":"300502.SZ","date":"20241024","broker":"国盛证券","report_type":"公司","n_sentences":13,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

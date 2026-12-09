@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AD452649-5941-5C40-9603-94FC289CDFBE",{"meta":{"report_id":"AD452649-5941-5C40-9603-94FC289CDFBE","company":"石头科技","stock_code":"688169.SH","date":"20241108","broker":"浙商证券","report_type":"公司","n_sentences":10,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("11FD851C-505C-5E5A-AFD8-FF499C778C9E",{"meta":{"report_id":"11FD851C-505C-5E5A-AFD8-FF499C778C9E","company":"亿联网络","stock_code":"300628.SZ","date":"20240827","broker":"浙商证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

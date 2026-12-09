@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3483C7EA-B789-11EE-AEE0-0242AC110003",{"meta":{"report_id":"3483C7EA-B789-11EE-AEE0-0242AC110003","company":"中国中铁","stock_code":"601390.SH","date":"20240119","broker":"中信建投","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

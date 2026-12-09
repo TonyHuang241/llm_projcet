@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2FB17737-960D-597F-8642-255C660ADD6C",{"meta":{"report_id":"2FB17737-960D-597F-8642-255C660ADD6C","company":"宁德时代","stock_code":"300750.SZ","date":"20241211","broker":"海通证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

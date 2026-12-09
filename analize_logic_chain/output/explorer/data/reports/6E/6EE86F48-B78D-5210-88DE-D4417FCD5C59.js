@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6EE86F48-B78D-5210-88DE-D4417FCD5C59",{"meta":{"report_id":"6EE86F48-B78D-5210-88DE-D4417FCD5C59","company":"科大讯飞","stock_code":"002230.SZ","date":"20240821","broker":"浙商证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4DC7E475-A46F-51F5-BBE7-34F058B2847E",{"meta":{"report_id":"4DC7E475-A46F-51F5-BBE7-34F058B2847E","company":"中国石油","stock_code":"601857.SH","date":"20240403","broker":"中银证券","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

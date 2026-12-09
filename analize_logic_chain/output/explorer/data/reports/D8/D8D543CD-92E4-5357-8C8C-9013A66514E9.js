@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D8D543CD-92E4-5357-8C8C-9013A66514E9",{"meta":{"report_id":"D8D543CD-92E4-5357-8C8C-9013A66514E9","company":"宇通客车","stock_code":"600066.SH","date":"20241213","broker":"中原证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

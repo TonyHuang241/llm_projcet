@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A10D0641-F97B-540D-AD7A-802102518098",{"meta":{"report_id":"A10D0641-F97B-540D-AD7A-802102518098","company":"牧原股份","stock_code":"002714.SZ","date":"20241008","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

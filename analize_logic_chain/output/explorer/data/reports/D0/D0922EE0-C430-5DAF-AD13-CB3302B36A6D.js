@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D0922EE0-C430-5DAF-AD13-CB3302B36A6D",{"meta":{"report_id":"D0922EE0-C430-5DAF-AD13-CB3302B36A6D","company":"时代电气","stock_code":"688187.SH","date":"20240402","broker":"东方财富证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

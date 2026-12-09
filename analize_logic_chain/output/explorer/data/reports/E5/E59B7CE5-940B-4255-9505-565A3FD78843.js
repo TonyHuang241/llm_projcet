@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E59B7CE5-940B-4255-9505-565A3FD78843",{"meta":{"report_id":"E59B7CE5-940B-4255-9505-565A3FD78843","company":"中国铁建","stock_code":"601186.SH","date":"20241101","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

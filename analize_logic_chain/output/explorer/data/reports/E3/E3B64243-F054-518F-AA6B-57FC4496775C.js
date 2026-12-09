@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E3B64243-F054-518F-AA6B-57FC4496775C",{"meta":{"report_id":"E3B64243-F054-518F-AA6B-57FC4496775C","company":"澜起科技","stock_code":"688008.SH","date":"20240411","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

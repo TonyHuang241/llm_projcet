@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B838824-E420-5568-ADF8-D5132D6D947D",{"meta":{"report_id":"9B838824-E420-5568-ADF8-D5132D6D947D","company":"金山办公","stock_code":"688111.SH","date":"20241031","broker":"东兴证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

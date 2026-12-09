@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51A3B84E-EC3A-57F1-A017-538077B4B205",{"meta":{"report_id":"51A3B84E-EC3A-57F1-A017-538077B4B205","company":"国泰君安","stock_code":"601211.SH","date":"20240430","broker":"广发证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

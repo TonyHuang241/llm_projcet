@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("44ACBEB1-4A1A-58B9-9023-D07C0E21B066",{"meta":{"report_id":"44ACBEB1-4A1A-58B9-9023-D07C0E21B066","company":"万科A","stock_code":"000002.SZ","date":"20240607","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

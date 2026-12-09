@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA410B91-FD20-557E-A352-9068CD853A94",{"meta":{"report_id":"FA410B91-FD20-557E-A352-9068CD853A94","company":"中联重科","stock_code":"000157.SZ","date":"20240515","broker":"东方证券","report_type":"未知","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

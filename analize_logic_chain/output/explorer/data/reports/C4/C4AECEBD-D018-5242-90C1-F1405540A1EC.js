@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C4AECEBD-D018-5242-90C1-F1405540A1EC",{"meta":{"report_id":"C4AECEBD-D018-5242-90C1-F1405540A1EC","company":"石头科技","stock_code":"688169.SH","date":"20240905","broker":"海通证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

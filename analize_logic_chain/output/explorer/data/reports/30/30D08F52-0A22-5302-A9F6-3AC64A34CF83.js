@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("30D08F52-0A22-5302-A9F6-3AC64A34CF83",{"meta":{"report_id":"30D08F52-0A22-5302-A9F6-3AC64A34CF83","company":"中金黄金","stock_code":"600489.SH","date":"20241104","broker":"华安证券","report_type":"未知","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

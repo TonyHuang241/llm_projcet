@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("18193A6E-4AB2-5834-8748-4F65BED43912",{"meta":{"report_id":"18193A6E-4AB2-5834-8748-4F65BED43912","company":"海天味业","stock_code":"603288.SH","date":"20241028","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

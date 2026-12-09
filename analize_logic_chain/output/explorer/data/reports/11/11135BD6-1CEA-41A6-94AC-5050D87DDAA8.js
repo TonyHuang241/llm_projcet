@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("11135BD6-1CEA-41A6-94AC-5050D87DDAA8",{"meta":{"report_id":"11135BD6-1CEA-41A6-94AC-5050D87DDAA8","company":"中科曙光","stock_code":"603019.SH","date":"20240417","broker":"方正证券","report_type":"公司","n_sentences":29,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

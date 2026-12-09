@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2CEA9B98-94F5-5B5F-A053-5317C03454EA",{"meta":{"report_id":"2CEA9B98-94F5-5B5F-A053-5317C03454EA","company":"江苏银行","stock_code":"600919.SH","date":"20240516","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

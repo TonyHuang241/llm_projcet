@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D47A714A-BE9C-5B4E-B100-06ECEA52902D",{"meta":{"report_id":"D47A714A-BE9C-5B4E-B100-06ECEA52902D","company":"中煤能源","stock_code":"601898.SH","date":"20241024","broker":"开源证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

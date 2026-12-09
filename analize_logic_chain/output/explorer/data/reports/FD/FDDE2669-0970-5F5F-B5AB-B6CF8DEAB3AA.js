@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FDDE2669-0970-5F5F-B5AB-B6CF8DEAB3AA",{"meta":{"report_id":"FDDE2669-0970-5F5F-B5AB-B6CF8DEAB3AA","company":"宁德时代","stock_code":"300750.SZ","date":"20240416","broker":"信达证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC36F30E-7544-5E04-8C55-F5855E816D80",{"meta":{"report_id":"FC36F30E-7544-5E04-8C55-F5855E816D80","company":"中国铁建","stock_code":"601186.SH","date":"20240126","broker":"兴业证券","report_type":"公司","n_sentences":39,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("57B7A6AB-6BBF-5605-A003-1D6A95829648",{"meta":{"report_id":"57B7A6AB-6BBF-5605-A003-1D6A95829648","company":"海天味业","stock_code":"603288.SH","date":"20241029","broker":"平安证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

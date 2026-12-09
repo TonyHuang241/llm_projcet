@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A1D2EFF-AB47-56FF-9C74-9D0621899AA3",{"meta":{"report_id":"6A1D2EFF-AB47-56FF-9C74-9D0621899AA3","company":"中国人保","stock_code":"601319.SH","date":"20240521","broker":"方正证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

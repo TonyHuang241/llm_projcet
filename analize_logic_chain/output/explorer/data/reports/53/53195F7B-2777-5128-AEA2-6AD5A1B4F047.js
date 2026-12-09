@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("53195F7B-2777-5128-AEA2-6AD5A1B4F047",{"meta":{"report_id":"53195F7B-2777-5128-AEA2-6AD5A1B4F047","company":"联影医疗","stock_code":"688271.SH","date":"20241224","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

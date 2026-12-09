@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60B56BFD-001B-474A-AFAD-B95F57ABB8C9",{"meta":{"report_id":"60B56BFD-001B-474A-AFAD-B95F57ABB8C9","company":"卫星化学","stock_code":"002648.SZ","date":"20240304","broker":"华创证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F8DA5182-EBAB-50A3-BE9C-1C2091CCFD22",{"meta":{"report_id":"F8DA5182-EBAB-50A3-BE9C-1C2091CCFD22","company":"交通银行","stock_code":"601328.SH","date":"20240401","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

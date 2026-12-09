@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C2449E51-FABD-50C4-9EF2-8EF5D3BD109A",{"meta":{"report_id":"C2449E51-FABD-50C4-9EF2-8EF5D3BD109A","company":"星宇股份","stock_code":"601799.SH","date":"20241124","broker":"浙商证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

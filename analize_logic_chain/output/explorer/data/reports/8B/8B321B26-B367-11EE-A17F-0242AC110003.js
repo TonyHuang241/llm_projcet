@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B321B26-B367-11EE-A17F-0242AC110003",{"meta":{"report_id":"8B321B26-B367-11EE-A17F-0242AC110003","company":"中微公司","stock_code":"688012.SH","date":"20240115","broker":"东方证券","report_type":"未知","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

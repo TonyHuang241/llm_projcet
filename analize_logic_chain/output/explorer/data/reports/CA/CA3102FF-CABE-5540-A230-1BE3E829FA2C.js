@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA3102FF-CABE-5540-A230-1BE3E829FA2C",{"meta":{"report_id":"CA3102FF-CABE-5540-A230-1BE3E829FA2C","company":"盐湖股份","stock_code":"000792.SZ","date":"20240523","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

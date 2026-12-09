@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFAB1261-25E1-5491-9D9C-8F8C68BE7880",{"meta":{"report_id":"FFAB1261-25E1-5491-9D9C-8F8C68BE7880","company":"立讯精密","stock_code":"002475.SZ","date":"20241112","broker":"华鑫证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

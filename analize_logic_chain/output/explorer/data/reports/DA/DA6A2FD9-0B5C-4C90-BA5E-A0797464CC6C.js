@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA6A2FD9-0B5C-4C90-BA5E-A0797464CC6C",{"meta":{"report_id":"DA6A2FD9-0B5C-4C90-BA5E-A0797464CC6C","company":"中国太保","stock_code":"601601.SH","date":"20240427","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

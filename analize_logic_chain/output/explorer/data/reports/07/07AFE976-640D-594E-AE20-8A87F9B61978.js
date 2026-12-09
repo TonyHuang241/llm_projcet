@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07AFE976-640D-594E-AE20-8A87F9B61978",{"meta":{"report_id":"07AFE976-640D-594E-AE20-8A87F9B61978","company":"中国人寿","stock_code":"601628.SH","date":"20240830","broker":"方正证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

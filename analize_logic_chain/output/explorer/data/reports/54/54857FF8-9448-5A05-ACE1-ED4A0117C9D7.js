@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54857FF8-9448-5A05-ACE1-ED4A0117C9D7",{"meta":{"report_id":"54857FF8-9448-5A05-ACE1-ED4A0117C9D7","company":"华能国际","stock_code":"600011.SH","date":"20240911","broker":"广发证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

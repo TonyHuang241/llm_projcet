@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B266A446-0655-5A96-8343-13CD9E79EC6C",{"meta":{"report_id":"B266A446-0655-5A96-8343-13CD9E79EC6C","company":"中航光电","stock_code":"002179.SZ","date":"20240829","broker":"东吴证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

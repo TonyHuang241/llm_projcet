@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5A51FC53-996B-5A01-8071-CFAD1AEE466B",{"meta":{"report_id":"5A51FC53-996B-5A01-8071-CFAD1AEE466B","company":"东鹏饮料","stock_code":"605499.SH","date":"20241214","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98C74115-99F4-5764-BA12-B053B8DC0DF3",{"meta":{"report_id":"98C74115-99F4-5764-BA12-B053B8DC0DF3","company":"中国通号","stock_code":"688009.SH","date":"20240327","broker":"华鑫证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

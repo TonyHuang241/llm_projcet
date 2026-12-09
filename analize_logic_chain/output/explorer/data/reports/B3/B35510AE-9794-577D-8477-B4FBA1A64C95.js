@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B35510AE-9794-577D-8477-B4FBA1A64C95",{"meta":{"report_id":"B35510AE-9794-577D-8477-B4FBA1A64C95","company":"立讯精密","stock_code":"002475.SZ","date":"20241111","broker":"海通证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

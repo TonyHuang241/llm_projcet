@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A84B0F7-C8E7-5875-97AC-5405BA7215BA",{"meta":{"report_id":"1A84B0F7-C8E7-5875-97AC-5405BA7215BA","company":"天赐材料","stock_code":"002709.SZ","date":"20241027","broker":"民生证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

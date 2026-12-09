@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("12FDB539-90A9-4D6D-ADCC-44DA55BCF73E",{"meta":{"report_id":"12FDB539-90A9-4D6D-ADCC-44DA55BCF73E","company":"今世缘","stock_code":"603369.SH","date":"20241128","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E4D26AEC-C1A3-11EE-823D-0242AC110003",{"meta":{"report_id":"E4D26AEC-C1A3-11EE-823D-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240202","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

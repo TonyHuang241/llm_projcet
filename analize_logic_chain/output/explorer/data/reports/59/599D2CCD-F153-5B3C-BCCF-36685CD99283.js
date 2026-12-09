@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("599D2CCD-F153-5B3C-BCCF-36685CD99283",{"meta":{"report_id":"599D2CCD-F153-5B3C-BCCF-36685CD99283","company":"南方航空","stock_code":"600029.SH","date":"20240430","broker":"中泰证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

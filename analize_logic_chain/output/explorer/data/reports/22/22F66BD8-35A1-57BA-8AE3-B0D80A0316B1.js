@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22F66BD8-35A1-57BA-8AE3-B0D80A0316B1",{"meta":{"report_id":"22F66BD8-35A1-57BA-8AE3-B0D80A0316B1","company":"中国中免","stock_code":"601888.SH","date":"20241105","broker":"中银证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

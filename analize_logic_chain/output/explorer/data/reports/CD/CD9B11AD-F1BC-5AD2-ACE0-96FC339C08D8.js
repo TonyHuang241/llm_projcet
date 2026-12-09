@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD9B11AD-F1BC-5AD2-ACE0-96FC339C08D8",{"meta":{"report_id":"CD9B11AD-F1BC-5AD2-ACE0-96FC339C08D8","company":"爱美客","stock_code":"300896.SZ","date":"20241027","broker":"财信证券","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

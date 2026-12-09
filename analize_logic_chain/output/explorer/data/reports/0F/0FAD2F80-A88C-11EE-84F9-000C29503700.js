@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0FAD2F80-A88C-11EE-84F9-000C29503700",{"meta":{"report_id":"0FAD2F80-A88C-11EE-84F9-000C29503700","company":"北新建材","stock_code":"000786.SZ","date":"20240101","broker":"天风证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

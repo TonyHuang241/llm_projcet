@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A456B1D7-6BF7-4914-89C8-7A1C137B5C77",{"meta":{"report_id":"A456B1D7-6BF7-4914-89C8-7A1C137B5C77","company":"洋河股份","stock_code":"002304.SZ","date":"20240502","broker":"国海证券","report_type":"公司","n_sentences":26,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

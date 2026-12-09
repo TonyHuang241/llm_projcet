@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0B00B80-16C2-5F48-96D0-C12AD97D44DF",{"meta":{"report_id":"B0B00B80-16C2-5F48-96D0-C12AD97D44DF","company":"天齐锂业","stock_code":"002466.SZ","date":"20240408","broker":"国投证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

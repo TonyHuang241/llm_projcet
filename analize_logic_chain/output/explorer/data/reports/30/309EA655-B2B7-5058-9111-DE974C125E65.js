@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("309EA655-B2B7-5058-9111-DE974C125E65",{"meta":{"report_id":"309EA655-B2B7-5058-9111-DE974C125E65","company":"工业富联","stock_code":"601138.SH","date":"20240815","broker":"国海证券","report_type":"公司","n_sentences":24,"n_queries":12,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

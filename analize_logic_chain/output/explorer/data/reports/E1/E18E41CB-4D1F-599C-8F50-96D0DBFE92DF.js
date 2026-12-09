@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E18E41CB-4D1F-599C-8F50-96D0DBFE92DF",{"meta":{"report_id":"E18E41CB-4D1F-599C-8F50-96D0DBFE92DF","company":"中科曙光","stock_code":"603019.SH","date":"20241101","broker":"平安证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

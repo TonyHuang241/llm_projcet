@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0895081F-47AC-4331-A898-051B17890511",{"meta":{"report_id":"0895081F-47AC-4331-A898-051B17890511","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240901","broker":"西部证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

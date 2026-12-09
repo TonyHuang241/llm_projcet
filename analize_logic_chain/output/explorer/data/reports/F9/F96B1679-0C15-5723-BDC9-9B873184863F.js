@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F96B1679-0C15-5723-BDC9-9B873184863F",{"meta":{"report_id":"F96B1679-0C15-5723-BDC9-9B873184863F","company":"长春高新","stock_code":"000661.SZ","date":"20240514","broker":"中泰证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

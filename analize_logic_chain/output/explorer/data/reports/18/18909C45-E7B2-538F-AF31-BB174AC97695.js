@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("18909C45-E7B2-538F-AF31-BB174AC97695",{"meta":{"report_id":"18909C45-E7B2-538F-AF31-BB174AC97695","company":"华友钴业","stock_code":"603799.SH","date":"20241023","broker":"华安证券","report_type":"未知","n_sentences":8,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

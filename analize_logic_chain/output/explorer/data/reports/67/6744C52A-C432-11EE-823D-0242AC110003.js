@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6744C52A-C432-11EE-823D-0242AC110003",{"meta":{"report_id":"6744C52A-C432-11EE-823D-0242AC110003","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240205","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

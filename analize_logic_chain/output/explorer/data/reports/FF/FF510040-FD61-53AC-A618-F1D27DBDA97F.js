@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF510040-FD61-53AC-A618-F1D27DBDA97F",{"meta":{"report_id":"FF510040-FD61-53AC-A618-F1D27DBDA97F","company":"中国中铁","stock_code":"601390.SH","date":"20241031","broker":"财通证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

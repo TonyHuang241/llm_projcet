@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85FAB38A-24F1-5870-943C-F351CDDC3EF9",{"meta":{"report_id":"85FAB38A-24F1-5870-943C-F351CDDC3EF9","company":"中国石油","stock_code":"601857.SH","date":"20240922","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

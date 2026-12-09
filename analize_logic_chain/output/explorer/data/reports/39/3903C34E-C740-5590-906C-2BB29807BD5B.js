@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3903C34E-C740-5590-906C-2BB29807BD5B",{"meta":{"report_id":"3903C34E-C740-5590-906C-2BB29807BD5B","company":"中国移动","stock_code":"600941.SH","date":"20240424","broker":"中国银河","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

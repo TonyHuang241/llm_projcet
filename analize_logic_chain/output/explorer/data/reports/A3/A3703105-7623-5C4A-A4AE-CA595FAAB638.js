@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3703105-7623-5C4A-A4AE-CA595FAAB638",{"meta":{"report_id":"A3703105-7623-5C4A-A4AE-CA595FAAB638","company":"宁德时代","stock_code":"300750.SZ","date":"20241230","broker":"东莞证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

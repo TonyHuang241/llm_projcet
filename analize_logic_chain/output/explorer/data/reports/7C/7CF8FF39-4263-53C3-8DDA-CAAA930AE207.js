@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7CF8FF39-4263-53C3-8DDA-CAAA930AE207",{"meta":{"report_id":"7CF8FF39-4263-53C3-8DDA-CAAA930AE207","company":"奇安信","stock_code":"688561.SH","date":"20240507","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

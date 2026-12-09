@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A1BF2FAA-1499-592B-8E95-D9455E9FDE32",{"meta":{"report_id":"A1BF2FAA-1499-592B-8E95-D9455E9FDE32","company":"工业富联","stock_code":"601138.SH","date":"20240323","broker":"信达证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

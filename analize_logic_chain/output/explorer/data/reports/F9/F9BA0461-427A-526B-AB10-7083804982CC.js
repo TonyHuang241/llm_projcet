@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F9BA0461-427A-526B-AB10-7083804982CC",{"meta":{"report_id":"F9BA0461-427A-526B-AB10-7083804982CC","company":"美的集团","stock_code":"000333.SZ","date":"20241031","broker":"太平洋证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

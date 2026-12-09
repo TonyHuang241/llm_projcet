@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3E505DCD-03B1-4FC7-BB28-67B2FB231C63",{"meta":{"report_id":"3E505DCD-03B1-4FC7-BB28-67B2FB231C63","company":"中国动力","stock_code":"600482.SH","date":"20240716","broker":"招商证券","report_type":"公司","n_sentences":44,"n_queries":6,"n_edges":0,"model":"deepseek-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

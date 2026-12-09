@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7254FB94-AE2D-557D-B3E7-57F1D4133959",{"meta":{"report_id":"7254FB94-AE2D-557D-B3E7-57F1D4133959","company":"今世缘","stock_code":"603369.SH","date":"20241230","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

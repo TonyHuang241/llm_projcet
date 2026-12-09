@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9DED14BA-1C56-5E16-BB13-FEEB2B16B11E",{"meta":{"report_id":"9DED14BA-1C56-5E16-BB13-FEEB2B16B11E","company":"凯莱英","stock_code":"002821.SZ","date":"20240830","broker":"招商证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

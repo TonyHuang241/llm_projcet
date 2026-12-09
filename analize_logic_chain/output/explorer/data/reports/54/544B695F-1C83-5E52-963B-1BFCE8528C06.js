@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("544B695F-1C83-5E52-963B-1BFCE8528C06",{"meta":{"report_id":"544B695F-1C83-5E52-963B-1BFCE8528C06","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240903","broker":"东方财富证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

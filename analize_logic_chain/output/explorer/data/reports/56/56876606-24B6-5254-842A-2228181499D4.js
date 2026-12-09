@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56876606-24B6-5254-842A-2228181499D4",{"meta":{"report_id":"56876606-24B6-5254-842A-2228181499D4","company":"五粮液","stock_code":"000858.SZ","date":"20240508","broker":"中银证券","report_type":"公司","n_sentences":27,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

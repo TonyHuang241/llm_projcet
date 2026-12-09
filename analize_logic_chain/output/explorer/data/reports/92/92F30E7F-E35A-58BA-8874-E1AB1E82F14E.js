@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92F30E7F-E35A-58BA-8874-E1AB1E82F14E",{"meta":{"report_id":"92F30E7F-E35A-58BA-8874-E1AB1E82F14E","company":"金山办公","stock_code":"688111.SH","date":"20241028","broker":"财信证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

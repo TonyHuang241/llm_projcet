@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B1C646B1-3881-5E48-AABB-DA56EAD50C9A",{"meta":{"report_id":"B1C646B1-3881-5E48-AABB-DA56EAD50C9A","company":"比亚迪","stock_code":"002594.SZ","date":"20240529","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("292ED26B-E92D-5021-8F2F-A09394DEC929",{"meta":{"report_id":"292ED26B-E92D-5021-8F2F-A09394DEC929","company":"广联达","stock_code":"002410.SZ","date":"20240727","broker":"浙商证券","report_type":"公司","n_sentences":21,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

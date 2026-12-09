@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A6250C3A-5E5C-5CC4-BA9B-E5C12E0E7892",{"meta":{"report_id":"A6250C3A-5E5C-5CC4-BA9B-E5C12E0E7892","company":"中微公司","stock_code":"688012.SH","date":"20241030","broker":"华金证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

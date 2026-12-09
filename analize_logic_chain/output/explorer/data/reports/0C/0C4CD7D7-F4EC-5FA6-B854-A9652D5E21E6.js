@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0C4CD7D7-F4EC-5FA6-B854-A9652D5E21E6",{"meta":{"report_id":"0C4CD7D7-F4EC-5FA6-B854-A9652D5E21E6","company":"北方稀土","stock_code":"600111.SH","date":"20240509","broker":"光大证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

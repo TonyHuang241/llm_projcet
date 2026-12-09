@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3DA1389-5700-55FF-A70B-19E81A64A82D",{"meta":{"report_id":"C3DA1389-5700-55FF-A70B-19E81A64A82D","company":"药明康德","stock_code":"603259.SH","date":"20240531","broker":"天风证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

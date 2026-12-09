@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F382EE17-AD02-5DD4-8809-64DBCC23AB7B",{"meta":{"report_id":"F382EE17-AD02-5DD4-8809-64DBCC23AB7B","company":"闻泰科技","stock_code":"600745.SH","date":"20241106","broker":"华鑫证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

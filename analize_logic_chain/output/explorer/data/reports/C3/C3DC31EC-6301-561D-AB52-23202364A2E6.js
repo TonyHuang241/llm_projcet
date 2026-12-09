@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3DC31EC-6301-561D-AB52-23202364A2E6",{"meta":{"report_id":"C3DC31EC-6301-561D-AB52-23202364A2E6","company":"晶盛机电","stock_code":"300316.SZ","date":"20240822","broker":"首创证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

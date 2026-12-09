@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D19634A-F558-522B-BCBA-DDB3C8442AEF",{"meta":{"report_id":"8D19634A-F558-522B-BCBA-DDB3C8442AEF","company":"晨光股份","stock_code":"603899.SH","date":"20240403","broker":"招商证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

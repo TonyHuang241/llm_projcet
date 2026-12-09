@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8ECFB900-0D54-548D-B30D-4F511947443E",{"meta":{"report_id":"8ECFB900-0D54-548D-B30D-4F511947443E","company":"温氏股份","stock_code":"300498.SZ","date":"20240508","broker":"广发证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

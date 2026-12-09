@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("286ED166-E975-539D-AE74-639A4D5E4EF6",{"meta":{"report_id":"286ED166-E975-539D-AE74-639A4D5E4EF6","company":"中国海油","stock_code":"600938.SH","date":"20240610","broker":"光大证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

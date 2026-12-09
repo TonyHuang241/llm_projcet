@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8059DF61-3F82-5D83-A12B-97E7023857B3",{"meta":{"report_id":"8059DF61-3F82-5D83-A12B-97E7023857B3","company":"亿联网络","stock_code":"300628.SZ","date":"20240715","broker":"华西证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

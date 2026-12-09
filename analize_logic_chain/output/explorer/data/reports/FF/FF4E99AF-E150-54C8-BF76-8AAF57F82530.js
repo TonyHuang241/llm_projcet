@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF4E99AF-E150-54C8-BF76-8AAF57F82530",{"meta":{"report_id":"FF4E99AF-E150-54C8-BF76-8AAF57F82530","company":"恒瑞医药","stock_code":"600276.SH","date":"20240419","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

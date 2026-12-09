@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD139F59-0B77-5A02-859E-11DC5D94F344",{"meta":{"report_id":"CD139F59-0B77-5A02-859E-11DC5D94F344","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240806","broker":"华金证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

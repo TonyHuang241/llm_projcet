@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9597E822-F20B-4259-9D6A-6E78EB588C05",{"meta":{"report_id":"9597E822-F20B-4259-9D6A-6E78EB588C05","company":"新华保险","stock_code":"601336.SH","date":"20240506","broker":"海通证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

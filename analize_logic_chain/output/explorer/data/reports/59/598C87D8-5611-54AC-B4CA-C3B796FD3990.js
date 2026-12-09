@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("598C87D8-5611-54AC-B4CA-C3B796FD3990",{"meta":{"report_id":"598C87D8-5611-54AC-B4CA-C3B796FD3990","company":"圆通速递","stock_code":"600233.SH","date":"20241031","broker":"国海证券","report_type":"公司","n_sentences":16,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

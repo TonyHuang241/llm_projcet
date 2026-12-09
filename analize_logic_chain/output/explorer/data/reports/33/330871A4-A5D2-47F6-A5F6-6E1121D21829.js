@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("330871A4-A5D2-47F6-A5F6-6E1121D21829",{"meta":{"report_id":"330871A4-A5D2-47F6-A5F6-6E1121D21829","company":"保利发展","stock_code":"600048.SH","date":"20241028","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

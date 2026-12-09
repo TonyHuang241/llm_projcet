@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("445230CE-039D-5144-A7EA-10A92A29A661",{"meta":{"report_id":"445230CE-039D-5144-A7EA-10A92A29A661","company":"华鲁恒升","stock_code":"600426.SH","date":"20240510","broker":"中信建投","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

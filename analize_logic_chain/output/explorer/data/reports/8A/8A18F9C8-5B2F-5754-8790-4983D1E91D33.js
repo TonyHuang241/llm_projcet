@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A18F9C8-5B2F-5754-8790-4983D1E91D33",{"meta":{"report_id":"8A18F9C8-5B2F-5754-8790-4983D1E91D33","company":"恩捷股份","stock_code":"002812.SZ","date":"20240501","broker":"西部证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

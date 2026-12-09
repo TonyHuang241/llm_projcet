@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E56D351D-13E5-5321-AA27-DD76AAF49898",{"meta":{"report_id":"E56D351D-13E5-5321-AA27-DD76AAF49898","company":"天孚通信","stock_code":"300394.SZ","date":"20240815","broker":"招商证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

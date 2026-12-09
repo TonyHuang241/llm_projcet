@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E3FC95E7-0811-41EF-8CC6-CAD078A3512B",{"meta":{"report_id":"E3FC95E7-0811-41EF-8CC6-CAD078A3512B","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20240610","broker":"中信建投","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

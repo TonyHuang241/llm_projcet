@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4916D152-9D26-5559-A65A-ADE6B15ADB1B",{"meta":{"report_id":"4916D152-9D26-5559-A65A-ADE6B15ADB1B","company":"阿特斯","stock_code":"688472.SH","date":"20240718","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

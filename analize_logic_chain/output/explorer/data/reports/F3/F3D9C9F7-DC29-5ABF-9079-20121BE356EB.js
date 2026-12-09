@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F3D9C9F7-DC29-5ABF-9079-20121BE356EB",{"meta":{"report_id":"F3D9C9F7-DC29-5ABF-9079-20121BE356EB","company":"青岛啤酒","stock_code":"600600.SH","date":"20240509","broker":"国联证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

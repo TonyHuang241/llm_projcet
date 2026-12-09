@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA0C9502-351D-4320-9DF8-89DA8292A747",{"meta":{"report_id":"CA0C9502-351D-4320-9DF8-89DA8292A747","company":"宝丰能源","stock_code":"600989.SH","date":"20240322","broker":"招商证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

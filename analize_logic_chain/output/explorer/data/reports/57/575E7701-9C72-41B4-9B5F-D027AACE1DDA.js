@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("575E7701-9C72-41B4-9B5F-D027AACE1DDA",{"meta":{"report_id":"575E7701-9C72-41B4-9B5F-D027AACE1DDA","company":"宁沪高速","stock_code":"600377.SH","date":"20240429","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

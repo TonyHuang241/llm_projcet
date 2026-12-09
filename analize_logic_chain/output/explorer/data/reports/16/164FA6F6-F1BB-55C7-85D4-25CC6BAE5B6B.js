@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("164FA6F6-F1BB-55C7-85D4-25CC6BAE5B6B",{"meta":{"report_id":"164FA6F6-F1BB-55C7-85D4-25CC6BAE5B6B","company":"海光信息","stock_code":"688041.SH","date":"20240921","broker":"天风证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8387C26A-C3DC-11EE-823D-0242AC110003",{"meta":{"report_id":"8387C26A-C3DC-11EE-823D-0242AC110003","company":"中科创达","stock_code":"300496.SZ","date":"20240205","broker":"海通证券","report_type":"公司","n_sentences":38,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

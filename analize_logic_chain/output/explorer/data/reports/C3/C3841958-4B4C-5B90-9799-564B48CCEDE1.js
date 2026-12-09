@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3841958-4B4C-5B90-9799-564B48CCEDE1",{"meta":{"report_id":"C3841958-4B4C-5B90-9799-564B48CCEDE1","company":"长春高新","stock_code":"000661.SZ","date":"20240320","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

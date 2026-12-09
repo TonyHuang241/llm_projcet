@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C43C1827-9841-44EB-B9A9-55449F437819",{"meta":{"report_id":"C43C1827-9841-44EB-B9A9-55449F437819","company":"中联重科","stock_code":"000157.SZ","date":"20240302","broker":"国泰君安","report_type":"未知","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

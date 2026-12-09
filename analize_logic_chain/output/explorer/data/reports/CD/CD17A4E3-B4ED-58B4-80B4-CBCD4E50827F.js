@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD17A4E3-B4ED-58B4-80B4-CBCD4E50827F",{"meta":{"report_id":"CD17A4E3-B4ED-58B4-80B4-CBCD4E50827F","company":"巨化股份","stock_code":"600160.SH","date":"20240427","broker":"国泰君安","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A26B2664-BFD8-4168-824B-A66E26F9FD41",{"meta":{"report_id":"A26B2664-BFD8-4168-824B-A66E26F9FD41","company":"陕西煤业","stock_code":"601225.SH","date":"20240426","broker":"国海证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

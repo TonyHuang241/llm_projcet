@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("97AEF105-4E9E-5EE1-B3C7-47E221ACBCAB",{"meta":{"report_id":"97AEF105-4E9E-5EE1-B3C7-47E221ACBCAB","company":"汇川技术","stock_code":"300124.SZ","date":"20240419","broker":"华福证券","report_type":"公司","n_sentences":11,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

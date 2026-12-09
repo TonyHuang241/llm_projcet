@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D58542E3-592C-5F47-B779-85A0F78F86B2",{"meta":{"report_id":"D58542E3-592C-5F47-B779-85A0F78F86B2","company":"中国铝业","stock_code":"601600.SH","date":"20240829","broker":"华安证券","report_type":"未知","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA2E3B55-B9CF-561E-A28B-8827B1101955",{"meta":{"report_id":"DA2E3B55-B9CF-561E-A28B-8827B1101955","company":"联影医疗","stock_code":"688271.SH","date":"20240430","broker":"中国银河","report_type":"公司","n_sentences":20,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

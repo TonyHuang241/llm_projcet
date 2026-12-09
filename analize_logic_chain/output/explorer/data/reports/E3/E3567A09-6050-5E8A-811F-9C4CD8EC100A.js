@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E3567A09-6050-5E8A-811F-9C4CD8EC100A",{"meta":{"report_id":"E3567A09-6050-5E8A-811F-9C4CD8EC100A","company":"凯赛生物","stock_code":"688065.SH","date":"20240505","broker":"山西证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

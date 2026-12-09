@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5AB1056-D791-5FB0-AAB3-26C7A80FEC0A",{"meta":{"report_id":"B5AB1056-D791-5FB0-AAB3-26C7A80FEC0A","company":"浪潮信息","stock_code":"000977.SZ","date":"20240425","broker":"财信证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

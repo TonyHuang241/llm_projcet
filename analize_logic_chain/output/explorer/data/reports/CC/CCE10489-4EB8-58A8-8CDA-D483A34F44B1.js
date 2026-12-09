@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCE10489-4EB8-58A8-8CDA-D483A34F44B1",{"meta":{"report_id":"CCE10489-4EB8-58A8-8CDA-D483A34F44B1","company":"福耀玻璃","stock_code":"600660.SH","date":"20240801","broker":"东吴证券","report_type":"公司","n_sentences":15,"n_queries":7,"n_edges":0,"model":"deepseek-flash、deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

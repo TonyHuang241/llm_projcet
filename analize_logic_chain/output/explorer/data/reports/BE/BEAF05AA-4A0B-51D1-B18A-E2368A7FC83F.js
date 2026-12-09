@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BEAF05AA-4A0B-51D1-B18A-E2368A7FC83F",{"meta":{"report_id":"BEAF05AA-4A0B-51D1-B18A-E2368A7FC83F","company":"华泰证券","stock_code":"601688.SH","date":"20240430","broker":"财通证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B116365B-7493-565D-9223-5BDEFA50BAA1",{"meta":{"report_id":"B116365B-7493-565D-9223-5BDEFA50BAA1","company":"立讯精密","stock_code":"002475.SZ","date":"20240823","broker":"财通证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

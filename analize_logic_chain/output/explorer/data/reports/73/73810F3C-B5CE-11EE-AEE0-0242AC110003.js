@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("73810F3C-B5CE-11EE-AEE0-0242AC110003",{"meta":{"report_id":"73810F3C-B5CE-11EE-AEE0-0242AC110003","company":"三环集团","stock_code":"300408.SZ","date":"20240118","broker":"德邦证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62635F37-0DC9-5F1B-B2BD-9F56C71E4179",{"meta":{"report_id":"62635F37-0DC9-5F1B-B2BD-9F56C71E4179","company":"生益科技","stock_code":"600183.SH","date":"20240613","broker":"中信建投","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

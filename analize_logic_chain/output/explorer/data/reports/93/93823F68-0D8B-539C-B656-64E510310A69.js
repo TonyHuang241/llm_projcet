@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93823F68-0D8B-539C-B656-64E510310A69",{"meta":{"report_id":"93823F68-0D8B-539C-B656-64E510310A69","company":"温氏股份","stock_code":"300498.SZ","date":"20240905","broker":"首创证券","report_type":"公司","n_sentences":17,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

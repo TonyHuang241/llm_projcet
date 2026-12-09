@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1B012E0D-EBE9-513F-9A12-4A70DC787DB1",{"meta":{"report_id":"1B012E0D-EBE9-513F-9A12-4A70DC787DB1","company":"以岭药业","stock_code":"002603.SZ","date":"20240430","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

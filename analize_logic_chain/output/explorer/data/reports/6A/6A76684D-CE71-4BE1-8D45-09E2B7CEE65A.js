@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A76684D-CE71-4BE1-8D45-09E2B7CEE65A",{"meta":{"report_id":"6A76684D-CE71-4BE1-8D45-09E2B7CEE65A","company":"贝泰妮","stock_code":"300957.SZ","date":"20240310","broker":"华泰证券","report_type":"公司","n_sentences":103,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

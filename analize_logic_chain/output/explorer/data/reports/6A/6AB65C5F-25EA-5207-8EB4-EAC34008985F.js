@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6AB65C5F-25EA-5207-8EB4-EAC34008985F",{"meta":{"report_id":"6AB65C5F-25EA-5207-8EB4-EAC34008985F","company":"恩捷股份","stock_code":"002812.SZ","date":"20240829","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

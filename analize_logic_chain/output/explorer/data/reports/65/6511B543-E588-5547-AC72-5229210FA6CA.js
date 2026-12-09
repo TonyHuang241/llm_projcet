@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6511B543-E588-5547-AC72-5229210FA6CA",{"meta":{"report_id":"6511B543-E588-5547-AC72-5229210FA6CA","company":"浪潮信息","stock_code":"000977.SZ","date":"20240317","broker":"民生证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

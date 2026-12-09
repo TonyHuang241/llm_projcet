@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F9582A79-A7DF-49F9-B848-F27001DBA9A5",{"meta":{"report_id":"F9582A79-A7DF-49F9-B848-F27001DBA9A5","company":"华利集团","stock_code":"300979.SZ","date":"20241203","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

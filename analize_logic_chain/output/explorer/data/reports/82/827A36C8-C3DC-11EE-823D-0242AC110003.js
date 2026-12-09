@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("827A36C8-C3DC-11EE-823D-0242AC110003",{"meta":{"report_id":"827A36C8-C3DC-11EE-823D-0242AC110003","company":"新易盛","stock_code":"300502.SZ","date":"20240204","broker":"海通证券","report_type":"公司","n_sentences":29,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

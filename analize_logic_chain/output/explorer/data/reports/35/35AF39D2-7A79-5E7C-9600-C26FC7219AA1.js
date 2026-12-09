@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("35AF39D2-7A79-5E7C-9600-C26FC7219AA1",{"meta":{"report_id":"35AF39D2-7A79-5E7C-9600-C26FC7219AA1","company":"京东方A","stock_code":"000725.SZ","date":"20240713","broker":"方正证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

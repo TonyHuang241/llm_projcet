@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4888C098-B0FD-11EE-A17F-0242AC110003",{"meta":{"report_id":"4888C098-B0FD-11EE-A17F-0242AC110003","company":"中国建筑","stock_code":"601668.SH","date":"20240112","broker":"国联证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

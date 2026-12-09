@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9838097C-76FA-5E88-B0FB-9745A15BD731",{"meta":{"report_id":"9838097C-76FA-5E88-B0FB-9745A15BD731","company":"平安银行","stock_code":"000001.SZ","date":"20240503","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

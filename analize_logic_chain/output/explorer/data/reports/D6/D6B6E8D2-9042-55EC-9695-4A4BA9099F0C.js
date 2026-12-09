@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D6B6E8D2-9042-55EC-9695-4A4BA9099F0C",{"meta":{"report_id":"D6B6E8D2-9042-55EC-9695-4A4BA9099F0C","company":"中航沈飞","stock_code":"600760.SH","date":"20240423","broker":"广发证券","report_type":"公司","n_sentences":9,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DF952A6C-C01B-11EE-823D-0242AC110003",{"meta":{"report_id":"DF952A6C-C01B-11EE-823D-0242AC110003","company":"科沃斯","stock_code":"603486.SH","date":"20240131","broker":"广发证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

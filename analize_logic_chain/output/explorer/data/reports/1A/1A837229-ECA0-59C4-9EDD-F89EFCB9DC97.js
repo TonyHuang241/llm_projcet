@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1A837229-ECA0-59C4-9EDD-F89EFCB9DC97",{"meta":{"report_id":"1A837229-ECA0-59C4-9EDD-F89EFCB9DC97","company":"万科A","stock_code":"000002.SZ","date":"20241111","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

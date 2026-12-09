@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("210B62BF-7274-5459-866D-336B7BEBACA9",{"meta":{"report_id":"210B62BF-7274-5459-866D-336B7BEBACA9","company":"中科创达","stock_code":"300496.SZ","date":"20240407","broker":"海通证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

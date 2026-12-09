@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5CA2494-A782-56A4-B605-00B903E2C4DF",{"meta":{"report_id":"B5CA2494-A782-56A4-B605-00B903E2C4DF","company":"贝泰妮","stock_code":"300957.SZ","date":"20240429","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

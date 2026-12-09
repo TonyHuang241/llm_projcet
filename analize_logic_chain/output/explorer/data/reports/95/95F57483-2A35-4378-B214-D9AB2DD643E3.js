@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("95F57483-2A35-4378-B214-D9AB2DD643E3",{"meta":{"report_id":"95F57483-2A35-4378-B214-D9AB2DD643E3","company":"卫星化学","stock_code":"002648.SZ","date":"20240303","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

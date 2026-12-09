@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7BD59C5B-A951-4DCD-AC9E-D4ABB2D21EA0",{"meta":{"report_id":"7BD59C5B-A951-4DCD-AC9E-D4ABB2D21EA0","company":"中国核电","stock_code":"601985.SH","date":"20240901","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

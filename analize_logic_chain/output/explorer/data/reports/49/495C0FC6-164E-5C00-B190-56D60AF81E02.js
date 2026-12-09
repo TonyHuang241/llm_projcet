@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("495C0FC6-164E-5C00-B190-56D60AF81E02",{"meta":{"report_id":"495C0FC6-164E-5C00-B190-56D60AF81E02","company":"爱美客","stock_code":"300896.SZ","date":"20241024","broker":"财通证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

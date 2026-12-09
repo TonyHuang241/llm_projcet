@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DFFEFBA2-4BDF-597B-A415-5CE298991AB2",{"meta":{"report_id":"DFFEFBA2-4BDF-597B-A415-5CE298991AB2","company":"上海机场","stock_code":"600009.SH","date":"20240502","broker":"中泰证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

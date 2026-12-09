@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE12FD86-FC25-51FB-958A-E18265419BA9",{"meta":{"report_id":"AE12FD86-FC25-51FB-958A-E18265419BA9","company":"国投电力","stock_code":"600886.SH","date":"20240430","broker":"民生证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

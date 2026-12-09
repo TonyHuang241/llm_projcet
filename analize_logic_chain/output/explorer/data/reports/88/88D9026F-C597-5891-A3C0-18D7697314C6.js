@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("88D9026F-C597-5891-A3C0-18D7697314C6",{"meta":{"report_id":"88D9026F-C597-5891-A3C0-18D7697314C6","company":"国投资本","stock_code":"600061.SH","date":"20240830","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

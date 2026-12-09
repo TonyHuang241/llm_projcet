@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A8C2BE4-C672-54E0-81D9-3B3205B01042",{"meta":{"report_id":"6A8C2BE4-C672-54E0-81D9-3B3205B01042","company":"沪电股份","stock_code":"002463.SZ","date":"20240326","broker":"德邦证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

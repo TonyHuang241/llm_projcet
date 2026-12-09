@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0B3CDBB3-6451-5E2D-8520-D9DEDBFC7514",{"meta":{"report_id":"0B3CDBB3-6451-5E2D-8520-D9DEDBFC7514","company":"新奥股份","stock_code":"600803.SH","date":"20240826","broker":"长城证券","report_type":"公司","n_sentences":29,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A566518-03CB-5114-85EE-D99B73692ED2",{"meta":{"report_id":"6A566518-03CB-5114-85EE-D99B73692ED2","company":"华东医药","stock_code":"000963.SZ","date":"20240329","broker":"天风证券","report_type":"公司","n_sentences":411,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

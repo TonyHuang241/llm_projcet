@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCE27E0A-0087-5F71-9356-76B0FBAE809F",{"meta":{"report_id":"CCE27E0A-0087-5F71-9356-76B0FBAE809F","company":"金风科技","stock_code":"002202.SZ","date":"20241027","broker":"东吴证券","report_type":"公司","n_sentences":7,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

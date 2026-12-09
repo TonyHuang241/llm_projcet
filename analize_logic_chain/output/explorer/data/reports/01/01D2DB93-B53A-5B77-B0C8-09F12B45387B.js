@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("01D2DB93-B53A-5B77-B0C8-09F12B45387B",{"meta":{"report_id":"01D2DB93-B53A-5B77-B0C8-09F12B45387B","company":"四川路桥","stock_code":"600039.SH","date":"20241206","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":12,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

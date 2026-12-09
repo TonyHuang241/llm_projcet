@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B500A8D2-C57D-11EE-9594-0242AC110003",{"meta":{"report_id":"B500A8D2-C57D-11EE-9594-0242AC110003","company":"徐工机械","stock_code":"000425.SZ","date":"20240207","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

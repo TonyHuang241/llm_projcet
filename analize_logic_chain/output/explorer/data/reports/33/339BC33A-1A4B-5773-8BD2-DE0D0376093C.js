@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("339BC33A-1A4B-5773-8BD2-DE0D0376093C",{"meta":{"report_id":"339BC33A-1A4B-5773-8BD2-DE0D0376093C","company":"万华化学","stock_code":"600309.SH","date":"20240419","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

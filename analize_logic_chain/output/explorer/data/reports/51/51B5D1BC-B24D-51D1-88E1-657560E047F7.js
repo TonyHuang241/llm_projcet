@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51B5D1BC-B24D-51D1-88E1-657560E047F7",{"meta":{"report_id":"51B5D1BC-B24D-51D1-88E1-657560E047F7","company":"中信证券","stock_code":"600030.SH","date":"20240829","broker":"国联证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

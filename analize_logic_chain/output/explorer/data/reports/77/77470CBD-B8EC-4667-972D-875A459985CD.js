@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77470CBD-B8EC-4667-972D-875A459985CD",{"meta":{"report_id":"77470CBD-B8EC-4667-972D-875A459985CD","company":"招商蛇口","stock_code":"001979.SZ","date":"20241017","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

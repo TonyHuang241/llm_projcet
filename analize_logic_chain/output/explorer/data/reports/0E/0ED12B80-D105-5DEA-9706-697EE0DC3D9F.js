@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0ED12B80-D105-5DEA-9706-697EE0DC3D9F",{"meta":{"report_id":"0ED12B80-D105-5DEA-9706-697EE0DC3D9F","company":"国电电力","stock_code":"600795.SH","date":"20240423","broker":"申万宏源","report_type":"公司","n_sentences":24,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

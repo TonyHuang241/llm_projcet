@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F5F90ADA-6A22-5C82-B332-A1566C86B0C1",{"meta":{"report_id":"F5F90ADA-6A22-5C82-B332-A1566C86B0C1","company":"华泰证券","stock_code":"601688.SH","date":"20241101","broker":"国联证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

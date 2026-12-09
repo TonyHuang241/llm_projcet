@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1D073AB3-759B-54D7-B07E-EFD362B81B11",{"meta":{"report_id":"1D073AB3-759B-54D7-B07E-EFD362B81B11","company":"TCL中环","stock_code":"002129.SZ","date":"20240607","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

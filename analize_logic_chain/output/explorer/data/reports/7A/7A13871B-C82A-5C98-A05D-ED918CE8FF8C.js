@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7A13871B-C82A-5C98-A05D-ED918CE8FF8C",{"meta":{"report_id":"7A13871B-C82A-5C98-A05D-ED918CE8FF8C","company":"金风科技","stock_code":"002202.SZ","date":"20240828","broker":"浙商证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

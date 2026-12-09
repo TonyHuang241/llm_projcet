@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("855244AB-EF65-5E17-AAD6-2FF31F05DC98",{"meta":{"report_id":"855244AB-EF65-5E17-AAD6-2FF31F05DC98","company":"万华化学","stock_code":"600309.SH","date":"20240324","broker":"长江证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

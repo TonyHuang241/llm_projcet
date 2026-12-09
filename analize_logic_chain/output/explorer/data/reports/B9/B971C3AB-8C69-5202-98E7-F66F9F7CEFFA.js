@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B971C3AB-8C69-5202-98E7-F66F9F7CEFFA",{"meta":{"report_id":"B971C3AB-8C69-5202-98E7-F66F9F7CEFFA","company":"立讯精密","stock_code":"002475.SZ","date":"20240504","broker":"西南证券","report_type":"公司","n_sentences":36,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

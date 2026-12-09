@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("29A00493-EE35-5648-82C9-D049DDCF7DB2",{"meta":{"report_id":"29A00493-EE35-5648-82C9-D049DDCF7DB2","company":"恒瑞医药","stock_code":"600276.SH","date":"20241212","broker":"中信建投","report_type":"公司","n_sentences":43,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

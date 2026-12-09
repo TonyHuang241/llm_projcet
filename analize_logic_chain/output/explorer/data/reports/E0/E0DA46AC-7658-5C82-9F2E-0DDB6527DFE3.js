@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E0DA46AC-7658-5C82-9F2E-0DDB6527DFE3",{"meta":{"report_id":"E0DA46AC-7658-5C82-9F2E-0DDB6527DFE3","company":"生益科技","stock_code":"600183.SH","date":"20240828","broker":"国投证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

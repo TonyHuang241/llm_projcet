@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64F7E1FA-FA86-5AB3-BAF3-D9EEEECB90FF",{"meta":{"report_id":"64F7E1FA-FA86-5AB3-BAF3-D9EEEECB90FF","company":"海光信息","stock_code":"688041.SH","date":"20240415","broker":"国海证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

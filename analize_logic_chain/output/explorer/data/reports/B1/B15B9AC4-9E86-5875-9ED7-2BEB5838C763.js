@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B15B9AC4-9E86-5875-9ED7-2BEB5838C763",{"meta":{"report_id":"B15B9AC4-9E86-5875-9ED7-2BEB5838C763","company":"新易盛","stock_code":"300502.SZ","date":"20240829","broker":"东北证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

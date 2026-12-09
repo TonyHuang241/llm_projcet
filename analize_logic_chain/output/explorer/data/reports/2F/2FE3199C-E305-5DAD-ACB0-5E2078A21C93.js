@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2FE3199C-E305-5DAD-ACB0-5E2078A21C93",{"meta":{"report_id":"2FE3199C-E305-5DAD-ACB0-5E2078A21C93","company":"今世缘","stock_code":"603369.SH","date":"20241104","broker":"国联证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

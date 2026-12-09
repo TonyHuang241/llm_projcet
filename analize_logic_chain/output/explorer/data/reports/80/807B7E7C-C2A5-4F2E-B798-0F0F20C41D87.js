@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("807B7E7C-C2A5-4F2E-B798-0F0F20C41D87",{"meta":{"report_id":"807B7E7C-C2A5-4F2E-B798-0F0F20C41D87","company":"青岛啤酒","stock_code":"600600.SH","date":"20240223","broker":"财通证券","report_type":"公司","n_sentences":14,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

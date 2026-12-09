@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8814675A-C61D-11EE-856A-0242AC110003",{"meta":{"report_id":"8814675A-C61D-11EE-856A-0242AC110003","company":"中兴通讯","stock_code":"000063.SZ","date":"20240207","broker":"招商证券","report_type":"公司","n_sentences":62,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

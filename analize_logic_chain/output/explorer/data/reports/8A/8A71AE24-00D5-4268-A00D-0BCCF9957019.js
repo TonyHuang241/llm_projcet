@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A71AE24-00D5-4268-A00D-0BCCF9957019",{"meta":{"report_id":"8A71AE24-00D5-4268-A00D-0BCCF9957019","company":"国投电力","stock_code":"600886.SH","date":"20240421","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

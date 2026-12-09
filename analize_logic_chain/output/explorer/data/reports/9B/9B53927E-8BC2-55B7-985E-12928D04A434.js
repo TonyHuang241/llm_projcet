@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B53927E-8BC2-55B7-985E-12928D04A434",{"meta":{"report_id":"9B53927E-8BC2-55B7-985E-12928D04A434","company":"拓普集团","stock_code":"601689.SH","date":"20240724","broker":"太平洋证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

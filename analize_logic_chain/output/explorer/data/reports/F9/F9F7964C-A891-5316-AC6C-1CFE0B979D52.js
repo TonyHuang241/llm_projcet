@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F9F7964C-A891-5316-AC6C-1CFE0B979D52",{"meta":{"report_id":"F9F7964C-A891-5316-AC6C-1CFE0B979D52","company":"士兰微","stock_code":"600460.SH","date":"20241105","broker":"中邮证券","report_type":"公司","n_sentences":7,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

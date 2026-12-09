@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EFBDF511-6095-5BAF-89A1-E9DA3B61CF22",{"meta":{"report_id":"EFBDF511-6095-5BAF-89A1-E9DA3B61CF22","company":"寒武纪","stock_code":"688256.SH","date":"20240719","broker":"国海证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

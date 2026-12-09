@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6F16FF70-9A87-50AF-AC58-E4A281A384EC",{"meta":{"report_id":"6F16FF70-9A87-50AF-AC58-E4A281A384EC","company":"康龙化成","stock_code":"300759.SZ","date":"20240516","broker":"兴业证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

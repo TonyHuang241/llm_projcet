@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93C5DBFD-DB20-5F52-A3AE-A2683044EC52",{"meta":{"report_id":"93C5DBFD-DB20-5F52-A3AE-A2683044EC52","company":"工业富联","stock_code":"601138.SH","date":"20240430","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

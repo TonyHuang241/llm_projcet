@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B29AEF3-E1BF-58F2-8AEB-446305D36BBF",{"meta":{"report_id":"2B29AEF3-E1BF-58F2-8AEB-446305D36BBF","company":"浪潮信息","stock_code":"000977.SZ","date":"20240602","broker":"国信证券","report_type":"公司","n_sentences":77,"n_queries":11,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

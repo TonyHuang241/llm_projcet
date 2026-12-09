@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72B96A98-B9E0-11EE-823D-0242AC110003",{"meta":{"report_id":"72B96A98-B9E0-11EE-823D-0242AC110003","company":"卫星化学","stock_code":"002648.SZ","date":"20240123","broker":"中国银河","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

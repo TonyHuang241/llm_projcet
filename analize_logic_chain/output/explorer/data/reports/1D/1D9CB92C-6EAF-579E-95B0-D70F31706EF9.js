@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1D9CB92C-6EAF-579E-95B0-D70F31706EF9",{"meta":{"report_id":"1D9CB92C-6EAF-579E-95B0-D70F31706EF9","company":"洋河股份","stock_code":"002304.SZ","date":"20241103","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AA46094-485F-52E7-B94E-62792CA0DCBC",{"meta":{"report_id":"1AA46094-485F-52E7-B94E-62792CA0DCBC","company":"科大讯飞","stock_code":"002230.SZ","date":"20241021","broker":"平安证券","report_type":"公司","n_sentences":27,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

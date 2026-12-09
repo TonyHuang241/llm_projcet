@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C793A6AA-B539-587E-A19D-AAFCD895ED95",{"meta":{"report_id":"C793A6AA-B539-587E-A19D-AAFCD895ED95","company":"爱美客","stock_code":"300896.SZ","date":"20240110","broker":"天风证券","report_type":"公司","n_sentences":12,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

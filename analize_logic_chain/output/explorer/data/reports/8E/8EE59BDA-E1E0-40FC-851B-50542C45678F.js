@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8EE59BDA-E1E0-40FC-851B-50542C45678F",{"meta":{"report_id":"8EE59BDA-E1E0-40FC-851B-50542C45678F","company":"中国交建","stock_code":"601800.SH","date":"20240401","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

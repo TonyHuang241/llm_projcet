@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C843ACAA-7CE8-5B91-95B5-180F799FCFAE",{"meta":{"report_id":"C843ACAA-7CE8-5B91-95B5-180F799FCFAE","company":"中信证券","stock_code":"600030.SH","date":"20240327","broker":"中信证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AFFAB18-9F27-500B-95BD-6E1B85598611",{"meta":{"report_id":"1AFFAB18-9F27-500B-95BD-6E1B85598611","company":"海光信息","stock_code":"688041.SH","date":"20240814","broker":"招商证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

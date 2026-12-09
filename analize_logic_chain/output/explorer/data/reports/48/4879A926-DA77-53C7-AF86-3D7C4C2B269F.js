@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4879A926-DA77-53C7-AF86-3D7C4C2B269F",{"meta":{"report_id":"4879A926-DA77-53C7-AF86-3D7C4C2B269F","company":"中国银河","stock_code":"601881.SH","date":"20240402","broker":"中国银河","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

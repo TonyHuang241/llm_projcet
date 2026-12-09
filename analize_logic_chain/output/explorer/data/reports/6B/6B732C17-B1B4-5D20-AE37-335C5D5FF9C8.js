@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B732C17-B1B4-5D20-AE37-335C5D5FF9C8",{"meta":{"report_id":"6B732C17-B1B4-5D20-AE37-335C5D5FF9C8","company":"今世缘","stock_code":"603369.SH","date":"20240923","broker":"光大证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AFA15647-26A2-5770-9E06-DBEFA7DD5326",{"meta":{"report_id":"AFA15647-26A2-5770-9E06-DBEFA7DD5326","company":"中国化学","stock_code":"601117.SH","date":"20241109","broker":"国泰君安","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("936B65B0-3A56-5755-99BD-35D6330AC138",{"meta":{"report_id":"936B65B0-3A56-5755-99BD-35D6330AC138","company":"晶科能源","stock_code":"688223.SH","date":"20241112","broker":"中银证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D9909B1C-3AAC-5E2E-A476-90A4A72F14CF",{"meta":{"report_id":"D9909B1C-3AAC-5E2E-A476-90A4A72F14CF","company":"龙源电力","stock_code":"001289.SZ","date":"20241101","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

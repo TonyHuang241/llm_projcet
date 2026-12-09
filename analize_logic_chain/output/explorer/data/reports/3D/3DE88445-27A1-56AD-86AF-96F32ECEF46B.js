@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3DE88445-27A1-56AD-86AF-96F32ECEF46B",{"meta":{"report_id":"3DE88445-27A1-56AD-86AF-96F32ECEF46B","company":"兆易创新","stock_code":"603986.SH","date":"20241105","broker":"华金证券","report_type":"公司","n_sentences":27,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

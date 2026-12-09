@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D63FC5FA-D088-5B2E-B9F2-3B097EAD0EC6",{"meta":{"report_id":"D63FC5FA-D088-5B2E-B9F2-3B097EAD0EC6","company":"巨化股份","stock_code":"600160.SH","date":"20241024","broker":"平安证券","report_type":"公司","n_sentences":16,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3CF245A7-A296-5670-86D9-B84B66C0231C",{"meta":{"report_id":"3CF245A7-A296-5670-86D9-B84B66C0231C","company":"国电南瑞","stock_code":"600406.SH","date":"20240507","broker":"国信证券","report_type":"公司","n_sentences":40,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

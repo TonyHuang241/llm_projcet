@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CBACAA7D-EDE9-4B82-9400-13A9E7457D49",{"meta":{"report_id":"CBACAA7D-EDE9-4B82-9400-13A9E7457D49","company":"沪电股份","stock_code":"002463.SZ","date":"20240823","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

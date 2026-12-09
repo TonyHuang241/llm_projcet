@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DAA7E8A1-1071-56BB-BE67-1AD21DD11EE8",{"meta":{"report_id":"DAA7E8A1-1071-56BB-BE67-1AD21DD11EE8","company":"华熙生物","stock_code":"688363.SH","date":"20241014","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

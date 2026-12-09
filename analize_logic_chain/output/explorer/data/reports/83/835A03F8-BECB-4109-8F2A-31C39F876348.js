@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("835A03F8-BECB-4109-8F2A-31C39F876348",{"meta":{"report_id":"835A03F8-BECB-4109-8F2A-31C39F876348","company":"紫光股份","stock_code":"000938.SZ","date":"20240430","broker":"平安证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

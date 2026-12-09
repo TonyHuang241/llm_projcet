@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9A35D813-4E26-5A14-A09E-6B3BEB03EA83",{"meta":{"report_id":"9A35D813-4E26-5A14-A09E-6B3BEB03EA83","company":"恒生电子","stock_code":"600570.SH","date":"20240325","broker":"华泰证券","report_type":"公司","n_sentences":60,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

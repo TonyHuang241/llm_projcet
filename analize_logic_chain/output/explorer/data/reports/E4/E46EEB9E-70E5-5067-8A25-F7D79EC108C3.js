@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E46EEB9E-70E5-5067-8A25-F7D79EC108C3",{"meta":{"report_id":"E46EEB9E-70E5-5067-8A25-F7D79EC108C3","company":"中联重科","stock_code":"000157.SZ","date":"20241031","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

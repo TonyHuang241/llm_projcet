@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("80BA0A48-B8CE-11EE-823D-0242AC110003",{"meta":{"report_id":"80BA0A48-B8CE-11EE-823D-0242AC110003","company":"澜起科技","stock_code":"688008.SH","date":"20240121","broker":"广发证券","report_type":"公司","n_sentences":66,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

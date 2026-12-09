@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("40E12BD8-B4BC-4C00-AA4A-0C1FF65B4F02",{"meta":{"report_id":"40E12BD8-B4BC-4C00-AA4A-0C1FF65B4F02","company":"云南白药","stock_code":"000538.SZ","date":"20240429","broker":"华泰证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

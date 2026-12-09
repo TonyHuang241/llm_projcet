@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4DFE600-C086-4BA4-9535-FCD11095E525",{"meta":{"report_id":"A4DFE600-C086-4BA4-9535-FCD11095E525","company":"百利天恒","stock_code":"688506.SH","date":"20240313","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

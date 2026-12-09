@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A46717ED-99CC-46E8-B4D8-17C169105D1D",{"meta":{"report_id":"A46717ED-99CC-46E8-B4D8-17C169105D1D","company":"海大集团","stock_code":"002311.SZ","date":"20240730","broker":"华安证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4DDD0B60-E511-52B7-AC8D-263D8ABD943F",{"meta":{"report_id":"4DDD0B60-E511-52B7-AC8D-263D8ABD943F","company":"上汽集团","stock_code":"600104.SH","date":"20241202","broker":"东方证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

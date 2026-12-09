@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4FA7140D-B3B5-5527-9E9B-B8E328DDA58F",{"meta":{"report_id":"4FA7140D-B3B5-5527-9E9B-B8E328DDA58F","company":"科沃斯","stock_code":"603486.SH","date":"20240501","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("913C1042-1316-43EF-9BBF-39D73AFFCECE",{"meta":{"report_id":"913C1042-1316-43EF-9BBF-39D73AFFCECE","company":"宁德时代","stock_code":"300750.SZ","date":"20240316","broker":"西部证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

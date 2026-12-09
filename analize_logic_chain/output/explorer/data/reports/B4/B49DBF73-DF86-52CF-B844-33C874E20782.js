@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B49DBF73-DF86-52CF-B844-33C874E20782",{"meta":{"report_id":"B49DBF73-DF86-52CF-B844-33C874E20782","company":"国投电力","stock_code":"600886.SH","date":"20240918","broker":"华泰证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

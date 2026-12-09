@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EDFD7ACC-E61E-50B4-AEBB-3C9E4959AFE7",{"meta":{"report_id":"EDFD7ACC-E61E-50B4-AEBB-3C9E4959AFE7","company":"中兴通讯","stock_code":"000063.SZ","date":"20241224","broker":"华鑫证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

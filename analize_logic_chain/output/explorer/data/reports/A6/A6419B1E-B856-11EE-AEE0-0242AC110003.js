@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A6419B1E-B856-11EE-AEE0-0242AC110003",{"meta":{"report_id":"A6419B1E-B856-11EE-AEE0-0242AC110003","company":"招商银行","stock_code":"600036.SH","date":"20240121","broker":"平安证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

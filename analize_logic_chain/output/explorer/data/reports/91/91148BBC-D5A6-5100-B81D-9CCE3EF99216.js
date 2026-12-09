@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91148BBC-D5A6-5100-B81D-9CCE3EF99216",{"meta":{"report_id":"91148BBC-D5A6-5100-B81D-9CCE3EF99216","company":"海光信息","stock_code":"688041.SH","date":"20240412","broker":"华西证券","report_type":"公司","n_sentences":26,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

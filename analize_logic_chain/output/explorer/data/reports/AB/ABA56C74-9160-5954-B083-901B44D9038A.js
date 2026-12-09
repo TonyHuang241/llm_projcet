@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ABA56C74-9160-5954-B083-901B44D9038A",{"meta":{"report_id":"ABA56C74-9160-5954-B083-901B44D9038A","company":"山西汾酒","stock_code":"600809.SH","date":"20240605","broker":"华鑫证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

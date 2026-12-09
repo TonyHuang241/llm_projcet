@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0DF009A-B674-11EE-AEE0-0242AC110003",{"meta":{"report_id":"B0DF009A-B674-11EE-AEE0-0242AC110003","company":"中航沈飞","stock_code":"600760.SH","date":"20240119","broker":"广发证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

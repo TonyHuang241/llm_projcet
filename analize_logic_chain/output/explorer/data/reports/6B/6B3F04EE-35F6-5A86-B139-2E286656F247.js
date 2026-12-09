@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B3F04EE-35F6-5A86-B139-2E286656F247",{"meta":{"report_id":"6B3F04EE-35F6-5A86-B139-2E286656F247","company":"金山办公","stock_code":"688111.SH","date":"20240424","broker":"广发证券","report_type":"公司","n_sentences":36,"n_queries":15,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

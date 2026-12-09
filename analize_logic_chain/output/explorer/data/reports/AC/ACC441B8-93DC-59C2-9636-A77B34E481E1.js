@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ACC441B8-93DC-59C2-9636-A77B34E481E1",{"meta":{"report_id":"ACC441B8-93DC-59C2-9636-A77B34E481E1","company":"中联重科","stock_code":"000157.SZ","date":"20240331","broker":"财通证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

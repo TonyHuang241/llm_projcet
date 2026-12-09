@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85130FE6-F189-507F-BAFE-FD2A37854C4E",{"meta":{"report_id":"85130FE6-F189-507F-BAFE-FD2A37854C4E","company":"洋河股份","stock_code":"002304.SZ","date":"20240507","broker":"国联证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

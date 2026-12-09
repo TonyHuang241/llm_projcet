@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B2DA05B-92F2-5D98-B9AD-F04E2DCD363A",{"meta":{"report_id":"8B2DA05B-92F2-5D98-B9AD-F04E2DCD363A","company":"中微公司","stock_code":"688012.SH","date":"20240319","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

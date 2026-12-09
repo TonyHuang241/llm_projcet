@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7E1C76A0-9102-4F44-8E14-1EA23ED40A29",{"meta":{"report_id":"7E1C76A0-9102-4F44-8E14-1EA23ED40A29","company":"东方财富","stock_code":"300059.SZ","date":"20240228","broker":"东吴证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D298613B-3F95-4DB6-998A-2E74924D196A",{"meta":{"report_id":"D298613B-3F95-4DB6-998A-2E74924D196A","company":"中兴通讯","stock_code":"000063.SZ","date":"20240310","broker":"天风证券","report_type":"公司","n_sentences":15,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

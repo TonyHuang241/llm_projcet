@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5F17A8F9-4951-5F65-84E6-2E54C36CE9ED",{"meta":{"report_id":"5F17A8F9-4951-5F65-84E6-2E54C36CE9ED","company":"中际旭创","stock_code":"300308.SZ","date":"20240826","broker":"浙商证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F4F6DFF1-14D3-5A59-A878-43663A865383",{"meta":{"report_id":"F4F6DFF1-14D3-5A59-A878-43663A865383","company":"大华股份","stock_code":"002236.SZ","date":"20240506","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

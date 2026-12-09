@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8C0A8A6D-31E8-51E5-80C1-7EF8C9462F98",{"meta":{"report_id":"8C0A8A6D-31E8-51E5-80C1-7EF8C9462F98","company":"纳思达","stock_code":"002180.SZ","date":"20240713","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

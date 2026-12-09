@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("494AC306-9BCA-553E-9B09-2E03F714687D",{"meta":{"report_id":"494AC306-9BCA-553E-9B09-2E03F714687D","company":"沪电股份","stock_code":"002463.SZ","date":"20241024","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

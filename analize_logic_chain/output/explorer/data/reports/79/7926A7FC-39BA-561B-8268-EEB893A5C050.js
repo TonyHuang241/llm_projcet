@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7926A7FC-39BA-561B-8268-EEB893A5C050",{"meta":{"report_id":"7926A7FC-39BA-561B-8268-EEB893A5C050","company":"智飞生物","stock_code":"300122.SZ","date":"20240223","broker":"国盛证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

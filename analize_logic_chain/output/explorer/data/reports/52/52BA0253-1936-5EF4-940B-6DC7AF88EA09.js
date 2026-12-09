@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52BA0253-1936-5EF4-940B-6DC7AF88EA09",{"meta":{"report_id":"52BA0253-1936-5EF4-940B-6DC7AF88EA09","company":"招商蛇口","stock_code":"001979.SZ","date":"20240319","broker":"东吴证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

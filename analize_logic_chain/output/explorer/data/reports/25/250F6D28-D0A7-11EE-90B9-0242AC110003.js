@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("250F6D28-D0A7-11EE-90B9-0242AC110003",{"meta":{"report_id":"250F6D28-D0A7-11EE-90B9-0242AC110003","company":"中国海油","stock_code":"600938.SH","date":"20240221","broker":"国信证券","report_type":"未知","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

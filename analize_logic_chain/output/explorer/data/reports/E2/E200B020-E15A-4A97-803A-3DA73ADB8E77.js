@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E200B020-E15A-4A97-803A-3DA73ADB8E77",{"meta":{"report_id":"E200B020-E15A-4A97-803A-3DA73ADB8E77","company":"春秋航空","stock_code":"601021.SH","date":"20240830","broker":"申万宏源","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("606DA07D-C723-5804-9B21-D66126D59CDB",{"meta":{"report_id":"606DA07D-C723-5804-9B21-D66126D59CDB","company":"华友钴业","stock_code":"603799.SH","date":"20240821","broker":"东北证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

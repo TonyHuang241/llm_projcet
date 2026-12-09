@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5578DE49-C2E0-57F2-A2AC-7F85D10B83D7",{"meta":{"report_id":"5578DE49-C2E0-57F2-A2AC-7F85D10B83D7","company":"中国核电","stock_code":"601985.SH","date":"20240904","broker":"国联证券","report_type":"公司","n_sentences":7,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

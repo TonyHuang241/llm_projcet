@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCFD763B-01F3-53F1-925B-225DF7FD8E61",{"meta":{"report_id":"BCFD763B-01F3-53F1-925B-225DF7FD8E61","company":"小商品城","stock_code":"600415.SH","date":"20240625","broker":"财通证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

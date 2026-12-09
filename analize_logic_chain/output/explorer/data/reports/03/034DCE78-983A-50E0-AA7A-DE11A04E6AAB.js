@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("034DCE78-983A-50E0-AA7A-DE11A04E6AAB",{"meta":{"report_id":"034DCE78-983A-50E0-AA7A-DE11A04E6AAB","company":"璞泰来","stock_code":"603659.SH","date":"20240824","broker":"华安证券","report_type":"未知","n_sentences":9,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

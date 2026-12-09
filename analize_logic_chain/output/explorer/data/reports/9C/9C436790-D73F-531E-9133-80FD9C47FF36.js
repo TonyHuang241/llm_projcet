@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9C436790-D73F-531E-9133-80FD9C47FF36",{"meta":{"report_id":"9C436790-D73F-531E-9133-80FD9C47FF36","company":"北新建材","stock_code":"000786.SZ","date":"20240320","broker":"长城证券","report_type":"公司","n_sentences":29,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

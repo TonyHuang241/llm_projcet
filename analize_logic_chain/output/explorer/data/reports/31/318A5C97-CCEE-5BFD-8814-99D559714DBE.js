@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("318A5C97-CCEE-5BFD-8814-99D559714DBE",{"meta":{"report_id":"318A5C97-CCEE-5BFD-8814-99D559714DBE","company":"中国交建","stock_code":"601800.SH","date":"20240506","broker":"东兴证券","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

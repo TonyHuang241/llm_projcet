@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("386C2085-4801-5AF6-B127-0E40A45C2454",{"meta":{"report_id":"386C2085-4801-5AF6-B127-0E40A45C2454","company":"卫星化学","stock_code":"002648.SZ","date":"20241021","broker":"华泰证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

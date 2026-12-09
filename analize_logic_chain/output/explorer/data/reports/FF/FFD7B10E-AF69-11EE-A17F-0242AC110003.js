@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFD7B10E-AF69-11EE-A17F-0242AC110003",{"meta":{"report_id":"FFD7B10E-AF69-11EE-A17F-0242AC110003","company":"中国中免","stock_code":"601888.SH","date":"20240109","broker":"方正证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

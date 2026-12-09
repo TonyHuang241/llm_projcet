@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8E2E1781-1B68-4173-8ABB-1AEF347EF174",{"meta":{"report_id":"8E2E1781-1B68-4173-8ABB-1AEF347EF174","company":"海天味业","stock_code":"603288.SH","date":"20240429","broker":"西部证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

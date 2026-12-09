@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("991ECE19-4C6E-525B-A682-1C2A1B9768E8",{"meta":{"report_id":"991ECE19-4C6E-525B-A682-1C2A1B9768E8","company":"山东黄金","stock_code":"600547.SH","date":"20240329","broker":"德邦证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

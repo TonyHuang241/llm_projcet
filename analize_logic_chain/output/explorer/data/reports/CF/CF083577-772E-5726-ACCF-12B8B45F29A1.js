@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF083577-772E-5726-ACCF-12B8B45F29A1",{"meta":{"report_id":"CF083577-772E-5726-ACCF-12B8B45F29A1","company":"合盛硅业","stock_code":"603260.SH","date":"20241029","broker":"东北证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

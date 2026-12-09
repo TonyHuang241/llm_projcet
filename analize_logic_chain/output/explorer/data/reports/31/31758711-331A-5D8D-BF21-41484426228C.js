@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("31758711-331A-5D8D-BF21-41484426228C",{"meta":{"report_id":"31758711-331A-5D8D-BF21-41484426228C","company":"华东医药","stock_code":"000963.SZ","date":"20240423","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

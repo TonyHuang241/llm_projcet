@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("516F8D74-E384-5014-B152-B1119A7E4B8B",{"meta":{"report_id":"516F8D74-E384-5014-B152-B1119A7E4B8B","company":"小商品城","stock_code":"600415.SH","date":"20241021","broker":"信达证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

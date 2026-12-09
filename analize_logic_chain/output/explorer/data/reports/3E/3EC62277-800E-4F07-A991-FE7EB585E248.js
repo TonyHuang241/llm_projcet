@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3EC62277-800E-4F07-A991-FE7EB585E248",{"meta":{"report_id":"3EC62277-800E-4F07-A991-FE7EB585E248","company":"东方盛虹","stock_code":"000301.SZ","date":"20240304","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

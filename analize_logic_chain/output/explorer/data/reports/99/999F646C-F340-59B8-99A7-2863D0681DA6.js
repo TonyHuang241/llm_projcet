@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("999F646C-F340-59B8-99A7-2863D0681DA6",{"meta":{"report_id":"999F646C-F340-59B8-99A7-2863D0681DA6","company":"中国巨石","stock_code":"600176.SH","date":"20240604","broker":"甬兴证券","report_type":"公司","n_sentences":23,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

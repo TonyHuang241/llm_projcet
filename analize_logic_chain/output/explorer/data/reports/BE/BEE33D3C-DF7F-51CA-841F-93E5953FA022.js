@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BEE33D3C-DF7F-51CA-841F-93E5953FA022",{"meta":{"report_id":"BEE33D3C-DF7F-51CA-841F-93E5953FA022","company":"三七互娱","stock_code":"002555.SZ","date":"20240827","broker":"国泰君安","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

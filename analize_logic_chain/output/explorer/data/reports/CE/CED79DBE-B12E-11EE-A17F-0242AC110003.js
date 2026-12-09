@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CED79DBE-B12E-11EE-A17F-0242AC110003",{"meta":{"report_id":"CED79DBE-B12E-11EE-A17F-0242AC110003","company":"大华股份","stock_code":"002236.SZ","date":"20240112","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

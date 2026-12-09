@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("116B88C5-04C3-514A-AA49-3EE32BBD6491",{"meta":{"report_id":"116B88C5-04C3-514A-AA49-3EE32BBD6491","company":"贵州茅台","stock_code":"600519.SH","date":"20240411","broker":"长江证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

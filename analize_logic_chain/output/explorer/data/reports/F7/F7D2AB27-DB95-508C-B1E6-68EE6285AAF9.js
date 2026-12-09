@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F7D2AB27-DB95-508C-B1E6-68EE6285AAF9",{"meta":{"report_id":"F7D2AB27-DB95-508C-B1E6-68EE6285AAF9","company":"中联重科","stock_code":"000157.SZ","date":"20240902","broker":"华安证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

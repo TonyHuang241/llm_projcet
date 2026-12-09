@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBB40128-285E-57AF-8857-6E8642FF642A",{"meta":{"report_id":"EBB40128-285E-57AF-8857-6E8642FF642A","company":"阳光电源","stock_code":"300274.SZ","date":"20240826","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

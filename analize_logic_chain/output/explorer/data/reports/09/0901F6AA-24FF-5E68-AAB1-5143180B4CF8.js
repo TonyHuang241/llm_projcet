@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0901F6AA-24FF-5E68-AAB1-5143180B4CF8",{"meta":{"report_id":"0901F6AA-24FF-5E68-AAB1-5143180B4CF8","company":"中国通号","stock_code":"688009.SH","date":"20241025","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

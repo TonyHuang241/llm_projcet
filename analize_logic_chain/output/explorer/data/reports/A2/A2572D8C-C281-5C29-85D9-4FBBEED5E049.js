@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A2572D8C-C281-5C29-85D9-4FBBEED5E049",{"meta":{"report_id":"A2572D8C-C281-5C29-85D9-4FBBEED5E049","company":"三七互娱","stock_code":"002555.SZ","date":"20241031","broker":"方正证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

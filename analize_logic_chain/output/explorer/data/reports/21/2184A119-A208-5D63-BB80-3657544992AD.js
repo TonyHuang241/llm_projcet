@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2184A119-A208-5D63-BB80-3657544992AD",{"meta":{"report_id":"2184A119-A208-5D63-BB80-3657544992AD","company":"中国神华","stock_code":"601088.SH","date":"20240517","broker":"华福证券","report_type":"公司","n_sentences":16,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

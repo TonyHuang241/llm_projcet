@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CC115CB3-ACAF-5777-8A7E-892C26F4677D",{"meta":{"report_id":"CC115CB3-ACAF-5777-8A7E-892C26F4677D","company":"万华化学","stock_code":"600309.SH","date":"20240701","broker":"光大证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

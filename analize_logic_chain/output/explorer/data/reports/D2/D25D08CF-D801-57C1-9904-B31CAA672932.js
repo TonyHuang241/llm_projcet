@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D25D08CF-D801-57C1-9904-B31CAA672932",{"meta":{"report_id":"D25D08CF-D801-57C1-9904-B31CAA672932","company":"中国人寿","stock_code":"601628.SH","date":"20240402","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

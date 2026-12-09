@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("03544D14-6CFC-56AB-8CE0-6440A2B982AC",{"meta":{"report_id":"03544D14-6CFC-56AB-8CE0-6440A2B982AC","company":"大全能源","stock_code":"688303.SH","date":"20240402","broker":"国信证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

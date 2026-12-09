@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25BBE648-DFCE-56AF-A160-B4B31C984FD0",{"meta":{"report_id":"25BBE648-DFCE-56AF-A160-B4B31C984FD0","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240420","broker":"国海证券","report_type":"公司","n_sentences":25,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

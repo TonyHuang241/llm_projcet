@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0AF098C0-7955-5B10-9BAD-B638D26C6174",{"meta":{"report_id":"0AF098C0-7955-5B10-9BAD-B638D26C6174","company":"蓝思科技","stock_code":"300433.SZ","date":"20240926","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

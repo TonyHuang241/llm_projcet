@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E2BF3060-B11C-11EE-A17F-0242AC110003",{"meta":{"report_id":"E2BF3060-B11C-11EE-A17F-0242AC110003","company":"三花智控","stock_code":"002050.SZ","date":"20240112","broker":"海通证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

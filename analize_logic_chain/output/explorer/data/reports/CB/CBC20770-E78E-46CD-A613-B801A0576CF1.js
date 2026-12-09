@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CBC20770-E78E-46CD-A613-B801A0576CF1",{"meta":{"report_id":"CBC20770-E78E-46CD-A613-B801A0576CF1","company":"上汽集团","stock_code":"600104.SH","date":"20240504","broker":"招商证券","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

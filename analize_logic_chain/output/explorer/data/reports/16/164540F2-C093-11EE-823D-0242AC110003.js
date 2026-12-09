@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("164540F2-C093-11EE-823D-0242AC110003",{"meta":{"report_id":"164540F2-C093-11EE-823D-0242AC110003","company":"分众传媒","stock_code":"002027.SZ","date":"20240131","broker":"国海证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

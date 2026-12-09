@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7AC7D5F2-D5D2-5954-96B7-6279DD9F22CB",{"meta":{"report_id":"7AC7D5F2-D5D2-5954-96B7-6279DD9F22CB","company":"中远海控","stock_code":"601919.SH","date":"20240506","broker":"西南证券","report_type":"公司","n_sentences":47,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

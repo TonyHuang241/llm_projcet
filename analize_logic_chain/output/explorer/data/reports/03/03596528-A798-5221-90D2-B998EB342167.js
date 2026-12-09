@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("03596528-A798-5221-90D2-B998EB342167",{"meta":{"report_id":"03596528-A798-5221-90D2-B998EB342167","company":"古井贡酒","stock_code":"000596.SZ","date":"20240427","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

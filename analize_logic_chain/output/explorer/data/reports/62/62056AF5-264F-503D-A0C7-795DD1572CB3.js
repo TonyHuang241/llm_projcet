@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62056AF5-264F-503D-A0C7-795DD1572CB3",{"meta":{"report_id":"62056AF5-264F-503D-A0C7-795DD1572CB3","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20241031","broker":"民生证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5CB7E720-1442-5206-8E93-45102B958540",{"meta":{"report_id":"5CB7E720-1442-5206-8E93-45102B958540","company":"芒果超媒","stock_code":"300413.SZ","date":"20240524","broker":"东方证券","report_type":"未知","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

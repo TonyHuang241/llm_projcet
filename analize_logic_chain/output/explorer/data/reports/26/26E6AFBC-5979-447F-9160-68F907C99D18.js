@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("26E6AFBC-5979-447F-9160-68F907C99D18",{"meta":{"report_id":"26E6AFBC-5979-447F-9160-68F907C99D18","company":"小商品城","stock_code":"600415.SH","date":"20240730","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

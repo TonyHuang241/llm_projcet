@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B453A5CC-7D4A-5874-8D33-9A1D5B11FB82",{"meta":{"report_id":"B453A5CC-7D4A-5874-8D33-9A1D5B11FB82","company":"中航沈飞","stock_code":"600760.SH","date":"20240313","broker":"中邮证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

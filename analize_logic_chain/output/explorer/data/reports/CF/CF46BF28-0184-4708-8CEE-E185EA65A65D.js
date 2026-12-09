@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF46BF28-0184-4708-8CEE-E185EA65A65D",{"meta":{"report_id":"CF46BF28-0184-4708-8CEE-E185EA65A65D","company":"中国人寿","stock_code":"601628.SH","date":"20240428","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

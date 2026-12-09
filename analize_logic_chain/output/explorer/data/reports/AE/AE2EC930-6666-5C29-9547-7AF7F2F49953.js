@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE2EC930-6666-5C29-9547-7AF7F2F49953",{"meta":{"report_id":"AE2EC930-6666-5C29-9547-7AF7F2F49953","company":"中国移动","stock_code":"600941.SH","date":"20241104","broker":"山西证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

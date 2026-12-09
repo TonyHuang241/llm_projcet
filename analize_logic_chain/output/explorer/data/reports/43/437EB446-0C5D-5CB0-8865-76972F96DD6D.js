@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("437EB446-0C5D-5CB0-8865-76972F96DD6D",{"meta":{"report_id":"437EB446-0C5D-5CB0-8865-76972F96DD6D","company":"石头科技","stock_code":"688169.SH","date":"20240714","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

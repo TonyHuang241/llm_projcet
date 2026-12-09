@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("667E5681-05F5-5B4F-8A47-4250F7646EE3",{"meta":{"report_id":"667E5681-05F5-5B4F-8A47-4250F7646EE3","company":"海尔智家","stock_code":"600690.SH","date":"20240511","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

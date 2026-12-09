@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D7A35D61-E7B6-5259-8826-AE222C9B6EF1",{"meta":{"report_id":"D7A35D61-E7B6-5259-8826-AE222C9B6EF1","company":"中国重工","stock_code":"601989.SH","date":"20240727","broker":"浙商证券","report_type":"公司","n_sentences":37,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

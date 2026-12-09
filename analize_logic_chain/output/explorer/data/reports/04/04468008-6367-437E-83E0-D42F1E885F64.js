@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("04468008-6367-437E-83E0-D42F1E885F64",{"meta":{"report_id":"04468008-6367-437E-83E0-D42F1E885F64","company":"国投电力","stock_code":"600886.SH","date":"20241031","broker":"信达证券","report_type":"公司","n_sentences":35,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

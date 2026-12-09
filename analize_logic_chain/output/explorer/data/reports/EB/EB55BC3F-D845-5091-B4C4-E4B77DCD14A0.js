@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EB55BC3F-D845-5091-B4C4-E4B77DCD14A0",{"meta":{"report_id":"EB55BC3F-D845-5091-B4C4-E4B77DCD14A0","company":"三峡能源","stock_code":"600905.SH","date":"20240903","broker":"西部证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

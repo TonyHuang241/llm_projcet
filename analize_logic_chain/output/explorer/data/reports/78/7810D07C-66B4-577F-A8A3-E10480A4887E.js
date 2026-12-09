@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7810D07C-66B4-577F-A8A3-E10480A4887E",{"meta":{"report_id":"7810D07C-66B4-577F-A8A3-E10480A4887E","company":"中国中免","stock_code":"601888.SH","date":"20241113","broker":"德邦证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

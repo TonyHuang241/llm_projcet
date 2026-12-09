@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A419CB2D-739A-4E8B-B8EA-37410318BB30",{"meta":{"report_id":"A419CB2D-739A-4E8B-B8EA-37410318BB30","company":"国电南瑞","stock_code":"600406.SH","date":"20241202","broker":"华安证券","report_type":"未知","n_sentences":6,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

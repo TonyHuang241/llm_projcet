@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E8ED8662-D318-51B0-AF96-DCB3D3953226",{"meta":{"report_id":"E8ED8662-D318-51B0-AF96-DCB3D3953226","company":"广汽集团","stock_code":"601238.SH","date":"20240220","broker":"东兴证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

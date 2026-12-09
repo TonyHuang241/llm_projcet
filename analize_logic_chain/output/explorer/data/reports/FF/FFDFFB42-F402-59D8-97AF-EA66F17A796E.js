@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFDFFB42-F402-59D8-97AF-EA66F17A796E",{"meta":{"report_id":"FFDFFB42-F402-59D8-97AF-EA66F17A796E","company":"国电电力","stock_code":"600795.SH","date":"20241024","broker":"信达证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

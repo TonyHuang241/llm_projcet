@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3DD17286-9BA1-5C58-963C-A10F1E63AD4D",{"meta":{"report_id":"3DD17286-9BA1-5C58-963C-A10F1E63AD4D","company":"卫星化学","stock_code":"002648.SZ","date":"20241023","broker":"国泰君安","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

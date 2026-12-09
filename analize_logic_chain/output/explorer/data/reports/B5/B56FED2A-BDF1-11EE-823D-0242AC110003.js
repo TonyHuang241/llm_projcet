@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B56FED2A-BDF1-11EE-823D-0242AC110003",{"meta":{"report_id":"B56FED2A-BDF1-11EE-823D-0242AC110003","company":"长安汽车","stock_code":"000625.SZ","date":"20240128","broker":"东方证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

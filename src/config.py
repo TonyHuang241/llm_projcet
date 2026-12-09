@@ -26,10 +26,13 @@ DATA_DIR = ROOT_DIR / 'data'  # 原始数据与中间数据（不入 git）
 OUTPUT_DIR = ROOT_DIR / 'output'  # 各步骤的结果（只有研究文档和 archive/ 入 git，见 .gitignore）
 
 # 跨步骤共用的数据文件
-TXT_DIR = DATA_DIR / 'HS300_reports_2024'  # 研报纯文本（MM/DD/<GUID>.txt）
+TXT_DIR = Path(r'C:\Users\win11\projects\academic_research\academic_data\cn_analyst_reports\2024')  # 研报纯文本（MM/DD/<GUID>.txt）；
+#   2026-12-08 从 data/HS300_reports_2024/ 移到 academic_data 的 cn_analyst_reports/<年>/ 下（目录名含年份，meta.parse_meta 从中取年）
 PARAGRAPHS = DATA_DIR / 'hs300_2024_paragraphs.parquet'  # 文本版本 v1 的正文段落表（历史位置，不搬；旁边有同名 .txt 便于人工检查）
 REPORTS = DATA_DIR / 'hs300_2024_reports.parquet'  # 文本版本 v1 的研报元数据表（历史位置，不搬；旁边有同名 .csv）；样本清单按这张表建
-EST_DIR = DATA_DIR / 'EST_COMP_TN'  # 分析师盈利预测，按发布日期分月：<年>/<年>-<月>.parquet
+FORECASTS_DIR = Path(r'C:\Users\win11\projects\academic_research\academic_data\cn_analyst_reports_forecasts')  # 2026-12-08 从 data/ 移来
+EST_DIR = FORECASTS_DIR / 'EST_COMP_TN'  # 分析师盈利预测，按发布日期分月：<年>/<年>-<月>.parquet
+FORECAST_ERRORS = FORECASTS_DIR / 'forecast_errors.parquet'  # 外部提供的预测误差文件
 FINANCIAL = DATA_DIR / 'market_data' / 'financial_data.parquet'  # 财务数据（年报实际值、公告日、总资产、负债）
 DAILY = DATA_DIR / 'market_data' / 'daily_stock_data.parquet'  # 个股日行情（收盘价、总市值、停牌）
 INDEX_STOCK = DATA_DIR / 'market_data' / 'index_stock.parquet'  # 指数成分股（date、code、index_code、index_name）

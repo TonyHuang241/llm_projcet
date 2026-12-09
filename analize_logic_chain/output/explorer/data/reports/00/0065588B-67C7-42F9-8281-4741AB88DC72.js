@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0065588B-67C7-42F9-8281-4741AB88DC72",{"meta":{"report_id":"0065588B-67C7-42F9-8281-4741AB88DC72","company":"北京君正","stock_code":"300223.SZ","date":"20240829","broker":"中泰证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

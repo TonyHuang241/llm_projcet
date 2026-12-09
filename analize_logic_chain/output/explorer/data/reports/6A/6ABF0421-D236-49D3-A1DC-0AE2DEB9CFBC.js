@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6ABF0421-D236-49D3-A1DC-0AE2DEB9CFBC",{"meta":{"report_id":"6ABF0421-D236-49D3-A1DC-0AE2DEB9CFBC","company":"纳思达","stock_code":"002180.SZ","date":"20240714","broker":"东吴证券","report_type":"公司","n_sentences":10,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

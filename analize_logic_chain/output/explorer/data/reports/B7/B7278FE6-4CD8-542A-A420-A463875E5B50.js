@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7278FE6-4CD8-542A-A420-A463875E5B50",{"meta":{"report_id":"B7278FE6-4CD8-542A-A420-A463875E5B50","company":"国轩高科","stock_code":"002074.SZ","date":"20240321","broker":"海通证券","report_type":"公司","n_sentences":33,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

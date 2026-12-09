@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7724CC7-146C-554B-A56C-ABE4AD1BFE35",{"meta":{"report_id":"B7724CC7-146C-554B-A56C-ABE4AD1BFE35","company":"福莱特","stock_code":"601865.SH","date":"20240901","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

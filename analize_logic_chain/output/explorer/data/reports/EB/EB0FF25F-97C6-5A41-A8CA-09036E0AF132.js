@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EB0FF25F-97C6-5A41-A8CA-09036E0AF132",{"meta":{"report_id":"EB0FF25F-97C6-5A41-A8CA-09036E0AF132","company":"迈为股份","stock_code":"300751.SZ","date":"20241205","broker":"华鑫证券","report_type":"公司","n_sentences":10,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("119BA4AC-73EF-4056-9B08-9E9EE67F7685",{"meta":{"report_id":"119BA4AC-73EF-4056-9B08-9E9EE67F7685","company":"航发动力","stock_code":"600893.SH","date":"20240402","broker":"方正证券","report_type":"公司","n_sentences":28,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

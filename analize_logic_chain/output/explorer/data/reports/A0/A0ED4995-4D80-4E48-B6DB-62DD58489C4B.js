@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A0ED4995-4D80-4E48-B6DB-62DD58489C4B",{"meta":{"report_id":"A0ED4995-4D80-4E48-B6DB-62DD58489C4B","company":"南山铝业","stock_code":"600219.SH","date":"20240506","broker":"中信建投","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

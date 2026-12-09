@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0990EC5B-E1D7-520D-B027-523B2F369952",{"meta":{"report_id":"0990EC5B-E1D7-520D-B027-523B2F369952","company":"中国交建","stock_code":"601800.SH","date":"20241104","broker":"中信建投","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

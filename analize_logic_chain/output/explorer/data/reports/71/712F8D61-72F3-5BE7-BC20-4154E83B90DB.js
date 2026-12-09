@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("712F8D61-72F3-5BE7-BC20-4154E83B90DB",{"meta":{"report_id":"712F8D61-72F3-5BE7-BC20-4154E83B90DB","company":"平安银行","stock_code":"000001.SZ","date":"20240316","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

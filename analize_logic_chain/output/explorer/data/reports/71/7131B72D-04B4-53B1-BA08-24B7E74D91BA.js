@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7131B72D-04B4-53B1-BA08-24B7E74D91BA",{"meta":{"report_id":"7131B72D-04B4-53B1-BA08-24B7E74D91BA","company":"重庆啤酒","stock_code":"600132.SH","date":"20241103","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

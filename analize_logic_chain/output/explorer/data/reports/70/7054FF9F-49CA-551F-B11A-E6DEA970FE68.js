@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7054FF9F-49CA-551F-B11A-E6DEA970FE68",{"meta":{"report_id":"7054FF9F-49CA-551F-B11A-E6DEA970FE68","company":"欧派家居","stock_code":"603833.SH","date":"20240923","broker":"国泰君安","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

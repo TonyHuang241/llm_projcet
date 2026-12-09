@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0A0E4E06-46C6-5A68-8D41-6C85A1BC1CE1",{"meta":{"report_id":"0A0E4E06-46C6-5A68-8D41-6C85A1BC1CE1","company":"中国中免","stock_code":"601888.SH","date":"20240831","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

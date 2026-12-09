@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8EF75A05-8C00-4D83-B366-4F06EC6A12B4",{"meta":{"report_id":"8EF75A05-8C00-4D83-B366-4F06EC6A12B4","company":"迈为股份","stock_code":"300751.SZ","date":"20240505","broker":"广发证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8C7679C1-4DC6-5080-BD58-E5533CAA6545",{"meta":{"report_id":"8C7679C1-4DC6-5080-BD58-E5533CAA6545","company":"隆基绿能","stock_code":"601012.SH","date":"20241102","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

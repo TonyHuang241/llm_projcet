@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B472DFC-E869-48F4-8800-9FDA5D7D5807",{"meta":{"report_id":"6B472DFC-E869-48F4-8800-9FDA5D7D5807","company":"华兰生物","stock_code":"002007.SZ","date":"20240408","broker":"广发证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

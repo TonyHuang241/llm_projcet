@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E0D54E9D-4AA8-5C9D-B9AF-C12DBF3337F5",{"meta":{"report_id":"E0D54E9D-4AA8-5C9D-B9AF-C12DBF3337F5","company":"福斯特","stock_code":"603806.SH","date":"20241111","broker":"中银证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

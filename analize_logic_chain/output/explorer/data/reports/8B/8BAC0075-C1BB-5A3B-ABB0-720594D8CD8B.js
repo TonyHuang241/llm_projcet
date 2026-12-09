@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8BAC0075-C1BB-5A3B-ABB0-720594D8CD8B",{"meta":{"report_id":"8BAC0075-C1BB-5A3B-ABB0-720594D8CD8B","company":"药明康德","stock_code":"603259.SH","date":"20240730","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

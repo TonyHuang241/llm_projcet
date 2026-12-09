@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F41ED01-341F-57AA-87D7-85DCE0246266",{"meta":{"report_id":"2F41ED01-341F-57AA-87D7-85DCE0246266","company":"阳光电源","stock_code":"300274.SZ","date":"20241106","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

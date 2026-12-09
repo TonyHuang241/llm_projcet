@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE1BA1E4-956C-5068-836A-F76AABEB8113",{"meta":{"report_id":"CE1BA1E4-956C-5068-836A-F76AABEB8113","company":"恒立液压","stock_code":"601100.SH","date":"20240827","broker":"东海证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

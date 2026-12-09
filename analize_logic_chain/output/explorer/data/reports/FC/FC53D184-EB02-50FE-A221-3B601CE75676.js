@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC53D184-EB02-50FE-A221-3B601CE75676",{"meta":{"report_id":"FC53D184-EB02-50FE-A221-3B601CE75676","company":"卫星化学","stock_code":"002648.SZ","date":"20240718","broker":"天风证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

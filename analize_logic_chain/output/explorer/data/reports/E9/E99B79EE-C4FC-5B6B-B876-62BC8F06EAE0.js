@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E99B79EE-C4FC-5B6B-B876-62BC8F06EAE0",{"meta":{"report_id":"E99B79EE-C4FC-5B6B-B876-62BC8F06EAE0","company":"科大讯飞","stock_code":"002230.SZ","date":"20240604","broker":"兴业证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

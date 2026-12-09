@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2BEDDC43-B518-54AC-8A0E-4A7591A9D20F",{"meta":{"report_id":"2BEDDC43-B518-54AC-8A0E-4A7591A9D20F","company":"海大集团","stock_code":"002311.SZ","date":"20240710","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

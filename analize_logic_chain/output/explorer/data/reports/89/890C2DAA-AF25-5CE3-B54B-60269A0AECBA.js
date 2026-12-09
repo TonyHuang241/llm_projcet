@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("890C2DAA-AF25-5CE3-B54B-60269A0AECBA",{"meta":{"report_id":"890C2DAA-AF25-5CE3-B54B-60269A0AECBA","company":"中国中免","stock_code":"601888.SH","date":"20240424","broker":"财通证券","report_type":"公司","n_sentences":9,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

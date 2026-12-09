@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("41B6D8D3-02E1-5275-B7EB-AB4416B9F58D",{"meta":{"report_id":"41B6D8D3-02E1-5275-B7EB-AB4416B9F58D","company":"招商蛇口","stock_code":"001979.SZ","date":"20240110","broker":"兴业证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

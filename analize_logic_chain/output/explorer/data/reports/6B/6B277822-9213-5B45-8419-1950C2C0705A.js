@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B277822-9213-5B45-8419-1950C2C0705A",{"meta":{"report_id":"6B277822-9213-5B45-8419-1950C2C0705A","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240826","broker":"国海证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

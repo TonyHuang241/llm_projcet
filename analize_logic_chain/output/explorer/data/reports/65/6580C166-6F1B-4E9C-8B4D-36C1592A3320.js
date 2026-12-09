@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6580C166-6F1B-4E9C-8B4D-36C1592A3320",{"meta":{"report_id":"6580C166-6F1B-4E9C-8B4D-36C1592A3320","company":"德业股份","stock_code":"605117.SH","date":"20240828","broker":"华创证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

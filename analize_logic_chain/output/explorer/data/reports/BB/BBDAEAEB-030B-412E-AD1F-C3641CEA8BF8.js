@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BBDAEAEB-030B-412E-AD1F-C3641CEA8BF8",{"meta":{"report_id":"BBDAEAEB-030B-412E-AD1F-C3641CEA8BF8","company":"中信银行","stock_code":"601998.SH","date":"20240325","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

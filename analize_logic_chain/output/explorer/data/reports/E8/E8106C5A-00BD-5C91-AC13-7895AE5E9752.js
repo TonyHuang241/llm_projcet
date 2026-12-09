@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E8106C5A-00BD-5C91-AC13-7895AE5E9752",{"meta":{"report_id":"E8106C5A-00BD-5C91-AC13-7895AE5E9752","company":"华泰证券","stock_code":"601688.SH","date":"20240902","broker":"国联证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

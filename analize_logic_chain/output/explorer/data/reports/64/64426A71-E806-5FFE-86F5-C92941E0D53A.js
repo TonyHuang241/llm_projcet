@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64426A71-E806-5FFE-86F5-C92941E0D53A",{"meta":{"report_id":"64426A71-E806-5FFE-86F5-C92941E0D53A","company":"紫金矿业","stock_code":"601899.SH","date":"20240714","broker":"中泰证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

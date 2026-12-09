@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5D2629FC-C7EA-5015-83BD-D6158678C9D1",{"meta":{"report_id":"5D2629FC-C7EA-5015-83BD-D6158678C9D1","company":"新和成","stock_code":"002001.SZ","date":"20240509","broker":"华西证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

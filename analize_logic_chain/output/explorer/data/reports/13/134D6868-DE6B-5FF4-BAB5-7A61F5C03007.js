@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("134D6868-DE6B-5FF4-BAB5-7A61F5C03007",{"meta":{"report_id":"134D6868-DE6B-5FF4-BAB5-7A61F5C03007","company":"广发证券","stock_code":"000776.SZ","date":"20240429","broker":"方正证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61DD0314-21C1-43FF-A9AC-E49145087474",{"meta":{"report_id":"61DD0314-21C1-43FF-A9AC-E49145087474","company":"宝钢股份","stock_code":"600019.SH","date":"20241030","broker":"光大证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

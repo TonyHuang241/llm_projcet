@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("35B66CDE-0850-5292-B1CD-E530D360C450",{"meta":{"report_id":"35B66CDE-0850-5292-B1CD-E530D360C450","company":"北新建材","stock_code":"000786.SZ","date":"20241027","broker":"西部证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

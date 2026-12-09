@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D3242A4-C959-5359-9B88-8DB39F8880BE",{"meta":{"report_id":"8D3242A4-C959-5359-9B88-8DB39F8880BE","company":"海光信息","stock_code":"688041.SH","date":"20240425","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

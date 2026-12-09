@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDDD86CD-C8E3-5D71-ACAB-29FD2418131A",{"meta":{"report_id":"DDDD86CD-C8E3-5D71-ACAB-29FD2418131A","company":"新华保险","stock_code":"601336.SH","date":"20240403","broker":"国投证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("583792FF-0B8A-506D-80F1-4C069A5D99F9",{"meta":{"report_id":"583792FF-0B8A-506D-80F1-4C069A5D99F9","company":"兆易创新","stock_code":"603986.SH","date":"20240423","broker":"中银证券","report_type":"公司","n_sentences":22,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

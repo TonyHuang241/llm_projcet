@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A6AF167B-9031-5BBB-B658-35BF0208CD2D",{"meta":{"report_id":"A6AF167B-9031-5BBB-B658-35BF0208CD2D","company":"国电南瑞","stock_code":"600406.SH","date":"20240920","broker":"招商证券","report_type":"公司","n_sentences":111,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

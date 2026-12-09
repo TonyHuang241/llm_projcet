@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("85348829-69CF-594A-A6E7-285C20DE0332",{"meta":{"report_id":"85348829-69CF-594A-A6E7-285C20DE0332","company":"中国神华","stock_code":"601088.SH","date":"20241027","broker":"中泰证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

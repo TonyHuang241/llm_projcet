@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F4944C7-857B-49CB-A1B1-D325BD39ACA5",{"meta":{"report_id":"8F4944C7-857B-49CB-A1B1-D325BD39ACA5","company":"龙源电力","stock_code":"001289.SZ","date":"20240425","broker":"华泰证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

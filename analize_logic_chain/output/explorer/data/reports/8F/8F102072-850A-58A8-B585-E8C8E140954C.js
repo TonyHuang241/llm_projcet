@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8F102072-850A-58A8-B585-E8C8E140954C",{"meta":{"report_id":"8F102072-850A-58A8-B585-E8C8E140954C","company":"浙能电力","stock_code":"600023.SH","date":"20240502","broker":"华泰证券","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

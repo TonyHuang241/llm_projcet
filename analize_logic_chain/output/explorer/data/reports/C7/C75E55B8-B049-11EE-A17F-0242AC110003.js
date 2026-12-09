@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C75E55B8-B049-11EE-A17F-0242AC110003",{"meta":{"report_id":"C75E55B8-B049-11EE-A17F-0242AC110003","company":"天坛生物","stock_code":"600161.SH","date":"20240111","broker":"光大证券","report_type":"公司","n_sentences":11,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

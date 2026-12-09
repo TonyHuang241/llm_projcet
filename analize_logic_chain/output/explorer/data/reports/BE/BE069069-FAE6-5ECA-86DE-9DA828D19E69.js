@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BE069069-FAE6-5ECA-86DE-9DA828D19E69",{"meta":{"report_id":"BE069069-FAE6-5ECA-86DE-9DA828D19E69","company":"深南电路","stock_code":"002916.SZ","date":"20240416","broker":"西南证券","report_type":"公司","n_sentences":49,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

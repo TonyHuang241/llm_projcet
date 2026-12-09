@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B095F00-2913-5CBD-BC20-54AB1A94E48A",{"meta":{"report_id":"8B095F00-2913-5CBD-BC20-54AB1A94E48A","company":"三花智控","stock_code":"002050.SZ","date":"20241031","broker":"申万宏源","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

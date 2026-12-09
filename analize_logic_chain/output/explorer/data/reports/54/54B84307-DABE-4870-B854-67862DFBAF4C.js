@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54B84307-DABE-4870-B854-67862DFBAF4C",{"meta":{"report_id":"54B84307-DABE-4870-B854-67862DFBAF4C","company":"北方华创","stock_code":"002371.SZ","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

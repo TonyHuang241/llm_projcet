@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2DFEEF19-8DF4-5B0D-A4C8-D5FEC8B0783B",{"meta":{"report_id":"2DFEEF19-8DF4-5B0D-A4C8-D5FEC8B0783B","company":"中航西飞","stock_code":"000768.SZ","date":"20241125","broker":"招商证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

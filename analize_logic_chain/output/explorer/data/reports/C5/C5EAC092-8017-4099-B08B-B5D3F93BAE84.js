@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5EAC092-8017-4099-B08B-B5D3F93BAE84",{"meta":{"report_id":"C5EAC092-8017-4099-B08B-B5D3F93BAE84","company":"招商蛇口","stock_code":"001979.SZ","date":"20240112","broker":"长江证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4F0A2DDC-F7D5-5E5D-AA61-B4EDE395BB8D",{"meta":{"report_id":"4F0A2DDC-F7D5-5E5D-AA61-B4EDE395BB8D","company":"三一重工","stock_code":"600031.SH","date":"20240429","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

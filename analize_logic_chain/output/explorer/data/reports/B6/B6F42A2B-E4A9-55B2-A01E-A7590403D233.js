@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B6F42A2B-E4A9-55B2-A01E-A7590403D233",{"meta":{"report_id":"B6F42A2B-E4A9-55B2-A01E-A7590403D233","company":"中国联通","stock_code":"600050.SH","date":"20240421","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

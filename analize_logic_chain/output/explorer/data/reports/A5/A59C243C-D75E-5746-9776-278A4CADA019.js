@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A59C243C-D75E-5746-9776-278A4CADA019",{"meta":{"report_id":"A59C243C-D75E-5746-9776-278A4CADA019","company":"比亚迪","stock_code":"002594.SZ","date":"20241020","broker":"国联证券","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

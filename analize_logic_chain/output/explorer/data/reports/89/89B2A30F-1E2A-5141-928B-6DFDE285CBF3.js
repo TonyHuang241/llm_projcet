@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89B2A30F-1E2A-5141-928B-6DFDE285CBF3",{"meta":{"report_id":"89B2A30F-1E2A-5141-928B-6DFDE285CBF3","company":"华友钴业","stock_code":"603799.SH","date":"20240426","broker":"西南证券","report_type":"公司","n_sentences":34,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

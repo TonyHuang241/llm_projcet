@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FB25AD92-839D-5948-AF14-8C5C1FFA525B",{"meta":{"report_id":"FB25AD92-839D-5948-AF14-8C5C1FFA525B","company":"今世缘","stock_code":"603369.SH","date":"20241105","broker":"国元证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

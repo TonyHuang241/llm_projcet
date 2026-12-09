@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FCC78F3C-0B99-5BF9-9F7B-870194CB488F",{"meta":{"report_id":"FCC78F3C-0B99-5BF9-9F7B-870194CB488F","company":"海天味业","stock_code":"603288.SH","date":"20240427","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

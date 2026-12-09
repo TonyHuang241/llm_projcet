@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1915E111-477E-5CED-8F85-7D862DE1B384",{"meta":{"report_id":"1915E111-477E-5CED-8F85-7D862DE1B384","company":"中国电建","stock_code":"601669.SH","date":"20241031","broker":"财通证券","report_type":"公司","n_sentences":8,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

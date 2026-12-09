@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("76026900-A482-5F76-A511-A552D4D2166B",{"meta":{"report_id":"76026900-A482-5F76-A511-A552D4D2166B","company":"山西汾酒","stock_code":"600809.SH","date":"20241030","broker":"平安证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

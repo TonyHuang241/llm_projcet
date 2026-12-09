@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CAFFE964-78D5-5F60-B515-60DA0FB24122",{"meta":{"report_id":"CAFFE964-78D5-5F60-B515-60DA0FB24122","company":"海天味业","stock_code":"603288.SH","date":"20240919","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C9A538B1-85D9-56EE-A9DD-047DBFCB31C6",{"meta":{"report_id":"C9A538B1-85D9-56EE-A9DD-047DBFCB31C6","company":"新城控股","stock_code":"601155.SH","date":"20240901","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

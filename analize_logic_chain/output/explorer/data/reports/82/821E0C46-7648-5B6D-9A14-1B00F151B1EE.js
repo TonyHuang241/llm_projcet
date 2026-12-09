@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("821E0C46-7648-5B6D-9A14-1B00F151B1EE",{"meta":{"report_id":"821E0C46-7648-5B6D-9A14-1B00F151B1EE","company":"中联重科","stock_code":"000157.SZ","date":"20240331","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

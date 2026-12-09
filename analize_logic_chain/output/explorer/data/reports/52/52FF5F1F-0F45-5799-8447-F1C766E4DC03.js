@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52FF5F1F-0F45-5799-8447-F1C766E4DC03",{"meta":{"report_id":"52FF5F1F-0F45-5799-8447-F1C766E4DC03","company":"中航机载","stock_code":"600372.SH","date":"20240827","broker":"方正证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3CFB11EF-B427-59A3-820A-DA9AC2221564",{"meta":{"report_id":"3CFB11EF-B427-59A3-820A-DA9AC2221564","company":"卫星化学","stock_code":"002648.SZ","date":"20240424","broker":"国海证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE2A8BF1-D47C-448E-A702-2445FB0E5BB3",{"meta":{"report_id":"CE2A8BF1-D47C-448E-A702-2445FB0E5BB3","company":"中远海能","stock_code":"600026.SH","date":"20240830","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

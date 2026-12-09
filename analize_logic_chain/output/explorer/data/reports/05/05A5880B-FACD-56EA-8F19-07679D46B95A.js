@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("05A5880B-FACD-56EA-8F19-07679D46B95A",{"meta":{"report_id":"05A5880B-FACD-56EA-8F19-07679D46B95A","company":"天孚通信","stock_code":"300394.SZ","date":"20240910","broker":"山西证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

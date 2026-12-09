@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7FA7FAE0-E373-5BDA-AF1A-993CB157F5C9",{"meta":{"report_id":"7FA7FAE0-E373-5BDA-AF1A-993CB157F5C9","company":"金山办公","stock_code":"688111.SH","date":"20240821","broker":"光大证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

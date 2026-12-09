@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("760DDC3A-C131-4F1B-8530-87F8247E190C",{"meta":{"report_id":"760DDC3A-C131-4F1B-8530-87F8247E190C","company":"浪潮信息","stock_code":"000977.SZ","date":"20241102","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

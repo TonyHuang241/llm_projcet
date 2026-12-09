@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D3B059C-67EE-4610-8368-555AF7CCB5D9",{"meta":{"report_id":"4D3B059C-67EE-4610-8368-555AF7CCB5D9","company":"中国东航","stock_code":"600115.SH","date":"20241005","broker":"国泰君安","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

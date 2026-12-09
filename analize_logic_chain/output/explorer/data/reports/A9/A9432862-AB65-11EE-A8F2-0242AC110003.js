@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9432862-AB65-11EE-A8F2-0242AC110003",{"meta":{"report_id":"A9432862-AB65-11EE-A8F2-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240104","broker":"中国银河","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

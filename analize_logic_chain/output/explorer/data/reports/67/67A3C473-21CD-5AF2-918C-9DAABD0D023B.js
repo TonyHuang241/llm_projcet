@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67A3C473-21CD-5AF2-918C-9DAABD0D023B",{"meta":{"report_id":"67A3C473-21CD-5AF2-918C-9DAABD0D023B","company":"中国太保","stock_code":"601601.SH","date":"20240830","broker":"华创证券","report_type":"公司","n_sentences":38,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

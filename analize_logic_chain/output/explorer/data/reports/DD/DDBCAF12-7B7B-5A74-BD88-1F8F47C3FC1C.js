@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDBCAF12-7B7B-5A74-BD88-1F8F47C3FC1C",{"meta":{"report_id":"DDBCAF12-7B7B-5A74-BD88-1F8F47C3FC1C","company":"中国海油","stock_code":"600938.SH","date":"20240829","broker":"华鑫证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

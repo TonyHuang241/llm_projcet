@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C7984A9C-CF6A-56C6-9B8B-5EF9A475FE31",{"meta":{"report_id":"C7984A9C-CF6A-56C6-9B8B-5EF9A475FE31","company":"中伟股份","stock_code":"300919.SZ","date":"20240913","broker":"浙商证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

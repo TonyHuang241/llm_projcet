@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF40ABF6-89A2-532C-9F5D-FF051DAEBB24",{"meta":{"report_id":"CF40ABF6-89A2-532C-9F5D-FF051DAEBB24","company":"晶科能源","stock_code":"688223.SH","date":"20240904","broker":"德邦证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

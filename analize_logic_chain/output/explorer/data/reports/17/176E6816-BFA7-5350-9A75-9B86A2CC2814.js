@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("176E6816-BFA7-5350-9A75-9B86A2CC2814",{"meta":{"report_id":"176E6816-BFA7-5350-9A75-9B86A2CC2814","company":"东方财富","stock_code":"300059.SZ","date":"20240425","broker":"开源证券","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

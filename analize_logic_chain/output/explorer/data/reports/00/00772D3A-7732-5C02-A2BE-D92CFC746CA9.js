@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("00772D3A-7732-5C02-A2BE-D92CFC746CA9",{"meta":{"report_id":"00772D3A-7732-5C02-A2BE-D92CFC746CA9","company":"中国人寿","stock_code":"601628.SH","date":"20240430","broker":"中邮证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

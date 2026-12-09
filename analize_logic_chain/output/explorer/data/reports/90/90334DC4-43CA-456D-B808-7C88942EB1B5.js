@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("90334DC4-43CA-456D-B808-7C88942EB1B5",{"meta":{"report_id":"90334DC4-43CA-456D-B808-7C88942EB1B5","company":"中国银河","stock_code":"601881.SH","date":"20241030","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

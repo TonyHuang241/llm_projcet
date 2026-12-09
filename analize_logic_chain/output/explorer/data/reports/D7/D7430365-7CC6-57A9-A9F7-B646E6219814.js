@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D7430365-7CC6-57A9-A9F7-B646E6219814",{"meta":{"report_id":"D7430365-7CC6-57A9-A9F7-B646E6219814","company":"泸州老窖","stock_code":"000568.SZ","date":"20240520","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

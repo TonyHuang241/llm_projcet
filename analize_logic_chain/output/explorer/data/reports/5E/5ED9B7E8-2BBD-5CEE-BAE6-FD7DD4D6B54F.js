@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5ED9B7E8-2BBD-5CEE-BAE6-FD7DD4D6B54F",{"meta":{"report_id":"5ED9B7E8-2BBD-5CEE-BAE6-FD7DD4D6B54F","company":"中国神华","stock_code":"601088.SH","date":"20240920","broker":"东莞证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

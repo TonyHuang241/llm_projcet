@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13902FCA-13CF-57BF-B8AD-2DA7F79113D0",{"meta":{"report_id":"13902FCA-13CF-57BF-B8AD-2DA7F79113D0","company":"中科曙光","stock_code":"603019.SH","date":"20240513","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

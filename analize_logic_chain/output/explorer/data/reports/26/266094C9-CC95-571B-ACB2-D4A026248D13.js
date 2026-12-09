@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("266094C9-CC95-571B-ACB2-D4A026248D13",{"meta":{"report_id":"266094C9-CC95-571B-ACB2-D4A026248D13","company":"小商品城","stock_code":"600415.SH","date":"20240821","broker":"五矿证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

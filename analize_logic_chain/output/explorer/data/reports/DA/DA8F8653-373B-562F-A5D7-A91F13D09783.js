@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA8F8653-373B-562F-A5D7-A91F13D09783",{"meta":{"report_id":"DA8F8653-373B-562F-A5D7-A91F13D09783","company":"万华化学","stock_code":"600309.SH","date":"20240813","broker":"华安证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

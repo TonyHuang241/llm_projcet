@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF3CCE7C-78BB-5A8A-9057-9C45015680BB",{"meta":{"report_id":"CF3CCE7C-78BB-5A8A-9057-9C45015680BB","company":"今世缘","stock_code":"603369.SH","date":"20240503","broker":"中信建投","report_type":"公司","n_sentences":42,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

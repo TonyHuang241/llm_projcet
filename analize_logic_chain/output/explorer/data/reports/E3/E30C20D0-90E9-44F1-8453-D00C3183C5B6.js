@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E30C20D0-90E9-44F1-8453-D00C3183C5B6",{"meta":{"report_id":"E30C20D0-90E9-44F1-8453-D00C3183C5B6","company":"国电南瑞","stock_code":"600406.SH","date":"20240507","broker":"方正证券","report_type":"公司","n_sentences":24,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

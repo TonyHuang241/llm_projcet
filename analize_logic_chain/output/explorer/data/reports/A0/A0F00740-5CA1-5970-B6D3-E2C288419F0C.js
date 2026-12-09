@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A0F00740-5CA1-5970-B6D3-E2C288419F0C",{"meta":{"report_id":"A0F00740-5CA1-5970-B6D3-E2C288419F0C","company":"中伟股份","stock_code":"300919.SZ","date":"20240520","broker":"华安证券","report_type":"未知","n_sentences":21,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

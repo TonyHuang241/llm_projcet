@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CBD461B3-6843-52A8-8AA2-E8BEC89E2F51",{"meta":{"report_id":"CBD461B3-6843-52A8-8AA2-E8BEC89E2F51","company":"中科曙光","stock_code":"603019.SH","date":"20240417","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

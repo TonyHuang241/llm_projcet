@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("289294A3-6CA3-5B73-ABF9-60D0F559ECF2",{"meta":{"report_id":"289294A3-6CA3-5B73-ABF9-60D0F559ECF2","company":"天齐锂业","stock_code":"002466.SZ","date":"20240520","broker":"华福证券","report_type":"公司","n_sentences":18,"n_queries":12,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

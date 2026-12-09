@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CFADEFC3-D996-5BBF-84C7-4AEFD1063A6E",{"meta":{"report_id":"CFADEFC3-D996-5BBF-84C7-4AEFD1063A6E","company":"大华股份","stock_code":"002236.SZ","date":"20240417","broker":"财通证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

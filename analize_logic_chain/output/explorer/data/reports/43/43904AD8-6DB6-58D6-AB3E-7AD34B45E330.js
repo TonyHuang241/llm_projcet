@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("43904AD8-6DB6-58D6-AB3E-7AD34B45E330",{"meta":{"report_id":"43904AD8-6DB6-58D6-AB3E-7AD34B45E330","company":"龙佰集团","stock_code":"002601.SZ","date":"20240829","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

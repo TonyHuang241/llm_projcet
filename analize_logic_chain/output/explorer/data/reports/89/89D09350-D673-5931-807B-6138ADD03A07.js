@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("89D09350-D673-5931-807B-6138ADD03A07",{"meta":{"report_id":"89D09350-D673-5931-807B-6138ADD03A07","company":"广发证券","stock_code":"000776.SZ","date":"20240329","broker":"华泰证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

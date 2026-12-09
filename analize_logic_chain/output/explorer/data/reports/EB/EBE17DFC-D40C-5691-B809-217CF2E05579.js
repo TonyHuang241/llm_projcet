@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBE17DFC-D40C-5691-B809-217CF2E05579",{"meta":{"report_id":"EBE17DFC-D40C-5691-B809-217CF2E05579","company":"春秋航空","stock_code":"601021.SH","date":"20240430","broker":"申万宏源","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

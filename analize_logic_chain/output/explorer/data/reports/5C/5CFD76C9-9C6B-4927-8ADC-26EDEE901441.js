@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5CFD76C9-9C6B-4927-8ADC-26EDEE901441",{"meta":{"report_id":"5CFD76C9-9C6B-4927-8ADC-26EDEE901441","company":"中国动力","stock_code":"600482.SH","date":"20240709","broker":"浙商证券","report_type":"公司","n_sentences":11,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

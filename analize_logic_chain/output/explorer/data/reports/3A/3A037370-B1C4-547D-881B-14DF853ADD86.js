@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3A037370-B1C4-547D-881B-14DF853ADD86",{"meta":{"report_id":"3A037370-B1C4-547D-881B-14DF853ADD86","company":"农业银行","stock_code":"601288.SH","date":"20241031","broker":"国信证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

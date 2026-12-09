@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0FE757A9-AF54-534C-9B40-7E996F24F7FB",{"meta":{"report_id":"0FE757A9-AF54-534C-9B40-7E996F24F7FB","company":"科沃斯","stock_code":"603486.SH","date":"20240901","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

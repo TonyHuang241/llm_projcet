@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EA01F06A-B2AC-11EE-A17F-0242AC110003",{"meta":{"report_id":"EA01F06A-B2AC-11EE-A17F-0242AC110003","company":"杭州银行","stock_code":"600926.SH","date":"20240113","broker":"中泰证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

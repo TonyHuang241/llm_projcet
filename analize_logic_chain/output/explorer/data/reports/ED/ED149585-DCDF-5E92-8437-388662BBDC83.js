@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED149585-DCDF-5E92-8437-388662BBDC83",{"meta":{"report_id":"ED149585-DCDF-5E92-8437-388662BBDC83","company":"紫光股份","stock_code":"000938.SZ","date":"20241103","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

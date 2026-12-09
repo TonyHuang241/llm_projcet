@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("15AA4921-4DC7-578C-B8B7-A50D8F7262C8",{"meta":{"report_id":"15AA4921-4DC7-578C-B8B7-A50D8F7262C8","company":"中航西飞","stock_code":"000768.SZ","date":"20240827","broker":"浙商证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

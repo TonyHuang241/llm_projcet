@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9E7B2C87-63C4-53E9-BB3D-63F1594D88B0",{"meta":{"report_id":"9E7B2C87-63C4-53E9-BB3D-63F1594D88B0","company":"龙佰集团","stock_code":"002601.SZ","date":"20241104","broker":"西部证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

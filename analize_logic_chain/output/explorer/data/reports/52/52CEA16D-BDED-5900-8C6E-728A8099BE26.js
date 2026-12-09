@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("52CEA16D-BDED-5900-8C6E-728A8099BE26",{"meta":{"report_id":"52CEA16D-BDED-5900-8C6E-728A8099BE26","company":"温氏股份","stock_code":"300498.SZ","date":"20240919","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

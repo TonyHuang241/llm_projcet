@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A367DDC2-F7C4-4C9A-A22F-468386BC545A",{"meta":{"report_id":"A367DDC2-F7C4-4C9A-A22F-468386BC545A","company":"华友钴业","stock_code":"603799.SH","date":"20240830","broker":"东方财富证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

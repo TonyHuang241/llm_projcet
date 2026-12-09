@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("49004C36-B5F2-51CB-A72F-832969C4B7F9",{"meta":{"report_id":"49004C36-B5F2-51CB-A72F-832969C4B7F9","company":"一汽解放","stock_code":"000800.SZ","date":"20240901","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

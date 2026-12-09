@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3444046-D119-11EE-90B9-0242AC110003",{"meta":{"report_id":"C3444046-D119-11EE-90B9-0242AC110003","company":"宝信软件","stock_code":"600845.SH","date":"20240221","broker":"开源证券","report_type":"公司","n_sentences":7,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("18B704BC-C429-11EE-823D-0242AC110003",{"meta":{"report_id":"18B704BC-C429-11EE-823D-0242AC110003","company":"天赐材料","stock_code":"002709.SZ","date":"20240205","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

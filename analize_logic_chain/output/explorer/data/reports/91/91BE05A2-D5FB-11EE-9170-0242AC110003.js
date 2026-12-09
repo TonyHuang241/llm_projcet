@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91BE05A2-D5FB-11EE-9170-0242AC110003",{"meta":{"report_id":"91BE05A2-D5FB-11EE-9170-0242AC110003","company":"同花顺","stock_code":"300033.SZ","date":"20240228","broker":"中信建投","report_type":"公司","n_sentences":28,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

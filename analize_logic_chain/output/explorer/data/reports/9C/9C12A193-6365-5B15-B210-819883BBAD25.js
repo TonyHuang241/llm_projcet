@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9C12A193-6365-5B15-B210-819883BBAD25",{"meta":{"report_id":"9C12A193-6365-5B15-B210-819883BBAD25","company":"时代电气","stock_code":"688187.SH","date":"20240425","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

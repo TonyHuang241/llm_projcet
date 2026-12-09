@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3E1ACEAD-9BEA-5EDE-9F1F-787E9BBEA862",{"meta":{"report_id":"3E1ACEAD-9BEA-5EDE-9F1F-787E9BBEA862","company":"联影医疗","stock_code":"688271.SH","date":"20241109","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":8,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3D842CED-A784-47D2-B764-F0819183A857",{"meta":{"report_id":"3D842CED-A784-47D2-B764-F0819183A857","company":"中国电信","stock_code":"601728.SH","date":"20240821","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

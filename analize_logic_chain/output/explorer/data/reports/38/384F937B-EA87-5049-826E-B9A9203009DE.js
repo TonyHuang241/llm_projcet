@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("384F937B-EA87-5049-826E-B9A9203009DE",{"meta":{"report_id":"384F937B-EA87-5049-826E-B9A9203009DE","company":"重庆啤酒","stock_code":"600132.SH","date":"20241105","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

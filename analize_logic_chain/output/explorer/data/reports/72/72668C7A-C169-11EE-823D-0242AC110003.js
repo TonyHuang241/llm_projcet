@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72668C7A-C169-11EE-823D-0242AC110003",{"meta":{"report_id":"72668C7A-C169-11EE-823D-0242AC110003","company":"紫金矿业","stock_code":"601899.SH","date":"20240201","broker":"首创证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

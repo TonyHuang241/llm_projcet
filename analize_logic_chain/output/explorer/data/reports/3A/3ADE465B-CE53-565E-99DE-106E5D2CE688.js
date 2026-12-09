@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3ADE465B-CE53-565E-99DE-106E5D2CE688",{"meta":{"report_id":"3ADE465B-CE53-565E-99DE-106E5D2CE688","company":"重庆啤酒","stock_code":"600132.SH","date":"20240815","broker":"平安证券","report_type":"公司","n_sentences":18,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

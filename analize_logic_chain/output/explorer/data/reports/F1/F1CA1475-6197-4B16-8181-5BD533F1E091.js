@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1CA1475-6197-4B16-8181-5BD533F1E091",{"meta":{"report_id":"F1CA1475-6197-4B16-8181-5BD533F1E091","company":"福斯特","stock_code":"603806.SH","date":"20240506","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

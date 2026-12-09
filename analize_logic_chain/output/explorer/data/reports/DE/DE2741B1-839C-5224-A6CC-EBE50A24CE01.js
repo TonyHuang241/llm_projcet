@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE2741B1-839C-5224-A6CC-EBE50A24CE01",{"meta":{"report_id":"DE2741B1-839C-5224-A6CC-EBE50A24CE01","company":"亿纬锂能","stock_code":"300014.SZ","date":"20240824","broker":"民生证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

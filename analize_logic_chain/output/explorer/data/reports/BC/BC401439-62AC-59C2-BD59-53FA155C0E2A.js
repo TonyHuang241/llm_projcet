@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC401439-62AC-59C2-BD59-53FA155C0E2A",{"meta":{"report_id":"BC401439-62AC-59C2-BD59-53FA155C0E2A","company":"恒生电子","stock_code":"600570.SH","date":"20240330","broker":"国元证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

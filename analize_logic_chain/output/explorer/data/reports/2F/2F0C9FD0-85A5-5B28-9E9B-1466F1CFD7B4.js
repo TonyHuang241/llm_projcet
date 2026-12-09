@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F0C9FD0-85A5-5B28-9E9B-1466F1CFD7B4",{"meta":{"report_id":"2F0C9FD0-85A5-5B28-9E9B-1466F1CFD7B4","company":"金山办公","stock_code":"688111.SH","date":"20240325","broker":"西部证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0375E22D-EE7F-58A3-9108-060D3B5008C8",{"meta":{"report_id":"0375E22D-EE7F-58A3-9108-060D3B5008C8","company":"陕西煤业","stock_code":"601225.SH","date":"20240906","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B10CAFE1-53D6-5519-8EF8-094485854A8D",{"meta":{"report_id":"B10CAFE1-53D6-5519-8EF8-094485854A8D","company":"中际旭创","stock_code":"300308.SZ","date":"20240422","broker":"东北证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

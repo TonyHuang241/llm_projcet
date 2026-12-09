@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B8F9122-42B2-5200-9413-04F482012AD4",{"meta":{"report_id":"8B8F9122-42B2-5200-9413-04F482012AD4","company":"传音控股","stock_code":"688036.SH","date":"20240715","broker":"东北证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

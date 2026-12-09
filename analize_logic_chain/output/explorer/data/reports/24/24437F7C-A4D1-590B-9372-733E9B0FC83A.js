@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24437F7C-A4D1-590B-9372-733E9B0FC83A",{"meta":{"report_id":"24437F7C-A4D1-590B-9372-733E9B0FC83A","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240830","broker":"华安证券","report_type":"未知","n_sentences":28,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

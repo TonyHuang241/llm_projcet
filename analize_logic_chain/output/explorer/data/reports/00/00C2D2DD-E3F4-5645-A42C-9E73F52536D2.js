@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("00C2D2DD-E3F4-5645-A42C-9E73F52536D2",{"meta":{"report_id":"00C2D2DD-E3F4-5645-A42C-9E73F52536D2","company":"国电南瑞","stock_code":"600406.SH","date":"20240503","broker":"海通证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

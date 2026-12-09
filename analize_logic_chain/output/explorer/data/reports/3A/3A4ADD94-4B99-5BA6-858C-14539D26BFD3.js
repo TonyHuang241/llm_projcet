@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3A4ADD94-4B99-5BA6-858C-14539D26BFD3",{"meta":{"report_id":"3A4ADD94-4B99-5BA6-858C-14539D26BFD3","company":"三花智控","stock_code":"002050.SZ","date":"20241031","broker":"国海证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

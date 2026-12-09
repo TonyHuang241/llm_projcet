@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5A8BC3CB-E825-5B0E-9C2F-8BE9FDA04B20",{"meta":{"report_id":"5A8BC3CB-E825-5B0E-9C2F-8BE9FDA04B20","company":"阿特斯","stock_code":"688472.SH","date":"20240720","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

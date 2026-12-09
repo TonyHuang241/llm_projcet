@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("30232EB3-9A2F-52E7-B51F-C634AD81E503",{"meta":{"report_id":"30232EB3-9A2F-52E7-B51F-C634AD81E503","company":"招商轮船","stock_code":"601872.SH","date":"20240401","broker":"华创证券","report_type":"公司","n_sentences":31,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

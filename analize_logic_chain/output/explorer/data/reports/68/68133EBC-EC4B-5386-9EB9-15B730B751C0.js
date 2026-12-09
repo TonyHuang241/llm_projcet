@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("68133EBC-EC4B-5386-9EB9-15B730B751C0",{"meta":{"report_id":"68133EBC-EC4B-5386-9EB9-15B730B751C0","company":"新易盛","stock_code":"300502.SZ","date":"20240515","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

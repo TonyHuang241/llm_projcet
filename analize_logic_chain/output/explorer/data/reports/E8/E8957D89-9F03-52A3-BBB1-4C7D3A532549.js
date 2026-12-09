@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E8957D89-9F03-52A3-BBB1-4C7D3A532549",{"meta":{"report_id":"E8957D89-9F03-52A3-BBB1-4C7D3A532549","company":"天赐材料","stock_code":"002709.SZ","date":"20241028","broker":"财信证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

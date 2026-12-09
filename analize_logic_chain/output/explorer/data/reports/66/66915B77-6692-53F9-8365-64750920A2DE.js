@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("66915B77-6692-53F9-8365-64750920A2DE",{"meta":{"report_id":"66915B77-6692-53F9-8365-64750920A2DE","company":"中信特钢","stock_code":"000708.SZ","date":"20240314","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

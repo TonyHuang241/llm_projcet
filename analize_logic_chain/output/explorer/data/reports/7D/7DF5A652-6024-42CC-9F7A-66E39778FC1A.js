@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7DF5A652-6024-42CC-9F7A-66E39778FC1A",{"meta":{"report_id":"7DF5A652-6024-42CC-9F7A-66E39778FC1A","company":"大华股份","stock_code":"002236.SZ","date":"20240421","broker":"海通证券","report_type":"公司","n_sentences":48,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

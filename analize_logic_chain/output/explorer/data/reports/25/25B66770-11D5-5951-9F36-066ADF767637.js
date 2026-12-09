@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("25B66770-11D5-5951-9F36-066ADF767637",{"meta":{"report_id":"25B66770-11D5-5951-9F36-066ADF767637","company":"广发证券","stock_code":"000776.SZ","date":"20240329","broker":"方正证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

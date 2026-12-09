@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FAD8A644-8F20-5272-850F-4640D49890E2",{"meta":{"report_id":"FAD8A644-8F20-5272-850F-4640D49890E2","company":"中国巨石","stock_code":"600176.SH","date":"20240503","broker":"长江证券","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

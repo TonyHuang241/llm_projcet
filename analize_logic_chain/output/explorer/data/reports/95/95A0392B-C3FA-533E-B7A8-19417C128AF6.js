@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("95A0392B-C3FA-533E-B7A8-19417C128AF6",{"meta":{"report_id":"95A0392B-C3FA-533E-B7A8-19417C128AF6","company":"山东黄金","stock_code":"600547.SH","date":"20240412","broker":"广发证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

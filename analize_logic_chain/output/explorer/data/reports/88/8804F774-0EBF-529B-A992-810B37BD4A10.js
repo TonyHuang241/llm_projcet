@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8804F774-0EBF-529B-A992-810B37BD4A10",{"meta":{"report_id":"8804F774-0EBF-529B-A992-810B37BD4A10","company":"中科创达","stock_code":"300496.SZ","date":"20241029","broker":"中泰证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22B38325-87BA-57FE-9BF7-522777C11344",{"meta":{"report_id":"22B38325-87BA-57FE-9BF7-522777C11344","company":"交通银行","stock_code":"601328.SH","date":"20240829","broker":"国信证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

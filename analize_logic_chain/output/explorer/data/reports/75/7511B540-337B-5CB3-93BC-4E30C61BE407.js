@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7511B540-337B-5CB3-93BC-4E30C61BE407",{"meta":{"report_id":"7511B540-337B-5CB3-93BC-4E30C61BE407","company":"爱美客","stock_code":"300896.SZ","date":"20240321","broker":"国元证券","report_type":"公司","n_sentences":12,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

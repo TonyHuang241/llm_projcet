@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0F571851-72B6-542F-80D1-9ED75777FE34",{"meta":{"report_id":"0F571851-72B6-542F-80D1-9ED75777FE34","company":"保利发展","stock_code":"600048.SH","date":"20240622","broker":"民生证券","report_type":"公司","n_sentences":113,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

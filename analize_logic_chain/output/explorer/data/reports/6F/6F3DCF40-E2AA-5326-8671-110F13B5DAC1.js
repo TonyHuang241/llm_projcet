@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6F3DCF40-E2AA-5326-8671-110F13B5DAC1",{"meta":{"report_id":"6F3DCF40-E2AA-5326-8671-110F13B5DAC1","company":"百利天恒","stock_code":"688506.SH","date":"20240919","broker":"太平洋证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

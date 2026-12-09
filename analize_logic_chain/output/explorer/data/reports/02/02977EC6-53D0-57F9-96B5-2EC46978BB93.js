@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("02977EC6-53D0-57F9-96B5-2EC46978BB93",{"meta":{"report_id":"02977EC6-53D0-57F9-96B5-2EC46978BB93","company":"华勤技术","stock_code":"603296.SH","date":"20240903","broker":"东方财富证券","report_type":"公司","n_sentences":35,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

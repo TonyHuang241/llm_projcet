@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E5966986-1B61-5473-914D-BC9EA55AD934",{"meta":{"report_id":"E5966986-1B61-5473-914D-BC9EA55AD934","company":"科大讯飞","stock_code":"002230.SZ","date":"20240423","broker":"中国银河","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

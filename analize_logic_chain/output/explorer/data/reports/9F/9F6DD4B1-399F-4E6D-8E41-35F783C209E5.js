@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9F6DD4B1-399F-4E6D-8E41-35F783C209E5",{"meta":{"report_id":"9F6DD4B1-399F-4E6D-8E41-35F783C209E5","company":"华大九天","stock_code":"301269.SZ","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

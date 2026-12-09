@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DDF272D3-6FCA-5588-B018-ED7C958CC846",{"meta":{"report_id":"DDF272D3-6FCA-5588-B018-ED7C958CC846","company":"比亚迪","stock_code":"002594.SZ","date":"20240903","broker":"天风证券","report_type":"公司","n_sentences":29,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

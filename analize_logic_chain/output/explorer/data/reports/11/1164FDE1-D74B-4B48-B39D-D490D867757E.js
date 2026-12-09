@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1164FDE1-D74B-4B48-B39D-D490D867757E",{"meta":{"report_id":"1164FDE1-D74B-4B48-B39D-D490D867757E","company":"海康威视","stock_code":"002415.SZ","date":"20240426","broker":"国元证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

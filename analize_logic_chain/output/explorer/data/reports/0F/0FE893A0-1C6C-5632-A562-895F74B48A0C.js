@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0FE893A0-1C6C-5632-A562-895F74B48A0C",{"meta":{"report_id":"0FE893A0-1C6C-5632-A562-895F74B48A0C","company":"中金黄金","stock_code":"600489.SH","date":"20240904","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

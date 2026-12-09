@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCBECE6E-BD85-5670-9E3C-B033E5116750",{"meta":{"report_id":"BCBECE6E-BD85-5670-9E3C-B033E5116750","company":"中航西飞","stock_code":"000768.SZ","date":"20240117","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

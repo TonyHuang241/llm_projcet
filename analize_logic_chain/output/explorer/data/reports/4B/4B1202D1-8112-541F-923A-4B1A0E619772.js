@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4B1202D1-8112-541F-923A-4B1A0E619772",{"meta":{"report_id":"4B1202D1-8112-541F-923A-4B1A0E619772","company":"今世缘","stock_code":"603369.SH","date":"20240507","broker":"德邦证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FAA216C7-89A4-5E8D-973C-73ADF9581C6B",{"meta":{"report_id":"FAA216C7-89A4-5E8D-973C-73ADF9581C6B","company":"星宇股份","stock_code":"601799.SH","date":"20240816","broker":"华泰证券","report_type":"公司","n_sentences":15,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

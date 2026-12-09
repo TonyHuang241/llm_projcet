@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0BB7A493-884F-5708-8F71-ADEC3AF36449",{"meta":{"report_id":"0BB7A493-884F-5708-8F71-ADEC3AF36449","company":"卫星化学","stock_code":"002648.SZ","date":"20240909","broker":"首创证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

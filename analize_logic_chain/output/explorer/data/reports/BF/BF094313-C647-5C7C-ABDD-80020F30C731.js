@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BF094313-C647-5C7C-ABDD-80020F30C731",{"meta":{"report_id":"BF094313-C647-5C7C-ABDD-80020F30C731","company":"成都银行","stock_code":"601838.SH","date":"20241030","broker":"华泰证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

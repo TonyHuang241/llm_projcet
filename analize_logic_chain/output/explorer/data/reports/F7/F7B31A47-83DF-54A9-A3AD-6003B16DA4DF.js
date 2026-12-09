@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F7B31A47-83DF-54A9-A3AD-6003B16DA4DF",{"meta":{"report_id":"F7B31A47-83DF-54A9-A3AD-6003B16DA4DF","company":"招商蛇口","stock_code":"001979.SZ","date":"20241011","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

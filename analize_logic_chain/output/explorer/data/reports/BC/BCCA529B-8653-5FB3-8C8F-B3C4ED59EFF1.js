@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCCA529B-8653-5FB3-8C8F-B3C4ED59EFF1",{"meta":{"report_id":"BCCA529B-8653-5FB3-8C8F-B3C4ED59EFF1","company":"隆基绿能","stock_code":"601012.SH","date":"20241105","broker":"太平洋证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

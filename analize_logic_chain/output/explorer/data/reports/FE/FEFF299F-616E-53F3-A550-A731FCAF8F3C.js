@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FEFF299F-616E-53F3-A550-A731FCAF8F3C",{"meta":{"report_id":"FEFF299F-616E-53F3-A550-A731FCAF8F3C","company":"广发证券","stock_code":"000776.SZ","date":"20240329","broker":"国联证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

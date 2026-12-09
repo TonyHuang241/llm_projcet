@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FCDA1E2B-0C01-580B-B483-61971DD7F6C5",{"meta":{"report_id":"FCDA1E2B-0C01-580B-B483-61971DD7F6C5","company":"泸州老窖","stock_code":"000568.SZ","date":"20240428","broker":"国元证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5C2FE8AD-8E8B-5798-A7AD-1E0F3B5DCC3F",{"meta":{"report_id":"5C2FE8AD-8E8B-5798-A7AD-1E0F3B5DCC3F","company":"中国国航","stock_code":"601111.SH","date":"20241101","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":6,"n_edges":0,"model":"deepseek-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

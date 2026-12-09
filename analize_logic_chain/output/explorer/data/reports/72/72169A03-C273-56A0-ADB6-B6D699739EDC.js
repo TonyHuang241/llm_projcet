@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72169A03-C273-56A0-ADB6-B6D699739EDC",{"meta":{"report_id":"72169A03-C273-56A0-ADB6-B6D699739EDC","company":"明阳智能","stock_code":"601615.SH","date":"20240903","broker":"民生证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

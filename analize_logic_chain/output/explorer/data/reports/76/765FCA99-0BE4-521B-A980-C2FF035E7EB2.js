@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("765FCA99-0BE4-521B-A980-C2FF035E7EB2",{"meta":{"report_id":"765FCA99-0BE4-521B-A980-C2FF035E7EB2","company":"工业富联","stock_code":"601138.SH","date":"20240505","broker":"信达证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

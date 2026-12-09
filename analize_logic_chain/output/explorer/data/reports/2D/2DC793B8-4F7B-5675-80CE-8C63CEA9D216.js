@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2DC793B8-4F7B-5675-80CE-8C63CEA9D216",{"meta":{"report_id":"2DC793B8-4F7B-5675-80CE-8C63CEA9D216","company":"新城控股","stock_code":"601155.SH","date":"20241209","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":9,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

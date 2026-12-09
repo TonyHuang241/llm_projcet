@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36F00777-F577-5D6B-9889-7CA3680D810D",{"meta":{"report_id":"36F00777-F577-5D6B-9889-7CA3680D810D","company":"中国联通","stock_code":"600050.SH","date":"20240421","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC646F25-5C2B-5483-809B-199502937DF4",{"meta":{"report_id":"FC646F25-5C2B-5483-809B-199502937DF4","company":"陕西煤业","stock_code":"601225.SH","date":"20241029","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

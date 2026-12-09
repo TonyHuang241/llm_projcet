@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27345584-54CF-588B-86AB-D35407964931",{"meta":{"report_id":"27345584-54CF-588B-86AB-D35407964931","company":"晶盛机电","stock_code":"300316.SZ","date":"20240426","broker":"东吴证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

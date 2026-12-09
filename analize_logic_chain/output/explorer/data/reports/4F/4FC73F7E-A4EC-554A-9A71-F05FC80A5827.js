@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4FC73F7E-A4EC-554A-9A71-F05FC80A5827",{"meta":{"report_id":"4FC73F7E-A4EC-554A-9A71-F05FC80A5827","company":"藏格矿业","stock_code":"000408.SZ","date":"20241031","broker":"华鑫证券","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

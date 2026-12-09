@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("23F0542C-177E-5FB5-BEE8-360532D3927B",{"meta":{"report_id":"23F0542C-177E-5FB5-BEE8-360532D3927B","company":"中国神华","stock_code":"601088.SH","date":"20241031","broker":"方正证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83D261E5-3119-5BC3-B682-BFB36377FFB9",{"meta":{"report_id":"83D261E5-3119-5BC3-B682-BFB36377FFB9","company":"京东方A","stock_code":"000725.SZ","date":"20240402","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

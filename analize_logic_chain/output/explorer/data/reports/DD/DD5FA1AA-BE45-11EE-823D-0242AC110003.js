@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD5FA1AA-BE45-11EE-823D-0242AC110003",{"meta":{"report_id":"DD5FA1AA-BE45-11EE-823D-0242AC110003","company":"南方航空","stock_code":"600029.SH","date":"20240128","broker":"光大证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

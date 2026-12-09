@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92DC6DA9-BD0D-5C2E-A704-0E25AEAC73B3",{"meta":{"report_id":"92DC6DA9-BD0D-5C2E-A704-0E25AEAC73B3","company":"华友钴业","stock_code":"603799.SH","date":"20241023","broker":"平安证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

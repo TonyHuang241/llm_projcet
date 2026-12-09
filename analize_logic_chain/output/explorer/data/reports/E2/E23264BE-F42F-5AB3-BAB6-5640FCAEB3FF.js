@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E23264BE-F42F-5AB3-BAB6-5640FCAEB3FF",{"meta":{"report_id":"E23264BE-F42F-5AB3-BAB6-5640FCAEB3FF","company":"华兰生物","stock_code":"002007.SZ","date":"20240329","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

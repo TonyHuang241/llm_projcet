@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4E866A2F-EE8B-59C2-8A05-857F170ADA29",{"meta":{"report_id":"4E866A2F-EE8B-59C2-8A05-857F170ADA29","company":"科大讯飞","stock_code":"002230.SZ","date":"20240819","broker":"国海证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

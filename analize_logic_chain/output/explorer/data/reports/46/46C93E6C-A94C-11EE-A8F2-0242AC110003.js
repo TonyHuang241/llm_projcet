@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46C93E6C-A94C-11EE-A8F2-0242AC110003",{"meta":{"report_id":"46C93E6C-A94C-11EE-A8F2-0242AC110003","company":"今世缘","stock_code":"603369.SH","date":"20240102","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

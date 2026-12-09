@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("49E0E3AE-42A3-5BD0-A635-0547351683CC",{"meta":{"report_id":"49E0E3AE-42A3-5BD0-A635-0547351683CC","company":"新产业","stock_code":"300832.SZ","date":"20241102","broker":"华源证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

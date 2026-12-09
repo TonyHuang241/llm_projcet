@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D0874C93-7D9B-5E48-8DFC-33CCA4A7EE78",{"meta":{"report_id":"D0874C93-7D9B-5E48-8DFC-33CCA4A7EE78","company":"中航西飞","stock_code":"000768.SZ","date":"20241105","broker":"方正证券","report_type":"公司","n_sentences":10,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

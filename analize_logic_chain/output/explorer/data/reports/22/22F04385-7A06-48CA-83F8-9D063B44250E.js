@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22F04385-7A06-48CA-83F8-9D063B44250E",{"meta":{"report_id":"22F04385-7A06-48CA-83F8-9D063B44250E","company":"山西焦煤","stock_code":"000983.SZ","date":"20240423","broker":"中泰证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

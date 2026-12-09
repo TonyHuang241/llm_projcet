@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA88B177-BB75-505E-AB7A-5AB81E6C43BE",{"meta":{"report_id":"DA88B177-BB75-505E-AB7A-5AB81E6C43BE","company":"龙佰集团","stock_code":"002601.SZ","date":"20240405","broker":"国泰君安","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

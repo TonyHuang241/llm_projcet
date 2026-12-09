@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1C76020D-5664-5C14-9813-E0B404CD6D56",{"meta":{"report_id":"1C76020D-5664-5C14-9813-E0B404CD6D56","company":"双汇发展","stock_code":"000895.SZ","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

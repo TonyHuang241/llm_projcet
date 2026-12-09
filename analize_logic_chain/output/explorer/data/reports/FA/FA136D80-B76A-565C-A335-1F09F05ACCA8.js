@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA136D80-B76A-565C-A335-1F09F05ACCA8",{"meta":{"report_id":"FA136D80-B76A-565C-A335-1F09F05ACCA8","company":"银泰黄金","stock_code":"000975.SZ","date":"20240325","broker":"国投证券","report_type":"公司","n_sentences":36,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

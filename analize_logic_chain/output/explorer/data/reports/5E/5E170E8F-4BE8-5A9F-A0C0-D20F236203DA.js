@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E170E8F-4BE8-5A9F-A0C0-D20F236203DA",{"meta":{"report_id":"5E170E8F-4BE8-5A9F-A0C0-D20F236203DA","company":"天赐材料","stock_code":"002709.SZ","date":"20240901","broker":"华安证券","report_type":"未知","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

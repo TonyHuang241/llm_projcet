@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5491F1E5-C614-56BC-BEE7-A1D550F17AF7",{"meta":{"report_id":"5491F1E5-C614-56BC-BEE7-A1D550F17AF7","company":"TCL科技","stock_code":"000100.SZ","date":"20240515","broker":"长江证券","report_type":"公司","n_sentences":25,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

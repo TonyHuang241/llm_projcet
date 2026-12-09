@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("506F206A-8D90-5A58-864A-013CBA31EF18",{"meta":{"report_id":"506F206A-8D90-5A58-864A-013CBA31EF18","company":"深南电路","stock_code":"002916.SZ","date":"20240903","broker":"西南证券","report_type":"公司","n_sentences":26,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

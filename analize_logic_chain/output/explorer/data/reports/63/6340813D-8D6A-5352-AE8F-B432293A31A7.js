@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6340813D-8D6A-5352-AE8F-B432293A31A7",{"meta":{"report_id":"6340813D-8D6A-5352-AE8F-B432293A31A7","company":"公牛集团","stock_code":"603195.SH","date":"20240430","broker":"西南证券","report_type":"公司","n_sentences":28,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

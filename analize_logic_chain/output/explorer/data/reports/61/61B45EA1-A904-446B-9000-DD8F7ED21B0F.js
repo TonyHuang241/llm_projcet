@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61B45EA1-A904-446B-9000-DD8F7ED21B0F",{"meta":{"report_id":"61B45EA1-A904-446B-9000-DD8F7ED21B0F","company":"中远海能","stock_code":"600026.SH","date":"20240427","broker":"国海证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

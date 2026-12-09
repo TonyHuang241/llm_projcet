@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A8D325A6-2718-43F1-9A2F-560DB14F669D",{"meta":{"report_id":"A8D325A6-2718-43F1-9A2F-560DB14F669D","company":"格力电器","stock_code":"000651.SZ","date":"20240505","broker":"华创证券","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6CFD4255-AE6E-5836-8C2C-E778EF771772",{"meta":{"report_id":"6CFD4255-AE6E-5836-8C2C-E778EF771772","company":"新易盛","stock_code":"300502.SZ","date":"20240609","broker":"国联证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

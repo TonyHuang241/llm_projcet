@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5D365961-458F-5906-9161-6EC670E64300",{"meta":{"report_id":"5D365961-458F-5906-9161-6EC670E64300","company":"新产业","stock_code":"300832.SZ","date":"20241031","broker":"信达证券","report_type":"公司","n_sentences":8,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

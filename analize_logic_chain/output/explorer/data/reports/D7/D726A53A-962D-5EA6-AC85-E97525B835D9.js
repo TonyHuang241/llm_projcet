@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D726A53A-962D-5EA6-AC85-E97525B835D9",{"meta":{"report_id":"D726A53A-962D-5EA6-AC85-E97525B835D9","company":"宁德时代","stock_code":"300750.SZ","date":"20240327","broker":"中泰证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9676F596-7D4D-594B-B2E4-6F0959D3F612",{"meta":{"report_id":"9676F596-7D4D-594B-B2E4-6F0959D3F612","company":"璞泰来","stock_code":"603659.SH","date":"20241024","broker":"华安证券","report_type":"未知","n_sentences":11,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

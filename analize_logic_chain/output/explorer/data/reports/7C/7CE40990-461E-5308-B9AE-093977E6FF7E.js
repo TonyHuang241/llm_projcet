@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7CE40990-461E-5308-B9AE-093977E6FF7E",{"meta":{"report_id":"7CE40990-461E-5308-B9AE-093977E6FF7E","company":"山东黄金","stock_code":"600547.SH","date":"20240401","broker":"国投证券","report_type":"公司","n_sentences":28,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

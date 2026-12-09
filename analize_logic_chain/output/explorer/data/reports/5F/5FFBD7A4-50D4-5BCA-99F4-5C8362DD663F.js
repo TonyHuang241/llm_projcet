@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5FFBD7A4-50D4-5BCA-99F4-5C8362DD663F",{"meta":{"report_id":"5FFBD7A4-50D4-5BCA-99F4-5C8362DD663F","company":"以岭药业","stock_code":"002603.SZ","date":"20240504","broker":"西部证券","report_type":"公司","n_sentences":9,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

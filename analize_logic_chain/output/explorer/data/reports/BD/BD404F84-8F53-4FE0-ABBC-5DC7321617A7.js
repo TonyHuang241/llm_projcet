@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD404F84-8F53-4FE0-ABBC-5DC7321617A7",{"meta":{"report_id":"BD404F84-8F53-4FE0-ABBC-5DC7321617A7","company":"紫金矿业","stock_code":"601899.SH","date":"20240423","broker":"申万宏源","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

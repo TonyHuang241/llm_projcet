@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0E39F370-D516-11EE-8F44-0242AC110003",{"meta":{"report_id":"0E39F370-D516-11EE-8F44-0242AC110003","company":"中科曙光","stock_code":"603019.SH","date":"20240225","broker":"国海证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

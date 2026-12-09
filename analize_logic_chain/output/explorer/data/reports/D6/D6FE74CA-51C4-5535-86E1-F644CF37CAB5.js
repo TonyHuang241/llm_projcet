@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D6FE74CA-51C4-5535-86E1-F644CF37CAB5",{"meta":{"report_id":"D6FE74CA-51C4-5535-86E1-F644CF37CAB5","company":"晨光股份","stock_code":"603899.SH","date":"20240409","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

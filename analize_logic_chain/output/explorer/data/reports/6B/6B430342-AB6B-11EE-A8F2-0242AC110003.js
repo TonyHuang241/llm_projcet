@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B430342-AB6B-11EE-A8F2-0242AC110003",{"meta":{"report_id":"6B430342-AB6B-11EE-A8F2-0242AC110003","company":"长江电力","stock_code":"600900.SH","date":"20240105","broker":"广发证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

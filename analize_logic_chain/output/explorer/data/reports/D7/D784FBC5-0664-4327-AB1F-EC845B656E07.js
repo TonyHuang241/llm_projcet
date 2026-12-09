@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D784FBC5-0664-4327-AB1F-EC845B656E07",{"meta":{"report_id":"D784FBC5-0664-4327-AB1F-EC845B656E07","company":"亿联网络","stock_code":"300628.SZ","date":"20241028","broker":"东方财富证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

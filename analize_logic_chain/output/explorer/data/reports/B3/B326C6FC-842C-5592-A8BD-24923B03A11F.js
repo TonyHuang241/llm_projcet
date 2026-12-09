@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B326C6FC-842C-5592-A8BD-24923B03A11F",{"meta":{"report_id":"B326C6FC-842C-5592-A8BD-24923B03A11F","company":"爱美客","stock_code":"300896.SZ","date":"20240822","broker":"国元证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

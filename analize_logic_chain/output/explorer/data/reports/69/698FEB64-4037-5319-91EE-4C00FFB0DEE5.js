@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("698FEB64-4037-5319-91EE-4C00FFB0DEE5",{"meta":{"report_id":"698FEB64-4037-5319-91EE-4C00FFB0DEE5","company":"阿特斯","stock_code":"688472.SH","date":"20240506","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

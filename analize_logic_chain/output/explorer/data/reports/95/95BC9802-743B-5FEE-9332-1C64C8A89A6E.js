@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("95BC9802-743B-5FEE-9332-1C64C8A89A6E",{"meta":{"report_id":"95BC9802-743B-5FEE-9332-1C64C8A89A6E","company":"上海莱士","stock_code":"002252.SZ","date":"20240901","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

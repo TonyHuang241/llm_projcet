@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E7D87D21-8F5C-5C9C-BFE7-F6CDD385EA5C",{"meta":{"report_id":"E7D87D21-8F5C-5C9C-BFE7-F6CDD385EA5C","company":"中联重科","stock_code":"000157.SZ","date":"20240901","broker":"财通证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("30AA66FD-6948-5504-8F7B-F267FDBFFA03",{"meta":{"report_id":"30AA66FD-6948-5504-8F7B-F267FDBFFA03","company":"中国电建","stock_code":"601669.SH","date":"20240505","broker":"光大证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

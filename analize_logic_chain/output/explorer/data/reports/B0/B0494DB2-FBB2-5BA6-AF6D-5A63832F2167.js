@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0494DB2-FBB2-5BA6-AF6D-5A63832F2167",{"meta":{"report_id":"B0494DB2-FBB2-5BA6-AF6D-5A63832F2167","company":"石头科技","stock_code":"688169.SH","date":"20240905","broker":"国信证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

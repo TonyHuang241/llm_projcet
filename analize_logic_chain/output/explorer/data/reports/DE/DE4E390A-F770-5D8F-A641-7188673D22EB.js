@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE4E390A-F770-5D8F-A641-7188673D22EB",{"meta":{"report_id":"DE4E390A-F770-5D8F-A641-7188673D22EB","company":"川投能源","stock_code":"600674.SH","date":"20240816","broker":"西南证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

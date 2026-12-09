@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("81FB225A-C27B-11EE-823D-0242AC110003",{"meta":{"report_id":"81FB225A-C27B-11EE-823D-0242AC110003","company":"比亚迪","stock_code":"002594.SZ","date":"20240203","broker":"东吴证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7CAA18FB-E2CF-52B0-90CB-24F50BF5A1F7",{"meta":{"report_id":"7CAA18FB-E2CF-52B0-90CB-24F50BF5A1F7","company":"宁德时代","stock_code":"300750.SZ","date":"20241028","broker":"开源证券","report_type":"公司","n_sentences":5,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

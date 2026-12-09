@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D84DDA9B-36C1-5314-A0F6-FE9FFAB79BB7",{"meta":{"report_id":"D84DDA9B-36C1-5314-A0F6-FE9FFAB79BB7","company":"阳光电源","stock_code":"300274.SZ","date":"20240513","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

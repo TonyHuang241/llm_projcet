@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6B99EDE5-5CF2-5EA2-88AA-B7C5B8CE07D9",{"meta":{"report_id":"6B99EDE5-5CF2-5EA2-88AA-B7C5B8CE07D9","company":"爱美客","stock_code":"300896.SZ","date":"20240324","broker":"东方证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

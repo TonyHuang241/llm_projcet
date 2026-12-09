@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2A6F16C3-C27B-5C7B-B618-1FB32767D46A",{"meta":{"report_id":"2A6F16C3-C27B-5C7B-B618-1FB32767D46A","company":"华鲁恒升","stock_code":"600426.SH","date":"20240829","broker":"海通证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("101E0D5D-A9CB-5836-B383-D9F212AA4107",{"meta":{"report_id":"101E0D5D-A9CB-5836-B383-D9F212AA4107","company":"爱旭股份","stock_code":"600732.SH","date":"20240428","broker":"民生证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

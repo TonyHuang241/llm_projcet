@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF061618-6269-5043-BCC0-50A74BB23F20",{"meta":{"report_id":"AF061618-6269-5043-BCC0-50A74BB23F20","company":"海康威视","stock_code":"002415.SZ","date":"20241210","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

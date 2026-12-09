@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC9F3602-9858-4727-92DE-7F1748953CD8",{"meta":{"report_id":"EC9F3602-9858-4727-92DE-7F1748953CD8","company":"中科曙光","stock_code":"603019.SH","date":"20241029","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

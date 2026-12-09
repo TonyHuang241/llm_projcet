@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("56A7135E-B5D6-11EE-AEE0-0242AC110003",{"meta":{"report_id":"56A7135E-B5D6-11EE-AEE0-0242AC110003","company":"爱美客","stock_code":"300896.SZ","date":"20240118","broker":"信达证券","report_type":"公司","n_sentences":135,"n_queries":29,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

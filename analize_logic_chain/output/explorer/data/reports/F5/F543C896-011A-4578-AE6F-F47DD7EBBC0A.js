@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F543C896-011A-4578-AE6F-F47DD7EBBC0A",{"meta":{"report_id":"F543C896-011A-4578-AE6F-F47DD7EBBC0A","company":"龙佰集团","stock_code":"002601.SZ","date":"20240506","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

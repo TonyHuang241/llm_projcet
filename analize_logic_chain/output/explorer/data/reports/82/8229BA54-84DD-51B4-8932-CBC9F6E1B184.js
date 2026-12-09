@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8229BA54-84DD-51B4-8932-CBC9F6E1B184",{"meta":{"report_id":"8229BA54-84DD-51B4-8932-CBC9F6E1B184","company":"紫光股份","stock_code":"000938.SZ","date":"20241102","broker":"国海证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

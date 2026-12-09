@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72A8844F-3657-5537-A4F6-03B003CF8F94",{"meta":{"report_id":"72A8844F-3657-5537-A4F6-03B003CF8F94","company":"中国神华","stock_code":"601088.SH","date":"20241107","broker":"华创证券","report_type":"公司","n_sentences":16,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

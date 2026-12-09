@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BC38AB72-D359-4654-83CA-B6F4599DC280",{"meta":{"report_id":"BC38AB72-D359-4654-83CA-B6F4599DC280","company":"广联达","stock_code":"002410.SZ","date":"20240824","broker":"申万宏源","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

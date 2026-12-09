@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99B47DDE-8726-5EBE-9F92-EAACEC72EF63",{"meta":{"report_id":"99B47DDE-8726-5EBE-9F92-EAACEC72EF63","company":"中金公司","stock_code":"601995.SH","date":"20240830","broker":"方正证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

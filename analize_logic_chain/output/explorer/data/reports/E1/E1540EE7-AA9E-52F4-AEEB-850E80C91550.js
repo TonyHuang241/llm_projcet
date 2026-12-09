@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E1540EE7-AA9E-52F4-AEEB-850E80C91550",{"meta":{"report_id":"E1540EE7-AA9E-52F4-AEEB-850E80C91550","company":"新产业","stock_code":"300832.SZ","date":"20241028","broker":"中泰证券","report_type":"公司","n_sentences":10,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

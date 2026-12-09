@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD9FD932-9992-51A2-8901-F7024E0EB7D0",{"meta":{"report_id":"FD9FD932-9992-51A2-8901-F7024E0EB7D0","company":"牧原股份","stock_code":"002714.SZ","date":"20240711","broker":"方正证券","report_type":"公司","n_sentences":15,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

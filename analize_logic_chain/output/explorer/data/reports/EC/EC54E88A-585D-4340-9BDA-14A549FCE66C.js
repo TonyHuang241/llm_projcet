@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EC54E88A-585D-4340-9BDA-14A549FCE66C",{"meta":{"report_id":"EC54E88A-585D-4340-9BDA-14A549FCE66C","company":"爱旭股份","stock_code":"600732.SH","date":"20240430","broker":"长城证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

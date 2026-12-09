@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2E6B2033-3E34-5A84-B37D-C0CD5B31DE40",{"meta":{"report_id":"2E6B2033-3E34-5A84-B37D-C0CD5B31DE40","company":"片仔癀","stock_code":"600436.SH","date":"20240420","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

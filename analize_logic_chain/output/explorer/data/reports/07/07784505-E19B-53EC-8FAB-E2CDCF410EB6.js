@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("07784505-E19B-53EC-8FAB-E2CDCF410EB6",{"meta":{"report_id":"07784505-E19B-53EC-8FAB-E2CDCF410EB6","company":"龙源电力","stock_code":"001289.SZ","date":"20240909","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

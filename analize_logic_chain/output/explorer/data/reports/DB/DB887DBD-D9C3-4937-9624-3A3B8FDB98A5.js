@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DB887DBD-D9C3-4937-9624-3A3B8FDB98A5",{"meta":{"report_id":"DB887DBD-D9C3-4937-9624-3A3B8FDB98A5","company":"中国神华","stock_code":"601088.SH","date":"20240429","broker":"广发证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

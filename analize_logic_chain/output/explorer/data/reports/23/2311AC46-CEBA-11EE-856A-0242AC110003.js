@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2311AC46-CEBA-11EE-856A-0242AC110003",{"meta":{"report_id":"2311AC46-CEBA-11EE-856A-0242AC110003","company":"格力电器","stock_code":"000651.SZ","date":"20240218","broker":"光大证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

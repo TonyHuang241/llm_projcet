@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FEEBE51F-3DC7-5FB8-AFEE-3C99D794FF71",{"meta":{"report_id":"FEEBE51F-3DC7-5FB8-AFEE-3C99D794FF71","company":"华大九天","stock_code":"301269.SZ","date":"20241218","broker":"国海证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

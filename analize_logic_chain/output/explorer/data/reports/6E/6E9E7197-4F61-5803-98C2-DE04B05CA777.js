@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6E9E7197-4F61-5803-98C2-DE04B05CA777",{"meta":{"report_id":"6E9E7197-4F61-5803-98C2-DE04B05CA777","company":"华电国际","stock_code":"600027.SH","date":"20240421","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

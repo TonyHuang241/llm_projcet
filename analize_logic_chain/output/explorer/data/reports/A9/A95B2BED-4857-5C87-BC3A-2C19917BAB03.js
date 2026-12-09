@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A95B2BED-4857-5C87-BC3A-2C19917BAB03",{"meta":{"report_id":"A95B2BED-4857-5C87-BC3A-2C19917BAB03","company":"韦尔股份","stock_code":"603501.SH","date":"20240707","broker":"东方证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FC31C8E5-0BD6-5C60-992C-770C829AB21B",{"meta":{"report_id":"FC31C8E5-0BD6-5C60-992C-770C829AB21B","company":"京东方A","stock_code":"000725.SZ","date":"20240415","broker":"申万宏源","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

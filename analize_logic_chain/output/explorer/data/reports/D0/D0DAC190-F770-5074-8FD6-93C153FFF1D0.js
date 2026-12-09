@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D0DAC190-F770-5074-8FD6-93C153FFF1D0",{"meta":{"report_id":"D0DAC190-F770-5074-8FD6-93C153FFF1D0","company":"通威股份","stock_code":"600438.SH","date":"20240508","broker":"兴业证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

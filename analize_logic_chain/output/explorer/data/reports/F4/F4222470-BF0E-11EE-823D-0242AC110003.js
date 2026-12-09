@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F4222470-BF0E-11EE-823D-0242AC110003",{"meta":{"report_id":"F4222470-BF0E-11EE-823D-0242AC110003","company":"中国海油","stock_code":"600938.SH","date":"20240129","broker":"广发证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

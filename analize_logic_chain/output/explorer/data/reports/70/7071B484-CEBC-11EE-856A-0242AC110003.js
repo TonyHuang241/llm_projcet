@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7071B484-CEBC-11EE-856A-0242AC110003",{"meta":{"report_id":"7071B484-CEBC-11EE-856A-0242AC110003","company":"智飞生物","stock_code":"300122.SZ","date":"20240218","broker":"德邦证券","report_type":"公司","n_sentences":10,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

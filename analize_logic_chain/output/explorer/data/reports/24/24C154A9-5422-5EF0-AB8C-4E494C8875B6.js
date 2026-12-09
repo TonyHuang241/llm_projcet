@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("24C154A9-5422-5EF0-AB8C-4E494C8875B6",{"meta":{"report_id":"24C154A9-5422-5EF0-AB8C-4E494C8875B6","company":"金山办公","stock_code":"688111.SH","date":"20240409","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

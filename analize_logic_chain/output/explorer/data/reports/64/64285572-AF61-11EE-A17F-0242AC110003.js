@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64285572-AF61-11EE-A17F-0242AC110003",{"meta":{"report_id":"64285572-AF61-11EE-A17F-0242AC110003","company":"恒立液压","stock_code":"601100.SH","date":"20240110","broker":"广发证券","report_type":"未知","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

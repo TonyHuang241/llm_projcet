@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E13FDBDF-B43F-59DE-8B1F-B96B5388DEE8",{"meta":{"report_id":"E13FDBDF-B43F-59DE-8B1F-B96B5388DEE8","company":"天合光能","stock_code":"688599.SH","date":"20240428","broker":"信达证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

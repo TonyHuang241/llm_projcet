@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6488EF6E-6434-5975-96D5-894815947DF2",{"meta":{"report_id":"6488EF6E-6434-5975-96D5-894815947DF2","company":"中国移动","stock_code":"600941.SH","date":"20240327","broker":"国信证券","report_type":"公司","n_sentences":39,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

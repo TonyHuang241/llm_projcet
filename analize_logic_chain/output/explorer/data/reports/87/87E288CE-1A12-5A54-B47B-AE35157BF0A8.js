@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87E288CE-1A12-5A54-B47B-AE35157BF0A8",{"meta":{"report_id":"87E288CE-1A12-5A54-B47B-AE35157BF0A8","company":"科沃斯","stock_code":"603486.SH","date":"20240831","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

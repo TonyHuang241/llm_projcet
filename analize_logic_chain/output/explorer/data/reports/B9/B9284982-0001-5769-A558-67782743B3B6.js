@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B9284982-0001-5769-A558-67782743B3B6",{"meta":{"report_id":"B9284982-0001-5769-A558-67782743B3B6","company":"美的集团","stock_code":"000333.SZ","date":"20240328","broker":"兴业证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

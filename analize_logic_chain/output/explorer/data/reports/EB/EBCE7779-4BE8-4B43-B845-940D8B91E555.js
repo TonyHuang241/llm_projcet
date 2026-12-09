@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBCE7779-4BE8-4B43-B845-940D8B91E555",{"meta":{"report_id":"EBCE7779-4BE8-4B43-B845-940D8B91E555","company":"卫星化学","stock_code":"002648.SZ","date":"20240302","broker":"浙商证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

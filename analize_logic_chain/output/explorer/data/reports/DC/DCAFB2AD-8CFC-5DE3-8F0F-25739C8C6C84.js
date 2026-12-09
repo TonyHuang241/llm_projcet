@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCAFB2AD-8CFC-5DE3-8F0F-25739C8C6C84",{"meta":{"report_id":"DCAFB2AD-8CFC-5DE3-8F0F-25739C8C6C84","company":"长江电力","stock_code":"600900.SH","date":"20241101","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

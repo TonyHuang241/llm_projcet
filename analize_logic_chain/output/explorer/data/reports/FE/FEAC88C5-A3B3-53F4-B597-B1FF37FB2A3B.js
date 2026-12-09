@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FEAC88C5-A3B3-53F4-B597-B1FF37FB2A3B",{"meta":{"report_id":"FEAC88C5-A3B3-53F4-B597-B1FF37FB2A3B","company":"万泰生物","stock_code":"603392.SH","date":"20240901","broker":"国联证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

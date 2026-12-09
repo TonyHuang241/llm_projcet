@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C854D79E-7392-51A7-A817-3D9EB7026EBF",{"meta":{"report_id":"C854D79E-7392-51A7-A817-3D9EB7026EBF","company":"金风科技","stock_code":"002202.SZ","date":"20240409","broker":"浙商证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

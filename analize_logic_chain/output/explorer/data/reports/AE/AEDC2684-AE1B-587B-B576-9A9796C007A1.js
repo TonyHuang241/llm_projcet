@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AEDC2684-AE1B-587B-B576-9A9796C007A1",{"meta":{"report_id":"AEDC2684-AE1B-587B-B576-9A9796C007A1","company":"晶盛机电","stock_code":"300316.SZ","date":"20241015","broker":"东吴证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9E22E5CF-ADB7-58F5-93CA-FA3DAC46642F",{"meta":{"report_id":"9E22E5CF-ADB7-58F5-93CA-FA3DAC46642F","company":"华熙生物","stock_code":"688363.SH","date":"20240826","broker":"长城证券","report_type":"公司","n_sentences":15,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

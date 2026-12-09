@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("274C000F-F334-5851-9EDA-E1F320AB8058",{"meta":{"report_id":"274C000F-F334-5851-9EDA-E1F320AB8058","company":"深南电路","stock_code":"002916.SZ","date":"20240828","broker":"东北证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D244BCA-9C16-5232-B222-CACB0E261C49",{"meta":{"report_id":"8D244BCA-9C16-5232-B222-CACB0E261C49","company":"合盛硅业","stock_code":"603260.SH","date":"20240519","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

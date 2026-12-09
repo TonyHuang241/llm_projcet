@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A7FEA42F-2BF8-4F4E-8611-EA7DF7FFAA13",{"meta":{"report_id":"A7FEA42F-2BF8-4F4E-8611-EA7DF7FFAA13","company":"东鹏饮料","stock_code":"605499.SH","date":"20240711","broker":"兴业证券","report_type":"公司","n_sentences":11,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

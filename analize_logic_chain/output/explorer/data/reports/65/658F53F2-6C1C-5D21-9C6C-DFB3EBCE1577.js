@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("658F53F2-6C1C-5D21-9C6C-DFB3EBCE1577",{"meta":{"report_id":"658F53F2-6C1C-5D21-9C6C-DFB3EBCE1577","company":"正泰电器","stock_code":"601877.SH","date":"20240904","broker":"光大证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

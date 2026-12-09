@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A5A6F051-13CE-58BA-8860-6B5A54D5C4EC",{"meta":{"report_id":"A5A6F051-13CE-58BA-8860-6B5A54D5C4EC","company":"今世缘","stock_code":"603369.SH","date":"20241230","broker":"方正证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

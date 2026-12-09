@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E02B32C1-73A1-56EC-BF00-872FBE427177",{"meta":{"report_id":"E02B32C1-73A1-56EC-BF00-872FBE427177","company":"药明康德","stock_code":"603259.SH","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("280F3543-9D6B-54F7-AF3C-97251BC5C2BD",{"meta":{"report_id":"280F3543-9D6B-54F7-AF3C-97251BC5C2BD","company":"中国广核","stock_code":"003816.SZ","date":"20241023","broker":"民生证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

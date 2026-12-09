@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BFCDC626-C0ED-11EE-823D-0242AC110003",{"meta":{"report_id":"BFCDC626-C0ED-11EE-823D-0242AC110003","company":"分众传媒","stock_code":"002027.SZ","date":"20240131","broker":"华福证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

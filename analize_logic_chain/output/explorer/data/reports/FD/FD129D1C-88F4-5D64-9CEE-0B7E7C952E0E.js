@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD129D1C-88F4-5D64-9CEE-0B7E7C952E0E",{"meta":{"report_id":"FD129D1C-88F4-5D64-9CEE-0B7E7C952E0E","company":"华鲁恒升","stock_code":"600426.SH","date":"20240429","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F5635F3A-92A4-5351-B3C6-50BE35EDD605",{"meta":{"report_id":"F5635F3A-92A4-5351-B3C6-50BE35EDD605","company":"福莱特","stock_code":"601865.SH","date":"20240318","broker":"中邮证券","report_type":"公司","n_sentences":7,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

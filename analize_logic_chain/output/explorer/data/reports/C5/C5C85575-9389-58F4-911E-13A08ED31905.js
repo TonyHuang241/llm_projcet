@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5C85575-9389-58F4-911E-13A08ED31905",{"meta":{"report_id":"C5C85575-9389-58F4-911E-13A08ED31905","company":"百利天恒","stock_code":"688506.SH","date":"20240429","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

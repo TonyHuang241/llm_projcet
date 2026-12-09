@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C4FCC345-21BE-5B7B-9683-1C50A7732762",{"meta":{"report_id":"C4FCC345-21BE-5B7B-9683-1C50A7732762","company":"招商蛇口","stock_code":"001979.SZ","date":"20240909","broker":"中泰证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

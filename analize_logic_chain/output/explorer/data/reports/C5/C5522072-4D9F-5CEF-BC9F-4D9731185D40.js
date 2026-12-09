@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5522072-4D9F-5CEF-BC9F-4D9731185D40",{"meta":{"report_id":"C5522072-4D9F-5CEF-BC9F-4D9731185D40","company":"东方财富","stock_code":"300059.SZ","date":"20241026","broker":"华西证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("64D9740E-CCBE-11EE-856A-0242AC110003",{"meta":{"report_id":"64D9740E-CCBE-11EE-856A-0242AC110003","company":"科大讯飞","stock_code":"002230.SZ","date":"20240210","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

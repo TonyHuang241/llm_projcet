@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5B175702-BDEA-11EE-823D-0242AC110003",{"meta":{"report_id":"5B175702-BDEA-11EE-823D-0242AC110003","company":"广汽集团","stock_code":"601238.SH","date":"20240128","broker":"东方证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

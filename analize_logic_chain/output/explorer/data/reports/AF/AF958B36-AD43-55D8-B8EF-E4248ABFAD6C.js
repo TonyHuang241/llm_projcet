@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF958B36-AD43-55D8-B8EF-E4248ABFAD6C",{"meta":{"report_id":"AF958B36-AD43-55D8-B8EF-E4248ABFAD6C","company":"歌尔股份","stock_code":"002241.SZ","date":"20240714","broker":"中泰证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

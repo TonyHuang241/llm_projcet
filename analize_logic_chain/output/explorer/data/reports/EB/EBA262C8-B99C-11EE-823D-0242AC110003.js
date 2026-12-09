@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EBA262C8-B99C-11EE-823D-0242AC110003",{"meta":{"report_id":"EBA262C8-B99C-11EE-823D-0242AC110003","company":"保利发展","stock_code":"600048.SH","date":"20240122","broker":"招商证券","report_type":"公司","n_sentences":20,"n_queries":18,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

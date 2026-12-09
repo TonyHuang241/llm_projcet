@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8470A677-A742-5BA1-A539-80901A2DDA97",{"meta":{"report_id":"8470A677-A742-5BA1-A539-80901A2DDA97","company":"交通银行","stock_code":"601328.SH","date":"20240428","broker":"浙商证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

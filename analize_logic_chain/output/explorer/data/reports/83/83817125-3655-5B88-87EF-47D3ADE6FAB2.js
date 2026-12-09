@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83817125-3655-5B88-87EF-47D3ADE6FAB2",{"meta":{"report_id":"83817125-3655-5B88-87EF-47D3ADE6FAB2","company":"润泽科技","stock_code":"300442.SZ","date":"20241030","broker":"民生证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DEB3C526-85DA-568D-8EE1-323A7B519018",{"meta":{"report_id":"DEB3C526-85DA-568D-8EE1-323A7B519018","company":"恒力石化","stock_code":"600346.SH","date":"20240425","broker":"海通证券","report_type":"公司","n_sentences":37,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

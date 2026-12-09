@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2DA6A844-C61A-59A8-BE68-4533FBEFD2F6",{"meta":{"report_id":"2DA6A844-C61A-59A8-BE68-4533FBEFD2F6","company":"紫光股份","stock_code":"000938.SZ","date":"20240827","broker":"天风证券","report_type":"公司","n_sentences":16,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FF17A315-A15E-4936-A764-84650D32C235",{"meta":{"report_id":"FF17A315-A15E-4936-A764-84650D32C235","company":"比亚迪","stock_code":"002594.SZ","date":"20240305","broker":"东吴证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

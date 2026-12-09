@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E682E130-B40D-11EE-A17F-0242AC110003",{"meta":{"report_id":"E682E130-B40D-11EE-A17F-0242AC110003","company":"北方华创","stock_code":"002371.SZ","date":"20240116","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

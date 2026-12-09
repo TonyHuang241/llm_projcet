@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3EFBDFB7-C22A-595C-BBFE-1C0B59CC2D19",{"meta":{"report_id":"3EFBDFB7-C22A-595C-BBFE-1C0B59CC2D19","company":"中伟股份","stock_code":"300919.SZ","date":"20240425","broker":"信达证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

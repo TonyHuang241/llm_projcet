@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27CE7F53-00BB-5F78-A008-ABA9A60A5BAF",{"meta":{"report_id":"27CE7F53-00BB-5F78-A008-ABA9A60A5BAF","company":"中国电信","stock_code":"601728.SH","date":"20240822","broker":"山西证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

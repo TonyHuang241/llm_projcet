@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FDB515C3-6495-53AD-ABDB-38B06A5A231C",{"meta":{"report_id":"FDB515C3-6495-53AD-ABDB-38B06A5A231C","company":"中国化学","stock_code":"601117.SH","date":"20240429","broker":"中国银河","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3B480947-13A1-5863-9894-71E72F42D2C9",{"meta":{"report_id":"3B480947-13A1-5863-9894-71E72F42D2C9","company":"蓝思科技","stock_code":"300433.SZ","date":"20241202","broker":"长江证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6FDF9B37-D409-55EE-AD22-D4FBEDAFE4F3",{"meta":{"report_id":"6FDF9B37-D409-55EE-AD22-D4FBEDAFE4F3","company":"中国电信","stock_code":"601728.SH","date":"20241023","broker":"招商证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBACF885-CFE6-5309-B01A-646EEF6D324F",{"meta":{"report_id":"DBACF885-CFE6-5309-B01A-646EEF6D324F","company":"蓝思科技","stock_code":"300433.SZ","date":"20241031","broker":"国信证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

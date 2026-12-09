@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F0FFD512-A210-5428-A841-9B1D893E7238",{"meta":{"report_id":"F0FFD512-A210-5428-A841-9B1D893E7238","company":"晶澳科技","stock_code":"002459.SZ","date":"20240501","broker":"民生证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A376A40A-5632-590B-BA61-6F08F3A0D040",{"meta":{"report_id":"A376A40A-5632-590B-BA61-6F08F3A0D040","company":"招商银行","stock_code":"600036.SH","date":"20241210","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

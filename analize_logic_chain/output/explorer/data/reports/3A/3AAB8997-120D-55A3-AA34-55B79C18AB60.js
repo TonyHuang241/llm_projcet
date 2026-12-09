@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3AAB8997-120D-55A3-AA34-55B79C18AB60",{"meta":{"report_id":"3AAB8997-120D-55A3-AA34-55B79C18AB60","company":"北新建材","stock_code":"000786.SZ","date":"20241025","broker":"东兴证券","report_type":"公司","n_sentences":31,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

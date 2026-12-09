@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("22A01F09-2477-4832-8EB4-9B958FE001A5",{"meta":{"report_id":"22A01F09-2477-4832-8EB4-9B958FE001A5","company":"招商蛇口","stock_code":"001979.SZ","date":"20240901","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

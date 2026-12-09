@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("49AAC8C7-FD28-5537-93B4-5BD2C1F24EF9",{"meta":{"report_id":"49AAC8C7-FD28-5537-93B4-5BD2C1F24EF9","company":"同花顺","stock_code":"300033.SZ","date":"20241027","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

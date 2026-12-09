@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98CFC4C8-1E2D-5BC9-AF8D-B15A37321A95",{"meta":{"report_id":"98CFC4C8-1E2D-5BC9-AF8D-B15A37321A95","company":"北新建材","stock_code":"000786.SZ","date":"20240911","broker":"中银证券","report_type":"公司","n_sentences":31,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

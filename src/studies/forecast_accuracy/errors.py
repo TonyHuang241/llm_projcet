@@ -34,9 +34,9 @@
 import numpy as np
 import pandas as pd
 
-from src.config import DATA_DIR
+from src.config import FORECAST_ERRORS
 
-FILE = DATA_DIR / 'forecast_errors.parquet'
+FILE = FORECAST_ERRORS
 METRICS = {'NP': 'PROFIT', 'EPS': 'EPS'}  # 口径 -> 文件的 metric
 HS = [1, 2, 3]
 # 定义 -> (文件列或派生方式, 说明)

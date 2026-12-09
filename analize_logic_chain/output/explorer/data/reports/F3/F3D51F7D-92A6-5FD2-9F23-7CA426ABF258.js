@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F3D51F7D-92A6-5FD2-9F23-7CA426ABF258",{"meta":{"report_id":"F3D51F7D-92A6-5FD2-9F23-7CA426ABF258","company":"中国能建","stock_code":"601868.SH","date":"20241118","broker":"东方财富证券","report_type":"公司","n_sentences":130,"n_queries":18,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCC37152-FF97-48C0-B252-C75238DB5196",{"meta":{"report_id":"DCC37152-FF97-48C0-B252-C75238DB5196","company":"长安汽车","stock_code":"000625.SZ","date":"20240905","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

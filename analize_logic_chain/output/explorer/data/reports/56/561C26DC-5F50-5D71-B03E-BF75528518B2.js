@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("561C26DC-5F50-5D71-B03E-BF75528518B2",{"meta":{"report_id":"561C26DC-5F50-5D71-B03E-BF75528518B2","company":"宁德时代","stock_code":"300750.SZ","date":"20240417","broker":"浙商证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

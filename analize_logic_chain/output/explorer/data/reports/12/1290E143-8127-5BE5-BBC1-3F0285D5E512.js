@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1290E143-8127-5BE5-BBC1-3F0285D5E512",{"meta":{"report_id":"1290E143-8127-5BE5-BBC1-3F0285D5E512","company":"中国神华","stock_code":"601088.SH","date":"20241106","broker":"华福证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CCF101A1-0E0A-5959-82AF-A43061B7928D",{"meta":{"report_id":"CCF101A1-0E0A-5959-82AF-A43061B7928D","company":"中国中免","stock_code":"601888.SH","date":"20241015","broker":"东吴证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

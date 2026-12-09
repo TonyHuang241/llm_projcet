@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8DB7C74A-72BC-50E0-B750-27744AD6A1C3",{"meta":{"report_id":"8DB7C74A-72BC-50E0-B750-27744AD6A1C3","company":"欧派家居","stock_code":"603833.SH","date":"20241105","broker":"国投证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C678B580-2965-4DB8-B404-1BD8B315BBA8",{"meta":{"report_id":"C678B580-2965-4DB8-B404-1BD8B315BBA8","company":"今世缘","stock_code":"603369.SH","date":"20240301","broker":"东方财富证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

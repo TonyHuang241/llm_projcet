@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4F19841B-87B7-5FB7-A28A-3E652890D52A",{"meta":{"report_id":"4F19841B-87B7-5FB7-A28A-3E652890D52A","company":"中航西飞","stock_code":"000768.SZ","date":"20240408","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

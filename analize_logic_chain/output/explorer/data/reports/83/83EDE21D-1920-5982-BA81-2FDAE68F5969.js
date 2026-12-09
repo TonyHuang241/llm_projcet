@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83EDE21D-1920-5982-BA81-2FDAE68F5969",{"meta":{"report_id":"83EDE21D-1920-5982-BA81-2FDAE68F5969","company":"福斯特","stock_code":"603806.SH","date":"20240418","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

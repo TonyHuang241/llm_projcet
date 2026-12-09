@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AD5B0C8-D649-4150-9BDE-F1ED65CF222B",{"meta":{"report_id":"1AD5B0C8-D649-4150-9BDE-F1ED65CF222B","company":"藏格矿业","stock_code":"000408.SZ","date":"20240322","broker":"海通证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

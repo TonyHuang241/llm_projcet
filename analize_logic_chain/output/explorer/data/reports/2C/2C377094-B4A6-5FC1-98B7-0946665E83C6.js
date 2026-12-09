@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C377094-B4A6-5FC1-98B7-0946665E83C6",{"meta":{"report_id":"2C377094-B4A6-5FC1-98B7-0946665E83C6","company":"陕西煤业","stock_code":"601225.SH","date":"20241212","broker":"山西证券","report_type":"公司","n_sentences":9,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("75660E43-74D1-5CF7-A256-ECEE83E89D66",{"meta":{"report_id":"75660E43-74D1-5CF7-A256-ECEE83E89D66","company":"航发动力","stock_code":"600893.SH","date":"20240909","broker":"长江证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

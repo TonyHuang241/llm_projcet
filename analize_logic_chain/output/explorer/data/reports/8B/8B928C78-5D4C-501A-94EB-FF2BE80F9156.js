@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8B928C78-5D4C-501A-94EB-FF2BE80F9156",{"meta":{"report_id":"8B928C78-5D4C-501A-94EB-FF2BE80F9156","company":"中国铁建","stock_code":"601186.SH","date":"20240403","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

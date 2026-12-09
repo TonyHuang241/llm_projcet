@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27446CA5-141E-51D8-B39A-F613244A4835",{"meta":{"report_id":"27446CA5-141E-51D8-B39A-F613244A4835","company":"藏格矿业","stock_code":"000408.SZ","date":"20240321","broker":"民生证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

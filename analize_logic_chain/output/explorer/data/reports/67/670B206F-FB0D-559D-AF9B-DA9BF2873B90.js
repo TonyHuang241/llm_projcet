@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("670B206F-FB0D-559D-AF9B-DA9BF2873B90",{"meta":{"report_id":"670B206F-FB0D-559D-AF9B-DA9BF2873B90","company":"小商品城","stock_code":"600415.SH","date":"20240816","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

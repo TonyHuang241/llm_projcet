@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7DAD89EE-E4B8-5ACF-8ED1-043174752F3C",{"meta":{"report_id":"7DAD89EE-E4B8-5ACF-8ED1-043174752F3C","company":"润泽科技","stock_code":"300442.SZ","date":"20240501","broker":"天风证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

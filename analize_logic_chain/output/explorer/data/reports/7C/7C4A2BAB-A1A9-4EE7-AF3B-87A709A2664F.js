@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7C4A2BAB-A1A9-4EE7-AF3B-87A709A2664F",{"meta":{"report_id":"7C4A2BAB-A1A9-4EE7-AF3B-87A709A2664F","company":"恩捷股份","stock_code":"002812.SZ","date":"20240307","broker":"国联证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

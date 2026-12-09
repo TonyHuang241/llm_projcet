@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AFC15CCC-1710-5E18-8E14-2676CBB00C84",{"meta":{"report_id":"AFC15CCC-1710-5E18-8E14-2676CBB00C84","company":"华大九天","stock_code":"301269.SZ","date":"20240625","broker":"中邮证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

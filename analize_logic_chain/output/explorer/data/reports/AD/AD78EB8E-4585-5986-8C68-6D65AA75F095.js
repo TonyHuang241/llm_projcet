@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AD78EB8E-4585-5986-8C68-6D65AA75F095",{"meta":{"report_id":"AD78EB8E-4585-5986-8C68-6D65AA75F095","company":"中国银河","stock_code":"601881.SH","date":"20240319","broker":"长江证券","report_type":"公司","n_sentences":86,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

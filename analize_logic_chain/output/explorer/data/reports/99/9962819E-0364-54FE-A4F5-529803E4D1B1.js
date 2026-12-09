@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9962819E-0364-54FE-A4F5-529803E4D1B1",{"meta":{"report_id":"9962819E-0364-54FE-A4F5-529803E4D1B1","company":"华勤技术","stock_code":"603296.SH","date":"20240829","broker":"长城证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

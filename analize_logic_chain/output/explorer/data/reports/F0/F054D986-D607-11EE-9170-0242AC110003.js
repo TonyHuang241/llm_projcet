@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F054D986-D607-11EE-9170-0242AC110003",{"meta":{"report_id":"F054D986-D607-11EE-9170-0242AC110003","company":"卓胜微","stock_code":"300782.SZ","date":"20240228","broker":"开源证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

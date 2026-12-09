@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F634C955-BA7F-55E3-B478-CC520258CE3A",{"meta":{"report_id":"F634C955-BA7F-55E3-B478-CC520258CE3A","company":"中国联通","stock_code":"600050.SH","date":"20240816","broker":"华创证券","report_type":"公司","n_sentences":29,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

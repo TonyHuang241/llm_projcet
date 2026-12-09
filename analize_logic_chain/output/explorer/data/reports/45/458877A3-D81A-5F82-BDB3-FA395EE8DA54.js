@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("458877A3-D81A-5F82-BDB3-FA395EE8DA54",{"meta":{"report_id":"458877A3-D81A-5F82-BDB3-FA395EE8DA54","company":"比亚迪","stock_code":"002594.SZ","date":"20240605","broker":"西部证券","report_type":"公司","n_sentences":31,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

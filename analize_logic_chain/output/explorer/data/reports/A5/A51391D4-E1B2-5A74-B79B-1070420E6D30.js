@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A51391D4-E1B2-5A74-B79B-1070420E6D30",{"meta":{"report_id":"A51391D4-E1B2-5A74-B79B-1070420E6D30","company":"中国中冶","stock_code":"601618.SH","date":"20240411","broker":"国泰君安","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

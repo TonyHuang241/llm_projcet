@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EE48EEAC-C3BA-58BA-8817-88F52FFABFA8",{"meta":{"report_id":"EE48EEAC-C3BA-58BA-8817-88F52FFABFA8","company":"金山办公","stock_code":"688111.SH","date":"20241029","broker":"东方财富证券","report_type":"公司","n_sentences":15,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

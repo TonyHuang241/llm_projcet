@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FA87CA44-CA47-5796-AAEE-504B03722332",{"meta":{"report_id":"FA87CA44-CA47-5796-AAEE-504B03722332","company":"爱美客","stock_code":"300896.SZ","date":"20241025","broker":"方正证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

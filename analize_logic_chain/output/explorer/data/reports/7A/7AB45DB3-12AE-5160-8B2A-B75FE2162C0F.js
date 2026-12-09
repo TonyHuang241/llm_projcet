@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7AB45DB3-12AE-5160-8B2A-B75FE2162C0F",{"meta":{"report_id":"7AB45DB3-12AE-5160-8B2A-B75FE2162C0F","company":"四川路桥","stock_code":"600039.SH","date":"20241205","broker":"天风证券","report_type":"公司","n_sentences":10,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

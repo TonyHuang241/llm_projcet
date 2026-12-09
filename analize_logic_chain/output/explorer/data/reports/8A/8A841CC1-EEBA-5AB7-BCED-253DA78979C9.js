@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A841CC1-EEBA-5AB7-BCED-253DA78979C9",{"meta":{"report_id":"8A841CC1-EEBA-5AB7-BCED-253DA78979C9","company":"凯莱英","stock_code":"002821.SZ","date":"20241029","broker":"申万宏源","report_type":"公司","n_sentences":11,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

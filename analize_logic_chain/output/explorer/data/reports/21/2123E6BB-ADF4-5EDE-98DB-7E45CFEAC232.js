@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2123E6BB-ADF4-5EDE-98DB-7E45CFEAC232",{"meta":{"report_id":"2123E6BB-ADF4-5EDE-98DB-7E45CFEAC232","company":"华勤技术","stock_code":"603296.SH","date":"20241111","broker":"华鑫证券","report_type":"公司","n_sentences":19,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FD625B54-974D-55CE-A373-A91D0F94FF68",{"meta":{"report_id":"FD625B54-974D-55CE-A373-A91D0F94FF68","company":"晨光股份","stock_code":"603899.SH","date":"20240428","broker":"国盛证券","report_type":"公司","n_sentences":19,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

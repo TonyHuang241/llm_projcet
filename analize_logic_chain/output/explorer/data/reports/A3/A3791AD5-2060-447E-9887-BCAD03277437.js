@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3791AD5-2060-447E-9887-BCAD03277437",{"meta":{"report_id":"A3791AD5-2060-447E-9887-BCAD03277437","company":"新产业","stock_code":"300832.SZ","date":"20240428","broker":"光大证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

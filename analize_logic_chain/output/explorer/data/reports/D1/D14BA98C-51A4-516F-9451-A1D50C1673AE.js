@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D14BA98C-51A4-516F-9451-A1D50C1673AE",{"meta":{"report_id":"D14BA98C-51A4-516F-9451-A1D50C1673AE","company":"洋河股份","stock_code":"002304.SZ","date":"20240501","broker":"中泰证券","report_type":"公司","n_sentences":15,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

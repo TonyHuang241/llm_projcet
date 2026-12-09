@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D29EAC0-80E1-5CE7-83DE-FBEF01C743F1",{"meta":{"report_id":"4D29EAC0-80E1-5CE7-83DE-FBEF01C743F1","company":"东方证券","stock_code":"600958.SH","date":"20240508","broker":"国联证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

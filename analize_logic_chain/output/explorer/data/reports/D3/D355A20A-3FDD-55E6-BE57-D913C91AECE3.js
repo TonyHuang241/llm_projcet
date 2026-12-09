@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D355A20A-3FDD-55E6-BE57-D913C91AECE3",{"meta":{"report_id":"D355A20A-3FDD-55E6-BE57-D913C91AECE3","company":"中科曙光","stock_code":"603019.SH","date":"20240823","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

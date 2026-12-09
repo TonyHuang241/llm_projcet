@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A82E12C6-BA82-11EE-823D-0242AC110003",{"meta":{"report_id":"A82E12C6-BA82-11EE-823D-0242AC110003","company":"阳光电源","stock_code":"300274.SZ","date":"20240124","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

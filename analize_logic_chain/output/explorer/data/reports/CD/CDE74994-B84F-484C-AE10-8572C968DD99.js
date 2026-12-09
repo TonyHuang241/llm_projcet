@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CDE74994-B84F-484C-AE10-8572C968DD99",{"meta":{"report_id":"CDE74994-B84F-484C-AE10-8572C968DD99","company":"荣盛石化","stock_code":"002493.SZ","date":"20240301","broker":"天风证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

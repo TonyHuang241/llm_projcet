@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCB5329B-8975-5CDE-9C7A-46FE03049324",{"meta":{"report_id":"DCB5329B-8975-5CDE-9C7A-46FE03049324","company":"锦江酒店","stock_code":"600754.SH","date":"20240908","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

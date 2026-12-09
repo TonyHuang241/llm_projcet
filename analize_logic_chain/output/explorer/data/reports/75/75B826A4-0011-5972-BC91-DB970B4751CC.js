@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("75B826A4-0011-5972-BC91-DB970B4751CC",{"meta":{"report_id":"75B826A4-0011-5972-BC91-DB970B4751CC","company":"中微公司","stock_code":"688012.SH","date":"20240319","broker":"平安证券","report_type":"公司","n_sentences":27,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

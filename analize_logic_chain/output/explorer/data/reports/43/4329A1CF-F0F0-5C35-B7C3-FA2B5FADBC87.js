@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4329A1CF-F0F0-5C35-B7C3-FA2B5FADBC87",{"meta":{"report_id":"4329A1CF-F0F0-5C35-B7C3-FA2B5FADBC87","company":"德业股份","stock_code":"605117.SH","date":"20240828","broker":"财通证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

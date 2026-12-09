@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A920ADC0-70BB-51BC-81C8-251FADE53510",{"meta":{"report_id":"A920ADC0-70BB-51BC-81C8-251FADE53510","company":"中国电信","stock_code":"601728.SH","date":"20240328","broker":"国信证券","report_type":"公司","n_sentences":33,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

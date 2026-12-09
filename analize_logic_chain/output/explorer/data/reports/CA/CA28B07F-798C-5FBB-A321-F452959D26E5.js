@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA28B07F-798C-5FBB-A321-F452959D26E5",{"meta":{"report_id":"CA28B07F-798C-5FBB-A321-F452959D26E5","company":"华勤技术","stock_code":"603296.SH","date":"20240917","broker":"华金证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF7A565D-0013-5CB4-AB8E-2B5C0B907E00",{"meta":{"report_id":"AF7A565D-0013-5CB4-AB8E-2B5C0B907E00","company":"通威股份","stock_code":"600438.SH","date":"20240518","broker":"华福证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

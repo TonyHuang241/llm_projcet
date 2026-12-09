@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B627B696-613E-5734-9673-22046F222F9A",{"meta":{"report_id":"B627B696-613E-5734-9673-22046F222F9A","company":"中国海油","stock_code":"600938.SH","date":"20241112","broker":"东兴证券","report_type":"公司","n_sentences":39,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

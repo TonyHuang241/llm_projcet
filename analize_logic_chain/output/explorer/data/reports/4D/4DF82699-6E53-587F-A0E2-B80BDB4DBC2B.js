@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4DF82699-6E53-587F-A0E2-B80BDB4DBC2B",{"meta":{"report_id":"4DF82699-6E53-587F-A0E2-B80BDB4DBC2B","company":"用友网络","stock_code":"600588.SH","date":"20240826","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

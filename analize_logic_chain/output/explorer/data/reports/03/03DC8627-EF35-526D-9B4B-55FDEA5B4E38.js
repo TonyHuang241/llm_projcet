@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("03DC8627-EF35-526D-9B4B-55FDEA5B4E38",{"meta":{"report_id":"03DC8627-EF35-526D-9B4B-55FDEA5B4E38","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240824","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

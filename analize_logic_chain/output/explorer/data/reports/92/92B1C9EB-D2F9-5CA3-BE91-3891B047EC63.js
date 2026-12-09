@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92B1C9EB-D2F9-5CA3-BE91-3891B047EC63",{"meta":{"report_id":"92B1C9EB-D2F9-5CA3-BE91-3891B047EC63","company":"盐湖股份","stock_code":"000792.SZ","date":"20240905","broker":"国投证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

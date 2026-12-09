@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0CFD94A1-6425-51C2-AEA7-5F2EF1E7457D",{"meta":{"report_id":"0CFD94A1-6425-51C2-AEA7-5F2EF1E7457D","company":"恒力石化","stock_code":"600346.SH","date":"20240420","broker":"国泰君安","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

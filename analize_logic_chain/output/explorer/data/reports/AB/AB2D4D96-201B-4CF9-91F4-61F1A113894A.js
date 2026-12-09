@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AB2D4D96-201B-4CF9-91F4-61F1A113894A",{"meta":{"report_id":"AB2D4D96-201B-4CF9-91F4-61F1A113894A","company":"德业股份","stock_code":"605117.SH","date":"20240827","broker":"长城证券","report_type":"公司","n_sentences":10,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

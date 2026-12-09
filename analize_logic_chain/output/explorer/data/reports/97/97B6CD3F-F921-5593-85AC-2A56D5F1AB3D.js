@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("97B6CD3F-F921-5593-85AC-2A56D5F1AB3D",{"meta":{"report_id":"97B6CD3F-F921-5593-85AC-2A56D5F1AB3D","company":"重庆啤酒","stock_code":"600132.SH","date":"20240331","broker":"华安证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

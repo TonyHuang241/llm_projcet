@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7EB3ACF5-74C4-57B5-A888-FDFB10D47560",{"meta":{"report_id":"7EB3ACF5-74C4-57B5-A888-FDFB10D47560","company":"德赛西威","stock_code":"002920.SZ","date":"20240821","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

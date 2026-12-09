@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5DE664FB-C809-4EC8-9F42-D13A58896342",{"meta":{"report_id":"5DE664FB-C809-4EC8-9F42-D13A58896342","company":"今世缘","stock_code":"603369.SH","date":"20240229","broker":"国信证券","report_type":"公司","n_sentences":10,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

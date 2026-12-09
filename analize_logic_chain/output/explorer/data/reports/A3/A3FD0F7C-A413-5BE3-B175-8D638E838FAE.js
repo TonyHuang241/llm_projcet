@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A3FD0F7C-A413-5BE3-B175-8D638E838FAE",{"meta":{"report_id":"A3FD0F7C-A413-5BE3-B175-8D638E838FAE","company":"智飞生物","stock_code":"300122.SZ","date":"20240218","broker":"国盛证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

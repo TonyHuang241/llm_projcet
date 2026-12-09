@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1FC92B7-DB7C-5291-B59B-3FE5E901332D",{"meta":{"report_id":"F1FC92B7-DB7C-5291-B59B-3FE5E901332D","company":"大华股份","stock_code":"002236.SZ","date":"20240827","broker":"天风证券","report_type":"公司","n_sentences":15,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

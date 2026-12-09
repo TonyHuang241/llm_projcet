@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4D07AFF-2E52-59A6-A1DA-40A1AF9DA72F",{"meta":{"report_id":"B4D07AFF-2E52-59A6-A1DA-40A1AF9DA72F","company":"三一重工","stock_code":"600031.SH","date":"20240507","broker":"国联证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

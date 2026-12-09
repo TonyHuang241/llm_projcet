@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("559AE3B7-316F-5A01-AC33-2D2E1089C217",{"meta":{"report_id":"559AE3B7-316F-5A01-AC33-2D2E1089C217","company":"华润三九","stock_code":"000999.SZ","date":"20240807","broker":"万联证券","report_type":"未知","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

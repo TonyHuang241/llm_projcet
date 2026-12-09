@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B137F2F-EF88-5CB7-867C-6F9F7286052D",{"meta":{"report_id":"9B137F2F-EF88-5CB7-867C-6F9F7286052D","company":"潞安环能","stock_code":"601699.SH","date":"20240823","broker":"开源证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

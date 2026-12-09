@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D7850034-DEDC-5815-BBA2-08F7ACC3E4A7",{"meta":{"report_id":"D7850034-DEDC-5815-BBA2-08F7ACC3E4A7","company":"招商轮船","stock_code":"601872.SH","date":"20240503","broker":"广发证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

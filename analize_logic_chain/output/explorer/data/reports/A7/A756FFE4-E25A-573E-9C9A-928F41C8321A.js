@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A756FFE4-E25A-573E-9C9A-928F41C8321A",{"meta":{"report_id":"A756FFE4-E25A-573E-9C9A-928F41C8321A","company":"大秦铁路","stock_code":"601006.SH","date":"20241106","broker":"国联证券","report_type":"公司","n_sentences":6,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

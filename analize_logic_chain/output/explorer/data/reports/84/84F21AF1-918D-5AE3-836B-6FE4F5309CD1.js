@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("84F21AF1-918D-5AE3-836B-6FE4F5309CD1",{"meta":{"report_id":"84F21AF1-918D-5AE3-836B-6FE4F5309CD1","company":"三七互娱","stock_code":"002555.SZ","date":"20241031","broker":"国盛证券","report_type":"公司","n_sentences":10,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3355AE49-810F-5BE9-9539-A6125B71EBF1",{"meta":{"report_id":"3355AE49-810F-5BE9-9539-A6125B71EBF1","company":"成都银行","stock_code":"601838.SH","date":"20241108","broker":"东方证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F599EFE3-EBC5-57D8-B403-4554C67BAA18",{"meta":{"report_id":"F599EFE3-EBC5-57D8-B403-4554C67BAA18","company":"中国人保","stock_code":"601319.SH","date":"20241029","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2E13A7C4-CD67-11EE-856A-0242AC110003",{"meta":{"report_id":"2E13A7C4-CD67-11EE-856A-0242AC110003","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240217","broker":"海通证券","report_type":"公司","n_sentences":45,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

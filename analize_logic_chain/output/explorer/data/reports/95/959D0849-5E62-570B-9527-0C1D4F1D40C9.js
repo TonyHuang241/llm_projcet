@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("959D0849-5E62-570B-9527-0C1D4F1D40C9",{"meta":{"report_id":"959D0849-5E62-570B-9527-0C1D4F1D40C9","company":"公牛集团","stock_code":"603195.SH","date":"20240427","broker":"天风证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

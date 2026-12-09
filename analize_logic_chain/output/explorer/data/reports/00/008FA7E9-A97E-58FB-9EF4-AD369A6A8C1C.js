@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("008FA7E9-A97E-58FB-9EF4-AD369A6A8C1C",{"meta":{"report_id":"008FA7E9-A97E-58FB-9EF4-AD369A6A8C1C","company":"招商轮船","stock_code":"601872.SH","date":"20241101","broker":"国泰君安","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

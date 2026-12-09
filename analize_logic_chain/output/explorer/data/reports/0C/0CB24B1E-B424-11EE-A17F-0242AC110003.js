@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0CB24B1E-B424-11EE-A17F-0242AC110003",{"meta":{"report_id":"0CB24B1E-B424-11EE-A17F-0242AC110003","company":"大华股份","stock_code":"002236.SZ","date":"20240115","broker":"中泰证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

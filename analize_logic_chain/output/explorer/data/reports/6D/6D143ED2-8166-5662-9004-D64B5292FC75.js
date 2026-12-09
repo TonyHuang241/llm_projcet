@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6D143ED2-8166-5662-9004-D64B5292FC75",{"meta":{"report_id":"6D143ED2-8166-5662-9004-D64B5292FC75","company":"万华化学","stock_code":"600309.SH","date":"20240319","broker":"国信证券","report_type":"公司","n_sentences":48,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

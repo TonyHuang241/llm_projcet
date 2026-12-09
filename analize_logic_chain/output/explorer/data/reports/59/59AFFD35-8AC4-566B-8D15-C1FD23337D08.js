@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("59AFFD35-8AC4-566B-8D15-C1FD23337D08",{"meta":{"report_id":"59AFFD35-8AC4-566B-8D15-C1FD23337D08","company":"招商银行","stock_code":"600036.SH","date":"20240906","broker":"天风证券","report_type":"公司","n_sentences":70,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

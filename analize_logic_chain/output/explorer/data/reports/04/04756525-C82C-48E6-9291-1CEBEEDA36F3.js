@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("04756525-C82C-48E6-9291-1CEBEEDA36F3",{"meta":{"report_id":"04756525-C82C-48E6-9291-1CEBEEDA36F3","company":"华友钴业","stock_code":"603799.SH","date":"20240829","broker":"中泰证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

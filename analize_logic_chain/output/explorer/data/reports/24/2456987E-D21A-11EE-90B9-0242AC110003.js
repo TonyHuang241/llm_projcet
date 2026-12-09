@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2456987E-D21A-11EE-90B9-0242AC110003",{"meta":{"report_id":"2456987E-D21A-11EE-90B9-0242AC110003","company":"北方稀土","stock_code":"600111.SH","date":"20240223","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE78DE2D-D54E-5DD5-88C1-7AD107A54D1B",{"meta":{"report_id":"FE78DE2D-D54E-5DD5-88C1-7AD107A54D1B","company":"泸州老窖","stock_code":"000568.SZ","date":"20241031","broker":"华创证券","report_type":"公司","n_sentences":23,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

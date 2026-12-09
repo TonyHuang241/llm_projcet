@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7630BC69-4853-51C3-883D-D4A39AC507E5",{"meta":{"report_id":"7630BC69-4853-51C3-883D-D4A39AC507E5","company":"赛力斯","stock_code":"601127.SH","date":"20240221","broker":"华鑫证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

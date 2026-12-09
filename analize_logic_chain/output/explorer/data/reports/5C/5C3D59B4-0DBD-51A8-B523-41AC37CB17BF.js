@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5C3D59B4-0DBD-51A8-B523-41AC37CB17BF",{"meta":{"report_id":"5C3D59B4-0DBD-51A8-B523-41AC37CB17BF","company":"德业股份","stock_code":"605117.SH","date":"20240705","broker":"光大证券","report_type":"公司","n_sentences":12,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

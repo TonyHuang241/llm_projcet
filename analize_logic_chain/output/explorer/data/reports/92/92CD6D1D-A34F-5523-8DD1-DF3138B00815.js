@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("92CD6D1D-A34F-5523-8DD1-DF3138B00815",{"meta":{"report_id":"92CD6D1D-A34F-5523-8DD1-DF3138B00815","company":"宁德时代","stock_code":"300750.SZ","date":"20241213","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

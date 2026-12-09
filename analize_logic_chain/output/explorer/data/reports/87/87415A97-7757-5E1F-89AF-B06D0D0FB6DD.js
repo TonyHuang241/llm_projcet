@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("87415A97-7757-5E1F-89AF-B06D0D0FB6DD",{"meta":{"report_id":"87415A97-7757-5E1F-89AF-B06D0D0FB6DD","company":"天合光能","stock_code":"688599.SH","date":"20241104","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

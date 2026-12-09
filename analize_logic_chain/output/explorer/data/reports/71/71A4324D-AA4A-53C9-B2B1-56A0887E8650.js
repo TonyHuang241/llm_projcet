@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("71A4324D-AA4A-53C9-B2B1-56A0887E8650",{"meta":{"report_id":"71A4324D-AA4A-53C9-B2B1-56A0887E8650","company":"兴业银行","stock_code":"601166.SH","date":"20240326","broker":"浙商证券","report_type":"公司","n_sentences":31,"n_queries":6,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("609C7DE0-D85D-5BDD-AA1A-59E4ED61DCCA",{"meta":{"report_id":"609C7DE0-D85D-5BDD-AA1A-59E4ED61DCCA","company":"潍柴动力","stock_code":"000338.SZ","date":"20241030","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("94DDEB3F-9602-52CB-82B2-1FB6659666F8",{"meta":{"report_id":"94DDEB3F-9602-52CB-82B2-1FB6659666F8","company":"中国中铁","stock_code":"601390.SH","date":"20240319","broker":"天风证券","report_type":"公司","n_sentences":11,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

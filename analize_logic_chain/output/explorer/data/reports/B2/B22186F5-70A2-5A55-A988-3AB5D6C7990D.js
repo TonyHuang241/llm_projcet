@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B22186F5-70A2-5A55-A988-3AB5D6C7990D",{"meta":{"report_id":"B22186F5-70A2-5A55-A988-3AB5D6C7990D","company":"石头科技","stock_code":"688169.SH","date":"20240601","broker":"财通证券","report_type":"公司","n_sentences":34,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

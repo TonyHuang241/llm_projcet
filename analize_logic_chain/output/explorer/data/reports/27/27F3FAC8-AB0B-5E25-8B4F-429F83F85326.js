@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27F3FAC8-AB0B-5E25-8B4F-429F83F85326",{"meta":{"report_id":"27F3FAC8-AB0B-5E25-8B4F-429F83F85326","company":"中国石化","stock_code":"600028.SH","date":"20240326","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

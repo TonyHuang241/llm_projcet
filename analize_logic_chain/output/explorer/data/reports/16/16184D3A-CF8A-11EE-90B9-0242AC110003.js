@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("16184D3A-CF8A-11EE-90B9-0242AC110003",{"meta":{"report_id":"16184D3A-CF8A-11EE-90B9-0242AC110003","company":"招商证券","stock_code":"600999.SH","date":"20240219","broker":"广发证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CA3EFC02-1829-4630-B495-F9C4F67DBAB2",{"meta":{"report_id":"CA3EFC02-1829-4630-B495-F9C4F67DBAB2","company":"润泽科技","stock_code":"300442.SZ","date":"20240306","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

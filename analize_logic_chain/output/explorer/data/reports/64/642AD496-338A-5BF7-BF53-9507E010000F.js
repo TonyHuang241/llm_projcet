@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("642AD496-338A-5BF7-BF53-9507E010000F",{"meta":{"report_id":"642AD496-338A-5BF7-BF53-9507E010000F","company":"阳光电源","stock_code":"300274.SZ","date":"20240424","broker":"东莞证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

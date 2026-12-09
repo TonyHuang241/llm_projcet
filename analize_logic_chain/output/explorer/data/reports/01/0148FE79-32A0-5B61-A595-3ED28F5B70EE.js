@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0148FE79-32A0-5B61-A595-3ED28F5B70EE",{"meta":{"report_id":"0148FE79-32A0-5B61-A595-3ED28F5B70EE","company":"德赛西威","stock_code":"002920.SZ","date":"20240920","broker":"天风证券","report_type":"公司","n_sentences":8,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

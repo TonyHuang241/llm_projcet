@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("36FD744F-BDC8-571C-BAB5-47B207391340",{"meta":{"report_id":"36FD744F-BDC8-571C-BAB5-47B207391340","company":"江苏银行","stock_code":"600919.SH","date":"20240818","broker":"国信证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B7913394-BF9A-51B0-8047-B2323695F687",{"meta":{"report_id":"B7913394-BF9A-51B0-8047-B2323695F687","company":"保利发展","stock_code":"600048.SH","date":"20241028","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

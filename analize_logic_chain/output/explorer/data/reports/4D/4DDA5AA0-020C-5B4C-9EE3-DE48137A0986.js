@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4DDA5AA0-020C-5B4C-9EE3-DE48137A0986",{"meta":{"report_id":"4DDA5AA0-020C-5B4C-9EE3-DE48137A0986","company":"龙佰集团","stock_code":"002601.SZ","date":"20241029","broker":"开源证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

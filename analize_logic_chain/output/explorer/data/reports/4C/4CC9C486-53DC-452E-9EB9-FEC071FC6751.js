@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4CC9C486-53DC-452E-9EB9-FEC071FC6751",{"meta":{"report_id":"4CC9C486-53DC-452E-9EB9-FEC071FC6751","company":"中远海控","stock_code":"601919.SH","date":"20240830","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7CDD7974-E338-549F-855F-167BA62901AB",{"meta":{"report_id":"7CDD7974-E338-549F-855F-167BA62901AB","company":"星宇股份","stock_code":"601799.SH","date":"20240819","broker":"西部证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

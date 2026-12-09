@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("29A9C1AD-2062-41BA-AB8B-C89794B3F088",{"meta":{"report_id":"29A9C1AD-2062-41BA-AB8B-C89794B3F088","company":"恒瑞医药","stock_code":"600276.SH","date":"20241028","broker":"长江证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

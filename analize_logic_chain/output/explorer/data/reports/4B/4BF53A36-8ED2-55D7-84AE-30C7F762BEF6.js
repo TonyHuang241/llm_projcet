@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4BF53A36-8ED2-55D7-84AE-30C7F762BEF6",{"meta":{"report_id":"4BF53A36-8ED2-55D7-84AE-30C7F762BEF6","company":"立讯精密","stock_code":"002475.SZ","date":"20241027","broker":"申万宏源","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

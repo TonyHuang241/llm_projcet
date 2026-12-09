@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C261068D-56A6-538C-8F18-E18232435F30",{"meta":{"report_id":"C261068D-56A6-538C-8F18-E18232435F30","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240904","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

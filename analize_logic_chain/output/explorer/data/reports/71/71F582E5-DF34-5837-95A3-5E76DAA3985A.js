@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("71F582E5-DF34-5837-95A3-5E76DAA3985A",{"meta":{"report_id":"71F582E5-DF34-5837-95A3-5E76DAA3985A","company":"石头科技","stock_code":"688169.SH","date":"20241031","broker":"开源证券","report_type":"公司","n_sentences":17,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

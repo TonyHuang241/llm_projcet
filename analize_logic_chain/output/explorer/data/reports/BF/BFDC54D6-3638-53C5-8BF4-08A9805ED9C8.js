@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BFDC54D6-3638-53C5-8BF4-08A9805ED9C8",{"meta":{"report_id":"BFDC54D6-3638-53C5-8BF4-08A9805ED9C8","company":"康龙化成","stock_code":"300759.SZ","date":"20240403","broker":"海通证券","report_type":"公司","n_sentences":37,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

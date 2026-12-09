@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDEA245D-2AD0-5C76-A8A0-97BC4F46AE60",{"meta":{"report_id":"BDEA245D-2AD0-5C76-A8A0-97BC4F46AE60","company":"宇通客车","stock_code":"600066.SH","date":"20240706","broker":"国海证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

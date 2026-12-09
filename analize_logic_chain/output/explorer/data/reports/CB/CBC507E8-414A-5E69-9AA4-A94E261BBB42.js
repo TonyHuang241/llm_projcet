@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CBC507E8-414A-5E69-9AA4-A94E261BBB42",{"meta":{"report_id":"CBC507E8-414A-5E69-9AA4-A94E261BBB42","company":"传音控股","stock_code":"688036.SH","date":"20240117","broker":"华鑫证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

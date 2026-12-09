@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("10D6A59A-F1CD-5486-B51F-A2D7C6B5A2DB",{"meta":{"report_id":"10D6A59A-F1CD-5486-B51F-A2D7C6B5A2DB","company":"中煤能源","stock_code":"601898.SH","date":"20240321","broker":"民生证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

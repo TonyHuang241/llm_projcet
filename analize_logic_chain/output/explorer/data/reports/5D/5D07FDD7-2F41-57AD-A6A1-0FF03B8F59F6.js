@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5D07FDD7-2F41-57AD-A6A1-0FF03B8F59F6",{"meta":{"report_id":"5D07FDD7-2F41-57AD-A6A1-0FF03B8F59F6","company":"中兴通讯","stock_code":"000063.SZ","date":"20240316","broker":"海通证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

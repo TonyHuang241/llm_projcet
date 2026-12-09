@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BE8F6663-76B0-5843-A371-155F4B08E687",{"meta":{"report_id":"BE8F6663-76B0-5843-A371-155F4B08E687","company":"中信银行","stock_code":"601998.SH","date":"20240911","broker":"海通证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EB9632D5-A8FC-5433-B6C4-35E539742E41",{"meta":{"report_id":"EB9632D5-A8FC-5433-B6C4-35E539742E41","company":"三峡能源","stock_code":"600905.SH","date":"20240831","broker":"华泰证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B2E6B4D0-C847-58BA-A080-E2AB5CCD844D",{"meta":{"report_id":"B2E6B4D0-C847-58BA-A080-E2AB5CCD844D","company":"美的集团","stock_code":"000333.SZ","date":"20241030","broker":"西南证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

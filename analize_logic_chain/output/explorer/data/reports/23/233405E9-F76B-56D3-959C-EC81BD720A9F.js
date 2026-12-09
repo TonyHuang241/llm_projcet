@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("233405E9-F76B-56D3-959C-EC81BD720A9F",{"meta":{"report_id":"233405E9-F76B-56D3-959C-EC81BD720A9F","company":"华泰证券","stock_code":"601688.SH","date":"20241105","broker":"华创证券","report_type":"公司","n_sentences":35,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

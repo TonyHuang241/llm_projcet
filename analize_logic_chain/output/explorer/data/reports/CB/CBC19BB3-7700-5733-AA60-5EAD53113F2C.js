@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CBC19BB3-7700-5733-AA60-5EAD53113F2C",{"meta":{"report_id":"CBC19BB3-7700-5733-AA60-5EAD53113F2C","company":"中远海能","stock_code":"600026.SH","date":"20240829","broker":"浙商证券","report_type":"公司","n_sentences":11,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

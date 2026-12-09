@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AF6F3F51-C4BA-5069-8022-6801B00E7374",{"meta":{"report_id":"AF6F3F51-C4BA-5069-8022-6801B00E7374","company":"中金黄金","stock_code":"600489.SH","date":"20240508","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("31F5611C-6397-43B5-B06A-053EE360860F",{"meta":{"report_id":"31F5611C-6397-43B5-B06A-053EE360860F","company":"云铝股份","stock_code":"000807.SZ","date":"20240426","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

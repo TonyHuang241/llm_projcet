@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0BD08E5-3BCC-5EBF-B3CC-946DAF1EBB9D",{"meta":{"report_id":"B0BD08E5-3BCC-5EBF-B3CC-946DAF1EBB9D","company":"新奥股份","stock_code":"600803.SH","date":"20241028","broker":"申万宏源","report_type":"公司","n_sentences":28,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

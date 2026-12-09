@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EACCBB65-E77F-5736-AB51-20566E690CF0",{"meta":{"report_id":"EACCBB65-E77F-5736-AB51-20566E690CF0","company":"中航沈飞","stock_code":"600760.SH","date":"20240422","broker":"招商证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

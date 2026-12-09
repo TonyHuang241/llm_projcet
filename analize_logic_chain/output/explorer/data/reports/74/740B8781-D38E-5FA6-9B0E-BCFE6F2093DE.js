@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("740B8781-D38E-5FA6-9B0E-BCFE6F2093DE",{"meta":{"report_id":"740B8781-D38E-5FA6-9B0E-BCFE6F2093DE","company":"招商银行","stock_code":"600036.SH","date":"20240829","broker":"浙商证券","report_type":"公司","n_sentences":24,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

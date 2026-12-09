@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("885A3EC8-C31C-11EE-823D-0242AC110003",{"meta":{"report_id":"885A3EC8-C31C-11EE-823D-0242AC110003","company":"中航光电","stock_code":"002179.SZ","date":"20240202","broker":"财通证券","report_type":"公司","n_sentences":8,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

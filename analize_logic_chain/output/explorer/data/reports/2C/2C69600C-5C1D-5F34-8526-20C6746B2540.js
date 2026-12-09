@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C69600C-5C1D-5F34-8526-20C6746B2540",{"meta":{"report_id":"2C69600C-5C1D-5F34-8526-20C6746B2540","company":"智飞生物","stock_code":"300122.SZ","date":"20240626","broker":"海通证券","report_type":"公司","n_sentences":82,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

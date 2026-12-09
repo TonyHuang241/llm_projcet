@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2B751770-7224-4853-8702-1F87FD51E798",{"meta":{"report_id":"2B751770-7224-4853-8702-1F87FD51E798","company":"药明康德","stock_code":"603259.SH","date":"20240731","broker":"国联证券","report_type":"公司","n_sentences":9,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

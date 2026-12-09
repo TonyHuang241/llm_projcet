@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD06533C-2B4C-54BD-83FF-A5CD41B71F77",{"meta":{"report_id":"DD06533C-2B4C-54BD-83FF-A5CD41B71F77","company":"科大讯飞","stock_code":"002230.SZ","date":"20241022","broker":"民生证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

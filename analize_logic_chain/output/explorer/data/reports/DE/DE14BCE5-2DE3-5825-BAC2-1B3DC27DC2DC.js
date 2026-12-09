@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE14BCE5-2DE3-5825-BAC2-1B3DC27DC2DC",{"meta":{"report_id":"DE14BCE5-2DE3-5825-BAC2-1B3DC27DC2DC","company":"中国建筑","stock_code":"601668.SH","date":"20240422","broker":"东北证券","report_type":"公司","n_sentences":16,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38C707AE-FF81-5E37-8865-78DF8EFCA949",{"meta":{"report_id":"38C707AE-FF81-5E37-8865-78DF8EFCA949","company":"公牛集团","stock_code":"603195.SH","date":"20241101","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

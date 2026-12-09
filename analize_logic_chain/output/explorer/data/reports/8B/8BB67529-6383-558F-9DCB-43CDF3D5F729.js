@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8BB67529-6383-558F-9DCB-43CDF3D5F729",{"meta":{"report_id":"8BB67529-6383-558F-9DCB-43CDF3D5F729","company":"亿联网络","stock_code":"300628.SZ","date":"20240319","broker":"光大证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

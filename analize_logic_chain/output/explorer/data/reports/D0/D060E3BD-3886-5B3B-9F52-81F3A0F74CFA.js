@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D060E3BD-3886-5B3B-9F52-81F3A0F74CFA",{"meta":{"report_id":"D060E3BD-3886-5B3B-9F52-81F3A0F74CFA","company":"江苏银行","stock_code":"600919.SH","date":"20240822","broker":"海通证券","report_type":"公司","n_sentences":22,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

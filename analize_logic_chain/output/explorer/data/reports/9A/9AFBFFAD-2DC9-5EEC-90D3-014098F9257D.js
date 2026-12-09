@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9AFBFFAD-2DC9-5EEC-90D3-014098F9257D",{"meta":{"report_id":"9AFBFFAD-2DC9-5EEC-90D3-014098F9257D","company":"亿联网络","stock_code":"300628.SZ","date":"20240413","broker":"浙商证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

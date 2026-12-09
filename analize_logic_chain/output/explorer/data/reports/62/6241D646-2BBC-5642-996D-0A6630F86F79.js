@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6241D646-2BBC-5642-996D-0A6630F86F79",{"meta":{"report_id":"6241D646-2BBC-5642-996D-0A6630F86F79","company":"重庆啤酒","stock_code":"600132.SH","date":"20240409","broker":"长江证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

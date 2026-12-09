@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1121D9B2-5C2D-4FDB-92F4-99BFC879AF52",{"meta":{"report_id":"1121D9B2-5C2D-4FDB-92F4-99BFC879AF52","company":"中航光电","stock_code":"002179.SZ","date":"20240830","broker":"东方证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

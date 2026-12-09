@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("61E4ED13-B9B0-598B-BBF7-0DFD53739561",{"meta":{"report_id":"61E4ED13-B9B0-598B-BBF7-0DFD53739561","company":"中国石化","stock_code":"600028.SH","date":"20240903","broker":"中信建投","report_type":"公司","n_sentences":5,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5CEA323-EF25-58C9-A475-CD81CAB8A524",{"meta":{"report_id":"C5CEA323-EF25-58C9-A475-CD81CAB8A524","company":"泸州老窖","stock_code":"000568.SZ","date":"20241103","broker":"国联证券","report_type":"公司","n_sentences":16,"n_queries":8,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

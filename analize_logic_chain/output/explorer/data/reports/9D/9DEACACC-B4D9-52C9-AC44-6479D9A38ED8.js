@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9DEACACC-B4D9-52C9-AC44-6479D9A38ED8",{"meta":{"report_id":"9DEACACC-B4D9-52C9-AC44-6479D9A38ED8","company":"华大九天","stock_code":"301269.SZ","date":"20240930","broker":"西部证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

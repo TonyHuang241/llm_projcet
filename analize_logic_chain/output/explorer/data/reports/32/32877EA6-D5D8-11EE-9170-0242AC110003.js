@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("32877EA6-D5D8-11EE-9170-0242AC110003",{"meta":{"report_id":"32877EA6-D5D8-11EE-9170-0242AC110003","company":"包钢股份","stock_code":"600010.SH","date":"20240229","broker":"海通证券","report_type":"公司","n_sentences":102,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

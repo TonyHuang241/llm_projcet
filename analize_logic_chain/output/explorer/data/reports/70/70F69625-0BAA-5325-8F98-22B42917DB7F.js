@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("70F69625-0BAA-5325-8F98-22B42917DB7F",{"meta":{"report_id":"70F69625-0BAA-5325-8F98-22B42917DB7F","company":"爱尔眼科","stock_code":"300015.SZ","date":"20240428","broker":"东吴证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

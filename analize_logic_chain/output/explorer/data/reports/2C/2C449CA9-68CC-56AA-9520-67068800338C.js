@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2C449CA9-68CC-56AA-9520-67068800338C",{"meta":{"report_id":"2C449CA9-68CC-56AA-9520-67068800338C","company":"分众传媒","stock_code":"002027.SZ","date":"20240430","broker":"华福证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

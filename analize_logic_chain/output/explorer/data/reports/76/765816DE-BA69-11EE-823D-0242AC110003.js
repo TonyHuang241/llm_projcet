@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("765816DE-BA69-11EE-823D-0242AC110003",{"meta":{"report_id":"765816DE-BA69-11EE-823D-0242AC110003","company":"卫星化学","stock_code":"002648.SZ","date":"20240124","broker":"海通证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

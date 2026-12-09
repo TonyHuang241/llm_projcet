@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("025ADCC7-5F89-55F8-AE45-25B4909C20E2",{"meta":{"report_id":"025ADCC7-5F89-55F8-AE45-25B4909C20E2","company":"重庆啤酒","stock_code":"600132.SH","date":"20240815","broker":"华西证券","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

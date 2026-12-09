@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E002D143-7CD3-40DB-8859-B172309E92F3",{"meta":{"report_id":"E002D143-7CD3-40DB-8859-B172309E92F3","company":"立讯精密","stock_code":"002475.SZ","date":"20240914","broker":"国投证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

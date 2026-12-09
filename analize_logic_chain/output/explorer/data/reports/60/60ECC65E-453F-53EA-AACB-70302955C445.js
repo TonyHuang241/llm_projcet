@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("60ECC65E-453F-53EA-AACB-70302955C445",{"meta":{"report_id":"60ECC65E-453F-53EA-AACB-70302955C445","company":"中国国航","stock_code":"601111.SH","date":"20240401","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

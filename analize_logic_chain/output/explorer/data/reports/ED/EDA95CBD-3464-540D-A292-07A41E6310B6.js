@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EDA95CBD-3464-540D-A292-07A41E6310B6",{"meta":{"report_id":"EDA95CBD-3464-540D-A292-07A41E6310B6","company":"拓普集团","stock_code":"601689.SH","date":"20240317","broker":"国盛证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

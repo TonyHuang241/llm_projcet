@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("708D8460-01CB-5FAC-9266-8AB96EFA3997",{"meta":{"report_id":"708D8460-01CB-5FAC-9266-8AB96EFA3997","company":"山东黄金","stock_code":"600547.SH","date":"20240902","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

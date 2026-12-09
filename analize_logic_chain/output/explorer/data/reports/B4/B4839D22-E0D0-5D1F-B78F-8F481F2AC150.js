@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4839D22-E0D0-5D1F-B78F-8F481F2AC150",{"meta":{"report_id":"B4839D22-E0D0-5D1F-B78F-8F481F2AC150","company":"欧派家居","stock_code":"603833.SH","date":"20240903","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

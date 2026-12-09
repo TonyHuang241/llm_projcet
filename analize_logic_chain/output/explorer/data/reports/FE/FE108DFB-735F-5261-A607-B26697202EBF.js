@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FE108DFB-735F-5261-A607-B26697202EBF",{"meta":{"report_id":"FE108DFB-735F-5261-A607-B26697202EBF","company":"青岛啤酒","stock_code":"600600.SH","date":"20241225","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

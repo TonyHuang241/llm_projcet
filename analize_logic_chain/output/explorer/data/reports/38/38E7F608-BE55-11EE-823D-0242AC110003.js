@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("38E7F608-BE55-11EE-823D-0242AC110003",{"meta":{"report_id":"38E7F608-BE55-11EE-823D-0242AC110003","company":"山东黄金","stock_code":"600547.SH","date":"20240128","broker":"中泰证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2723615A-8FCD-5A8A-A6F6-5C980D2BD670",{"meta":{"report_id":"2723615A-8FCD-5A8A-A6F6-5C980D2BD670","company":"华能国际","stock_code":"600011.SH","date":"20240131","broker":"国盛证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

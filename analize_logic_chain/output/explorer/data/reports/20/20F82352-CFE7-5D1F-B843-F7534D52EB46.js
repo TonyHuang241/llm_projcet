@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("20F82352-CFE7-5D1F-B843-F7534D52EB46",{"meta":{"report_id":"20F82352-CFE7-5D1F-B843-F7534D52EB46","company":"卫星化学","stock_code":"002648.SZ","date":"20240330","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

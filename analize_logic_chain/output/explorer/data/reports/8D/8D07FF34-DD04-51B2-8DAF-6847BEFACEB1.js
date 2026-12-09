@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D07FF34-DD04-51B2-8DAF-6847BEFACEB1",{"meta":{"report_id":"8D07FF34-DD04-51B2-8DAF-6847BEFACEB1","company":"古井贡酒","stock_code":"000596.SZ","date":"20241101","broker":"华鑫证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

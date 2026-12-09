@@ -1,9 +1,10 @@
-"""读原始数据（都在 config.json 的 data_root 下，只读）：研报逻辑链（reports、edges、nodes）、个股日行情、多因子模型月 / 日收益率。
+"""读原始数据（都在 config.json 的 data_root 下，只读）：研报逻辑链（reports、edges、nodes）、个股日行情、财务数据、多因子模型月 / 日收益率。
 
 研报      reports.parquet 的 17748 篇；公司代码 code = stock_code 前 6 位。
 因素表    每篇研报每个大类的不同影响因素（report_id、category、cause 去重）：edges 的每条边（全是第 0 层）按 (report_id, effect)
           对上同篇 nodes 里的种子词节点，category 取该种子词的大类；同时核对它与 edges.effect_category 相同。行序保持 edges 的行序。
 日行情    沪深 A 股（代码 0、3、6 开头），按公司、日期排序；traded = 未停牌、收盘价 > 0、总市值非缺失且 > 0；close 为后复权收盘价。
+财务      financial_data.parquet 的沪深 A 股季度报告：报告期 report_date、公告日 date、总资产、总负债、营业收入 / 营业成本 TTM。
 因子文件  cn_market_factors 下 9 个模型（经典算法）的收益率文件，列为 date、RF、MKT 和各模型的因子。月度直接取月收益率文件；周度取
           日收益率文件，每个因子（含 RF、MKT）在持有周的交易日上连乘 ∏(1 + f_d) − 1。最后加一列 MKT_RF = MKT − RF。
 行业      industry.xlsx（Wind 导出：证券代码、证券简称、申万一级行业（2021）、证监会门类）只取证券代码形如 000001.SZ / 600000.SH 的行，
@@ -67,6 +68,22 @@ def load_market(cfg):
         raise SystemExit(f'日行情只到 {d.date.max()}，不够覆盖最后一个持有期 {cfg.hold_periods[-1]}')
     d = d[d.date <= end].reset_index(drop=True)
     return d, np.array(sorted(d.date.unique()))
+
+
+# ---------------------------------------------------------------- 财务数据
+FIN_COLS = ['code', 'report_date', 'date', 'total_assets', 'total_liability', 'operating_revenue_ttm', 'operating_cost_ttm']
+
+
+def load_financial(cfg):
+    """财务数据（fm 的 BM、AG、GP 用）：沪深 A 股的 code、report_date（报告期末）、date（公告日）、总资产、总负债、营业收入 TTM、
+    营业成本 TTM，金额单位为元（与日行情的总市值相同）。两个日期都要是 YYYYMMDD，(code, report_date) 不能重复。"""
+    f = pd.read_parquet(cfg.financial, columns=FIN_COLS)
+    f = f[f.code.str[0].isin(['0', '3', '6'])].reset_index(drop=True)
+    if not (f.date.str.fullmatch(r'\d{8}') & f.report_date.str.fullmatch(r'\d{8}')).all():
+        raise SystemExit(f'{cfg.financial.name}：date 或 report_date 不全是 YYYYMMDD')
+    if f.duplicated(['code', 'report_date']).any():
+        raise SystemExit(f'{cfg.financial.name}：(code, report_date) 有重复')
+    return f
 
 
 # ---------------------------------------------------------------- 因子文件

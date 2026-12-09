@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6001354D-F9E3-5E2D-9544-EEB7E13A2C87",{"meta":{"report_id":"6001354D-F9E3-5E2D-9544-EEB7E13A2C87","company":"紫金矿业","stock_code":"601899.SH","date":"20240826","broker":"德邦证券","report_type":"公司","n_sentences":24,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9A67248C-B291-11EE-A17F-0242AC110003",{"meta":{"report_id":"9A67248C-B291-11EE-A17F-0242AC110003","company":"新易盛","stock_code":"300502.SZ","date":"20240112","broker":"中原证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

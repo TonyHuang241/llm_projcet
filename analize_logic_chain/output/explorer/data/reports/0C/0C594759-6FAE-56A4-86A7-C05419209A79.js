@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0C594759-6FAE-56A4-86A7-C05419209A79",{"meta":{"report_id":"0C594759-6FAE-56A4-86A7-C05419209A79","company":"中远海能","stock_code":"600026.SH","date":"20241101","broker":"华创证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

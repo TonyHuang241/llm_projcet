@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7B571F62-9C78-5DAB-8403-254F8EA7F39E",{"meta":{"report_id":"7B571F62-9C78-5DAB-8403-254F8EA7F39E","company":"晶科能源","stock_code":"688223.SH","date":"20240508","broker":"华创证券","report_type":"公司","n_sentences":21,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

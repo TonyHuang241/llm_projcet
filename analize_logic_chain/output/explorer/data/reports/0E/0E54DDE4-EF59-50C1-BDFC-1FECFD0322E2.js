@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0E54DDE4-EF59-50C1-BDFC-1FECFD0322E2",{"meta":{"report_id":"0E54DDE4-EF59-50C1-BDFC-1FECFD0322E2","company":"中微公司","stock_code":"688012.SH","date":"20240319","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

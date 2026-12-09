@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6A12BA30-CB57-4889-8194-C56EF06FFDEF",{"meta":{"report_id":"6A12BA30-CB57-4889-8194-C56EF06FFDEF","company":"龙佰集团","stock_code":"002601.SZ","date":"20240303","broker":"光大证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

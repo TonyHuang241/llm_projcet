@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A8A35D67-8C9D-5FE9-9E9D-CAFF42332859",{"meta":{"report_id":"A8A35D67-8C9D-5FE9-9E9D-CAFF42332859","company":"新奥股份","stock_code":"600803.SH","date":"20240324","broker":"天风证券","report_type":"公司","n_sentences":20,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

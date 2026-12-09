@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D184BFC2-D511-11EE-8F44-0242AC110003",{"meta":{"report_id":"D184BFC2-D511-11EE-8F44-0242AC110003","company":"华能水电","stock_code":"600025.SH","date":"20240227","broker":"华泰证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

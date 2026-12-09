@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4D7393BE-8629-5C3F-BBB3-BF33CB710805",{"meta":{"report_id":"4D7393BE-8629-5C3F-BBB3-BF33CB710805","company":"中科创达","stock_code":"300496.SZ","date":"20240321","broker":"中银证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

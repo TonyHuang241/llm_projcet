@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C806C7E2-4F7C-5335-A2DB-3593CCE2468A",{"meta":{"report_id":"C806C7E2-4F7C-5335-A2DB-3593CCE2468A","company":"同花顺","stock_code":"300033.SZ","date":"20241025","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

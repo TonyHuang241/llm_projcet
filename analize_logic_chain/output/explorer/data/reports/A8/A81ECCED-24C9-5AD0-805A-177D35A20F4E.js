@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A81ECCED-24C9-5AD0-805A-177D35A20F4E",{"meta":{"report_id":"A81ECCED-24C9-5AD0-805A-177D35A20F4E","company":"新奥股份","stock_code":"600803.SH","date":"20240328","broker":"光大证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

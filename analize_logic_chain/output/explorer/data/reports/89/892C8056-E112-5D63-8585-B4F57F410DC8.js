@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("892C8056-E112-5D63-8585-B4F57F410DC8",{"meta":{"report_id":"892C8056-E112-5D63-8585-B4F57F410DC8","company":"宁德时代","stock_code":"300750.SZ","date":"20240131","broker":"民生证券","report_type":"公司","n_sentences":22,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

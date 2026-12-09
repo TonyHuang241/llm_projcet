@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8327FAC2-E839-5FC9-87C8-76FB06A3EC6F",{"meta":{"report_id":"8327FAC2-E839-5FC9-87C8-76FB06A3EC6F","company":"德赛西威","stock_code":"002920.SZ","date":"20240909","broker":"国联证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

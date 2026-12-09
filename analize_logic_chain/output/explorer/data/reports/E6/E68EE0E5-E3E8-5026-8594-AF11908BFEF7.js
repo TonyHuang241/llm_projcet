@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E68EE0E5-E3E8-5026-8594-AF11908BFEF7",{"meta":{"report_id":"E68EE0E5-E3E8-5026-8594-AF11908BFEF7","company":"蓝思科技","stock_code":"300433.SZ","date":"20240825","broker":"申万宏源","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("98A7CC0B-2981-4F7A-9D72-36790EB260F0",{"meta":{"report_id":"98A7CC0B-2981-4F7A-9D72-36790EB260F0","company":"新华保险","stock_code":"601336.SH","date":"20240429","broker":"方正证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

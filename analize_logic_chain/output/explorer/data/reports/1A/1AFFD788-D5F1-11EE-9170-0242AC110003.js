@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AFFD788-D5F1-11EE-9170-0242AC110003",{"meta":{"report_id":"1AFFD788-D5F1-11EE-9170-0242AC110003","company":"中科曙光","stock_code":"603019.SH","date":"20240227","broker":"招商证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

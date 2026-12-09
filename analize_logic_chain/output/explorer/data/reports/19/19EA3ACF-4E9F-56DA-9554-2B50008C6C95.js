@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("19EA3ACF-4E9F-56DA-9554-2B50008C6C95",{"meta":{"report_id":"19EA3ACF-4E9F-56DA-9554-2B50008C6C95","company":"同仁堂","stock_code":"600085.SH","date":"20240903","broker":"光大证券","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

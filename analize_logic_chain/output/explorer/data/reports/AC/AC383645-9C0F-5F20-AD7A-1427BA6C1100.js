@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AC383645-9C0F-5F20-AD7A-1427BA6C1100",{"meta":{"report_id":"AC383645-9C0F-5F20-AD7A-1427BA6C1100","company":"金风科技","stock_code":"002202.SZ","date":"20240330","broker":"西部证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

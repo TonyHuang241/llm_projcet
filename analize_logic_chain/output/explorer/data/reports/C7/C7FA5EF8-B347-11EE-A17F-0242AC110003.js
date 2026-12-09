@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C7FA5EF8-B347-11EE-A17F-0242AC110003",{"meta":{"report_id":"C7FA5EF8-B347-11EE-A17F-0242AC110003","company":"国投电力","stock_code":"600886.SH","date":"20240114","broker":"申万宏源","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

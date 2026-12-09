@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("413CDE65-7FE1-5458-A976-8F8825A0011C",{"meta":{"report_id":"413CDE65-7FE1-5458-A976-8F8825A0011C","company":"山西焦煤","stock_code":"000983.SZ","date":"20241030","broker":"开源证券","report_type":"公司","n_sentences":11,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

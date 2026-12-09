@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2BD055EB-375B-4885-9195-E2AF268AF903",{"meta":{"report_id":"2BD055EB-375B-4885-9195-E2AF268AF903","company":"赛力斯","stock_code":"601127.SH","date":"20240401","broker":"方正证券","report_type":"公司","n_sentences":25,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

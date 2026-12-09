@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F2AE4386-175F-5C5F-BE55-80A425D6628A",{"meta":{"report_id":"F2AE4386-175F-5C5F-BE55-80A425D6628A","company":"药明康德","stock_code":"603259.SH","date":"20240730","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D7607217-17CF-5116-B383-2FE73D5DA390",{"meta":{"report_id":"D7607217-17CF-5116-B383-2FE73D5DA390","company":"比亚迪","stock_code":"002594.SZ","date":"20241005","broker":"国投证券","report_type":"公司","n_sentences":10,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

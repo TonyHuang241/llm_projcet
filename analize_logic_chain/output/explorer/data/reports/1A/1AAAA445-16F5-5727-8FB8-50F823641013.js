@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1AAAA445-16F5-5727-8FB8-50F823641013",{"meta":{"report_id":"1AAAA445-16F5-5727-8FB8-50F823641013","company":"德赛西威","stock_code":"002920.SZ","date":"20241109","broker":"东方证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93174B4C-0191-5C1F-9132-E63D436D3D3B",{"meta":{"report_id":"93174B4C-0191-5C1F-9132-E63D436D3D3B","company":"三七互娱","stock_code":"002555.SZ","date":"20240827","broker":"国盛证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

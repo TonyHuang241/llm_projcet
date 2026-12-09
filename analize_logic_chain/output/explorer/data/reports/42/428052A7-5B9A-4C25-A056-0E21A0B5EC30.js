@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("428052A7-5B9A-4C25-A056-0E21A0B5EC30",{"meta":{"report_id":"428052A7-5B9A-4C25-A056-0E21A0B5EC30","company":"分众传媒","stock_code":"002027.SZ","date":"20240506","broker":"申万宏源","report_type":"公司","n_sentences":25,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

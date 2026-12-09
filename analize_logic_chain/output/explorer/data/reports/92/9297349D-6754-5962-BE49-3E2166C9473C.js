@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9297349D-6754-5962-BE49-3E2166C9473C",{"meta":{"report_id":"9297349D-6754-5962-BE49-3E2166C9473C","company":"泸州老窖","stock_code":"000568.SZ","date":"20241031","broker":"西南证券","report_type":"公司","n_sentences":17,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

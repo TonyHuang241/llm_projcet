@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5B1B411E-B9A4-50C9-B9C5-D0C8EFC6B4F4",{"meta":{"report_id":"5B1B411E-B9A4-50C9-B9C5-D0C8EFC6B4F4","company":"贝泰妮","stock_code":"300957.SZ","date":"20241015","broker":"海通证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

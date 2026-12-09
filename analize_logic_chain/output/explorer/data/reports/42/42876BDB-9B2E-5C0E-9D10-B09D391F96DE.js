@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("42876BDB-9B2E-5C0E-9D10-B09D391F96DE",{"meta":{"report_id":"42876BDB-9B2E-5C0E-9D10-B09D391F96DE","company":"海天味业","stock_code":"603288.SH","date":"20240922","broker":"华鑫证券","report_type":"公司","n_sentences":9,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

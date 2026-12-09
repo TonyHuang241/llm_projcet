@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("00D4260B-7F24-55C1-85C2-B00D0ABB57E1",{"meta":{"report_id":"00D4260B-7F24-55C1-85C2-B00D0ABB57E1","company":"分众传媒","stock_code":"002027.SZ","date":"20240810","broker":"招商证券","report_type":"公司","n_sentences":23,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

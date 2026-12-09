@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("12904B47-C86F-59A1-B7D2-D950A6F1A4BE",{"meta":{"report_id":"12904B47-C86F-59A1-B7D2-D950A6F1A4BE","company":"华勤技术","stock_code":"603296.SH","date":"20240902","broker":"中银证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

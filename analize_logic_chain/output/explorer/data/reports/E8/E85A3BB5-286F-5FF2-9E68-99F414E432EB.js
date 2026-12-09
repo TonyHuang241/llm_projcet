@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E85A3BB5-286F-5FF2-9E68-99F414E432EB",{"meta":{"report_id":"E85A3BB5-286F-5FF2-9E68-99F414E432EB","company":"招商公路","stock_code":"001965.SZ","date":"20240408","broker":"兴业证券","report_type":"公司","n_sentences":28,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

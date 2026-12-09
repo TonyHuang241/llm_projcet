@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2FFAA9DC-436B-5923-8809-30342E485256",{"meta":{"report_id":"2FFAA9DC-436B-5923-8809-30342E485256","company":"卓胜微","stock_code":"300782.SZ","date":"20241021","broker":"太平洋证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

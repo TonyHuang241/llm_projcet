@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FAC7158B-7322-5595-B7DB-369046005E16",{"meta":{"report_id":"FAC7158B-7322-5595-B7DB-369046005E16","company":"中国海油","stock_code":"600938.SH","date":"20240409","broker":"东兴证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

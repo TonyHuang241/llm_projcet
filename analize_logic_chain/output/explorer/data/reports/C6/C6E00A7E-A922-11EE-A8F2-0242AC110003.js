@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C6E00A7E-A922-11EE-A8F2-0242AC110003",{"meta":{"report_id":"C6E00A7E-A922-11EE-A8F2-0242AC110003","company":"上海莱士","stock_code":"002252.SZ","date":"20240101","broker":"中国银河","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

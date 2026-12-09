@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FB37E4E3-CA96-5DF0-97D3-369F5F8F485A",{"meta":{"report_id":"FB37E4E3-CA96-5DF0-97D3-369F5F8F485A","company":"泸州老窖","stock_code":"000568.SZ","date":"20240429","broker":"东方证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

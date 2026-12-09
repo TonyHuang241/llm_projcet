@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0FAEEA4-046E-5B77-B6B7-6F2D4C6BC897",{"meta":{"report_id":"B0FAEEA4-046E-5B77-B6B7-6F2D4C6BC897","company":"思源电气","stock_code":"002028.SZ","date":"20240819","broker":"国信证券","report_type":"公司","n_sentences":24,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AE1DA1EC-DA2D-5CB9-8343-090327C943AF",{"meta":{"report_id":"AE1DA1EC-DA2D-5CB9-8343-090327C943AF","company":"宝丰能源","stock_code":"600989.SH","date":"20240325","broker":"太平洋证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

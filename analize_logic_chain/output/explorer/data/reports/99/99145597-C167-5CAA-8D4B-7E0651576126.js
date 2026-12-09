@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("99145597-C167-5CAA-8D4B-7E0651576126",{"meta":{"report_id":"99145597-C167-5CAA-8D4B-7E0651576126","company":"锦江酒店","stock_code":"600754.SH","date":"20240906","broker":"方正证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

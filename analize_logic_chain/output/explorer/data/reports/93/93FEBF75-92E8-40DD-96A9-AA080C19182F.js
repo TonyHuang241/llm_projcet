@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("93FEBF75-92E8-40DD-96A9-AA080C19182F",{"meta":{"report_id":"93FEBF75-92E8-40DD-96A9-AA080C19182F","company":"农业银行","stock_code":"601288.SH","date":"20240430","broker":"华泰证券","report_type":"公司","n_sentences":31,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

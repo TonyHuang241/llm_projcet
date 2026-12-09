@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9337406-328A-5579-B7E0-596774E0A39C",{"meta":{"report_id":"A9337406-328A-5579-B7E0-596774E0A39C","company":"中芯国际","stock_code":"688981.SH","date":"20241230","broker":"华鑫证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

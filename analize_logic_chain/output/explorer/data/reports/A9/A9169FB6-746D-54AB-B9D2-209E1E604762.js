@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A9169FB6-746D-54AB-B9D2-209E1E604762",{"meta":{"report_id":"A9169FB6-746D-54AB-B9D2-209E1E604762","company":"阳光电源","stock_code":"300274.SZ","date":"20240826","broker":"东莞证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

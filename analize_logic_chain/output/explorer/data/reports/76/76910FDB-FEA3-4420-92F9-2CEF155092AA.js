@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("76910FDB-FEA3-4420-92F9-2CEF155092AA",{"meta":{"report_id":"76910FDB-FEA3-4420-92F9-2CEF155092AA","company":"华鲁恒升","stock_code":"600426.SH","date":"20240827","broker":"华安证券","report_type":"公司","n_sentences":10,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

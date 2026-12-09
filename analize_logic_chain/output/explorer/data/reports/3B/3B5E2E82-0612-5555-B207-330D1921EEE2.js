@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3B5E2E82-0612-5555-B207-330D1921EEE2",{"meta":{"report_id":"3B5E2E82-0612-5555-B207-330D1921EEE2","company":"华熙生物","stock_code":"688363.SH","date":"20241101","broker":"民生证券","report_type":"公司","n_sentences":12,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

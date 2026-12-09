@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E2E72A3D-3E75-46EE-8089-1E9760CE985A",{"meta":{"report_id":"E2E72A3D-3E75-46EE-8089-1E9760CE985A","company":"中微公司","stock_code":"688012.SH","date":"20241030","broker":"申万宏源","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

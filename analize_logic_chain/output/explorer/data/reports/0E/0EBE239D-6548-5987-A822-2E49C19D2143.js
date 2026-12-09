@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0EBE239D-6548-5987-A822-2E49C19D2143",{"meta":{"report_id":"0EBE239D-6548-5987-A822-2E49C19D2143","company":"中兴通讯","stock_code":"000063.SZ","date":"20241023","broker":"华龙证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

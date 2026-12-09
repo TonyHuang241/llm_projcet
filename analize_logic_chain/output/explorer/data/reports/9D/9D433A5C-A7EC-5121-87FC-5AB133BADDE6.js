@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9D433A5C-A7EC-5121-87FC-5AB133BADDE6",{"meta":{"report_id":"9D433A5C-A7EC-5121-87FC-5AB133BADDE6","company":"北京君正","stock_code":"300223.SZ","date":"20240415","broker":"国投证券","report_type":"公司","n_sentences":12,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

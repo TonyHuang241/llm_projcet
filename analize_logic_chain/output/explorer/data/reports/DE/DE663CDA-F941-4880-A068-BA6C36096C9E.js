@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE663CDA-F941-4880-A068-BA6C36096C9E",{"meta":{"report_id":"DE663CDA-F941-4880-A068-BA6C36096C9E","company":"药明康德","stock_code":"603259.SH","date":"20240730","broker":"华西证券","report_type":"公司","n_sentences":6,"n_queries":9,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

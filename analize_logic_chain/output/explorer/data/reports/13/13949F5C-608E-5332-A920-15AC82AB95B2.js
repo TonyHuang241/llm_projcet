@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13949F5C-608E-5332-A920-15AC82AB95B2",{"meta":{"report_id":"13949F5C-608E-5332-A920-15AC82AB95B2","company":"三花智控","stock_code":"002050.SZ","date":"20240701","broker":"东吴证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

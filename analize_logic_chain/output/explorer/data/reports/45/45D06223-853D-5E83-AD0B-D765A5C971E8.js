@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("45D06223-853D-5E83-AD0B-D765A5C971E8",{"meta":{"report_id":"45D06223-853D-5E83-AD0B-D765A5C971E8","company":"中芯国际","stock_code":"688981.SH","date":"20240421","broker":"东方证券","report_type":"未知","n_sentences":20,"n_queries":4,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

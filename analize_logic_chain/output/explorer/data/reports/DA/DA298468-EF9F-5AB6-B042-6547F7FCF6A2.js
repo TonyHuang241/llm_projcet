@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DA298468-EF9F-5AB6-B042-6547F7FCF6A2",{"meta":{"report_id":"DA298468-EF9F-5AB6-B042-6547F7FCF6A2","company":"锦江酒店","stock_code":"600754.SH","date":"20240408","broker":"民生证券","report_type":"未知","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

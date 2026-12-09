@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("280CDD2E-0C34-5FDD-B202-F74F23D280E3",{"meta":{"report_id":"280CDD2E-0C34-5FDD-B202-F74F23D280E3","company":"中国电信","stock_code":"601728.SH","date":"20240901","broker":"东莞证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

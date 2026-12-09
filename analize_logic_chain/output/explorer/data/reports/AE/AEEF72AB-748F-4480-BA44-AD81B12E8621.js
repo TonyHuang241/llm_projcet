@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AEEF72AB-748F-4480-BA44-AD81B12E8621",{"meta":{"report_id":"AEEF72AB-748F-4480-BA44-AD81B12E8621","company":"伊利股份","stock_code":"600887.SH","date":"20240705","broker":"长城证券","report_type":"公司","n_sentences":16,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

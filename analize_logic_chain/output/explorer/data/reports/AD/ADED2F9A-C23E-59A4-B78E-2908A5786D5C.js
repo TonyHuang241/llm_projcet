@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ADED2F9A-C23E-59A4-B78E-2908A5786D5C",{"meta":{"report_id":"ADED2F9A-C23E-59A4-B78E-2908A5786D5C","company":"长安汽车","stock_code":"000625.SZ","date":"20240509","broker":"华西证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

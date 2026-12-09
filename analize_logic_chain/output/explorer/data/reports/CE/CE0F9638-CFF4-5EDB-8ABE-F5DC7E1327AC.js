@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CE0F9638-CFF4-5EDB-8ABE-F5DC7E1327AC",{"meta":{"report_id":"CE0F9638-CFF4-5EDB-8ABE-F5DC7E1327AC","company":"中国能建","stock_code":"601868.SH","date":"20241112","broker":"海通证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

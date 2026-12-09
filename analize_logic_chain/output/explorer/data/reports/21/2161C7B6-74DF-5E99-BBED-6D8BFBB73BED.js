@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2161C7B6-74DF-5E99-BBED-6D8BFBB73BED",{"meta":{"report_id":"2161C7B6-74DF-5E99-BBED-6D8BFBB73BED","company":"福莱特","stock_code":"601865.SH","date":"20240327","broker":"国联证券","report_type":"公司","n_sentences":10,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

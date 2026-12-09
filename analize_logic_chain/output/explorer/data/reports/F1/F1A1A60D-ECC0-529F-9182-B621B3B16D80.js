@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F1A1A60D-ECC0-529F-9182-B621B3B16D80",{"meta":{"report_id":"F1A1A60D-ECC0-529F-9182-B621B3B16D80","company":"中科曙光","stock_code":"603019.SH","date":"20240423","broker":"浙商证券","report_type":"公司","n_sentences":6,"n_queries":7,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

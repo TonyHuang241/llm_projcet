@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CEC42DC1-E067-57FC-82C0-4525D0F7669C",{"meta":{"report_id":"CEC42DC1-E067-57FC-82C0-4525D0F7669C","company":"京东方A","stock_code":"000725.SZ","date":"20240515","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

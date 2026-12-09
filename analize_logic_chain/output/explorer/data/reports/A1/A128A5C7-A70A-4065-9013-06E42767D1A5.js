@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A128A5C7-A70A-4065-9013-06E42767D1A5",{"meta":{"report_id":"A128A5C7-A70A-4065-9013-06E42767D1A5","company":"长安汽车","stock_code":"000625.SZ","date":"20240302","broker":"东方证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

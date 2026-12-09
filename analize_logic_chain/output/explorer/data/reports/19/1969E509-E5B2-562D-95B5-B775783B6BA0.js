@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1969E509-E5B2-562D-95B5-B775783B6BA0",{"meta":{"report_id":"1969E509-E5B2-562D-95B5-B775783B6BA0","company":"中联重科","stock_code":"000157.SZ","date":"20241103","broker":"国盛证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BB87EC48-ADF8-11EE-A8F2-0242AC110003",{"meta":{"report_id":"BB87EC48-ADF8-11EE-A8F2-0242AC110003","company":"同花顺","stock_code":"300033.SZ","date":"20240108","broker":"长江证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

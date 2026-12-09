@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("4070DB21-4C7A-54B7-AF2A-B1D2E87D843A",{"meta":{"report_id":"4070DB21-4C7A-54B7-AF2A-B1D2E87D843A","company":"华鲁恒升","stock_code":"600426.SH","date":"20240330","broker":"民生证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

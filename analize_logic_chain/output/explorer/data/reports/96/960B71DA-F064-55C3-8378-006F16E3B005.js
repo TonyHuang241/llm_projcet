@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("960B71DA-F064-55C3-8378-006F16E3B005",{"meta":{"report_id":"960B71DA-F064-55C3-8378-006F16E3B005","company":"大全能源","stock_code":"688303.SH","date":"20240827","broker":"中信建投","report_type":"公司","n_sentences":21,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

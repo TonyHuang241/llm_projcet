@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("542244E5-65B5-4741-9DE6-86B7DEB88493",{"meta":{"report_id":"542244E5-65B5-4741-9DE6-86B7DEB88493","company":"中科创达","stock_code":"300496.SZ","date":"20240611","broker":"长城证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

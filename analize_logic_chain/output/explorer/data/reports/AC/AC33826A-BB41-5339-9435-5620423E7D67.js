@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("AC33826A-BB41-5339-9435-5620423E7D67",{"meta":{"report_id":"AC33826A-BB41-5339-9435-5620423E7D67","company":"长城汽车","stock_code":"601633.SH","date":"20240702","broker":"德邦证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

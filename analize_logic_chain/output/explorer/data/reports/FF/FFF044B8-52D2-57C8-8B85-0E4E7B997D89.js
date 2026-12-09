@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FFF044B8-52D2-57C8-8B85-0E4E7B997D89",{"meta":{"report_id":"FFF044B8-52D2-57C8-8B85-0E4E7B997D89","company":"北方华创","stock_code":"002371.SZ","date":"20240704","broker":"中邮证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

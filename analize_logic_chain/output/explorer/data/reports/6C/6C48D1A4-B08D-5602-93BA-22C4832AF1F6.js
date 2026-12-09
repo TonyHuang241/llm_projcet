@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6C48D1A4-B08D-5602-93BA-22C4832AF1F6",{"meta":{"report_id":"6C48D1A4-B08D-5602-93BA-22C4832AF1F6","company":"中国核电","stock_code":"601985.SH","date":"20240428","broker":"民生证券","report_type":"公司","n_sentences":15,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

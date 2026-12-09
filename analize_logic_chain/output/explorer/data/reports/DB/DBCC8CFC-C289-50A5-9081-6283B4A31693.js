@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DBCC8CFC-C289-50A5-9081-6283B4A31693",{"meta":{"report_id":"DBCC8CFC-C289-50A5-9081-6283B4A31693","company":"小商品城","stock_code":"600415.SH","date":"20241014","broker":"方正证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("02A71802-9029-5050-BD45-FDD6D5110630",{"meta":{"report_id":"02A71802-9029-5050-BD45-FDD6D5110630","company":"航发动力","stock_code":"600893.SH","date":"20240403","broker":"山西证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

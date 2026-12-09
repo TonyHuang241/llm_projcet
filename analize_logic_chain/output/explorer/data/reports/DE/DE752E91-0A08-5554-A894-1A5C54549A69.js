@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE752E91-0A08-5554-A894-1A5C54549A69",{"meta":{"report_id":"DE752E91-0A08-5554-A894-1A5C54549A69","company":"中国交建","stock_code":"601800.SH","date":"20241101","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

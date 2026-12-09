@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3DACCC8E-272E-5831-9DE8-030BFD05BE48",{"meta":{"report_id":"3DACCC8E-272E-5831-9DE8-030BFD05BE48","company":"伊利股份","stock_code":"600887.SH","date":"20240521","broker":"招商证券","report_type":"公司","n_sentences":28,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("927A02C3-09BE-511D-99E1-90869E9EF073",{"meta":{"report_id":"927A02C3-09BE-511D-99E1-90869E9EF073","company":"三七互娱","stock_code":"002555.SZ","date":"20240827","broker":"西部证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

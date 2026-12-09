@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3611325A-50FA-5417-B031-9203CA4441B9",{"meta":{"report_id":"3611325A-50FA-5417-B031-9203CA4441B9","company":"兖矿能源","stock_code":"600188.SH","date":"20240428","broker":"国盛证券","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

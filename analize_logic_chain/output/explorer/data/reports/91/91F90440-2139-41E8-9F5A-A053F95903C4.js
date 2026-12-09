@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("91F90440-2139-41E8-9F5A-A053F95903C4",{"meta":{"report_id":"91F90440-2139-41E8-9F5A-A053F95903C4","company":"宇通客车","stock_code":"600066.SH","date":"20240428","broker":"招商证券","report_type":"公司","n_sentences":26,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

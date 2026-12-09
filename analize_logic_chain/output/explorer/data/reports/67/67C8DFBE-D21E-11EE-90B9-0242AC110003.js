@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("67C8DFBE-D21E-11EE-90B9-0242AC110003",{"meta":{"report_id":"67C8DFBE-D21E-11EE-90B9-0242AC110003","company":"卓胜微","stock_code":"300782.SZ","date":"20240223","broker":"东方财富证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

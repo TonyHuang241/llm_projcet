@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1B641027-2079-5BE7-825A-9C027CAF5CD6",{"meta":{"report_id":"1B641027-2079-5BE7-825A-9C027CAF5CD6","company":"中国电建","stock_code":"601669.SH","date":"20241114","broker":"长江证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

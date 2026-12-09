@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D49BF3F0-AF92-11EE-A17F-0242AC110003",{"meta":{"report_id":"D49BF3F0-AF92-11EE-A17F-0242AC110003","company":"中远海控","stock_code":"601919.SH","date":"20240110","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

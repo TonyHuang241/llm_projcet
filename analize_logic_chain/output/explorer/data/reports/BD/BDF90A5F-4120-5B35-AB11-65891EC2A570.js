@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDF90A5F-4120-5B35-AB11-65891EC2A570",{"meta":{"report_id":"BDF90A5F-4120-5B35-AB11-65891EC2A570","company":"三环集团","stock_code":"300408.SZ","date":"20240720","broker":"申万宏源","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

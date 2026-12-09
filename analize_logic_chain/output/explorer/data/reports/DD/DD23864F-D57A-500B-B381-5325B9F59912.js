@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DD23864F-D57A-500B-B381-5325B9F59912",{"meta":{"report_id":"DD23864F-D57A-500B-B381-5325B9F59912","company":"海光信息","stock_code":"688041.SH","date":"20241010","broker":"中泰证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

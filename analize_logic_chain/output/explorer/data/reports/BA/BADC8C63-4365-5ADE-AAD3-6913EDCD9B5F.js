@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BADC8C63-4365-5ADE-AAD3-6913EDCD9B5F",{"meta":{"report_id":"BADC8C63-4365-5ADE-AAD3-6913EDCD9B5F","company":"联影医疗","stock_code":"688271.SH","date":"20240729","broker":"华源证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

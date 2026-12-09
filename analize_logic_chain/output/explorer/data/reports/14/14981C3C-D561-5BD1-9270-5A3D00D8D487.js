@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("14981C3C-D561-5BD1-9270-5A3D00D8D487",{"meta":{"report_id":"14981C3C-D561-5BD1-9270-5A3D00D8D487","company":"璞泰来","stock_code":"603659.SH","date":"20240419","broker":"中银证券","report_type":"公司","n_sentences":14,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

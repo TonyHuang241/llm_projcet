@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D8E9C53B-92B0-5121-97D6-4241BECA2F1C",{"meta":{"report_id":"D8E9C53B-92B0-5121-97D6-4241BECA2F1C","company":"深南电路","stock_code":"002916.SZ","date":"20240421","broker":"信达证券","report_type":"公司","n_sentences":17,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

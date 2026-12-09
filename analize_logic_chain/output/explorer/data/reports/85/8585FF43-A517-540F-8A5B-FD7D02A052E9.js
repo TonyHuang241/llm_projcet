@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8585FF43-A517-540F-8A5B-FD7D02A052E9",{"meta":{"report_id":"8585FF43-A517-540F-8A5B-FD7D02A052E9","company":"恒力石化","stock_code":"600346.SH","date":"20240903","broker":"中信建投","report_type":"公司","n_sentences":8,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CD0C80D5-E834-5660-AC82-9A71BB4D6237",{"meta":{"report_id":"CD0C80D5-E834-5660-AC82-9A71BB4D6237","company":"卫星化学","stock_code":"002648.SZ","date":"20240423","broker":"招商证券","report_type":"公司","n_sentences":11,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

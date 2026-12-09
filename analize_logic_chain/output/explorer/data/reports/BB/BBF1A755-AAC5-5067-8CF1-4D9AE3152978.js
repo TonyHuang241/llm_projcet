@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BBF1A755-AAC5-5067-8CF1-4D9AE3152978",{"meta":{"report_id":"BBF1A755-AAC5-5067-8CF1-4D9AE3152978","company":"宁德时代","stock_code":"300750.SZ","date":"20240416","broker":"民生证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

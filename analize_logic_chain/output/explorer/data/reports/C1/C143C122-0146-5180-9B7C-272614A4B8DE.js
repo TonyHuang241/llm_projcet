@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C143C122-0146-5180-9B7C-272614A4B8DE",{"meta":{"report_id":"C143C122-0146-5180-9B7C-272614A4B8DE","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20241112","broker":"华鑫证券","report_type":"公司","n_sentences":20,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

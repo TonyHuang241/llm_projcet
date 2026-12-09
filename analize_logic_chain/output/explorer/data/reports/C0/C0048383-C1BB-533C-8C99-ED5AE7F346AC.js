@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0048383-C1BB-533C-8C99-ED5AE7F346AC",{"meta":{"report_id":"C0048383-C1BB-533C-8C99-ED5AE7F346AC","company":"明阳智能","stock_code":"601615.SH","date":"20240504","broker":"财通证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

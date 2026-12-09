@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("826D3CA8-7EE2-52E2-B9B1-765EEF3A0962",{"meta":{"report_id":"826D3CA8-7EE2-52E2-B9B1-765EEF3A0962","company":"藏格矿业","stock_code":"000408.SZ","date":"20240327","broker":"首创证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("983D0E97-1C6D-54AF-9843-D52F24AB7AA7",{"meta":{"report_id":"983D0E97-1C6D-54AF-9843-D52F24AB7AA7","company":"鹏鼎控股","stock_code":"002938.SZ","date":"20241104","broker":"东北证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

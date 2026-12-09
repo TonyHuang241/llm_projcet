@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDC19762-EEBD-40C2-9CC2-86EB56575887",{"meta":{"report_id":"BDC19762-EEBD-40C2-9CC2-86EB56575887","company":"京东方A","stock_code":"000725.SZ","date":"20240714","broker":"华泰证券","report_type":"公司","n_sentences":16,"n_queries":10,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

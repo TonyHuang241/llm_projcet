@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BDD6EDC9-2578-55B3-8C87-271E1146CE56",{"meta":{"report_id":"BDD6EDC9-2578-55B3-8C87-271E1146CE56","company":"招商银行","stock_code":"600036.SH","date":"20241030","broker":"国盛证券","report_type":"公司","n_sentences":26,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9275C39C-EC67-5B28-BD97-2FAC7D45E15D",{"meta":{"report_id":"9275C39C-EC67-5B28-BD97-2FAC7D45E15D","company":"紫金矿业","stock_code":"601899.SH","date":"20240325","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

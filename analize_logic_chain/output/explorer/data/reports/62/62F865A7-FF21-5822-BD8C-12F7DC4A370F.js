@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("62F865A7-FF21-5822-BD8C-12F7DC4A370F",{"meta":{"report_id":"62F865A7-FF21-5822-BD8C-12F7DC4A370F","company":"恒瑞医药","stock_code":"600276.SH","date":"20241025","broker":"申万宏源","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

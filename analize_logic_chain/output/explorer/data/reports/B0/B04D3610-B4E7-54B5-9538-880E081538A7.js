@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B04D3610-B4E7-54B5-9538-880E081538A7",{"meta":{"report_id":"B04D3610-B4E7-54B5-9538-880E081538A7","company":"洛阳钼业","stock_code":"603993.SH","date":"20240821","broker":"太平洋证券","report_type":"公司","n_sentences":11,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

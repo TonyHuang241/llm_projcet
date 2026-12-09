@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A5A59210-6319-5E7F-9AC8-601374B0152E",{"meta":{"report_id":"A5A59210-6319-5E7F-9AC8-601374B0152E","company":"歌尔股份","stock_code":"002241.SZ","date":"20240915","broker":"财通证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

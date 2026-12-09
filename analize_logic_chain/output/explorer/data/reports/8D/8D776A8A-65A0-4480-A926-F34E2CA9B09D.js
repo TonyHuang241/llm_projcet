@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8D776A8A-65A0-4480-A926-F34E2CA9B09D",{"meta":{"report_id":"8D776A8A-65A0-4480-A926-F34E2CA9B09D","company":"韦尔股份","stock_code":"603501.SH","date":"20240528","broker":"方正证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

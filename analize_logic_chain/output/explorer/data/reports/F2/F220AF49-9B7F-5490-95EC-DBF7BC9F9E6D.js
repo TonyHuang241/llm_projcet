@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F220AF49-9B7F-5490-95EC-DBF7BC9F9E6D",{"meta":{"report_id":"F220AF49-9B7F-5490-95EC-DBF7BC9F9E6D","company":"中国神华","stock_code":"601088.SH","date":"20240204","broker":"民生证券","report_type":"公司","n_sentences":19,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

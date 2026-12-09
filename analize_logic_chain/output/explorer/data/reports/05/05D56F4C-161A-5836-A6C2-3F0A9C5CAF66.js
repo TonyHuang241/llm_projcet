@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("05D56F4C-161A-5836-A6C2-3F0A9C5CAF66",{"meta":{"report_id":"05D56F4C-161A-5836-A6C2-3F0A9C5CAF66","company":"中伟股份","stock_code":"300919.SZ","date":"20240902","broker":"华创证券","report_type":"公司","n_sentences":19,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

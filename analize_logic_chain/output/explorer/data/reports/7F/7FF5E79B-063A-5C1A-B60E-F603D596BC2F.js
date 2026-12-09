@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7FF5E79B-063A-5C1A-B60E-F603D596BC2F",{"meta":{"report_id":"7FF5E79B-063A-5C1A-B60E-F603D596BC2F","company":"科大讯飞","stock_code":"002230.SZ","date":"20241019","broker":"国盛证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

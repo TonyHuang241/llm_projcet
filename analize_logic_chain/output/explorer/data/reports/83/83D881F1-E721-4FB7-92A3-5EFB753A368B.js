@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83D881F1-E721-4FB7-92A3-5EFB753A368B",{"meta":{"report_id":"83D881F1-E721-4FB7-92A3-5EFB753A368B","company":"盛美上海","stock_code":"688082.SH","date":"20240301","broker":"东吴证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

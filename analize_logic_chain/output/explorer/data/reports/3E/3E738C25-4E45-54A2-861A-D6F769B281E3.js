@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3E738C25-4E45-54A2-861A-D6F769B281E3",{"meta":{"report_id":"3E738C25-4E45-54A2-861A-D6F769B281E3","company":"三花智控","stock_code":"002050.SZ","date":"20241122","broker":"浙商证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

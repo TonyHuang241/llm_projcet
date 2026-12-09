@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54F1EB8A-D8E9-5EF8-97F0-7D231F1A8E99",{"meta":{"report_id":"54F1EB8A-D8E9-5EF8-97F0-7D231F1A8E99","company":"卫星化学","stock_code":"002648.SZ","date":"20240326","broker":"西南证券","report_type":"公司","n_sentences":22,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

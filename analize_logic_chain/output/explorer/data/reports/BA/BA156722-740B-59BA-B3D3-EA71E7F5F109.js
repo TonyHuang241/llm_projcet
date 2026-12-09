@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BA156722-740B-59BA-B3D3-EA71E7F5F109",{"meta":{"report_id":"BA156722-740B-59BA-B3D3-EA71E7F5F109","company":"巨化股份","stock_code":"600160.SH","date":"20240822","broker":"华泰证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

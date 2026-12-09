@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9690549D-33DC-58C1-A3B1-49E7B9940E10",{"meta":{"report_id":"9690549D-33DC-58C1-A3B1-49E7B9940E10","company":"阳光电源","stock_code":"300274.SZ","date":"20240423","broker":"开源证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

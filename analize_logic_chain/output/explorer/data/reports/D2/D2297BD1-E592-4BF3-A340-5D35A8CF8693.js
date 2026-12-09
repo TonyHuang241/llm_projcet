@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D2297BD1-E592-4BF3-A340-5D35A8CF8693",{"meta":{"report_id":"D2297BD1-E592-4BF3-A340-5D35A8CF8693","company":"重庆啤酒","stock_code":"600132.SH","date":"20240430","broker":"中信建投","report_type":"公司","n_sentences":22,"n_queries":7,"n_edges":0,"model":"deepseek-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

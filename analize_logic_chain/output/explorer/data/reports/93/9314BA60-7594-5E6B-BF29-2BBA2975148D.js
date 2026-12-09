@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9314BA60-7594-5E6B-BF29-2BBA2975148D",{"meta":{"report_id":"9314BA60-7594-5E6B-BF29-2BBA2975148D","company":"华东医药","stock_code":"000963.SZ","date":"20240820","broker":"国泰君安","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5E37EF1-7E58-5164-B03C-99EC3FC60D1B",{"meta":{"report_id":"C5E37EF1-7E58-5164-B03C-99EC3FC60D1B","company":"工业富联","stock_code":"601138.SH","date":"20241103","broker":"东方证券","report_type":"公司","n_sentences":25,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

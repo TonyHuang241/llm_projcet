@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("57C0317F-3A3C-599B-8800-32E8DE717E19",{"meta":{"report_id":"57C0317F-3A3C-599B-8800-32E8DE717E19","company":"中科创达","stock_code":"300496.SZ","date":"20241029","broker":"平安证券","report_type":"公司","n_sentences":28,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

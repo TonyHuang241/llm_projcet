@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C17F40B2-1709-5F82-BFC1-3155768F000A",{"meta":{"report_id":"C17F40B2-1709-5F82-BFC1-3155768F000A","company":"宁德时代","stock_code":"300750.SZ","date":"20240201","broker":"中银证券","report_type":"公司","n_sentences":14,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("54A85A43-D5DA-5259-AABA-30D1D85A10F4",{"meta":{"report_id":"54A85A43-D5DA-5259-AABA-30D1D85A10F4","company":"广汽集团","stock_code":"601238.SH","date":"20240815","broker":"东吴证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

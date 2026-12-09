@@ -4,7 +4,8 @@
     "logic_chain_dir": "cn_analyst_reports_logic_chain",
     "daily": "cn_market_data/daily_stock_data.parquet",
     "factor_dir": "cn_market_factors",
-    "industry": "cn_market_data/industry.xlsx"
+    "industry": "cn_market_data/industry.xlsx",
+    "financial": "cn_financial_data/financial_data.parquet"
   },
   "manual_industry": {"600837": "非银金融", "601989": "国防军工"},
   "embedding": {
@@ -23,11 +24,11 @@
   "frequency": "week",
   "hold_start": "2025-01-01",
   "hold_end": "2025-12-31",
-  "t_stat": {"month": "nw", "week": "ols"},
+  "t_stat": {"month": "ols", "week": "ols"},
   "signal_periods": {"month": 1, "week": 4},
   "n_groups": 5,
   "round_digits": 12,
-  "nw_lag": 1,
+  "nw_lag": 3,
   "daily_start": "20230101",
   "factor_models": {
     "CAPM": {"pattern": "CAPM单因子", "factors": []},
@@ -41,5 +42,8 @@
     "BetaPlus": {"pattern": "BetaPlus-?A-? ?股混合四因子", "factors": ["SMB", "R_over", "R_under"]}
   },
   "double_sort_models": ["CAPM", "FF3", "FF5"],
-  "output_dir": "output"
+  "ff6_factors": {"FF5": ["MKT_RF", "SMB", "HML", "RMW", "CMA"], "Carhart": ["UMD"]},
+  "fama_macbeth": {"winsor": [0.01, 0.99], "controls": ["Size", "BM", "RVSL", "MOM", "AG", "GP"]},
+  "output_dir": "output",
+  "cache_dir": "cache"
 }

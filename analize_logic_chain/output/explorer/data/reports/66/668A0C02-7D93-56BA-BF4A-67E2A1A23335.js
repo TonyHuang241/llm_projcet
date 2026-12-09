@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("668A0C02-7D93-56BA-BF4A-67E2A1A23335",{"meta":{"report_id":"668A0C02-7D93-56BA-BF4A-67E2A1A23335","company":"先导智能","stock_code":"300450.SZ","date":"20240318","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("396F4B63-F930-5281-A628-7C0156725619",{"meta":{"report_id":"396F4B63-F930-5281-A628-7C0156725619","company":"小商品城","stock_code":"600415.SH","date":"20240417","broker":"民生证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

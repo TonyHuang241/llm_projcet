@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2DDAEF8B-6314-5973-87CB-0966B8217C46",{"meta":{"report_id":"2DDAEF8B-6314-5973-87CB-0966B8217C46","company":"中国中车","stock_code":"601766.SH","date":"20240415","broker":"广发证券","report_type":"公司","n_sentences":12,"n_queries":7,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

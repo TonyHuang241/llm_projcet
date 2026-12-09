@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D401731A-14F0-50BD-B367-FA36D298D17D",{"meta":{"report_id":"D401731A-14F0-50BD-B367-FA36D298D17D","company":"长安汽车","stock_code":"000625.SZ","date":"20240607","broker":"德邦证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

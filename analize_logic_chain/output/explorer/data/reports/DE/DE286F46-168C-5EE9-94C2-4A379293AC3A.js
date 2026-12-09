@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DE286F46-168C-5EE9-94C2-4A379293AC3A",{"meta":{"report_id":"DE286F46-168C-5EE9-94C2-4A379293AC3A","company":"中航沈飞","stock_code":"600760.SH","date":"20240511","broker":"天风证券","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

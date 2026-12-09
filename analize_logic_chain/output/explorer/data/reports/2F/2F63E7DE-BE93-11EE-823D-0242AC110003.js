@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2F63E7DE-BE93-11EE-823D-0242AC110003",{"meta":{"report_id":"2F63E7DE-BE93-11EE-823D-0242AC110003","company":"澜起科技","stock_code":"688008.SH","date":"20240129","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

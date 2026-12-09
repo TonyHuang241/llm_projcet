@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B9CD4FA0-6EE4-5AE3-A2DD-0002F23B76FE",{"meta":{"report_id":"B9CD4FA0-6EE4-5AE3-A2DD-0002F23B76FE","company":"国电南瑞","stock_code":"600406.SH","date":"20240427","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

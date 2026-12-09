@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3B6F1F3B-8A11-5227-9768-F2D02B0EFE3C",{"meta":{"report_id":"3B6F1F3B-8A11-5227-9768-F2D02B0EFE3C","company":"中国联通","stock_code":"600050.SH","date":"20240320","broker":"东北证券","report_type":"公司","n_sentences":15,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

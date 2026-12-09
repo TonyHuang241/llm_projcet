@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF3E1F78-84CF-4005-9F35-BFD3FBFE0444",{"meta":{"report_id":"CF3E1F78-84CF-4005-9F35-BFD3FBFE0444","company":"新易盛","stock_code":"300502.SZ","date":"20240716","broker":"华泰证券","report_type":"公司","n_sentences":11,"n_queries":14,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

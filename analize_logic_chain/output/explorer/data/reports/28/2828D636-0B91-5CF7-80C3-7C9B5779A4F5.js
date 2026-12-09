@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2828D636-0B91-5CF7-80C3-7C9B5779A4F5",{"meta":{"report_id":"2828D636-0B91-5CF7-80C3-7C9B5779A4F5","company":"纳思达","stock_code":"002180.SZ","date":"20240903","broker":"方正证券","report_type":"公司","n_sentences":38,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

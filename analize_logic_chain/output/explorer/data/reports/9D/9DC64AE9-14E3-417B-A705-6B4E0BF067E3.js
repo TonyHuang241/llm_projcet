@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9DC64AE9-14E3-417B-A705-6B4E0BF067E3",{"meta":{"report_id":"9DC64AE9-14E3-417B-A705-6B4E0BF067E3","company":"今世缘","stock_code":"603369.SH","date":"20240229","broker":"浙商证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

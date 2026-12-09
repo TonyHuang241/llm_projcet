@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("82565FAC-7619-5417-8488-BA70145CF039",{"meta":{"report_id":"82565FAC-7619-5417-8488-BA70145CF039","company":"宝信软件","stock_code":"600845.SH","date":"20240828","broker":"开源证券","report_type":"公司","n_sentences":9,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

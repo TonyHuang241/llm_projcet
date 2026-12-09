@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("270F4030-BF31-11EE-823D-0242AC110003",{"meta":{"report_id":"270F4030-BF31-11EE-823D-0242AC110003","company":"紫金矿业","stock_code":"601899.SH","date":"20240130","broker":"国信证券","report_type":"公司","n_sentences":31,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

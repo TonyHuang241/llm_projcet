@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B5FDB709-6494-5667-99C9-D7E9EABC1151",{"meta":{"report_id":"B5FDB709-6494-5667-99C9-D7E9EABC1151","company":"昆仑万维","stock_code":"300418.SZ","date":"20240514","broker":"国元证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

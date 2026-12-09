@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F22EB651-3E4B-59CE-8987-E139CB60504F",{"meta":{"report_id":"F22EB651-3E4B-59CE-8987-E139CB60504F","company":"中国太保","stock_code":"601601.SH","date":"20240329","broker":"华西证券","report_type":"公司","n_sentences":18,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

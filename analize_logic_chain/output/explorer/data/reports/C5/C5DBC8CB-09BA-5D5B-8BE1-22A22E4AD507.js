@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C5DBC8CB-09BA-5D5B-8BE1-22A22E4AD507",{"meta":{"report_id":"C5DBC8CB-09BA-5D5B-8BE1-22A22E4AD507","company":"江苏银行","stock_code":"600919.SH","date":"20240817","broker":"民生证券","report_type":"公司","n_sentences":22,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

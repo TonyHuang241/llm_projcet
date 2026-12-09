@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8CB67454-AB91-5E8B-A43E-27BCFF655C74",{"meta":{"report_id":"8CB67454-AB91-5E8B-A43E-27BCFF655C74","company":"华润三九","stock_code":"000999.SZ","date":"20241101","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

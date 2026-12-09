@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D31D3199-D5B1-590A-884E-B8FF44722B76",{"meta":{"report_id":"D31D3199-D5B1-590A-884E-B8FF44722B76","company":"中国能建","stock_code":"601868.SH","date":"20241101","broker":"开源证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

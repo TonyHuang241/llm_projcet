@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("248730B0-9A87-5657-B5BC-4B71EB626826",{"meta":{"report_id":"248730B0-9A87-5657-B5BC-4B71EB626826","company":"科伦药业","stock_code":"002422.SZ","date":"20240830","broker":"东北证券","report_type":"公司","n_sentences":14,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0ABEF93C-2FFD-5D2D-BBE2-27FBF1602FC7",{"meta":{"report_id":"0ABEF93C-2FFD-5D2D-BBE2-27FBF1602FC7","company":"恒生电子","stock_code":"600570.SH","date":"20241118","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

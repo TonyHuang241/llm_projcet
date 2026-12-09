@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C158AE13-F4F5-48C1-821D-905934E1D7DA",{"meta":{"report_id":"C158AE13-F4F5-48C1-821D-905934E1D7DA","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240505","broker":"申万宏源","report_type":"公司","n_sentences":12,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("83C17B86-484F-4896-879D-681A74BACF82",{"meta":{"report_id":"83C17B86-484F-4896-879D-681A74BACF82","company":"工业富联","stock_code":"601138.SH","date":"20240814","broker":"民生证券","report_type":"公司","n_sentences":22,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

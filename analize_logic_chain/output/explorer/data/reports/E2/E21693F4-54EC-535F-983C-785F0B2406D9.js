@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E21693F4-54EC-535F-983C-785F0B2406D9",{"meta":{"report_id":"E21693F4-54EC-535F-983C-785F0B2406D9","company":"华能国际","stock_code":"600011.SH","date":"20240720","broker":"湘财证券","report_type":"公司","n_sentences":15,"n_queries":5,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

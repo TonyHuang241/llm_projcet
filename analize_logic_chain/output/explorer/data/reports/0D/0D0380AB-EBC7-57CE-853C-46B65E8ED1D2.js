@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("0D0380AB-EBC7-57CE-853C-46B65E8ED1D2",{"meta":{"report_id":"0D0380AB-EBC7-57CE-853C-46B65E8ED1D2","company":"长城汽车","stock_code":"601633.SH","date":"20240802","broker":"国投证券","report_type":"公司","n_sentences":16,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

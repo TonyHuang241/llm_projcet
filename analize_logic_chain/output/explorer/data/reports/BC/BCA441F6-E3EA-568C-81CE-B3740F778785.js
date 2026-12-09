@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BCA441F6-E3EA-568C-81CE-B3740F778785",{"meta":{"report_id":"BCA441F6-E3EA-568C-81CE-B3740F778785","company":"东方雨虹","stock_code":"002271.SZ","date":"20240423","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("29E0F4A1-AA9D-11EE-8957-000C29503700",{"meta":{"report_id":"29E0F4A1-AA9D-11EE-8957-000C29503700","company":"三花智控","stock_code":"002050.SZ","date":"20240104","broker":"国盛证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

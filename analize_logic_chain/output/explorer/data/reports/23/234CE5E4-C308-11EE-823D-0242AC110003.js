@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("234CE5E4-C308-11EE-823D-0242AC110003",{"meta":{"report_id":"234CE5E4-C308-11EE-823D-0242AC110003","company":"药明康德","stock_code":"603259.SH","date":"20240204","broker":"海通证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

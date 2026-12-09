@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("751BF96A-72D6-5E5F-8889-1831BFF504A0",{"meta":{"report_id":"751BF96A-72D6-5E5F-8889-1831BFF504A0","company":"三一重工","stock_code":"600031.SH","date":"20240904","broker":"中邮证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

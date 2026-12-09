@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("12F2FF38-2B88-5CE3-B7AB-32D623C6B17F",{"meta":{"report_id":"12F2FF38-2B88-5CE3-B7AB-32D623C6B17F","company":"上汽集团","stock_code":"600104.SH","date":"20240412","broker":"东吴证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

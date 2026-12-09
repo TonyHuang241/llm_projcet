@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D468ABBE-0A21-55D3-9B2F-F69F5EF7C5F3",{"meta":{"report_id":"D468ABBE-0A21-55D3-9B2F-F69F5EF7C5F3","company":"兴业证券","stock_code":"601377.SH","date":"20240902","broker":"华创证券","report_type":"公司","n_sentences":34,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

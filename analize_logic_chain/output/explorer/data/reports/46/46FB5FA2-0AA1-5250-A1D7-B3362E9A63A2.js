@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("46FB5FA2-0AA1-5250-A1D7-B3362E9A63A2",{"meta":{"report_id":"46FB5FA2-0AA1-5250-A1D7-B3362E9A63A2","company":"中航沈飞","stock_code":"600760.SH","date":"20240402","broker":"光大证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

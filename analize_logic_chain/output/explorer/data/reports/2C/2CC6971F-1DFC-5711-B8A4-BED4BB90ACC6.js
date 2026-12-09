@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("2CC6971F-1DFC-5711-B8A4-BED4BB90ACC6",{"meta":{"report_id":"2CC6971F-1DFC-5711-B8A4-BED4BB90ACC6","company":"中煤能源","stock_code":"601898.SH","date":"20241024","broker":"长城证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

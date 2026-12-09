@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9218A314-FF55-55A4-BCCF-1E485219AE16",{"meta":{"report_id":"9218A314-FF55-55A4-BCCF-1E485219AE16","company":"浪潮信息","stock_code":"000977.SZ","date":"20240430","broker":"国盛证券","report_type":"公司","n_sentences":19,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash、glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

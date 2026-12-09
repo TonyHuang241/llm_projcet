@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("FED76823-7DC8-4AFD-8700-A45DB4EBE414",{"meta":{"report_id":"FED76823-7DC8-4AFD-8700-A45DB4EBE414","company":"晶盛机电","stock_code":"300316.SZ","date":"20240814","broker":"东吴证券","report_type":"公司","n_sentences":34,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

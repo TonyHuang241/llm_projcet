@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("665676A7-CAF2-5415-9E65-D846D65E8ED3",{"meta":{"report_id":"665676A7-CAF2-5415-9E65-D846D65E8ED3","company":"药明康德","stock_code":"603259.SH","date":"20240331","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

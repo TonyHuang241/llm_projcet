@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("06685A85-F2B5-5996-91D4-998BDA2637EC",{"meta":{"report_id":"06685A85-F2B5-5996-91D4-998BDA2637EC","company":"中国船舶","stock_code":"600150.SH","date":"20240918","broker":"民生证券","report_type":"公司","n_sentences":76,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

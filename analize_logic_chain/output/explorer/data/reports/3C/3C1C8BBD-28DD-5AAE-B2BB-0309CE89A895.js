@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("3C1C8BBD-28DD-5AAE-B2BB-0309CE89A895",{"meta":{"report_id":"3C1C8BBD-28DD-5AAE-B2BB-0309CE89A895","company":"上海医药","stock_code":"601607.SH","date":"20241031","broker":"国投证券","report_type":"公司","n_sentences":10,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

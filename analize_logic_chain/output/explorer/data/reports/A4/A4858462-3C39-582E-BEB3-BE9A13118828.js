@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A4858462-3C39-582E-BEB3-BE9A13118828",{"meta":{"report_id":"A4858462-3C39-582E-BEB3-BE9A13118828","company":"方正证券","stock_code":"601901.SH","date":"20241101","broker":"华创证券","report_type":"公司","n_sentences":34,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

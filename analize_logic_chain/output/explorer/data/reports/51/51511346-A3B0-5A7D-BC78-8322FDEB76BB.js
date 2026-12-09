@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51511346-A3B0-5A7D-BC78-8322FDEB76BB",{"meta":{"report_id":"51511346-A3B0-5A7D-BC78-8322FDEB76BB","company":"宇通客车","stock_code":"600066.SH","date":"20241010","broker":"招商证券","report_type":"公司","n_sentences":24,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

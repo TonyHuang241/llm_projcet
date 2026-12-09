@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D15CEBAC-0958-5ED4-899E-2C536104DDCB",{"meta":{"report_id":"D15CEBAC-0958-5ED4-899E-2C536104DDCB","company":"亿联网络","stock_code":"300628.SZ","date":"20240424","broker":"国信证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

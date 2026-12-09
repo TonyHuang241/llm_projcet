@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BECF72DF-083B-5650-8524-BD8FDD20C456",{"meta":{"report_id":"BECF72DF-083B-5650-8524-BD8FDD20C456","company":"广汽集团","stock_code":"601238.SH","date":"20240209","broker":"民生证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

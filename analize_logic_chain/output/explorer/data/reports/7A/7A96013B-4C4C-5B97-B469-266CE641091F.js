@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7A96013B-4C4C-5B97-B469-266CE641091F",{"meta":{"report_id":"7A96013B-4C4C-5B97-B469-266CE641091F","company":"恒立液压","stock_code":"601100.SH","date":"20240906","broker":"华西证券","report_type":"公司","n_sentences":30,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

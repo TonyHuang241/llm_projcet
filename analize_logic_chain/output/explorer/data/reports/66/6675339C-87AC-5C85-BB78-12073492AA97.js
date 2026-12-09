@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6675339C-87AC-5C85-BB78-12073492AA97",{"meta":{"report_id":"6675339C-87AC-5C85-BB78-12073492AA97","company":"中国移动","stock_code":"600941.SH","date":"20240809","broker":"华创证券","report_type":"公司","n_sentences":18,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

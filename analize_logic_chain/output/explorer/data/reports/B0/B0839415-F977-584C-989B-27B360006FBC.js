@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B0839415-F977-584C-989B-27B360006FBC",{"meta":{"report_id":"B0839415-F977-584C-989B-27B360006FBC","company":"公牛集团","stock_code":"603195.SH","date":"20241101","broker":"天风证券","report_type":"公司","n_sentences":14,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

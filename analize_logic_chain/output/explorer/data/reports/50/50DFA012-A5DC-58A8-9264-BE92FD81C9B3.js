@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("50DFA012-A5DC-58A8-9264-BE92FD81C9B3",{"meta":{"report_id":"50DFA012-A5DC-58A8-9264-BE92FD81C9B3","company":"中国中免","stock_code":"601888.SH","date":"20241016","broker":"国联证券","report_type":"公司","n_sentences":13,"n_queries":3,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

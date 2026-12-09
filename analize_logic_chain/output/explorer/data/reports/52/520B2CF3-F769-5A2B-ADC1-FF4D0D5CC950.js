@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("520B2CF3-F769-5A2B-ADC1-FF4D0D5CC950",{"meta":{"report_id":"520B2CF3-F769-5A2B-ADC1-FF4D0D5CC950","company":"同花顺","stock_code":"300033.SZ","date":"20240826","broker":"华安证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

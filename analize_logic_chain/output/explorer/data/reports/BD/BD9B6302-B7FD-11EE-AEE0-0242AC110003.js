@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("BD9B6302-B7FD-11EE-AEE0-0242AC110003",{"meta":{"report_id":"BD9B6302-B7FD-11EE-AEE0-0242AC110003","company":"天孚通信","stock_code":"300394.SZ","date":"20240120","broker":"东吴证券","report_type":"公司","n_sentences":7,"n_queries":6,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

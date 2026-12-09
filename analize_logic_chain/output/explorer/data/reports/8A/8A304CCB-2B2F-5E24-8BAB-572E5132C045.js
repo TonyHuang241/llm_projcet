@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("8A304CCB-2B2F-5E24-8BAB-572E5132C045",{"meta":{"report_id":"8A304CCB-2B2F-5E24-8BAB-572E5132C045","company":"华能水电","stock_code":"600025.SH","date":"20241219","broker":"海通证券","report_type":"公司","n_sentences":21,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

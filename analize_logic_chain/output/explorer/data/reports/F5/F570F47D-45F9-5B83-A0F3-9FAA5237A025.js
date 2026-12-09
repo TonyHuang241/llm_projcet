@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F570F47D-45F9-5B83-A0F3-9FAA5237A025",{"meta":{"report_id":"F570F47D-45F9-5B83-A0F3-9FAA5237A025","company":"小商品城","stock_code":"600415.SH","date":"20241225","broker":"方正证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

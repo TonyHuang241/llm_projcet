@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DED191EE-B6AA-11EE-AEE0-0242AC110003",{"meta":{"report_id":"DED191EE-B6AA-11EE-AEE0-0242AC110003","company":"北方华创","stock_code":"002371.SZ","date":"20240118","broker":"浙商证券","report_type":"公司","n_sentences":13,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

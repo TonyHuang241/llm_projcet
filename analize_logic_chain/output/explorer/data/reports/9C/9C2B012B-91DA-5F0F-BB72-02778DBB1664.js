@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9C2B012B-91DA-5F0F-BB72-02778DBB1664",{"meta":{"report_id":"9C2B012B-91DA-5F0F-BB72-02778DBB1664","company":"奇安信","stock_code":"688561.SH","date":"20240905","broker":"中泰证券","report_type":"公司","n_sentences":20,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C15F7BCC-DADF-5EB3-BE0D-369D02F6FDA7",{"meta":{"report_id":"C15F7BCC-DADF-5EB3-BE0D-369D02F6FDA7","company":"圣邦股份","stock_code":"300661.SZ","date":"20240506","broker":"华鑫证券","report_type":"公司","n_sentences":14,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

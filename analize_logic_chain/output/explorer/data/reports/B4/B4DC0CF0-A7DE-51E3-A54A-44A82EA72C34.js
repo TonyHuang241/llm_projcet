@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4DC0CF0-A7DE-51E3-A54A-44A82EA72C34",{"meta":{"report_id":"B4DC0CF0-A7DE-51E3-A54A-44A82EA72C34","company":"中微公司","stock_code":"688012.SH","date":"20240320","broker":"广发证券","report_type":"公司","n_sentences":17,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

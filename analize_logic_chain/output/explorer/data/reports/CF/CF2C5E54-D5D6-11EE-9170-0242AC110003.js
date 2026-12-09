@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("CF2C5E54-D5D6-11EE-9170-0242AC110003",{"meta":{"report_id":"CF2C5E54-D5D6-11EE-9170-0242AC110003","company":"阳光电源","stock_code":"300274.SZ","date":"20240227","broker":"长江证券","report_type":"公司","n_sentences":20,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

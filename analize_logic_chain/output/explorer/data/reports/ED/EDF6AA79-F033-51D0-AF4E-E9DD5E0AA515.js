@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("EDF6AA79-F033-51D0-AF4E-E9DD5E0AA515",{"meta":{"report_id":"EDF6AA79-F033-51D0-AF4E-E9DD5E0AA515","company":"分众传媒","stock_code":"002027.SZ","date":"20241111","broker":"海通证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

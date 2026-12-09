@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B46FBD64-093C-4FA8-AFB3-E5C9E0FAB138",{"meta":{"report_id":"B46FBD64-093C-4FA8-AFB3-E5C9E0FAB138","company":"宁德时代","stock_code":"300750.SZ","date":"20240408","broker":"长江证券","report_type":"公司","n_sentences":13,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

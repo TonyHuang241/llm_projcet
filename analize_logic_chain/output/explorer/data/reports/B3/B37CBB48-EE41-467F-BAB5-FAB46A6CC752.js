@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B37CBB48-EE41-467F-BAB5-FAB46A6CC752",{"meta":{"report_id":"B37CBB48-EE41-467F-BAB5-FAB46A6CC752","company":"比亚迪","stock_code":"002594.SZ","date":"20241203","broker":"长江证券","report_type":"公司","n_sentences":31,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

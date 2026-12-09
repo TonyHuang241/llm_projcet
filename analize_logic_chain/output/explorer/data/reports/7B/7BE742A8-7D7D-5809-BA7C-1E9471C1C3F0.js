@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7BE742A8-7D7D-5809-BA7C-1E9471C1C3F0",{"meta":{"report_id":"7BE742A8-7D7D-5809-BA7C-1E9471C1C3F0","company":"万华化学","stock_code":"600309.SH","date":"20241213","broker":"海通证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

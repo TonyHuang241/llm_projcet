@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D9008ACE-BF4F-11EE-823D-0242AC110003",{"meta":{"report_id":"D9008ACE-BF4F-11EE-823D-0242AC110003","company":"欧派家居","stock_code":"603833.SH","date":"20240130","broker":"浙商证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

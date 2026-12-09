@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C0729B49-B452-414B-8B09-0A6665A46CC3",{"meta":{"report_id":"C0729B49-B452-414B-8B09-0A6665A46CC3","company":"浪潮信息","stock_code":"000977.SZ","date":"20240429","broker":"中信建投","report_type":"公司","n_sentences":19,"n_queries":3,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

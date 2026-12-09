@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("72378E90-3965-5359-8279-C4657FC13255",{"meta":{"report_id":"72378E90-3965-5359-8279-C4657FC13255","company":"中国交建","stock_code":"601800.SH","date":"20240511","broker":"国联证券","report_type":"公司","n_sentences":16,"n_queries":1,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

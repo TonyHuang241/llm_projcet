@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C3A9ADB0-9B7A-5396-9093-F28FAB928605",{"meta":{"report_id":"C3A9ADB0-9B7A-5396-9093-F28FAB928605","company":"迈瑞医疗","stock_code":"300760.SZ","date":"20240618","broker":"开源证券","report_type":"公司","n_sentences":8,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

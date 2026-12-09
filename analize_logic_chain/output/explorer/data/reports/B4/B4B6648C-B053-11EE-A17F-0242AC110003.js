@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B4B6648C-B053-11EE-A17F-0242AC110003",{"meta":{"report_id":"B4B6648C-B053-11EE-A17F-0242AC110003","company":"三花智控","stock_code":"002050.SZ","date":"20240111","broker":"华安证券","report_type":"公司","n_sentences":25,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

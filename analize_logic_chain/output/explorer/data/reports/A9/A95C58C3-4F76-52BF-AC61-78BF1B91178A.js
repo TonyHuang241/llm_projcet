@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A95C58C3-4F76-52BF-AC61-78BF1B91178A",{"meta":{"report_id":"A95C58C3-4F76-52BF-AC61-78BF1B91178A","company":"奇安信","stock_code":"688561.SH","date":"20241105","broker":"华创证券","report_type":"公司","n_sentences":12,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

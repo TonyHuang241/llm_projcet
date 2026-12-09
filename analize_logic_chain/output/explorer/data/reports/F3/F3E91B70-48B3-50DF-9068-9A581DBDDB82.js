@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F3E91B70-48B3-50DF-9068-9A581DBDDB82",{"meta":{"report_id":"F3E91B70-48B3-50DF-9068-9A581DBDDB82","company":"宝信软件","stock_code":"600845.SH","date":"20240416","broker":"海通证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

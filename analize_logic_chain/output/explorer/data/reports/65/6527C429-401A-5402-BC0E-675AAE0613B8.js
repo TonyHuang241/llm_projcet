@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("6527C429-401A-5402-BC0E-675AAE0613B8",{"meta":{"report_id":"6527C429-401A-5402-BC0E-675AAE0613B8","company":"三一重工","stock_code":"600031.SH","date":"20240430","broker":"财通证券","report_type":"公司","n_sentences":19,"n_queries":0,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

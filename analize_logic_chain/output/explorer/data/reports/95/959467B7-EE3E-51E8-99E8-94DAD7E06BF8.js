@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("959467B7-EE3E-51E8-99E8-94DAD7E06BF8",{"meta":{"report_id":"959467B7-EE3E-51E8-99E8-94DAD7E06BF8","company":"天孚通信","stock_code":"300394.SZ","date":"20240122","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":5,"n_edges":0,"model":"deepseek-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

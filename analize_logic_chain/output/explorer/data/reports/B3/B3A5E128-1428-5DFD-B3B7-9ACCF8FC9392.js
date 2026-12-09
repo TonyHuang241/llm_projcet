@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B3A5E128-1428-5DFD-B3B7-9ACCF8FC9392",{"meta":{"report_id":"B3A5E128-1428-5DFD-B3B7-9ACCF8FC9392","company":"中国中铁","stock_code":"601390.SH","date":"20240330","broker":"海通证券","report_type":"公司","n_sentences":23,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("9B3F1052-7DB7-5312-8ADE-AF244C5995A7",{"meta":{"report_id":"9B3F1052-7DB7-5312-8ADE-AF244C5995A7","company":"金风科技","stock_code":"002202.SZ","date":"20240901","broker":"东莞证券","report_type":"公司","n_sentences":22,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

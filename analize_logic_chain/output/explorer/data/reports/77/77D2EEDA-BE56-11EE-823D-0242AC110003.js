@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("77D2EEDA-BE56-11EE-823D-0242AC110003",{"meta":{"report_id":"77D2EEDA-BE56-11EE-823D-0242AC110003","company":"中国巨石","stock_code":"600176.SH","date":"20240128","broker":"中泰证券","report_type":"公司","n_sentences":21,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

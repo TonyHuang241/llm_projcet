@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D6959DD5-D252-55BF-95ED-2C063F124198",{"meta":{"report_id":"D6959DD5-D252-55BF-95ED-2C063F124198","company":"思源电气","stock_code":"002028.SZ","date":"20240819","broker":"方正证券","report_type":"公司","n_sentences":27,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

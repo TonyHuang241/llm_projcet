@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5887FCE5-3F5D-4BC1-BB2D-8D96EC4CE443",{"meta":{"report_id":"5887FCE5-3F5D-4BC1-BB2D-8D96EC4CE443","company":"今世缘","stock_code":"603369.SH","date":"20240313","broker":"首创证券","report_type":"公司","n_sentences":7,"n_queries":2,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

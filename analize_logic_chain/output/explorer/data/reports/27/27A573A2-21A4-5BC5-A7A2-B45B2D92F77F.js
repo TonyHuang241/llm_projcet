@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("27A573A2-21A4-5BC5-A7A2-B45B2D92F77F",{"meta":{"report_id":"27A573A2-21A4-5BC5-A7A2-B45B2D92F77F","company":"美的集团","stock_code":"000333.SZ","date":"20240328","broker":"华安证券","report_type":"公司","n_sentences":13,"n_queries":4,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

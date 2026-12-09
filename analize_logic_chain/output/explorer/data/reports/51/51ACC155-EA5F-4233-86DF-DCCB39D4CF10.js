@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("51ACC155-EA5F-4233-86DF-DCCB39D4CF10",{"meta":{"report_id":"51ACC155-EA5F-4233-86DF-DCCB39D4CF10","company":"国电电力","stock_code":"600795.SH","date":"20241031","broker":"山西证券","report_type":"公司","n_sentences":19,"n_queries":4,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

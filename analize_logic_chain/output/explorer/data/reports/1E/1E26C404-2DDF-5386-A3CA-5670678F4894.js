@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("1E26C404-2DDF-5386-A3CA-5670678F4894",{"meta":{"report_id":"1E26C404-2DDF-5386-A3CA-5670678F4894","company":"平安银行","stock_code":"000001.SZ","date":"20241020","broker":"国信证券","report_type":"公司","n_sentences":18,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

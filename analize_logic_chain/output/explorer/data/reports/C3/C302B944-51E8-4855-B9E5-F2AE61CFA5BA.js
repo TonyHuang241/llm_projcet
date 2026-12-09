@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("C302B944-51E8-4855-B9E5-F2AE61CFA5BA",{"meta":{"report_id":"C302B944-51E8-4855-B9E5-F2AE61CFA5BA","company":"荣盛石化","stock_code":"002493.SZ","date":"20240429","broker":"华泰证券","report_type":"公司","n_sentences":18,"n_queries":2,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

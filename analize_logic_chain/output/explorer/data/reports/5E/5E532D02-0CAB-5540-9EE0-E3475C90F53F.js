@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E532D02-0CAB-5540-9EE0-E3475C90F53F",{"meta":{"report_id":"5E532D02-0CAB-5540-9EE0-E3475C90F53F","company":"同花顺","stock_code":"300033.SZ","date":"20241209","broker":"国海证券","report_type":"公司","n_sentences":53,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

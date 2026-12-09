@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("B728E025-0A47-536D-A03D-455F18C56169",{"meta":{"report_id":"B728E025-0A47-536D-A03D-455F18C56169","company":"爱美客","stock_code":"300896.SZ","date":"20240428","broker":"山西证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

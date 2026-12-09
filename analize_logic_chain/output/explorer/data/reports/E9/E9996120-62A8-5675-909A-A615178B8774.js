@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("E9996120-62A8-5675-909A-A615178B8774",{"meta":{"report_id":"E9996120-62A8-5675-909A-A615178B8774","company":"小商品城","stock_code":"600415.SH","date":"20240816","broker":"海通证券","report_type":"公司","n_sentences":157,"n_queries":7,"n_edges":0,"model":"glm-5.3-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("F07031B0-9DB2-541D-ACB0-AA4280C5D43A",{"meta":{"report_id":"F07031B0-9DB2-541D-ACB0-AA4280C5D43A","company":"海康威视","stock_code":"002415.SZ","date":"20240421","broker":"平安证券","report_type":"公司","n_sentences":27,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

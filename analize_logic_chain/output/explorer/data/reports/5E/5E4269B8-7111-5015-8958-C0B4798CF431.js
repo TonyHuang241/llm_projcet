@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("5E4269B8-7111-5015-8958-C0B4798CF431",{"meta":{"report_id":"5E4269B8-7111-5015-8958-C0B4798CF431","company":"陕西煤业","stock_code":"601225.SH","date":"20240426","broker":"国盛证券","report_type":"公司","n_sentences":14,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

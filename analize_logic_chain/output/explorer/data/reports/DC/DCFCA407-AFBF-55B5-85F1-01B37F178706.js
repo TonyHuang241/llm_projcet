@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("DCFCA407-AFBF-55B5-85F1-01B37F178706",{"meta":{"report_id":"DCFCA407-AFBF-55B5-85F1-01B37F178706","company":"邮储银行","stock_code":"601658.SH","date":"20240520","broker":"太平洋证券","report_type":"公司","n_sentences":23,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("ED8CA952-87E2-52FF-B776-85E45267CA03",{"meta":{"report_id":"ED8CA952-87E2-52FF-B776-85E45267CA03","company":"比亚迪","stock_code":"002594.SZ","date":"20241104","broker":"华创证券","report_type":"公司","n_sentences":20,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

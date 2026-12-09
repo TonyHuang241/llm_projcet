@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("D63DCB1D-BBDE-579D-8B71-F15227D7984E",{"meta":{"report_id":"D63DCB1D-BBDE-579D-8B71-F15227D7984E","company":"中国通号","stock_code":"688009.SH","date":"20240415","broker":"东北证券","report_type":"公司","n_sentences":13,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

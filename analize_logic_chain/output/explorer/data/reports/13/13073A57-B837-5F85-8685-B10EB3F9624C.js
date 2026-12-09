@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("13073A57-B837-5F85-8685-B10EB3F9624C",{"meta":{"report_id":"13073A57-B837-5F85-8685-B10EB3F9624C","company":"凯莱英","stock_code":"002821.SZ","date":"20240329","broker":"太平洋证券","report_type":"公司","n_sentences":12,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("A5625999-B698-5839-B5B0-80DF6C2F638B",{"meta":{"report_id":"A5625999-B698-5839-B5B0-80DF6C2F638B","company":"北新建材","stock_code":"000786.SZ","date":"20241204","broker":"申万宏源","report_type":"公司","n_sentences":15,"n_queries":0,"n_edges":0,"model":""},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});

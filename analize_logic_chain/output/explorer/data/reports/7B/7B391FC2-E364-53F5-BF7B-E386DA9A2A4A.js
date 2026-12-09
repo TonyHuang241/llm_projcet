@@ -1,0 +1,1 @@
+window.__ALC_REPORT__("7B391FC2-E364-53F5-BF7B-E386DA9A2A4A",{"meta":{"report_id":"7B391FC2-E364-53F5-BF7B-E386DA9A2A4A","company":"圆通速递","stock_code":"600233.SH","date":"20240313","broker":"天风证券","report_type":"公司","n_sentences":11,"n_queries":1,"n_edges":0,"model":"deepseek-v4.1-flash"},"n":[0,0,0,0,0],"t":0,"edges":[],"sentences":{}});
