@@ -20,5 +20,11 @@
 __pycache__/
 *.pyc
 
+# 本项目的 Python 虚拟环境（依赖见 requirements.txt）
+/.venv/
+
 # 本地备份（重构前的输出与文档快照）
 /_backup/
+
+# cross_firm_momentum 子项目的运行结果（可由 run.py 重新生成，含向量缓存），不入 git
+/cross_firm_momentum/output/

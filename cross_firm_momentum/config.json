@@ -1,0 +1,45 @@
+{
+  "data_root": "C:/Users/win11/projects/academic_research/academic_data",
+  "data": {
+    "logic_chain_dir": "cn_analyst_reports_logic_chain",
+    "daily": "cn_market_data/daily_stock_data.parquet",
+    "factor_dir": "cn_market_factors",
+    "industry": "cn_market_data/industry.xlsx"
+  },
+  "manual_industry": {"600837": "非银金融", "601989": "国防军工"},
+  "embedding": {
+    "model": "BAAI/bge-base-zh-v1.5",
+    "max_len": 64,
+    "batch": 256
+  },
+  "categories": {
+    "REV": "收入",
+    "COST": "成本与毛利",
+    "EXP": "费用",
+    "EARN": "盈利与业绩",
+    "VAL": "公司估值"
+  },
+  "ks": [5, 10],
+  "frequency": "week",
+  "hold_start": "2025-01-01",
+  "hold_end": "2025-12-31",
+  "t_stat": {"month": "nw", "week": "ols"},
+  "signal_periods": {"month": 1, "week": 4},
+  "n_groups": 5,
+  "round_digits": 12,
+  "nw_lag": 1,
+  "daily_start": "20230101",
+  "factor_models": {
+    "CAPM": {"pattern": "CAPM单因子", "factors": []},
+    "FF3": {"pattern": "Fama-French-?三因子", "factors": ["SMB", "HML"]},
+    "Carhart": {"pattern": "Carhart-?四因子", "factors": ["SMB", "HML", "UMD"]},
+    "FF5": {"pattern": "Fama-French-?五因子", "factors": ["SMB", "HML", "RMW", "CMA"]},
+    "Novy-Marx": {"pattern": "Novy-Marx-?四因子", "factors": ["PMU", "HML", "UMD"]},
+    "HXZ": {"pattern": "Hou-Xue-Zhang-?四因子", "factors": ["R_me", "R_roe", "R_inv"]},
+    "Stambaugh-Yuan": {"pattern": "Stambaugh-Yuan-?四因子", "factors": ["R_smb", "R_mgmt", "R_perf"]},
+    "DHS": {"pattern": "Daniel-Hirshleifer-Sun-?三因子", "factors": ["R_fin", "R_pead"]},
+    "BetaPlus": {"pattern": "BetaPlus-?A-? ?股混合四因子", "factors": ["SMB", "R_over", "R_under"]}
+  },
+  "double_sort_models": ["CAPM", "FF3", "FF5"],
+  "output_dir": "output"
+}
